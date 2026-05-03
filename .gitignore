@@ -11,3 +11,4 @@ linters_logs/
 megalinter-reports/
 *.code-workspace
 .claude
+.vscode
