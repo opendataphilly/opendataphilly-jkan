@@ -12,7 +12,7 @@ Fields include: name, street address, postcode, nearest neighbourhood, latitude 
 the month the record was last edited, and a link to the OSM object."
 metadata_modified: '2026-11-30'
 modified: null
-organization: GetAListOf.com
+organization: Get A List Of
 resources:
 - description: ""
   format: HTML
