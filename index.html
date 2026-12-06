@@ -34,6 +34,7 @@ layout: default
 
   {% if hero_slides and hero_slides.size > 1 %}
   <div class="hero-dots" role="group" aria-label="Hero image slideshow controls">
+    <button type="button" class="hero-pause" data-hook="hero-pause" aria-label="Pause slideshow">&#10074;&#10074;</button>
     {% for slide in hero_slides %}
       <button type="button" class="hero-dot{% if forloop.first %} is-active{% endif %}"{% if forloop.first %} aria-current="true"{% endif %} aria-label="Show hero image {{ forloop.index }}"></button>
     {% endfor %}
@@ -65,11 +66,12 @@ layout: default
     var slides = Array.prototype.slice.call(hero.querySelectorAll('.hero-slide'));
     var dots = Array.prototype.slice.call(hero.querySelectorAll('.hero-dot'));
     var caption = hero.querySelector('[data-hook="hero-caption"]');
+    var pauseBtn = hero.querySelector('[data-hook="hero-pause"]');
 
     var INTERVAL = 6000;
     var current = 0;
     var timer = null;
-    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var paused = false; // set by the pause button; hover/focus pauses are temporary
 
     // Lazy-load: only the first slide's image is in the HTML. Every other
     // slide keeps its URL in data-bg and is fetched just before it is shown,
@@ -122,8 +124,10 @@ layout: default
 
     function next() { show(current + 1); }
 
+    // Rotates even with prefers-reduced-motion; the CSS drops the crossfade for
+    // those visitors, and the pause button lets anyone stop it.
     function start() {
-      if (reduceMotion || timer) return;
+      if (paused || timer) return;
       timer = window.setInterval(next, INTERVAL);
     }
 
@@ -138,6 +142,15 @@ layout: default
         start();
       });
     });
+
+    if (pauseBtn) {
+      pauseBtn.addEventListener('click', function () {
+        paused = !paused;
+        pauseBtn.setAttribute('aria-label', paused ? 'Play slideshow' : 'Pause slideshow');
+        pauseBtn.innerHTML = paused ? '&#9654;' : '&#10074;&#10074;';
+        if (paused) { stop(); } else { start(); }
+      });
+    }
 
     // Pause while the visitor is interacting with the hero.
     hero.addEventListener('mouseenter', stop);
