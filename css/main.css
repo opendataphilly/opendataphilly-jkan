@@ -141,7 +141,18 @@ input[data-hook=search-query] {
   right: 1.25rem;
   bottom: 1rem;
   display: flex;
+  align-items: center;
   gap: .5rem;
+}
+
+.hero-pause {
+  padding: 0 .25rem;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font-size: .75rem;
+  line-height: 1;
+  cursor: pointer;
 }
 
 .hero-dot {
