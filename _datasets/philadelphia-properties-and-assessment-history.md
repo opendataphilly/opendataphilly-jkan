@@ -17,7 +17,7 @@ notes: "***Some of the information in the open data files below may not yet refl
   \ on the quality of assessments. \r\n\r\n***This data updates nightly. Please ignore\
   \ the 'created by' date below - the date of August 2015 shows when this webpage,\
   \ not the data, was created.*** "
-metadata_modified: '9/13/2026'
+metadata_modified: '2026-09-13'
 modified: R/P1D
 organization: City of Philadelphia
 resources:
