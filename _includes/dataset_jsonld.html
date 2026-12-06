@@ -87,8 +87,9 @@ Produces no output if the dataset lacks a title or has no downloadable resources
 --- Resource classification ---
 Rule 1: no URL → skip
 Rule 2: HTML or PDF + "metadata" in name → usageInfo (first match wins)
-Rule 3: HTML or PDF without "metadata" → skip
-Rule 4: anything else → DataDownload
+Rule 3: other HTML, PDF or APPLICATION → skip (pages and apps, not data)
+Rule 4: URL is an interactive viewer or API explorer → skip
+Rule 5: anything else → DataDownload
 {%- endcomment -%}
 {%- assign _dist_json      = "" -%}
 {%- assign _dist_count     = 0 -%}
@@ -98,7 +99,9 @@ Rule 4: anything else → DataDownload
   {%- if _r_url and _r_url != "" -%}
     {%- assign _r_format     = resource[_f_dist_fmt.field_name] | upcase -%}
     {%- assign _r_name       = resource[_f_dist_name.field_name] -%}
-    {%- if _r_format == "HTML" or _r_format == "PDF" -%}
+    {%- if _r_url contains "carto-api-explorer" or _r_url contains "/home/item.html" or _r_url contains "/apps/" -%}
+      {%- comment -%}interactive interface, not a data file{%- endcomment -%}
+    {%- elsif _r_format == "HTML" or _r_format == "PDF" or _r_format == "APPLICATION" -%}
       {%- assign _r_name_lower = _r_name | downcase -%}
       {%- if _r_name_lower contains "metadata" and _usage_info_url == "" -%}
         {%- assign _usage_info_url = _r_url -%}
@@ -137,19 +140,19 @@ Rule 4: anything else → DataDownload
     "name": {{ publisher_name | jsonify }}
     {%- if _org_website and _org_website != "" %},
     "url": {{ _org_website | jsonify }}
-    {%- endif %}
-  },
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "contactType": "data manager",
-    "name": {{ contact_point_fn | jsonify }},
-    "email": {{ contact_point_email | jsonify }}
-    {%- if _cp_phone and _cp_phone != "" %},
-    "telephone": {{ _cp_phone | jsonify }}
-    {%- endif %}
-    {%- if _cp_link and _cp_link != "" %},
-    "url": {{ _cp_link | jsonify }}
-    {%- endif %}
+    {%- endif %},
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "data manager",
+      "name": {{ contact_point_fn | jsonify }},
+      "email": {{ contact_point_email | jsonify }}
+      {%- if _cp_phone and _cp_phone != "" %},
+      "telephone": {{ _cp_phone | jsonify }}
+      {%- endif %}
+      {%- if _cp_link and _cp_link != "" %},
+      "url": {{ _cp_link | jsonify }}
+      {%- endif %}
+    }
   },
   "includedInDataCatalog": {
     "@type": "DataCatalog",
