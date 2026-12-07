@@ -1,5 +1,5 @@
 ---
-area_of_interest: City of Philadelphia
+area_of_interest: 'City of Philadelphia'
 category:
 - Public Safety
 - Real Estate / Land Records
@@ -8,12 +8,13 @@ maintainer: null
 maintainer_email: dylan.ponticel@phila.gov
 maintainer_link: null
 maintainer_phone: null
-notes: "	Count of completed unsafe property complaints aggregated using the H3 resolution 9 hex bins for visualization for Philly Stat 360.
-  Hex bin information:
-  Average area: 1126125 square feet
-  Average side length: 659 feet
-  Average diameter: 1317 feet"
-metadata_modified: '2026-09-28'
+notes: "Count of completed unsafe property complaints aggregated using the H3 resolution 9 hex bins for visualization for Philly Stat 360.\r\n\
+
+  Hex bin information:\r\n\
+  - Average area: 1126125 square feet\r\n\
+  - Average side length: 659 feet\r\n\
+  - Average diameter: 1317 feet"
+metadata_modified: '2026-12-06'
 modified: R/P1D
 organization: City of Philadelphia
 resources:
