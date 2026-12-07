@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: 'City of Philadelphia'
 category:
 - Economy
 - Planning / Zoning
@@ -26,8 +26,8 @@ notes: "The Department of Records (DOR) published data for all documents recorde
   If you are comfortable with APIs, you could also use the API links to access this\
   \ data. You can learn more about how to use the API at [Carto\u2019s SQL API site](https://carto.com/developers/sql-api/)\
   \  and in the [Carto guide in the section on making calls to the API](https://carto.com/developers/sql-api/guides/making-calls/).**"
-metadata_modified: null
-modified: null
+metadata_modified: '2026-12-06'
+modified: R/P1D
 organization: City of Philadelphia
 resources:
 - description: ''
@@ -41,17 +41,35 @@ resources:
     \ a custom CSV from the table at the bottom of the visualization. We provide the\
     \ CSV of All Years mostly for developers to use when coding. \r\n\r\nIf you are\
     \ comfortable with APIs, you could also use the API links to access this data.\
-    \ You can learn more about how to use the API at Carto\u2019s SQL API site and\
-    \ in the Carto guide in the section on making calls to the API."
+    \ You can learn more about how to use the API at CARTO\u2019s SQL API site and\
+    \ in the CARTO guide in the section on making calls to the API."
   format: CSV
   name: Real Estate Transfers - All Years (CSV)
   url: https://opendata-downloads.s3.amazonaws.com/rtt_summary.csv
 - description: ''
   format: CSV
-  name: Real Estate Transfers - 2020 - present (CSV)
+  name: Real Estate Transfers - 2026-2027 (CSV)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=csv&skipfields=cartodb_id,the_geom,the_geom_webmercator&q=SELECT
     *, ST_Y(the_geom) AS lat, ST_X(the_geom) AS lng FROM RTT_SUMMARY WHERE display_date
-    >= '2020-01-01'
+    >= '2026-01-01' AND display_date < '2028-01-01'
+- description: ''
+  format: CSV
+  name: Real Estate Transfers - 2024-2025 (CSV)
+  url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=csv&skipfields=cartodb_id,the_geom,the_geom_webmercator&q=SELECT
+    *, ST_Y(the_geom) AS lat, ST_X(the_geom) AS lng FROM RTT_SUMMARY WHERE display_date
+    >= '2024-01-01' AND display_date < '2026-01-01'
+- description: ''
+  format: CSV
+  name: Real Estate Transfers - 2022-2023 (CSV)
+  url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=csv&skipfields=cartodb_id,the_geom,the_geom_webmercator&q=SELECT
+    *, ST_Y(the_geom) AS lat, ST_X(the_geom) AS lng FROM RTT_SUMMARY WHERE display_date
+    >= '2022-01-01' AND display_date < '2024-01-01'
+- description: ''
+  format: CSV
+  name: Real Estate Transfers - 2020-2021 (CSV)
+  url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=csv&skipfields=cartodb_id,the_geom,the_geom_webmercator&q=SELECT
+    *, ST_Y(the_geom) AS lat, ST_X(the_geom) AS lng FROM RTT_SUMMARY WHERE display_date
+    >= '2020-01-01' AND display_date < '2022-01-01'
 - description: ''
   format: CSV
   name: Real Estate Transfers - 2018-2019 (CSV)
@@ -113,14 +131,25 @@ resources:
     *, ST_Y(the_geom) AS lat, ST_X(the_geom) AS lng FROM RTT_SUMMARY WHERE display_date
     < '2002-01-01'
 - description: ''
-  format: GDB
-  name: Real Estate Transfers - All Years (FGDB)
-  url: https://opendata-downloads.s3.amazonaws.com/rtt_summary.gdb.zip
+  format: SHP
+  name: Real Estate Transfers - 2026-2027 (SHP)
+  url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
+    * FROM RTT_SUMMARY WHERE display_date >= '2026-01-01' AND display_date < '2028-01-01'
 - description: ''
   format: SHP
-  name: Real Estate Transfers - 2020 - present (SHP)
+  name: Real Estate Transfers - 2024-2025 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
-    * FROM RTT_SUMMARY WHERE display_date >= '2020-01-01'
+    * FROM RTT_SUMMARY WHERE display_date >= '2024-01-01' AND display_date < '2026-01-01'
+- description: ''
+  format: SHP
+  name: Real Estate Transfers - 2022-2023 (SHP)
+  url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
+    * FROM RTT_SUMMARY WHERE display_date >= '2022-01-01' AND display_date < '2024-01-01'
+- description: ''
+  format: SHP
+  name: Real Estate Transfers - 2020-2021 (SHP)
+  url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
+    * FROM RTT_SUMMARY WHERE display_date >= '2020-01-01' AND display_date < '2022-01-01'
 - description: ''
   format: SHP
   name: Real Estate Transfers - 2018-2019 (SHP)
@@ -171,6 +200,10 @@ resources:
   name: Real Estate Transfers - 2001 and before (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date < '2002-01-01'
+- description: ''
+  format: GDB
+  name: Real Estate Transfers - All Years (FGDB)
+  url: https://opendata-downloads.s3.amazonaws.com/rtt_summary.gdb.zip
 - description: API Documentation for the Full Dataset
   format: API
   name: Real Estate Transfers (API Documentation)

@@ -1,7 +1,7 @@
 ---
 area_of_interest: City of Philadelphia
 category:
-- Human Services
+- Health / Human Services
 - Boundaries
 license: City of Philadelphia License
 maintainer: Darshna Patel

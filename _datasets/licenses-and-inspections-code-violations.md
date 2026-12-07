@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: 'City of Philadelphia'
 category:
 - Public Safety
 - Real Estate / Land Records
@@ -16,7 +16,7 @@ notes: "Violations issued by the Department of Licenses and Inspections in refer
   \ use the API at Carto\u2019s SQL API site and in the Carto guide in the section\
   \ on making calls to the API.**\r\
   \n"
-metadata_modified: null
+metadata_modified: '2026-12-06'
 modified: R/P1D
 organization: City of Philadelphia
 resources:
@@ -26,10 +26,22 @@ resources:
   url: https://data.phila.gov/visualizations/li-violations
 - description: ''
   format: CSV
-  name: L&I Violations - 2019 to present (CSV)
+  name: L&I Violations - 2025 to 2027 (CSV)
   url: https://phl.carto.com/api/v2/sql?&filename=violations&format=csv&skipfields=cartodb_id,the_geom,the_geom_webmercator&q=SELECT
     *, ST_Y(the_geom) AS lat, ST_X(the_geom) AS lng FROM violations WHERE violationdate
-    >= '2019-01-01'
+    >= '2025-01-01' AND violationdate < '2028-01-01'
+- description: ''
+  format: CSV
+  name: L&I Violations - 2022 to 2024 (CSV)
+  url: https://phl.carto.com/api/v2/sql?&filename=violations&format=csv&skipfields=cartodb_id,the_geom,the_geom_webmercator&q=SELECT
+    *, ST_Y(the_geom) AS lat, ST_X(the_geom) AS lng FROM violations WHERE violationdate
+    >= '2022-01-01' AND violationdate < '2025-01-01'
+- description: ''
+  format: CSV
+  name: L&I Violations - 2019 to 2021 (CSV)
+  url: https://phl.carto.com/api/v2/sql?&filename=violations&format=csv&skipfields=cartodb_id,the_geom,the_geom_webmercator&q=SELECT
+    *, ST_Y(the_geom) AS lat, ST_X(the_geom) AS lng FROM violations WHERE violationdate
+    >= '2019-01-01' AND violationdate < '2022-01-01'
 - description: ''
   format: CSV
   name: L&I Violations - 2016 to 2018 (CSV)
@@ -56,10 +68,19 @@ resources:
     >= '2007-01-01' AND violationdate < '2010-01-01'
 - description: ''
   format: SHP
-  name: L&I Violations - 2019 to present (SHP)
+  name: L&I Violations - 2025 to 2027 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=violations&format=shp&skipfields=cartodb_id&q=SELECT
-    * FROM violations WHERE violationdate >= '2019-01-01'
+    * FROM violations WHERE violationdate >= '2025-01-01' AND violationdate < '2028-01-01'
 - description: ''
+  format: SHP
+  name: L&I Violations - 2022 to 2024 (SHP)
+  url: https://phl.carto.com/api/v2/sql?filename=violations&format=shp&skipfields=cartodb_id&q=SELECT
+    * FROM violations WHERE violationdate >= '2022-01-01' AND violationdate < '2025-01-01'
+- description: ''
+  format: SHP
+  name: L&I Violations - 2019 to 2021 (SHP)
+  url: https://phl.carto.com/api/v2/sql?filename=violations&format=shp&skipfields=cartodb_id&q=SELECT
+    * FROM violations WHERE violationdate >= '2019-01-01' AND violationdate < '2022-01-01'
   format: SHP
   name: L&I Violations - 2016 to 2018 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=violations&format=shp&skipfields=cartodb_id&q=SELECT
