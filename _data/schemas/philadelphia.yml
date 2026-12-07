@@ -1,3 +1,4 @@
+---
 dataset_fields:
   - field_name: title
     label: Title

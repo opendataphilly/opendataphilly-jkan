@@ -26,6 +26,13 @@
         "customised",
         "customise",
 	"shfmt",
-        "trixie"
+        "trixie",
+        "GTFS",
+        "erdas",
+        "MRSID",
+        "XSLX",
+        "spreadsheetml",
+        "wordprocessingml",
+        "PASDA"
     ]
 }
