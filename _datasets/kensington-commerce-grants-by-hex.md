@@ -3,7 +3,7 @@ area_of_interest: City of Philadelphia
 category:
 - Health / Human Services
 - Public Safety
-- Economic Development
+- Economy
 license: City of Philadelphia License
 maintainer: null
 maintainer_email: 'dylan.ponticel@phila.gov'

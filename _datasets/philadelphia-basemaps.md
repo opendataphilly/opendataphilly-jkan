@@ -1,7 +1,6 @@
 ---
 area_of_interest: City of Philadelphia
 category:
-- Basemaps
 - Boundaries
 created: '2014-12-08T21:58:43.438282'
 license: City of Philadelphia License
