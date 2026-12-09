@@ -23,7 +23,7 @@ organization: Volunteer
 resources:
 - description: ''
   format: APPLICATION
-  name: PPD Online Public Safety Guide
+  name: Philadelphia Public Safety Guide
   url: https://ppdonline.org/
 schema: philadelphia
 source: null
@@ -34,6 +34,6 @@ tags:
 - history
 - careers
 time_period: null
-title: PPD Online Public Safety Guide
+title: Philadelphia Public Safety Guide
 usage: null
 ---
