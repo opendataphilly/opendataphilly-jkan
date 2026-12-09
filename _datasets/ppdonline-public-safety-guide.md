@@ -9,7 +9,7 @@ maintainer_email: 'hello@ppdonline.org'
 maintainer_link: null
 maintainer_phone: null
 metadata_modified: '2026-12-09'
-modified: null
+modified: R/P1W
 notes: "Philadelphia crime statistics data and visualization \
 application that includes: Homicides, shootings, violent and \
 property crime in Philadelphia by year since 2006, with the \
