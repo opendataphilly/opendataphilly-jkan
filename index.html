@@ -12,13 +12,16 @@ layout: default
   <div class="hero-slides" aria-hidden="true">
     {% if hero_slides and hero_slides.size > 0 %}
       {% for slide in hero_slides %}
-        {% if forloop.first %}
+        {% if hero_slides.size == 1 %}
         <div class="hero-slide is-active" title="{{ slide.alt | escape }}" data-url="{{ slide.url }}" style="background-image: url('{{ slide.image | prepend: site.baseurl }}');"></div>
         {% else %}
-        {% comment %} Deferred: JS sets the background from data-bg just before the slide is shown. {% endcomment %}
-        <div class="hero-slide" title="{{ slide.alt | escape }}" data-url="{{ slide.url }}" data-bg="{{ slide.image | prepend: site.baseurl }}"></div>
+        {% comment %} Deferred: JS picks a random starting slide and sets each background from data-bg just before it is shown. {% endcomment %}
+        <div class="hero-slide{% if forloop.first %} is-active{% endif %}" title="{{ slide.alt | escape }}" data-url="{{ slide.url }}" data-bg="{{ slide.image | prepend: site.baseurl }}"></div>
         {% endif %}
       {% endfor %}
+      {% if hero_slides.size > 1 %}
+      <noscript><style>.hero-slide:first-child { background-image: url('{{ hero_slides[0].image | prepend: site.baseurl }}'); }</style></noscript>
+      {% endif %}
     {% else %}
       <div class="hero-slide is-active" data-url="" style="background-image: url('{{ site.hero_image | prepend: site.baseurl }}');"></div>
     {% endif %}
@@ -30,16 +33,18 @@ layout: default
     <a href="{{ "/datasets" | relative_url }}" class="btn btn-primary btn-lg" role="button">Browse all datasets</a>
   </div>
 
-  <a class="hero-caption" data-hook="hero-caption" href="#" hidden>View related dataset<span aria-hidden="true"> &rarr;</span></a>
+  <div class="hero-controls">
+    <a class="hero-caption" data-hook="hero-caption" href="#" hidden>View related dataset<span aria-hidden="true"> &rarr;</span></a>
 
-  {% if hero_slides and hero_slides.size > 1 %}
-  <div class="hero-dots" role="group" aria-label="Hero image slideshow controls">
-    <button type="button" class="hero-pause" data-hook="hero-pause" aria-label="Pause slideshow">&#10074;&#10074;</button>
-    {% for slide in hero_slides %}
-      <button type="button" class="hero-dot{% if forloop.first %} is-active{% endif %}"{% if forloop.first %} aria-current="true"{% endif %} aria-label="Show hero image {{ forloop.index }}"></button>
-    {% endfor %}
+    {% if hero_slides and hero_slides.size > 1 %}
+    <div class="hero-dots" role="group" aria-label="Hero image slideshow controls">
+      <button type="button" class="hero-pause" data-hook="hero-pause" aria-label="Pause slideshow">&#10074;&#10074;</button>
+      {% for slide in hero_slides %}
+        <button type="button" class="hero-dot{% if forloop.first %} is-active{% endif %}"{% if forloop.first %} aria-current="true"{% endif %} aria-label="Show hero image {{ forloop.index }}"></button>
+      {% endfor %}
+    </div>
+    {% endif %}
   </div>
-  {% endif %}
 </div>
 
 <div class="browse-cat">Browse by Category</div>
@@ -117,10 +122,11 @@ layout: default
       updateCaption();
     }
 
-    updateCaption(); // set the link for the first slide on load
-    if (slides.length < 2) return; // single image: nothing to rotate
+    if (slides.length < 2) { updateCaption(); return; } // single image: nothing to rotate
 
-    loadSlide(1); // preload the upcoming slide so the first crossfade is smooth
+    // Start at a random slide, keeping the configured order; show() loads it,
+    // preloads the next one, and updates the dots and caption link.
+    show(Math.floor(Math.random() * slides.length));
 
     function next() { show(current + 1); }
 
