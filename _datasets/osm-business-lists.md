@@ -43,7 +43,7 @@ resources:
   name: Philadelphia Business List of Restaurants (KML)
   url: https://getalistof.com/data/lists/restaurants/philadelphia-pa.kml
 - description: "Restaurants example"
-  format: XSLX
+  format: XLSX
   name: Philadelphia Business List of Restaurants (Excel)
   url: https://getalistof.com/data/lists/restaurants/philadelphia-pa.xlsx
 schema: philadelphia
