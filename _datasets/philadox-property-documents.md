@@ -39,6 +39,5 @@ tags:
 - Records Department
 time_period: 1974 - Current
 title: PhilaDox - Property Documents
-usage: 'Public Use. Access requires subscription. Subscriptions are available per
-  hour, day, week, month, and year. '
+usage: 'Public access to data and watermarked documents. Full access to documents requires a subscription. Subscriptions are available per hour, day, week, month, and year. '
 ---
