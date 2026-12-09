@@ -18,7 +18,9 @@ City’s open crime incident data (see https://opendataphilly.org/datasets/crime
 The web site also includes helpful background on changes \
 to the data over time, district-level summaries, how to \
 report a problem, careers with the Phila PD, and a short \
-history of policing in Philadelphia."
+history of policing in Philadelphia.\n\n
+This is an independent, volunteer-run website and is not \
+affiliated with the City of Philadelphia or the Philadelphia Police Department."
 organization: Volunteer
 resources:
 - description: ''
