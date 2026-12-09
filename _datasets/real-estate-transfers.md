@@ -47,6 +47,10 @@ resources:
   name: Real Estate Transfers - All Years (CSV)
   url: https://opendata-downloads.s3.amazonaws.com/rtt_summary.csv
 - description: ''
+  format: GDB
+  name: Real Estate Transfers - All Years (FGDB)
+  url: https://opendata-downloads.s3.amazonaws.com/rtt_summary.gdb.zip
+- description: ''
   format: CSV
   name: Real Estate Transfers - 2026-2027 (CSV)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=csv&skipfields=cartodb_id,the_geom,the_geom_webmercator&q=SELECT
@@ -200,10 +204,6 @@ resources:
   name: Real Estate Transfers - 2001 and before (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date < '2002-01-01'
-- description: ''
-  format: GDB
-  name: Real Estate Transfers - All Years (FGDB)
-  url: https://opendata-downloads.s3.amazonaws.com/rtt_summary.gdb.zip
 - description: API Documentation for the Full Dataset
   format: API
   name: Real Estate Transfers (API Documentation)
