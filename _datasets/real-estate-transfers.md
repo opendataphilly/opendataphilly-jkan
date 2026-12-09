@@ -16,7 +16,9 @@ notes: "The Department of Records (DOR) published data for all documents recorde
   \ transaction. More specifically, the real estate transfers data shows the dates\
   \ and location of property sales, deeds, mortgages, and sheriff deeds, and includes\
   \ associated data, such as any realty transfer tax paid.  This table contains both\
-  \ raw source data as well as calculated and geocoded/data fields. \r\n\r\n**Please\
+  \ raw source data as well as calculated and geocoded/data fields. \r\n\r\n
+  
+  **Please\
   \ note that this is a very large dataset and Excel will *not* load all of the records.\
   \ If you're only comfortable with Excel, please use either the links for individual\
   \ years, or the [data visualization](https://data.phila.gov/visualizations/real-estate-transfers)\
@@ -25,8 +27,10 @@ notes: "The Department of Records (DOR) published data for all documents recorde
   \ We provide the CSV of All Years mostly for developers to use when coding.\r\n\
   If you are comfortable with APIs, you could also use the API links to access this\
   \ data. You can learn more about how to use the API at [Carto\u2019s SQL API site](https://carto.com/developers/sql-api/)\
-  \  and in the [Carto guide in the section on making calls to the API](https://carto.com/developers/sql-api/guides/making-calls/).**"
-metadata_modified: '2026-12-06'
+  \  and in the [Carto guide in the section on making calls to the API](https://carto.com/developers/sql-api/guides/making-calls/).** \n\n 
+  If you are looking for individual deed records, they are available from the \
+  PhilaDOX/iCris system - see https://opendataphilly.org/datasets/philadox-property-documents/"
+metadata_modified: '2026-12-09'
 modified: R/P1D
 organization: City of Philadelphia
 resources:
