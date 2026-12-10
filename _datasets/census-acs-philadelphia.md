@@ -161,7 +161,7 @@ resources:
     format: HTML
     name: Census API Examples (GitHub)
     url: https://github.com/uscensusbureau/census-api-notebook
-schema: null
+schema: philadelphia
 source_url: https://www.census.gov/programs-surveys/acs
 tags:
   - census
