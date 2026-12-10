@@ -51,6 +51,162 @@ input[data-hook=search-query] {
   font-size: calc(1.3rem + .6vw);
 }
 
+/* Homepage hero slideshow */
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 340px;
+  border-radius: .5rem;
+  overflow: hidden;
+  background-color: #31383c;
+}
+
+.hero-slides {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.hero-slide.is-active {
+  opacity: 1;
+}
+
+/* Scrim keeps the overlaid text readable on top of any photo. */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    90deg,
+    rgba(20, 25, 28, .85) 0%,
+    rgba(20, 25, 28, .55) 45%,
+    rgba(20, 25, 28, .15) 100%
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 640px;
+  padding: 2.5rem;
+  color: #fff;
+}
+
+.hero-content h1,
+.hero-content p {
+  color: #fff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, .4);
+}
+
+/* Teal dark enough for white text (4.6:1); the brighter #20c3c4 is only 2.2:1 */
+.hero-content a.btn {
+  margin-top: .75rem;
+  background-color: #168383;
+  border-color: #168383;
+}
+
+.hero-content a.btn:hover,
+.hero-content a.btn:focus {
+  background-color: #127373;
+  border-color: #127373;
+}
+
+/* Bottom-right row: "View related dataset" link, then pause button and dots */
+.hero-controls {
+  position: absolute;
+  z-index: 3;
+  right: 1.25rem;
+  bottom: 1rem;
+  left: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: .75rem;
+  pointer-events: none; /* the empty part of the row must not block clicks on the hero */
+}
+
+.hero-controls > * {
+  pointer-events: auto;
+}
+
+.hero-caption {
+  display: inline-flex;
+  align-items: center;
+  padding: .3rem .75rem;
+  border-radius: 999px;
+  background: rgba(20, 25, 28, .6);
+  color: #fff;
+  font-size: .85rem;
+  text-decoration: none;
+}
+
+.hero-caption:hover,
+.hero-caption:focus {
+  background: rgba(20, 25, 28, .82);
+  color: #fff;
+  text-decoration: underline;
+}
+
+.hero-caption[hidden] {
+  display: none;
+}
+
+.hero-dots {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+.hero-pause {
+  padding: 0 .25rem;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font-size: .75rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.hero-dot {
+  width: 12px;
+  height: 12px;
+  padding: 0;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.hero-dot.is-active,
+.hero-dot:hover {
+  background: #fff;
+}
+
+@media (max-width: 575.98px) {
+  .hero-content {
+    padding: 1.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-slide {
+    transition: none;
+  }
+}
+
 dataset {
   display: block;
   border-bottom: 1px #d6d6d6 solid;

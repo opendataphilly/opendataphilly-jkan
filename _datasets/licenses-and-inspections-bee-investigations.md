@@ -1,7 +1,7 @@
 ---
 area_of_interest: null
 category: 
-- Economy / Business
+- Economy
 - Real Estate / Land Records
 license: City of Philadelphia License
 maintainer: ligisteam@phila.gov
