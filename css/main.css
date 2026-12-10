@@ -109,11 +109,39 @@ input[data-hook=search-query] {
   text-shadow: 0 1px 3px rgba(0, 0, 0, .4);
 }
 
-.hero-caption {
+/* Teal dark enough for white text (4.6:1); the brighter #20c3c4 is only 2.2:1 */
+.hero-content a.btn {
+  margin-top: .75rem;
+  background-color: #168383;
+  border-color: #168383;
+}
+
+.hero-content a.btn:hover,
+.hero-content a.btn:focus {
+  background-color: #127373;
+  border-color: #127373;
+}
+
+/* Bottom-right row: "View related dataset" link, then pause button and dots */
+.hero-controls {
   position: absolute;
   z-index: 3;
-  left: 1.25rem;
+  right: 1.25rem;
   bottom: 1rem;
+  left: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: .75rem;
+  pointer-events: none; /* the empty part of the row must not block clicks on the hero */
+}
+
+.hero-controls > * {
+  pointer-events: auto;
+}
+
+.hero-caption {
   display: inline-flex;
   align-items: center;
   padding: .3rem .75rem;
@@ -136,10 +164,6 @@ input[data-hook=search-query] {
 }
 
 .hero-dots {
-  position: absolute;
-  z-index: 3;
-  right: 1.25rem;
-  bottom: 1rem;
   display: flex;
   align-items: center;
   gap: .5rem;
