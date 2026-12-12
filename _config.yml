@@ -67,7 +67,9 @@ hero_images:
   - image: /img/hero-images/hero-image-progress-phl.png
     alt: Progress PHL indicators dashboard
     url: https://opendataphilly.org/datasets/controller-progress-phl/
-
+  - image: /img/hero-images/hero-image-public-safety-guide.png
+    alt: Map of crime by police district from the Philadelphia Public Safety Guide
+    url: https://opendataphilly.org/datasets/ppdonline-public-safety-guide/
 
 strict_front_matter: true
 

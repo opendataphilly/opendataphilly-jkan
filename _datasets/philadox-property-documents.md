@@ -25,20 +25,19 @@ resources:
     deed data available from 1974.
   format: HTML
   name: iCris/Philadox
-  url: http://epay.phila-records.com/phillyepay/web/
+  url: https://epayss.phila-records.com/web/
 - description: Historical index of deeds from 1600's to 1999. This index does not
     include the full deed, but, rather is a scan of the deed index books and pages.
     It is part of the PhilaDox system, but is available without a subscription fee
     by selecting "Free Public Search Login"
   format: HTML
   name: PhilaDox Historical Index
-  url: https://epay.phila-records.com/phillyepay/eagleweb/historicalIndex.jsp
+  url: https://epayss.phila-records.com/web/historicalIndex/HISTORICAL_INDEX1074S1
 schema: philadelphia
 source: ''
 tags:
 - Records Department
 time_period: 1974 - Current
 title: PhilaDox - Property Documents
-usage: 'Public Use. Access requires subscription. Subscriptions are available per
-  hour, day, week, month, and year. '
+usage: 'Public access to data and watermarked documents. Full access to documents requires a subscription. Subscriptions are available per hour, day, week, month, and year. '
 ---

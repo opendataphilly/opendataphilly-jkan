@@ -3,7 +3,7 @@ area_of_interest: Southeastern Pennsylvania (Bucks, Chester, Delaware, Montgomer
 category:
 - Transportation
 created: ''
-license: License Not Specified
+license: SEPTA License
 maintainer: SEPTA Planning Division
 maintainer_email: planning@septa.org
 maintainer_link: https://wwww.septa.org/open-data/
@@ -124,5 +124,5 @@ tags:
 - public transit
 time_period: null
 title: SEPTA Routes, Stops, and Locations
-usage: Public Use; Free
+usage: Public Use
 ---
