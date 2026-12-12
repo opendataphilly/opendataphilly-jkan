@@ -62,10 +62,8 @@ ARCGIS_SOURCE_DOMAINS = [
     "opendata.arcgis.com",
 ]
 
-# License value written to all ODP dataset files.
-# Set to None (null) until Chester County confirms their licensing terms.
-# Change this constant when the license is confirmed.
-DATA_LICENSE = None
+# License value written to all ODP dataset files; must match a name in _data/licenses.yml
+DATA_LICENSE = "Chester County GIS Data Usage Policy"
 
 # Group ID mapping: Chester County ArcGIS group ID -> category name used in CATEGORY_MAP
 GROUP_ID_MAP = {
