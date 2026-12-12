@@ -3,7 +3,7 @@ area_of_interest: Chester County, PA
 category:
 - Transportation
 created: '2015-06-23'
-license: null
+license: Chester County GIS Data Usage Policy
 maintainer: Chester County GIS
 maintainer_email: gis@chesco.org
 maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/

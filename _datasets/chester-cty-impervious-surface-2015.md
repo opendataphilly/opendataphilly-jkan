@@ -5,7 +5,7 @@ category:
 - Real Estate / Land Records
 - Boundaries
 created: '2021-09-08'
-license: null
+license: Chester County GIS Data Usage Policy
 maintainer: Chester County GIS
 maintainer_email: gis@chesco.org
 maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/
