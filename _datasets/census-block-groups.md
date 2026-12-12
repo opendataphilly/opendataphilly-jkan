@@ -43,7 +43,7 @@ resources:
     will be added to reflect those boundaries.
   format: HTML
   name: Census Block Groups - 2010 (Metadata)
-  url: -https://metadata.phila.gov/#home/datasetdetails/5543867720583086178c4f46/representationdetails/55438ac99b989a05172d0d79/?view_287_per_page=25&view_287_page=1
+  url: https://metadata.phila.gov/#home/datasetdetails/5543867720583086178c4f46/representationdetails/55438ac99b989a05172d0d79/?view_287_per_page=25&view_287_page=1
 - description: 'Update Frequency: When the Census changes boundaries for each data
     release, new layers will be added to reflect those boundaries.'
   format: CSV

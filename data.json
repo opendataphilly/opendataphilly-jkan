@@ -53,10 +53,11 @@
         "@type": "org:Organization",
         "name": {{publisher_name | jsonify}}
       },
-      {%- if description -%}
-      "description": {{ description | jsonify }},
-      {% endif %}
+      {%- comment -%} description is required in DCAT-US; fall back to the title when notes are empty {%- endcomment -%}
+      "description": {{ description | default: title | jsonify }},
+      {%- if modified %}
       "modified": {{ modified | jsonify }},
+      {%- endif %}
       "keyword":[
          {%- for cat in dataset.categories -%}
             {%- assign cat_split = cat | split: " / " -%} 
@@ -77,7 +78,7 @@
       ],
       "contactPoint": {
         "fn": {{ contact_point_fn | jsonify }},
-        "hasEmail": {{ contact_point_email | prepend: "mailto:" | jsonify }}
+        "hasEmail": {{ contact_point_email | strip | prepend: "mailto:" | jsonify }}
       },
       "license": {{ license_url | jsonify }},
       {% if publisher_name == "City of Philadelphia" %}
