@@ -67,9 +67,11 @@ resources:
   format: CSV
   name: Trolley Stop Summary - Summer 2025 (CSV)
   url: https://hub.arcgis.com/api/v3/datasets/7b31ef6b84744c1d8eba890a0456e5f0_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
+- description: ''
   format: SHP
   name: Trolley Stop Summary - Summer 2025 (Shapefile)
   url: https://hub.arcgis.com/api/v3/datasets/7b31ef6b84744c1d8eba890a0456e5f0_0/downloads/data?format=shp&spatialRefId=3857&where=1%3D1
+- description: ''
   format: GeoJSON
   name: Trolley Stop Summary - Summer 2025 (GeoJSON)
   url: https://hub.arcgis.com/api/v3/datasets/7b31ef6b84744c1d8eba890a0456e5f0_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
@@ -77,9 +79,11 @@ resources:
   format: CSV
   name: Trolley Stop Summary - Spring 2025 (CSV)
   url: https://hub.arcgis.com/api/v3/datasets/229cdf760a214f36bada825f0ab8be54_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
+- description: ''
   format: SHP
   name: Trolley Stop Summary - Spring 2025 (Shapefile)
   url: https://hub.arcgis.com/api/v3/datasets/229cdf760a214f36bada825f0ab8be54_0/downloads/data?format=shp&spatialRefId=3857&where=1%3D1
+- description: ''
   format: GeoJSON
   name: Trolley Stop Summary - Spring 2025 (GeoJSON)
   url: https://hub.arcgis.com/api/v3/datasets/229cdf760a214f36bada825f0ab8be54_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
@@ -87,9 +91,11 @@ resources:
   format: CSV
   name: Trolley Stop Summary - Fall 2024 (CSV)
   url: https://hub.arcgis.com/api/v3/datasets/66730b1604964c748e82c6449cfe3390_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
+- description: ''
   format: SHP
   name: Trolley Stop Summary - Fall 2024 (Shapefile)
   url: https://hub.arcgis.com/api/v3/datasets/66730b1604964c748e82c6449cfe3390_0/downloads/data?format=shp&spatialRefId=3857&where=1%3D1
+- description: ''
   format: GeoJSON
   name: Trolley Stop Summary - Fall 2024 (GeoJSON)
   url: https://hub.arcgis.com/api/v3/datasets/66730b1604964c748e82c6449cfe3390_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1

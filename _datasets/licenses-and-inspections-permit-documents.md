@@ -37,11 +37,14 @@ resources:
 - description: ''
   format: HTML
   name: L&I Permit Documents (Metadata)
-  url: 
+  url: https://metadata.phila.gov/#home/datasetdetails/699741913d4799933dab34fb/
 schema: philadelphia
 source: ''
 tags:
 - Department of Licenses and Inspections
+- permit docuemnts
+- certificate of occupancy
+- 
 time_period: null
 title: Licenses and Inspections Permit Documents
 usage: null

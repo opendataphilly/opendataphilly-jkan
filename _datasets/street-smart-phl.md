@@ -21,7 +21,11 @@ resources:
 schema: philadelphia
 source: ''
 tags:
-- 
+- street closures
+- trash collection
+- recycling
+- street sweeping
+- street closures
 time_period: null
 title: StreetSmartPHL
 usage: Public Use; Free
