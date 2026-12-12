@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Linear representation of Philadelphia Parks and Recreation (PPR) trails. Not\
   \ designed for networking."
-metadata_modified: null
+metadata_modified: '2026-12-12'
 modified: null
 organization: City of Philadelphia
 resources:

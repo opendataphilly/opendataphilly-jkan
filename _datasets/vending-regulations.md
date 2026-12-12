@@ -16,26 +16,26 @@ notes: "This dataset shows areas where vending activity is regulated by Chapter 
   the locations of vending prohibitions, exceptions to vending prohibitions, and neighborhood business districts (AKA special vending districts). The polygons 
   in this dataset show the locations of vending regulations and relevant details like code references, links to the code reference, and regulation types
   (prohibitions, exceptions, or special vending districts). This dataset is updated on an as needed basis as governing legislation is passed."
-metadata_modified: null
+metadata_modified: '2026-12-12'
 modified: null
 organization: City of Philadelphia
 resources:
 - description: ''
   format: CSV
   name: Vending Regulations (CSV)
-  url: https://hub.arcgis.com/api/v3/datasets/e87df6206c2746bca30b9453fecbd672_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
+  url: https://hub.arcgis.com/api/v3/datasets/e87df6206c2746bca30b9453fecbd672_1/downloads/data?format=csv&spatialRefId=2272&where=1%3D1
 - description: ''
   format: SHP
   name: Vending Regulations (SHP)
-  url: https://hub.arcgis.com/api/v3/datasets/e87df6206c2746bca30b9453fecbd672_0/downloads/data?format=shp&spatialRefId=3857&where=1%3D1
+  url: https://hub.arcgis.com/api/v3/datasets/e87df6206c2746bca30b9453fecbd672_1/downloads/data?format=shp&spatialRefId=2272&where=1%3D1
 - description: ''
   format: GeoJSON
   name: Vending Regulations (GeoJSON)
-  url: https://hub.arcgis.com/api/v3/datasets/e87df6206c2746bca30b9453fecbd672_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
+  url: https://hub.arcgis.com/api/v3/datasets/e87df6206c2746bca30b9453fecbd672_1/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
 - description: ''
   format: API
   name: Vending Regulations (API)
-  url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/vending_regulations/FeatureServer/0/query?outFields=*&where=1%3D1
+  url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/vending_regulations/FeatureServer/1/query?outFields=*&where=1%3D1
 - description: ''
   format: HTML
   name: Vending Regulations (Metadata)

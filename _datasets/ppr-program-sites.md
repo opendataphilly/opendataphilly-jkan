@@ -11,7 +11,7 @@ maintainer_phone: null
 notes: "Point location features for all PPR Program site locations. This dataset includes\
   \ recreation centers, playgrounds, older adult centers, swimming pools, and environmental\
   \ education centers.\r\n\r\n"
-metadata_modified: null
+metadata_modified: '2026-12-12'
 modified: null
 organization: City of Philadelphia
 resources:
