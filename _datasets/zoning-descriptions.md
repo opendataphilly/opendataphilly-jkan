@@ -26,7 +26,7 @@ resources:
 - description: ''
   format: HTML
   name: 	Zoning Descriptions (Metadata)
-  url: 
+  url: https://metadata.phila.gov/#home/datasetdetails/56b8ba3a0d7b466a5733d482/
 schema: philadelphia
 source: ''
 tags:

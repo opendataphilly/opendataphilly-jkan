@@ -81,6 +81,7 @@ resources:
   name: L&I Violations - 2019 to 2021 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=violations&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM violations WHERE violationdate >= '2019-01-01' AND violationdate < '2022-01-01'
+- description: ''
   format: SHP
   name: L&I Violations - 2016 to 2018 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=violations&format=shp&skipfields=cartodb_id&q=SELECT

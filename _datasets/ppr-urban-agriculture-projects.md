@@ -30,7 +30,7 @@ resources:
 - description: ''
   format: API
   name: Urban Agriculture Projects (API)
-  url: 
+  url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/PPR_Urban_Agriculture_Projects/FeatureServer/0/query?outFields=*&where=1%3D1
 - description: ''
   format: HTML
   name: Urban Agriculture Projects (Metadata)
