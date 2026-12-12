@@ -42,9 +42,10 @@ schema: philadelphia
 source: ''
 tags:
 - Department of Licenses and Inspections
-- permit docuemnts
+- permit documents
 - certificate of occupancy
-- 
+- variances
+- denials
 time_period: null
 title: Licenses and Inspections Permit Documents
 usage: null
