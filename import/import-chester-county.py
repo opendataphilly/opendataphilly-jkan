@@ -13,6 +13,7 @@ Prerequisites:
 """
 
 import os
+import re
 import sys
 import time
 import logging
@@ -27,13 +28,9 @@ from slugify import slugify
 # Configuration constants
 # ---------------------------------------------------------------------------
 
-# Path to the local clone of the OpenDataPhilly JKAN repository
-# REPO_PATH = "/path/to/local/opendataphilly-jkan"
-REPO_PATH = "C:\sandbox\ODP-jkan-chester-cty"
-
-# Directory where log files will be written
-# LOG_DIR = "/path/to/logs"
-LOG_DIR = "C:\sandbox\ODP-jkan-chester-cty\import\logs"
+# Repo root and log directory, relative to this script (import/ lives in the repo root)
+REPO_PATH = str(Path(__file__).resolve().parent.parent)
+LOG_DIR = str(Path(__file__).resolve().parent / "logs")
 
 # Base name used to construct log filenames
 LOG_BASE_NAME = "odp-chester-sync"
@@ -83,6 +80,14 @@ GROUP_ID_MAP = {
     "58626590ac2548a9921dd6eb66820047": "Land Use",
     "4b440536b41742f4ad888b06d3435ff9": "Parks & Recreation",
     "fcad5c38b09e474faa253d7b28a36e82": "Transportation",
+}
+
+# Project/sharing groups that aren't subject categories; ignored without a warning
+IGNORED_GROUP_IDS = {
+    "3919fe45a2104c62808cd3ce2c2c35d0",  # Kennett Greenway
+    "5ad25b16bbc94fb896c8bcfaf2e45547",  # Downingtown - Active Transportation Group
+    "f415fb1ab05147659b97c354e008c1b5",  # ESRI Share
+    "3584434135a442d4befad0bae84b837c",  # DES Public Maps
 }
 
 # Category mapping: Chester County category -> ODP categories (list)
@@ -254,6 +259,11 @@ def fetch_arcgis_datasets(logger: logging.Logger) -> dict[str, dict]:
             if not attrs.get("openData", False):
                 continue
             dataset_id = record.get("id")
+            # Service-level records (no "_<layer>" suffix) duplicate their layer records
+            # and have no single-layer download, so keep only the layers.
+            if dataset_id and not re.search(r"_\d+$", dataset_id):
+                logger.info(f"SKIP service-level record {dataset_id} ({attrs.get('name')})")
+                continue
             if dataset_id:
                 datasets[dataset_id] = attrs
 
@@ -276,7 +286,6 @@ def clean_description(text: str | None) -> str | None:
     """Replace HTML <div> and </div> tags with <br/> in a description string."""
     if not text:
         return text
-    import re
     return re.sub(r"</?div[^>]*>", "<br/>", text, flags=re.IGNORECASE)
 
 
@@ -299,7 +308,7 @@ def map_categories(
         cat_name = GROUP_ID_MAP.get(gid)
         if cat_name:
             resolved_cats.append(cat_name)
-        else:
+        elif gid not in IGNORED_GROUP_IDS:
             logger.warning(f"{filename}: Unknown groupId \"{gid}\" — skipping.")
 
     odp_categories: list[str] = []
@@ -349,6 +358,14 @@ def build_resources(dataset_id: str, dataset_name: str) -> list[dict]:
     ]
 
 
+def display_name(name: str) -> str:
+    """Split run-together names like "ZipCodes" or "BuildingFootprints2015" into words."""
+    if " " in name:
+        return name
+    name = re.sub(r"(?<=[a-z])(?=[A-Z0-9])|(?<=[0-9])(?=[A-Za-z])|(?<=[A-Z])(?=[A-Z][a-z])", " ", name)
+    return name
+
+
 def build_frontmatter(
     dataset_id: str,
     attrs: dict,
@@ -356,7 +373,7 @@ def build_frontmatter(
     logger: logging.Logger,
 ) -> dict:
     """Construct the full JKAN frontmatter dict from ArcGIS attributes."""
-    name = attrs.get("name", "")
+    name = display_name(attrs.get("name", ""))
     if TITLE_PREFIX and "chester" not in name.lower():
         title = f"{TITLE_PREFIX} {name}"
     else:
@@ -374,7 +391,8 @@ def build_frontmatter(
     return {
         "title": title,
         "organization": "Chester County GIS",
-        "notes": clean_description(attrs.get("description")),
+        # Many layers have no description, only a one-line snippet
+        "notes": clean_description(attrs.get("description") or attrs.get("snippet")),
         "area_of_interest": "Chester County, PA",
         "created": epoch_ms_to_date(attrs.get("created")),
         "category": odp_categories,
@@ -556,6 +574,8 @@ def main() -> None:
     # Step 4: Loop 2 — Delete removed datasets
     # ------------------------------------------------------------------
     for stem, path in existing_odp_files.items():
+        if TEST_MODE:
+            break  # only a subset was fetched, so absence proves nothing
         if stem not in expected_stems:
             filename = path.name
             if DRY_RUN:

@@ -11,7 +11,7 @@ maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/
 maintainer_phone: null
 metadata_modified: '2021-11-10'
 modified: '2026-07-16'
-notes: ''
+notes: US Congressional districts in Chester County for the 117th Congress 2021-2022
 organization: Chester County GIS
 resources:
 - format: CSV

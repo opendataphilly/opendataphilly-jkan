@@ -10,7 +10,7 @@ maintainer_email: gis@chesco.org
 maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/
 maintainer_phone: null
 metadata_modified: '2026-01-09'
-modified: '2026-01-09'
+modified: '2026-12-04'
 notes: Hospitals
 organization: Chester County GIS
 resources:

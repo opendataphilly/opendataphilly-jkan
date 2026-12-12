@@ -11,7 +11,7 @@ maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/
 maintainer_phone: null
 metadata_modified: '2023-01-18'
 modified: '2023-01-18'
-notes: ''
+notes: Pa State Senate districts in Chester County for the 2023-2024 session
 organization: Chester County GIS
 resources:
 - format: CSV
