@@ -4,10 +4,9 @@ category:
 - Environment
 - Health / Human Services
 - Transportation
-created: '2016-06-22T18:26:12.844603'
 license: City of Philadelphia License
 maintainer: ''
-maintainer_email: 'james.morse@phila.gov'
+maintainer_email: '311datarequest@phila.gov'
 maintainer_link: null
 maintainer_phone: null
 notes: "This represents all service and information requests since December 8th, 2014\
@@ -27,6 +26,10 @@ resources:
   format: HTML
   name: 311 Requests - Full Dataset (Visualization)
   url: https://data.phila.gov/visualizations/311-requests/
+- description: ''
+  format: CSV
+  name: 311 Requests for 2026 (CSV)
+  url: https://phl.carto.com/api/v2/sql?filename=public_cases_fc&format=csv&skipfields=cartodb_id,the_geom,the_geom_webmercator&q=SELECT%20*%20FROM%20public_cases_fc%20WHERE%20requested_datetime%20%3E=%20%272026-01-01%27%20AND%20requested_datetime%20%3C%20%272027-01-01%27
 - description: ''
   format: CSV
   name: 311 Requests for 2025 (CSV)
@@ -89,6 +92,12 @@ resources:
   url: https://phl.carto.com/api/v2/sql?filename=public_cases_fc&format=csv&skipfields=cartodb_id,the_geom,the_geom_webmercator&q=SELECT
     * FROM public_cases_fc WHERE requested_datetime >= '2014-01-01' AND requested_datetime
     < '2015-01-01'
+- description: ''
+  format: SHP
+  name: 311 Requests for 2026 (SHP)
+  url: https://phl.carto.com/api/v2/sql?filename=public_cases_fc&format=shp&skipfields=cartodb_id&q=SELECT
+    * FROM public_cases_fc WHERE requested_datetime >= '2026-01-01' AND requested_datetime
+    < '2027-01-01'
 - description: ''
   format: SHP
   name: 311 Requests for 2025 (SHP)

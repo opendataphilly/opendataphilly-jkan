@@ -3,7 +3,7 @@ area_of_interest: Southeastern Pennsylvania (Bucks, Chester, Delaware, Montgomer
 category:
 - Transportation
 created: '2014-12-08'
-license: License Not Specified
+license: SEPTA License
 maintainer: SEPTA Planning Division
 maintainer_email: planning@septa.org
 maintainer_link: https://wwww.septa.org/open-data/

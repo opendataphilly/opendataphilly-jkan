@@ -3,7 +3,7 @@ area_of_interest: Southeastern Pennsylvania (Bucks, Chester, Delaware, Montgomer
 category: 
 - Transportation
 created: '2020-01-01'
-license: License Not Specified
+license: SEPTA License
 maintainer: SEPTA Planning Division
 maintainer_email: planning@septa.org
 maintainer_link: https://wwww.septa.org/open-data/
@@ -45,5 +45,5 @@ tags:
 - transportation
 time_period: Real-time updates
 title: SEPTA GTFS Real-time Alerts and Updates
-usage: null
+usage: Public Use
 ---

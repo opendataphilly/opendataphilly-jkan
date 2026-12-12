@@ -10,11 +10,9 @@ import isodate
 # Configuration constants — edit these to match your local environment
 # ---------------------------------------------------------------------------
 
-# Path to the local clone of the OpenDataPhilly JKAN repository
-REPO_PATH = "C:\sandbox\OpenDataPhilly-jkan"
-
-# Directory where log files will be written
-LOG_DIR = "C:\sandbox\OpenDataPhilly-jkan\import\logs"
+# Repo root and log directory, relative to this script (import/ lives in the repo root)
+REPO_PATH = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+LOG_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "logs")
 
 # Base name used to construct log filenames
 LOG_BASE_NAME = "odp-phl-modified"
@@ -29,8 +27,17 @@ ARCGIS_SOURCE_DOMAINS = [
     "opendata.arcgis.com",
 ]
 
+# Only datasets published by these ArcGIS organizations (Hub "orgId") are updated
+ALLOWED_ORG_IDS = {
+    "fLeGjb7u4uXqeF9q": "City of Philadelphia",
+    "9U43PSoL47wawX5S": "SEPTA Web Mapping Portal",
+}
+
 # When True, only the first 10 datasets are processed (for testing)
-TEST_MODE = True
+TEST_MODE = False
+
+# When True, log the proposed change for each dataset but do not write any files
+DRY_RUN = False
 
 # ---------------------------------------------------------------------------
 # Logging setup
@@ -127,18 +134,45 @@ def extract_dataset_id(url):
     return match.group(1)
 
 
+def ms_to_date(ms_timestamp):
+    return datetime.datetime.fromtimestamp(ms_timestamp / 1000, tz=datetime.timezone.utc).date()
+
+
 def fetch_arcgis_modified(dataset_id):
     """
-    Fetch the 'Data Updated' timestamp from the ArcGIS Hub API.
-    Returns a datetime.date on success, raises on failure.
+    Look up when the data behind a Hub dataset was last edited.
+    Returns a dict with org_id, org_name, layer_url, date (datetime.date or None)
+    and source (where the date came from). Raises on Hub API failure.
+
+    Hub's own "modified" is sometimes a metadata revision date, not a data edit,
+    so prefer the feature layer's editingInfo.dataLastEditDate and only fall back
+    to Hub "modified" when Hub says it came from a layer edit.
     """
-    url = f"{ARCGIS_API_BASE_URL}/{dataset_id}"
-    response = requests.get(url, timeout=30)
+    response = requests.get(f"{ARCGIS_API_BASE_URL}/{dataset_id}", timeout=30)
     response.raise_for_status()
-    data = response.json()
-    ms_timestamp = data["data"]["attributes"]["modified"]
-    dt = datetime.datetime.fromtimestamp(ms_timestamp / 1000, tz=datetime.timezone.utc)
-    return dt.date()
+    attrs = response.json()["data"]["attributes"]
+    result = {
+        "org_id": attrs.get("orgId"),
+        "org_name": attrs.get("orgName"),
+        "layer_url": attrs.get("url"),
+        "date": None,
+        "source": None,
+    }
+
+    layer_url = result["layer_url"]
+    if layer_url and re.search(r"/(Feature|Map)Server/\d+$", layer_url):
+        try:
+            layer = requests.get(layer_url, params={"f": "json"}, timeout=30).json()
+            ms = (layer.get("editingInfo") or {}).get("dataLastEditDate")
+            if ms:
+                result["date"], result["source"] = ms_to_date(ms), "layer dataLastEditDate"
+        except (requests.RequestException, ValueError):
+            pass  # fall back to Hub below
+
+    if result["date"] is None and attrs.get("modifiedProvenance") == "layer.editingInfo.lastEditDate":
+        result["date"], result["source"] = ms_to_date(attrs["modified"]), "Hub modified (layer edit)"
+
+    return result
 
 
 def parse_existing_date(value):
@@ -150,13 +184,15 @@ def parse_existing_date(value):
     return datetime.date.fromisoformat(s)
 
 
-_MODIFIED_LINE_RE = re.compile(r"^(modified:\s*)(.*)$", re.MULTILINE)
+# [ \t]* not \s*: \s would match the newline after a bare "modified:" and eat the next field
+_MODIFIED_LINE_RE = re.compile(r"^modified:[ \t]*.*$", re.MULTILINE)
 
 
 def write_modified_field(filepath, new_date_str):
     """
     Replace the value of the `modified:` line in the YAML front matter without
-    re-serializing any other part of the file.
+    re-serializing any other part of the file. Refuses to write if the result
+    doesn't parse or any other field would change.
     """
     with open(filepath, "r", encoding="utf-8") as fh:
         raw = fh.read()
@@ -164,18 +200,25 @@ def write_modified_field(filepath, new_date_str):
     # Locate the front matter block (between the first two "---" lines)
     if not raw.startswith("---"):
         raise ValueError("File does not start with YAML front matter delimiter")
-    end_fm = raw.index("---", 3)
+    end_fm = raw.index("\n---", 3) + 1
     front_matter = raw[3:end_fm]
     rest = raw[end_fm:]
 
     if _MODIFIED_LINE_RE.search(front_matter):
-        new_front_matter = _MODIFIED_LINE_RE.sub(rf"\g<1>{new_date_str}", front_matter)
+        new_front_matter = _MODIFIED_LINE_RE.sub(f"modified: {new_date_str}", front_matter)
     else:
         # Field is absent — append it before the closing delimiter
         new_front_matter = front_matter.rstrip("\n") + f"\nmodified: {new_date_str}\n"
 
+    new_raw = "---" + new_front_matter + rest
+    before = frontmatter.loads(raw).metadata
+    after = frontmatter.loads(new_raw).metadata
+    before["modified"] = after.get("modified")
+    if str(after.get("modified")) != new_date_str or after != before:
+        raise ValueError("rewritten front matter failed validation; file left unchanged")
+
     with open(filepath, "w", encoding="utf-8") as fh:
-        fh.write("---" + new_front_matter + rest)
+        fh.write(new_raw)
 
 
 # ---------------------------------------------------------------------------
@@ -217,10 +260,19 @@ def process_dataset(filepath, logger):
 
     # 3e. Fetch ArcGIS metadata
     try:
-        arcgis_date = fetch_arcgis_modified(dataset_id)
+        info = fetch_arcgis_modified(dataset_id)
     except Exception as exc:
         logger.error(f"{filename}: ArcGIS API request failed for dataset {dataset_id} — {exc}")
         return "error"
+
+    publisher = f"{info['org_name']} ({info['org_id']})"
+    if info["org_id"] not in ALLOWED_ORG_IDS:
+        logger.skip(f"{filename}: publisher {publisher} not in ALLOWED_ORG_IDS.")
+        return "skipped"
+    if info["date"] is None:
+        logger.skip(f"{filename}: no data-edit date for {info['layer_url']}; Hub date may be metadata only.")
+        return "skipped"
+    arcgis_date = info["date"]
 
     # 3g. Compare and update
     if not modified_value:
@@ -242,6 +294,13 @@ def process_dataset(filepath, logger):
         else:
             return "unchanged"
 
+    logger.info(
+        f"{filename}: publisher={publisher} layer={info['layer_url']} "
+        f"current={modified_value} proposed={new_date} source={info['source']}"
+    )
+    if DRY_RUN:
+        return "updated"
+
     # Write only the modified: line in place, leaving all other content untouched
     try:
         write_modified_field(filepath, new_date)
@@ -254,6 +313,8 @@ def process_dataset(filepath, logger):
 
 def main():
     logger = setup_logging()
+    if DRY_RUN:
+        logger.warning("DRY RUN ENABLED — no files will be written.")
 
     datasets_dir = os.path.join(REPO_PATH, "_datasets")
     all_files = sorted(
@@ -282,7 +343,8 @@ def main():
             errors += 1
         # "unchanged" counts toward neither updated nor skipped
 
-    logger.info(f"Run complete. {updated} dataset(s) updated, {skipped} skipped, {errors} errors.")
+    verb = "would be updated (DRY RUN)" if DRY_RUN else "updated"
+    logger.info(f"Run complete. {updated} dataset(s) {verb}, {skipped} skipped, {errors} errors.")
 
 
 if __name__ == "__main__":

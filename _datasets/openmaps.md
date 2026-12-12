@@ -2,7 +2,6 @@
 area_of_interest: null
 category:
 - Arts / Culture / History
-- Basemaps
 - Boundaries
 - Budget / Finance
 - Economy

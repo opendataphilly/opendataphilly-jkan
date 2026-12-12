@@ -1,8 +1,9 @@
 ---
 description: 'Skookul helps people enjoy Philadelphia by offering timely information
-  about: Live music. Food. Transportation. Outdoor destinations. http://skookul.com/'
-logo: https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTUmkiWmHlwJllaMXA0Ja8azxlhGoo3t3IbTO7JlCSG5YB4h-7YQ
+  about: Live music. Food. Transportation. Outdoor destinations. https://skookul.com/'
+logo: img/organizations/logo-skookul.png
 schema: default
 tags: []
 title: Skookul.com
+website: https://skookul.com/
 ---
