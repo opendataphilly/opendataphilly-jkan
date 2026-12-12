@@ -10,7 +10,7 @@ maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/
 maintainer_phone: null
 metadata_modified: '2026-02-20'
 modified: '2026-02-20'
-notes: ''
+notes: District court boundaries and court locations
 organization: Chester County GIS
 resources:
 - format: CSV

@@ -11,7 +11,8 @@ maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/
 maintainer_phone: null
 metadata_modified: '2026-01-13'
 modified: '2026-02-19'
-notes: ''
+notes: Advanced Life Support (ALS) and Basic Life Support (BLS) EMS Response Territories
+  for Chester County, PA
 organization: Chester County GIS
 resources:
 - format: CSV
