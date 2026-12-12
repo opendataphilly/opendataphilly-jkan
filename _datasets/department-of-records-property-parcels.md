@@ -9,22 +9,22 @@ maintainer_link: http://www.phila.gov/records/
 maintainer_phone: null
 notes: "Department of Records (DOR) Boundaries of real estate property parcels derived\
   \ from legal recorded deed documents. \r\n\r\n"
-metadata_modified: null
-modified: null
+metadata_modified: '2026-12-12'
+modified: R/P1W
 organization: City of Philadelphia
 resources:
 - description: 'Update Frequency: Weekly'
   format: CSV
   name: DOR Property Parcels (CSV)
-  url: https://hub.arcgis.com/api/v3/datasets/1c57dd1b3ff84449a4b0e3fb29d3cafd_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
+  url: https://hub.arcgis.com/api/v3/datasets/a0a3e45d53be426fbff0d37e6dea9376_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
 - description: 'Update Frequency: Weekly'
   format: SHP
   name: DOR Property Parcels (SHP)
-  url: https://hub.arcgis.com/api/v3/datasets/1c57dd1b3ff84449a4b0e3fb29d3cafd_0/downloads/data?format=shp&spatialRefId=3857&where=1%3D1
+  url: https://hub.arcgis.com/api/v3/datasets/a0a3e45d53be426fbff0d37e6dea9376_0/downloads/data?format=shp&spatialRefId=3857&where=1%3D1
 - description: 'Update Frequency: Weekly'
   format: GeoJSON
   name: DOR Property Parcels (GeoJSON)
-  url: https://hub.arcgis.com/api/v3/datasets/1c57dd1b3ff84449a4b0e3fb29d3cafd_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
+  url: https://hub.arcgis.com/api/v3/datasets/a0a3e45d53be426fbff0d37e6dea9376_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
 - description: 'Update Frequency: Weekly'
   format: API
   name: DOR Property Parcels (API)
@@ -39,5 +39,5 @@ tags:
 - Records Department
 time_period: null
 title: Department of Records Property Parcels
-usage: Public Use; Free
+usage: Public Use
 ---
