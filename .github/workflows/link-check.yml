@@ -8,7 +8,6 @@ on:
 
 permissions:
   contents: read
-  issues: write
 
 jobs:
   link-check:
@@ -24,24 +23,11 @@ jobs:
           pip install -r import/requirements.txt
           python -m playwright install --with-deps chromium
       - name: Check links
-        run: python -u import/odp-check-data-links.py --output link-report
-      - name: Upload full results
+        run: python -u import/odp-check-data-links.py
+      # Download link-report.md from the run's artifacts; paste broken links into issues by hand
+      - name: Upload report
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: link-report
-          path: link-report.*
-      # One rolling issue: update the open "broken-links" issue, or create one
-      - name: Create or update issue
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh label create broken-links --color d73a4a \
-            --description "Found by the monthly link check" 2>/dev/null || true
-          title="Broken data links — $(date +'%B %Y')"
-          number=$(gh issue list --label broken-links --state open --json number --jq '.[0].number')
-          if [ -n "$number" ]; then
-            gh issue edit "$number" --title "$title" --body-file link-report.md
-          else
-            gh issue create --title "$title" --label broken-links --body-file link-report.md
-          fi
+          path: import/logs/link-report.*

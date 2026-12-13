@@ -2,7 +2,8 @@
 odp-check-data-links.py
 
 Checks every resource URL and maintainer_link in _datasets/ and every website in
-_organizations/, then writes a Markdown report (for a GitHub issue) and a CSV.
+_organizations/, then writes import/logs/link-report.md (broken links, server errors,
+manual checks and redirects, grouped by organization) and link-report.csv.
 
     python import/odp-check-data-links.py                   # full run
     python import/odp-check-data-links.py --limit 20        # first 20 datasets only
@@ -43,7 +44,6 @@ TIMEOUT = 15
 WORKERS = 8
 PER_HOST = 2           # parallel requests allowed per host
 METADATA_PAGES = 4     # parallel headless-browser pages
-ISSUE_LIMIT = 60000    # GitHub caps issue bodies at 65,536 characters
 # Some sites (e.g. SEPTA behind Cloudflare) block non-browser user agents
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                          "(KHTML, like Gecko) Chrome/130.0 Safari/537.36 odp-link-checker"}
@@ -67,22 +67,24 @@ def collect_links(limit=None):
     for path in dataset_files:
         post = frontmatter.load(path)
         title = post.get("title") or path.stem
+        org = post.get("organization") or "No organization"
         for res in post.get("resources") or []:
             if (res.get("url") or "").strip():
-                links.append(link(path, title, res.get("name") or "unnamed resource", res["url"]))
+                links.append(link(path, org, title, res.get("name") or "unnamed resource", res["url"]))
         if (post.get("maintainer_link") or "").strip():
-            links.append(link(path, title, "maintainer_link", post["maintainer_link"]))
+            links.append(link(path, org, title, "maintainer_link", post["maintainer_link"]))
     if limit is None:
         for path in sorted((REPO_ROOT / "_organizations").glob("*.md")):
             post = frontmatter.load(path)
             if (post.get("website") or "").strip():
-                links.append(link(path, post.get("title") or path.stem, "website", post["website"]))
+                title = post.get("title") or path.stem
+                links.append(link(path, title, title, "website", post["website"]))
     return links
 
 
-def link(path, title, name, url):
-    return {"file": path.relative_to(REPO_ROOT).as_posix(), "title": str(title),
-            "name": str(name), "url": str(url).strip()}
+def link(path, org, title, name, url):
+    return {"file": path.relative_to(REPO_ROOT).as_posix(), "organization": str(org).strip(),
+            "title": str(title), "name": str(name), "url": str(url).strip()}
 
 
 def load_ignore():
@@ -253,12 +255,35 @@ def check_all(urls, skip_metadata=False):
 # ---------------------------------------------------------------------------
 
 SECTIONS = [
-    (BROKEN, "❌ Broken", "404/410, item gone from ArcGIS Hub, empty metadata record, or domain gone.", False),
-    (SERVER_ERROR, "🔥 Server errors", "5xx twice in a row. Often temporary; fix if it shows up again next month.", False),
+    (BROKEN, "❌ Broken", "404/410, item gone from ArcGIS Hub, empty metadata record, or domain gone."),
+    (SERVER_ERROR, "🔥 Server errors", "5xx twice in a row. Often temporary; fix if it shows up again next month."),
     (CHECK, "⚠️ Needs a manual check", "403/429, timeouts and certificate errors are often bot blocking or slow "
-                                     "servers. Open each in a browser before changing anything.", True),
-    (REDIRECT, "↪️ Redirects", "Link works, but could be updated to the final address.", True),
+                                     "servers. Open each in a browser before changing anything."),
+    (REDIRECT, "↪️ Redirects", "Link works, but could be updated to the final address."),
 ]
+
+
+def render_sections(rows, sections=SECTIONS):
+    """Markdown blocks, one per section: H2 status, H3 organization, bold dataset, checkbox per link."""
+    blocks = []
+    for status, heading, blurb in sections:
+        section_rows = [r for r in rows if r["status"] == status]
+        if not section_rows:
+            continue
+        lines = [f"## {heading}: {len(section_rows)}", "", f"_{blurb}_", ""]
+        by_org = defaultdict(lambda: defaultdict(list))
+        for r in section_rows:
+            by_org[r["organization"]][(r["file"], r["title"])].append(r)
+        for org in sorted(by_org, key=str.casefold):
+            lines += [f"### {org}", ""]
+            for (file, title), items in by_org[org].items():
+                lines.append(f"**[{title}](https://github.com/{REPO}/blob/main/{file})**")
+                for r in items:
+                    extra = f" → `{r['final_url']}`" if status == REDIRECT else ""
+                    lines.append(f"- [ ] {r['name']}: {r['detail']}: `{r['url']}`{extra}")
+                lines.append("")
+        blocks.append(lines)
+    return blocks
 
 
 def write_report(links, results, out_prefix):
@@ -275,46 +300,19 @@ def write_report(links, results, out_prefix):
         counts[r["status"]] += 1
     n_files = len({r["file"] for r in rows})
     head = [
-        f"# Broken data links — {date.today():%B %Y}",
+        f"# Data link report — {date.today():%B %Y}",
         "",
         f"Checked {len(rows):,} links ({len(results):,} unique) across {n_files} dataset and organization "
         f"pages on {date.today().isoformat()}.",
         f"❌ {counts[BROKEN]} broken · 🔥 {counts[SERVER_ERROR]} server errors · "
         f"⚠️ {counts[CHECK]} need a manual check · ↪️ {counts[REDIRECT]} redirects · ✅ {counts[OK]} OK",
         "",
-        "Tick a box once a link is fixed (or confirmed fine). This issue is rewritten by the "
-        "monthly link check, so links that still fail will reappear.",
+        "Copy a section (e.g. one organization's broken links) into a GitHub issue to track fixes.",
     ]
     if RUN_URL:
         head.append(f"Full results (CSV) are attached to the [workflow run]({RUN_URL}).")
 
-    body, truncated = [], False
-    for status, heading, blurb, collapsed in SECTIONS:
-        section_rows = [r for r in rows if r["status"] == status]
-        if not section_rows:
-            continue
-        lines = ([f"<details><summary><b>{heading}: {len(section_rows)}</b></summary>", ""]
-                 if collapsed else [f"## {heading}: {len(section_rows)}"])
-        lines += [f"_{blurb}_", ""]
-        by_file = defaultdict(list)
-        for r in section_rows:
-            by_file[(r["file"], r["title"])].append(r)
-        for (file, title), items in by_file.items():
-            lines.append(f"**[{title}](https://github.com/{REPO}/blob/main/{file})**")
-            for r in items:
-                extra = f" → `{r['final_url']}`" if status == REDIRECT else ""
-                lines.append(f"- [ ] {r['name']}: {r['detail']}: `{r['url']}`{extra}")
-            lines.append("")
-        if collapsed:
-            lines.append("</details>")
-        lines.append("")
-        if len("\n".join(head + body + lines)) > ISSUE_LIMIT:
-            truncated = True
-            break
-        body += lines
-
-    if truncated:
-        body.append("_Report truncated to fit in an issue; see the CSV for the rest._")
+    body = [line for lines in render_sections(rows) for line in lines]
     Path(f"{out_prefix}.md").write_text("\n".join(head + [""] + body) + "\n", encoding="utf-8")
     return counts
 
@@ -323,13 +321,15 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--limit", type=int, help="only check the first N dataset files (skips organizations)")
     ap.add_argument("--skip-metadata", action="store_true", help="don't render metadata.phila.gov pages")
-    ap.add_argument("--output", default="link-report", help="output path prefix for .md and .csv")
+    ap.add_argument("--output", default=str(REPO_ROOT / "import" / "logs" / "link-report"),
+                    help="output path prefix for .md and .csv (default: import/logs/link-report)")
     args = ap.parse_args()
 
     links = collect_links(args.limit)
     urls = list(dict.fromkeys(l["url"] for l in links))
     print(f"Checking {len(links)} links ({len(urls)} unique)...", flush=True)
     results = check_all(urls, args.skip_metadata)
+    Path(args.output).parent.mkdir(parents=True, exist_ok=True)
     counts = write_report(links, results, args.output)
     print(f"Done: {dict(counts)}. Wrote {args.output}.md and {args.output}.csv")
 

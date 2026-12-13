@@ -22,4 +22,12 @@ assert not hub("https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/service
 assert m.METADATA_RE.search("http://metadata.phila.gov/#home/datasetdetails/1/representationdetails/2/")
 assert m.CARTO_RE.search("https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+x&format=csv")
 assert not m.CARTO_RE.search("https://phl.carto.com/u/phl/builder/abc")
+
+row = lambda org, status: {"organization": org, "file": "_datasets/x.md", "title": "X", "name": "CSV",
+                           "url": "https://x", "status": status, "detail": "404", "final_url": ""}
+blocks = m.render_sections([row("PA Department of Transportation", m.BROKEN), row("City of Philadelphia", m.BROKEN),
+                            row("City of Philadelphia", m.REDIRECT)])
+assert [b[0].split(":")[0] for b in blocks] == ["## ❌ Broken", "## ↪️ Redirects"]  # broken first, empty sections skipped
+text = "\n".join(blocks[0])
+assert text.index("### City of Philadelphia") < text.index("### PA Department of Transportation")
 print("self-check ok")
