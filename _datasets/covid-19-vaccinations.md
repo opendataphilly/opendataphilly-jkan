@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Economy
 - Health / Human Services
@@ -12,7 +12,7 @@ notes: "***COVID datasets are now a snapshot in time from 2020 - December 2024.*
   \ well as total dose information for all vaccinations performed by the health department.\
   \ Also provides vaccinations by census tract, ZIP code, date, age, race, and sex.\
   \ Vaccinations include residents and non-residents of Philadelphia. Updates daily."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

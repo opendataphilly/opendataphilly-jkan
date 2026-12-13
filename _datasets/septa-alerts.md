@@ -17,18 +17,18 @@ notes: 'Provides access to SEPTA travel alerts via an API. All travel alerts can
   <br>
   <br>The API endpoint at get_alert_data.php provides more verbose messages for either the whole system or a single route
   <br>Example: https://www3.septa.org/api/Alerts/get_alert_data.php?route_id=bus_route_33'
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: R/P1D
 organization: SEPTA
 resources:
 - description: 'can return all alerts in SEPTA system or alerts for a specific route'
   format: JSON
   name: SEPTA Travel Alerts API with no message
-  url: http://www3.septa.org/api/Alerts/index.php
+  url: https://www3.septa.org/api/Alerts/index.php
 - description: ''
   format: JSON
   name: SEPTA Travel Alerts API with full messages
-  url: http://www3.septa.org/api/Alerts/get_alert_data.php
+  url: https://www3.septa.org/api/Alerts/get_alert_data.php
 schema: philadelphia
 source: null
 tags: 

@@ -1,12 +1,12 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Public Safety
 created: '2024-04-12'
 license: City of Philadelphia License
 maintainer: "Philadelphia District Attorney's Office DATA Lab"
 maintainer_email: ''
-maintainer_link: https://phillyda.org/data-lab/
+maintainer_link: null
 maintainer_phone: null
 notes: "Summary data for each of several data sources can be downloaded 
   in CSV and JSON formats. The data sources include: arrests, bail, 
@@ -16,7 +16,7 @@ notes: "Summary data for each of several data sources can be downloaded
   summary charges. The data can be grouped by day, month, or year and filtered 
   based on a date range. It can also be downloaded as a city-wide dataset or 
   grouped by police district, zipcode, or census tract. The data is updated daily."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

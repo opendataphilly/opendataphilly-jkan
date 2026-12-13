@@ -2,11 +2,11 @@
 area_of_interest: 'City of Philadelphia '
 category:
 - Real Estate / Land Records
-created: '2014-12-08T22:42:28.661091'
+created: '2014-12-08'
 license: City of Philadelphia License
 maintainer: ''
 maintainer_email: philadox.support@phila.gov
-maintainer_link: http://www.phila.gov/records/
+maintainer_link: null
 maintainer_phone: 215-686-2262
 notes: "PhilaDox is an online database of documents filed with the City of Philadelphia\
   \ Department of Records.  It stores contemporary land records, including deeds,\
@@ -16,7 +16,7 @@ notes: "PhilaDox is an online database of documents filed with the City of Phila
   \ can be downloaded as PDFs.\r\n\r\nFull access to PhilaDox records is available\
   \ with a daily, weekly, monthly, or annual subscription. More limited search for\
   \ names and address is available for free public access.\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

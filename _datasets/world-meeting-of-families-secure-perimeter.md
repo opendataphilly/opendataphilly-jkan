@@ -1,16 +1,16 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category: 
 - Public Safety
 - Transportation
-created: '2015-08-28T19:32:20.815955'
+created: '2015-08-28'
 license: City of Philadelphia License
 maintainer: OEM
 maintainer_email: oem@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "Secure perimeter for the 2015 World Meeting of Families in Philadelphia, PA."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

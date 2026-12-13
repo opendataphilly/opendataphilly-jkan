@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Public Safety
 - Transportation
@@ -10,7 +10,7 @@ maintainer_email: 'max.steinbrenner@phila.gov'
 maintainer_link: null
 maintainer_phone: null
 notes: "Locations of red light cameras maintained by the Philadelphia Parking Authority."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

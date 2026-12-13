@@ -1,11 +1,11 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Budget / Finance
 - Economy
 - Health / Human Services
 - Real Estate / Land Records
-created: '2015-12-03T14:42:25.321720'
+created: '2015-12-03'
 license: City of Philadelphia License
 maintainer: ''
 maintainer_email: ''
@@ -18,7 +18,7 @@ notes: "To prevent homeowners from becoming homeless due to foreclosure, the Cit
   \ to foreclosure with City-funded housing counseling, outreach, a hotline and legal\
   \ assistance. Working together, the City and the Court have created and implemented\
   \ a national model.\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -33,7 +33,7 @@ resources:
 - description: Aggregated to census tract
   format: HTML
   name: Homes Saved (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543868720583086178c4f86/representationdetails/55438ad89b989a05172d0d8f/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543868720583086178c4f86/representationdetails/55438ad89b989a05172d0d8f/
 schema: philadelphia
 source: ''
 tags:

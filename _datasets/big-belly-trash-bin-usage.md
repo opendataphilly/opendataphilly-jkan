@@ -1,8 +1,8 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Environment
-created: '2015-06-25T17:21:24.464458'
+created: '2015-06-25'
 license: City of Philadelphia License
 maintainer: ''
 maintainer_email: ''
@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: Trouble downloading or have questions about this City dataset? Visit the [OpenDataPhilly
   Discussion Group](http://www.phila.gov/data/discuss/)
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -25,7 +25,7 @@ resources:
 - description: 'Update Frequency: As Needed'
   format: HTML
   name: Big Belly Collections Metadata
-  url: http://metadata.phila.gov/#home/datasetdetails/5543866e20583086178c4f1e/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543866e20583086178c4f1e/
 schema: philadelphia
 source: ''
 tags:

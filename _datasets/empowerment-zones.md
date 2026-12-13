@@ -7,14 +7,14 @@ category:
 license: City of Philadelphia License
 maintainer: ''
 maintainer_email: brian.ivey@phila.gov
-maintainer_link: http://www.philaplanning.org
+maintainer_link: null
 maintainer_phone: 215-686-8287
 notes: "Data includes commercial and industrial zones, i.e. areas with specific federal-granted\
   \ special amenities (tax incentives, loans/grants) meant to attract and support\
   \ businesses in blighted areas. Blighted areas are defined as meeting one of seven\
   \ city mandated criteria, including unsafe, unsanitary and inadequate conditions;\
   \ economically or socially undesirable land use; and faulty street and lot layout."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -44,5 +44,5 @@ tags:
 - Department of Planning and Development
 time_period: null
 title: Empowerment Zones
-usage: Public Use; Free
+usage: Public Use
 ---

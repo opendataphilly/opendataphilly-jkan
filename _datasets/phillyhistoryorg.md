@@ -4,11 +4,11 @@ category:
 - Arts / Culture / History
 - Real Estate / Land Records
 - Transportation
-created: '2014-12-08T22:11:26.185443'
+created: '2014-12-08'
 license: City of Philadelphia License
 maintainer: ''
 maintainer_email: info@phillyhistory.org
-maintainer_link: http://www.phillyhistory.org
+maintainer_link: null
 maintainer_phone: null
 notes: "PhillyHistory.org is an online database of historic photographs and maps from\
   \ the Philadelphia City Archives and four additional area institutions. A project\
@@ -18,27 +18,27 @@ notes: "PhillyHistory.org is an online database of historic photographs and maps
   \ topics, and other criteria. Images and maps are associated with a location using\
   \ the database's geocoding feature. Users can create a free account to save images,\
   \ bookmark searches, and submit error reports."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
 - description: ''
   format: HTML
   name: PhillyHistory.org
-  url: http://www.phillyhistory.org/PhotoArchive/
+  url: https://www.phillyhistory.org/PhotoArchive/
 - description: ''
   format: HTML
   name: Creating RSS and Search Links on PhillyHistory.org
-  url: http://www.phillyhistory.org/PhotoArchive/StaticContent.aspx?page=Link%20Standards
+  url: https://www.phillyhistory.org/PhotoArchive/StaticContent.aspx?page=Link%20Standards
 - description: ''
   format: RSS
   name: PhillyHistory.org RSS Feed
-  url: http://www.phillyhistory.org/PhotoArchive/RssFeed.ashx
+  url: https://www.phillyhistory.org/PhotoArchive/RssFeed.ashx
 schema: philadelphia
 source: ''
 tags:
 - Records Department
 time_period: 1850 - present
 title: PhillyHistory.org
-usage: Public Use; Free
+usage: Public Use
 ---

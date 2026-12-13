@@ -1,8 +1,8 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category: 
 - Planning / Zoning
-created: '2015-01-21T14:17:47.544851'
+created: '2015-01-21'
 license: City of Philadelphia License
 maintainer: ''
 maintainer_email: ''
@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Raw data dump from the PPA including meter/kiosk manufacturer and model, as\
   \ well as status."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

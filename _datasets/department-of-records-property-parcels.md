@@ -5,11 +5,11 @@ category:
 license: City of Philadelphia License
 maintainer: Tracy Dandridge
 maintainer_email: tracy.dandridge@phila.gov
-maintainer_link: http://www.phila.gov/records/
+maintainer_link: null
 maintainer_phone: null
 notes: "Department of Records (DOR) Boundaries of real estate property parcels derived\
   \ from legal recorded deed documents. \r\n\r\n"
-metadata_modified: '2026-12-12'
+metadata_modified: 2026-12-13
 modified: R/P1W
 organization: City of Philadelphia
 resources:

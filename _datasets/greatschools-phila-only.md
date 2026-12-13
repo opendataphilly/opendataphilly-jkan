@@ -2,11 +2,11 @@
 area_of_interest: U.S. (National)
 category:
 - Education
-created: '2014-12-08T22:01:36.286721'
+created: '2014-12-08'
 license: License Not Specified
 maintainer: ''
 maintainer_email: ''
-maintainer_link: http://www.greatschools.org/about/feedback.page
+maintainer_link: https://www.greatschools.org/gk/about/contact/
 maintainer_phone: null
 notes: 'GreatSchools is an online database of school locations and relevant information,
   including metrics submitted by school districts and government agencies and school
@@ -20,7 +20,7 @@ notes: 'GreatSchools is an online database of school locations and relevant info
   interactivity and extra privileges (comment/review capability; participation in
   community forum, customized, detailed grade-by-grade tips; and in-depth article
   access.) '
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: GreatSchools.org
 resources:

@@ -103,5 +103,5 @@ tags:
 - hexagons
 time_period: null
 title: Philadelphia Basemaps
-usage: Public Use; Free
+usage: Public Use
 ---

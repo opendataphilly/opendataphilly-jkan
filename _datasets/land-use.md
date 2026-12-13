@@ -6,7 +6,7 @@ category:
 license: City of Philadelphia License
 maintainer: Darshna Patel
 maintainer_email: darshna.patel@phila.gov
-maintainer_link: http://www.philaplanning.org
+maintainer_link: null
 maintainer_phone: 215-686-8287
 notes: "City of Philadelphia land use as ascribed to individual parcel boundaries\
   \ or units of land. Land use is the type of activity occurring on the land such\
@@ -14,7 +14,7 @@ notes: "City of Philadelphia land use as ascribed to individual parcel boundarie
   \ nine major classifications of land use (2-digit code), and where possible a more\
   \ narrowly defined sub-classification (3-digit code). The land use feature class\
   \ has been field checked and corrected for the following Planning Districts. "
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -70,5 +70,5 @@ tags:
 - land cover
 time_period: null
 title: Land Use
-usage: Public Use; Free
+usage: Public Use
 ---

@@ -40,5 +40,5 @@ tags:
 - Office of Innovation and Technology
 time_period: null
 title: Building Footprints
-usage: Public use
+usage: Public Use
 ---

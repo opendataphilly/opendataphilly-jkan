@@ -10,7 +10,7 @@ maintainer_email: brian.ivey@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "Data includes aerial photography of the City of Philadelphia."
-metadata_modified: 2026-12-12
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -518,7 +518,7 @@ resources:
 - description: ''
   format: HTML
   name: Aerial Photography (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543864c20583086178c4e94/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543864c20583086178c4e94/
 schema: philadelphia
 source: ''
 tags:

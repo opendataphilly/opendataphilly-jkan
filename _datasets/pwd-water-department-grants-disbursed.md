@@ -17,7 +17,7 @@ notes: "Collection Process:  This data set reflects the recipients, award amount
   \ be useful to community organizations interested in serving as stewards of green\
   \ infrastructure located in their area. And it can be useful to businesses impacted\
   \ by PWD projects.\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -61,7 +61,7 @@ resources:
 - description: ''
   format: HTML
   name: GSI SoakItUp Adoption Sites (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543867620583086178c4f43/representationdetails/5618025d210ba1dc0238ce6c/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543867620583086178c4f43/representationdetails/5618025d210ba1dc0238ce6c/
 schema: philadelphia
 source: ''
 tags:

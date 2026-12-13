@@ -30,6 +30,6 @@ tags:
 - meetings
 time_period: null
 title: Philadelphia City Events
-usage: Public Use; Free
+usage: Public Use
 ---
 

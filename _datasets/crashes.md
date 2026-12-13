@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Public Safety
 - Transportation
@@ -12,7 +12,7 @@ notes: "This data set contains crash data for many years from the Pennsylvania\
   \ Department of Transportation (Penn DOT). This is a subset of the [annual Crash\
   \ Data compiled](https://crashinfo.penndot.gov/PCIT/welcome.html) and released by\
   \ Penn DOT for the entire state."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -140,7 +140,7 @@ resources:
 - description: ''
   format: HTML
   name: Crash Data 2007-2017 (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543865420583086178c4eba/representationdetails/5c410c6431621f086214c7cd/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543865420583086178c4eba/representationdetails/5c410c6431621f086214c7cd/
 - description: This is a subset of the annual Crash Data compiled and released by
     Penn DOT for the entire state. This data set contains only those crashes that
     occurred within the City limits and are not on any of the interstate roads. The
@@ -176,7 +176,7 @@ resources:
 - description: ''
   format: HTML
   name: ' Crash Data 2013-2017 Vision Zero (Metadata) '
-  url: http://metadata.phila.gov/#home/datasetdetails/5543865420583086178c4eba/representationdetails/5c4114cde23cad276ca4245c/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543865420583086178c4eba/representationdetails/5c4114cde23cad276ca4245c/
 - description: ''
   format: SHP
   name: TAZ Aggregated Crash Data 2011-2013 (SHP)
@@ -184,7 +184,7 @@ resources:
 - description: ''
   format: HTML
   name: TAZ Aggregated Crash Data 2011-2013 (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543865420583086178c4eba/representationdetails/55708cb1769f8e8c48483217/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543865420583086178c4eba/representationdetails/55708cb1769f8e8c48483217/
 schema: philadelphia
 source: ''
 tags:

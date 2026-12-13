@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category: 
 - Planning / Zoning
 - Real Estate / Land Records
@@ -13,7 +13,7 @@ notes: "Information regarding individuals who have applied for trades licenses s
   \ as General Contractor, Master Plumber, and more. Information includes the individual's\
   \ name, license number, license status issue date, expiration date, company name,\
   \ and revenue code.\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: R/P1D
 organization: City of Philadelphia
 resources:
@@ -24,7 +24,7 @@ resources:
 - description: ''
   format: HTML
   name: L&I Trade Licenses (Visualization)
-  url: https://data.phila.gov/visualizations/li-trade-licenses
+  url: https://data.phila.gov/visualizations/li-trade-licenses/
 - description: ''
   format: CSV
   name: L&I Trade Licenses (CSV)

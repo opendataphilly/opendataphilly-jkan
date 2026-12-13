@@ -4,18 +4,18 @@ category:
 - Economy
 - Planning / Zoning
 - Real Estate / Land Records
-created: '2014-12-08T22:20:25.463531'
+created: '2014-12-08'
 license: City of Philadelphia License
 maintainer: ''
 maintainer_email: ''
-maintainer_link: http://www.philaplanning.org/
+maintainer_link: null
 maintainer_phone: 215-686-7817
 notes: "Development certified areas, i.e. areas deemed blighted and eligible for urban\
   \ renewal by the Philadelphia City Planning Commission under the amended Pennsylvania\
   \ Urban Redevelopment Law. Blighted areas are defined as meeting one of seven city\
   \ mandated criteria, including unsafe, unsanitary and inadequate conditions; economically\
   \ or socially undesirable land use; and faulty street and lot layout."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -45,5 +45,5 @@ tags:
 - Department of Planning and Development
 time_period: null
 title: Redevelopment Certified Areas
-usage: Public Use; Free
+usage: Public Use
 ---

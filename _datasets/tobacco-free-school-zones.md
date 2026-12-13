@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Education
 - Health / Human Services
@@ -13,7 +13,7 @@ notes: "Tobacco-free school zones included in the tobacco retailing regulations.
   \ of any K-12 school property parcel. [For more information visit](http://www.phila.gov/health/Commissioner/regulationtobaccoretailing.html)\r\
   \n\r\nRelated datasets include the [Tobacco Retailers Permits](https://www.opendataphilly.org/datasets/tobacco-retailer-permits)\
   \ and [Tobacco Youth Sales Violations](https://www.opendataphilly.org/datasets/tobacco-youth-sales-violations)."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

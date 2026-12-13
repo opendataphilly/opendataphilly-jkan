@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Economy
 license: City of Philadelphia License
@@ -18,7 +18,7 @@ notes: "Count of Commerce grants aggregated using H3 resolution 9 hex bins for v
   Average area: 1126125 sq feet (0.04 sq miles)
   Average side length: 659 feet
   Average diameter: 1317 feet"
-metadata_modified: '2025-05-13'
+metadata_modified: 2026-12-13
 modified: '2025-04-23'
 organization: City of Philadelphia
 resources:

@@ -1,10 +1,10 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Planning / Zoning
 - Public Safety
 - Real Estate / Land Records
-created: '2016-09-22T14:01:30.276425'
+created: '2016-09-22'
 license: City of Philadelphia License
 maintainer: ligisteam@phila.gov
 maintainer_email: LIGISTEAM@phila.gov
@@ -19,7 +19,7 @@ notes: "The Department of Licenses and Inspections accepts applications for appe
   \ could have multiple appeal types, so those are provided as a dataset below as\
   \ well. \r\n\r\nThe Board Decisions datasets shows the decisions made by the Appeal\
   \ Boards (LIRB, ZBA, BBS).\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

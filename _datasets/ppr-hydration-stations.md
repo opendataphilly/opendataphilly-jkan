@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category: 
 - Parks / Recreation
 license: City of Philadelphia License
@@ -9,7 +9,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: Locations of hydration station and water fountains on or near Philadelphia
   Parks and Recreation (PPR) assets.
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -32,7 +32,7 @@ resources:
 - description: ''
   format: HTML
   name: PPR Hydration Stations (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5c38b6ee1726020857ac5473/representationdetails/5c38b6f01726020857ac5477/
+  url: https://metadata.phila.gov/#home/datasetdetails/5c38b6ee1726020857ac5473/representationdetails/5c38b6f01726020857ac5477/
 schema: philadelphia
 source: ''
 tags:

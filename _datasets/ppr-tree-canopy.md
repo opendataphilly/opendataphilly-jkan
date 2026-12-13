@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Environment
 - Health / Human Services
@@ -18,14 +18,14 @@ notes: "2018 data: This dataset was developed as part of an Urban Tree Canopy (U
   \ off the 2015 Leaf-Off 3\" AccuPLUS Imagery representing changes in tree canopy\
   \ visible within the imagery. Heights have been derived separately for each tree\
   \ canopy outline from 2015 LiDAR data capture."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
 - description: ''
   format: HTML
   name: 2008 - 2018 Tree Canopy Change (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5dd7098722804b0016de910e/representationdetails/5dd7098822804b0016de9112/
+  url: https://metadata.phila.gov/#home/datasetdetails/5dd7098722804b0016de910e/representationdetails/5dd7098822804b0016de9112/
 - description: ''
   format: CSV
   name: 2008 - 2018 Tree Canopy Change (CSV)
@@ -46,7 +46,7 @@ resources:
 - description: ''
   format: HTML
   name: PPR 2015 Tree Canopy Outlines (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5c49d8cb63a2aa28893742e6/representationdetails/5c49d8cc63a2aa28893742eb/
+  url: https://metadata.phila.gov/#home/datasetdetails/5c49d8cb63a2aa28893742e6/representationdetails/5c49d8cc63a2aa28893742eb/
 - description: ''
   format: CSV
   name: PPR 2015 Tree Canopy Outlines (CSV)
@@ -82,7 +82,7 @@ resources:
 - description: ''
   format: HTML
   name: PPR 2015 Tree Canopy Points (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5c49edcfcf1222529a2e3b32/representationdetails/5c49edcfcf1222529a2e3b36?ref=ref%3Dview_280_search%253Dcanopy%2526view_280_page%253D1
+  url: https://metadata.phila.gov/#home/datasetdetails/5c49edcfcf1222529a2e3b32/representationdetails/5c49edcfcf1222529a2e3b36?ref=ref%3Dview_280_search%253Dcanopy%2526view_280_page%253D1
 schema: philadelphia
 source: ''
 tags:

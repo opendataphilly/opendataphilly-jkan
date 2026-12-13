@@ -1,8 +1,8 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Public Safety
-created: '2016-04-21T22:08:24.449402'
+created: '2016-04-21'
 license: City of Philadelphia License
 maintainer: publicsafetygis@phila.gov
 maintainer_email: publicsafetygis@phila.gov
@@ -19,7 +19,7 @@ notes: "Police investigations of pedestrians and vehicles from the Philadelphia 
   \ years to see the full dataset. You can learn more about how to use the API at\
   \ [Carto\u2019s SQL API site](https://carto.com/developers/sql-api/) and in the\
   \ [Carto guide in the section on making calls to the API](https://carto.com/developers/sql-api/guides/making-calls/).**"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -30,7 +30,7 @@ resources:
 - description: 'Interactive visualization of the data. '
   format: HTML
   name: Vehicle & Pedestrian Inv. (Visualization)
-  url: https://data.phila.gov/visualizations/vehicle-pedestrian-investigations
+  url: https://data.phila.gov/visualizations/vehicle-pedestrian-investigations/
 - description: ''
   format: CSV
   name: 2024 Vehicle & Pedestrian Inv.(CSV)
@@ -145,7 +145,7 @@ resources:
 - description: 2014-Present
   format: HTML
   name: Vehicle & Pedestrian Inv. (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/571787614fc865407e3cf2b4/representationdetails/571787614fc865407e3cf2b8/
+  url: https://metadata.phila.gov/#home/datasetdetails/571787614fc865407e3cf2b4/representationdetails/571787614fc865407e3cf2b8/
 schema: philadelphia
 source: ''
 tags:

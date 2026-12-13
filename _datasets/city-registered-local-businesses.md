@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Budget / Finance
 - Economy
@@ -12,7 +12,7 @@ notes: "The City of Philadelphia gives preference to certified local businesses 
   \ its Local Business Entity program. This dataset provides a list of currently certified\
   \ local businesses registered with the City of Philadelphia.\r\n\r\nFor more information,\
   \ visit:\r\nhttps://www.phila.gov/departments/procurement-department/local-preference/"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

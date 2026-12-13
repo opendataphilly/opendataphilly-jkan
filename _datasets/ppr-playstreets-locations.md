@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Health / Human Services
 - Parks / Recreation
@@ -15,7 +15,7 @@ notes: "The streets involved in the PPR Playstreets\
   \ summer months when school meals are not available. Two datasets are provided: \
   \ one based on the center point of platystreet blocks and one that represents the \
   \ road centerline segment (a line). \r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

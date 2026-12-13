@@ -43,5 +43,5 @@ tags:
 - Narcotics
 time_period: null
 title: Narcotics Activity Hex Centroids
-usage: Public Use; Free
+usage: Public Use
 ---

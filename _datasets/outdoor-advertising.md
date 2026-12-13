@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category: 
 - Planning / Zoning
 - Environment
@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Locational and relevant attribute data pertaining to billboard and outdoor\
   \ advertising locations throughout the City of Philadelphia.\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -33,7 +33,7 @@ resources:
 - description: ''
   format: HTML
   name: Outdoor Advertising (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/56cc9cc6de5887880eef8291/representationdetails/56cc9cc6de5887880eef8293/
+  url: https://metadata.phila.gov/#home/datasetdetails/56cc9cc6de5887880eef8291/representationdetails/56cc9cc6de5887880eef8293/
 schema: philadelphia
 source: ''
 tags:

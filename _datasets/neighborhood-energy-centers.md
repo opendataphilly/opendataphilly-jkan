@@ -1,9 +1,9 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Environment
 - Health / Human Services
-created: '2019-05-22T17:46:14.482318'
+created: '2019-05-22'
 license: City of Philadelphia License
 maintainer: Portia Egan
 maintainer_email: portia.egan@phila.gov
@@ -13,7 +13,7 @@ notes: "DHCD supports the Energy Coordinating Agency\u2019s (ECA) Neighborhood E
   \ Centers, through which residents can complete applications to seek bill payment\
   \ assistance, learn how to conserve water, gas and electricity, and obtain energy\
   \ counseling."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

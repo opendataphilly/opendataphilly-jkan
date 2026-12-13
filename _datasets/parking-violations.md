@@ -13,14 +13,14 @@ notes: "**Please note that this is a very large dataset. To see all violations, 
   \ can also use the API links to access this data. You can learn more about how to\
   \ use the API at Carto\u2019s SQL API site and in the Carto guide in the section\
   \ on making calls to the API.**"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
 - description: ''
   format: HTML
   name: Parking Violations (Visualization)
-  url: https://data.phila.gov/visualizations/parking-violations
+  url: https://data.phila.gov/visualizations/parking-violations/
 - description: ''
   format: CSV
   name: Parking Violations - 2018-present (CSV)
@@ -182,7 +182,7 @@ resources:
 - description: ''
   format: HTML
   name: Parking Violations (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543865c20583086178c4eda/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543865c20583086178c4eda/
 schema: philadelphia
 source: ''
 tags:

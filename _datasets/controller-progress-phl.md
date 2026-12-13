@@ -37,5 +37,5 @@ tags:
 - City Controller
 time_period: null
 title: ProgressPHL Social Progress Index Explorer
-usage: Public Use; Free
+usage: Public Use
 ---

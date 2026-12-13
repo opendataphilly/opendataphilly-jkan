@@ -16,14 +16,14 @@ notes: "Violations issued by the Department of Licenses and Inspections in refer
   \ use the API at Carto\u2019s SQL API site and in the Carto guide in the section\
   \ on making calls to the API.**\r\
   \n"
-metadata_modified: '2026-12-06'
+metadata_modified: 2026-12-13
 modified: R/P1D
 organization: City of Philadelphia
 resources:
 - description: ''
   format: HTML
   name: L&I Violations (Visualization)
-  url: https://data.phila.gov/visualizations/li-violations
+  url: https://data.phila.gov/visualizations/li-violations/
 - description: ''
   format: CSV
   name: L&I Violations - 2025 to 2027 (CSV)
@@ -112,7 +112,7 @@ resources:
 - description: ''
   format: HTML
   name: L&I Unsafe Buildings (Visualization)
-  url: https://data.phila.gov/visualizations/li-unsafe
+  url: https://data.phila.gov/visualizations/li-unsafe/
 - description: ''
   format: CSV
   name: L&I Unsafe Buildings (CSV)
@@ -136,7 +136,7 @@ resources:
 - description: ''
   format: HTML
   name: L&I Imminently Dangerous (Visualization)
-  url: https://data.phila.gov/visualizations/li-imminently-dangerous
+  url: https://data.phila.gov/visualizations/li-imminently-dangerous/
 - description: ''
   format: CSV
   name: L&I Imminently Dangerous Buildings (CSV)

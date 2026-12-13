@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Environment
 - Planning / Zoning
@@ -14,7 +14,7 @@ notes: "Polygon feature class representing major watersheds in Philadelphia. Dat
   \ model) using ArcHydro watershed extraction tools. Major Watersheds are dissolved\
   \ from subshed boundaries which reflect surface flow in relationship to stormwater\
   \ inlets and outfalls.\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -45,5 +45,5 @@ tags:
 - watersheds
 time_period: null
 title: Major Watersheds - Philadelphia
-usage: Public Use; Free
+usage: Public Use
 ---

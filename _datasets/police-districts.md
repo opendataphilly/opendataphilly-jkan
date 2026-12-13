@@ -5,11 +5,11 @@ category:
 license: City of Philadelphia License
 maintainer: publicsafetygis@phila.gov
 maintainer_email: publicsafetygis@phila.gov
-maintainer_link: http://www.phillypolice.com/
+maintainer_link: null
 maintainer_phone: 215-686-1577
 notes: "Police district boundaries. A police Captain is responsible for each district.\
   \ Districts are subdivided into sectors. Several districts are aggregated into divisions."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -39,5 +39,5 @@ tags:
 - Philadelphia Police Department
 time_period: null
 title: Police Districts
-usage: Public Use; Free
+usage: Public Use
 ---

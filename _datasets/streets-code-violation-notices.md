@@ -1,9 +1,9 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Environment
 - Real Estate / Land Records
-created: '2015-01-21T04:06:46.553387'
+created: '2015-01-21'
 license: City of Philadelphia License
 maintainer: Dominick Cassise
 maintainer_email: dominick.cassise@phila.gov
@@ -22,7 +22,7 @@ notes: "A code violation notice is issued from the Streets Department when a per
   \ also use the API links to access this data. You can learn more about how to use\
   \ the API at CARTO\u2019s SQL API site and in the CARTO guide in the section on\
   \ making calls to the API.**"
-metadata_modified: '2026-12-06'
+metadata_modified: 2026-12-13
 modified: R/P1D
 organization: City of Philadelphia
 resources:
@@ -232,7 +232,7 @@ resources:
 - description: ''
   format: HTML
   name: Code Violation Notices Metadata
-  url: http://metadata.phila.gov/#home/datasetdetails/5543865120583086178c4ead/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543865120583086178c4ead/
 schema: philadelphia
 source: ''
 tags:

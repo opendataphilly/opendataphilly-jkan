@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Boundaries
 - Parks / Recreation
@@ -12,7 +12,7 @@ notes: "Polygon boundaries of Philadelphia Parks and Recreation (PPR) operationa
   \ districts as established by PPR's GIS staff and reviewed, revised, and approved\
   \ by PPR's executive staff. These boundaries were revised from boundaries that were\
   \ in place in prior years.\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -39,7 +39,7 @@ resources:
 - description: ''
   format: HTML
   name: 2018 PPR Districts (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/57c9fe0829250a01219e87a9/representationdetails/5ad75528b3a57726ff0dc00c/
+  url: https://metadata.phila.gov/#home/datasetdetails/57c9fe0829250a01219e87a9/representationdetails/5ad75528b3a57726ff0dc00c/
 - description: ''
   format: CSV
   name: 2011 PPR Districts (CSV)

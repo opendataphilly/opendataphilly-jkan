@@ -1,10 +1,10 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Food
 license: City of Philadelphia License
-maintainer: ''
-maintainer_email: ''
+maintainer: null
+maintainer_email: epi@phila.gov
 maintainer_link: null
 maintainer_phone: ''
 notes: "This dataset includes information about farmers' markets in Philadelphia, including contact information,
@@ -13,7 +13,7 @@ notes: "This dataset includes information about farmers' markets in Philadelphia
 
   Use the [Farmers' Market Finder app](https://www.phila.gov/farmers-markets/) to view a map with each location and
   find a market near you."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -47,5 +47,5 @@ tags:
 - Philadelphia Department of Public Health
 time_period: null
 title: Farmers' Market Locations
-usage: Public Use; Free;
+usage: Public Use
 ---

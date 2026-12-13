@@ -2,11 +2,11 @@
 area_of_interest: City of Philadelphia
 category:
 - Elections / Politics
-created: '2014-12-08T22:51:34.264504'
+created: '2014-12-08'
 license: City of Philadelphia License
 maintainer: bryan.mchale@phila.gov
 maintainer_email: bryan.mchale@phila.gov
-maintainer_link: http://www.phila.gov/records/campaignfinance/CampaignFinance.html
+maintainer_link: null
 maintainer_phone: null
 notes: "Campaign finance reports from 2019 to the present: The tables below show different\
   \ cuts of the campaign finance reports data related to Philadelphia elections provided\
@@ -17,7 +17,7 @@ notes: "Campaign finance reports from 2019 to the present: The tables below show
   \ to understand how we compiled the data and dashboard. \r\n\r\nIf you want to use\
   \ the raw, unfiltered data, please visit the [searchable database](https://apps.phila.gov/search/all).\
   \ Filers can submit reports on via the [campaign finance filing system](https://apps.phila.gov/auth)."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

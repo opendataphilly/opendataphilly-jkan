@@ -6,7 +6,7 @@ category:
 license: City of Philadelphia License
 maintainer: Darshna Patel
 maintainer_email: darshna.patel@phila.gov
-maintainer_link: http://philaplanning.org/
+maintainer_link: null
 maintainer_phone: 215-683-4600
 notes: "Data includes points identifying public schools, charter schools, many private\
   \ schools, school annexes, and athletic fields and facilities. The types of data\
@@ -16,7 +16,7 @@ notes: "Data includes points identifying public schools, charter schools, many p
   \ keep in mind that this data, particularly with regards to enrollment, is constantly\
   \ changing or is not publicly available. If you have specific questions about a\
   \ school, please contact that facility directly.__\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -47,5 +47,5 @@ tags:
 - schools
 time_period: null
 title: Schools
-usage: Public Use; Free
+usage: Public Use
 ---

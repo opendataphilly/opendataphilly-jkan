@@ -1,9 +1,9 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category: 
 - Planning / Zoning
 - Real Estate / Land Records
-created: '2016-11-14T17:46:54.215540'
+created: '2016-11-14'
 license: City of Philadelphia License
 maintainer: ''
 maintainer_email: maps@phila.gov
@@ -12,7 +12,7 @@ maintainer_phone: null
 notes: "The location of properties across Philadelphia that are likely to be a vacant\
   \ lot or vacant building based on an assessment of City of Philadelphia administrative\
   \ datasets."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

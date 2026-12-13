@@ -10,14 +10,14 @@ maintainer_link: null
 maintainer_phone: null
 notes: "This point layer contains all the wastewater and stormwater inlets in Philadelphia\
   \ with latitude and longitude coordinates. \r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
 - description: ''
   format: HTML
   name: Water Inlets (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543864920583086178c4e87/representationdetails/55438a889b989a05172d0d07/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543864920583086178c4e87/representationdetails/55438a889b989a05172d0d07/
 - description: ''
   format: CSV
   name: Water Inlets (CSV)

@@ -4,7 +4,7 @@ category:
 - Economy
 - Planning / Zoning
 - Real Estate / Land Records
-created: '2018-01-31T15:35:22.145778'
+created: '2018-01-31'
 license: City of Philadelphia License
 maintainer: Alex Waldman
 maintainer_email: alex.waldman@phila.gov
@@ -30,14 +30,14 @@ notes: "The Department of Records (DOR) published data for all documents recorde
   \  and in the [Carto guide in the section on making calls to the API](https://carto.com/developers/sql-api/guides/making-calls/).** \n\n 
   If you are looking for individual deed records, they are available from the \
   PhilaDOX/iCris system - see https://opendataphilly.org/datasets/philadox-property-documents/"
-metadata_modified: '2026-12-09'
+metadata_modified: 2026-12-13
 modified: R/P1D
 organization: City of Philadelphia
 resources:
 - description: ''
   format: HTML
   name: Real Estate Transfers (Visualization)
-  url: https://data.phila.gov/visualizations/real-estate-transfers
+  url: https://data.phila.gov/visualizations/real-estate-transfers/
 - description: "Please note that this is a very large dataset and Excel will not load\
     \ all of the records. If you're only comfortable with Excel, please use either\
     \ the links for individual years, or the data visualization which allows you to\
@@ -250,7 +250,7 @@ resources:
 - description: ''
   format: HTML
   name: Real Estate Transfers (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5a04b8d39202605970a7457d/representationdetails/5a04b8d39202605970a74581/
+  url: https://metadata.phila.gov/#home/datasetdetails/5a04b8d39202605970a7457d/representationdetails/5a04b8d39202605970a74581/
 schema: philadelphia
 source: ''
 tags:

@@ -9,7 +9,7 @@ maintainer_email: null
 maintainer_link: null
 maintainer_phone: null
 notes: "The Litter Index is used to compare the relative cleanliness of different areas of the city of Philadelphia. This data will be updated annually."
-metadata_modified: '2026-10-21'
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -37,7 +37,7 @@ resources:
 - description: ''
   format: HTML
   name: Litter Index Blocks Scores 2017 - 2025 (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/555f812bf15fcb6c6ed44110/representationdetails/5d0d300ef71c9f000a28758e
+  url: https://metadata.phila.gov/#home/datasetdetails/555f812bf15fcb6c6ed44110/representationdetails/5d0d300ef71c9f000a28758e
 - description: ''
   format: CSV
   name: Litter Index Neighborhood Scores 2017-2025 (CSV)
@@ -57,7 +57,7 @@ resources:
 - description: ''
   format: HTML
   name: Litter Index Neighborhood Scores 2017-2025 (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/555f812bf15fcb6c6ed44110/representationdetails/5d0d317b1044e4000af17638
+  url: https://metadata.phila.gov/#home/datasetdetails/555f812bf15fcb6c6ed44110/representationdetails/5d0d317b1044e4000af17638
 - description: ''
   format: CSV
   name: ' Litter Index Surveys 2017-2024 (CSV)'
@@ -77,7 +77,7 @@ resources:
 - description: ''
   format: HTML
   name: Litter Index Surveys 2017-2024 (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/555f812bf15fcb6c6ed44110/representationdetails/5d0d32e0656a70000b75f3a0
+  url: https://metadata.phila.gov/#home/datasetdetails/555f812bf15fcb6c6ed44110/representationdetails/5d0d32e0656a70000b75f3a0
 schema: philadelphia
 source: ''
 tags:

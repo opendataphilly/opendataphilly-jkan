@@ -44,5 +44,5 @@ tags:
 - Philly Stat 360
 time_period: null
 title: Cleaned Water Inlets by Hex Bin
-usage: Public Use; Free
+usage: Public Use
 ---
