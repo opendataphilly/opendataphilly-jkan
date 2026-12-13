@@ -1,214 +1,337 @@
 """
 odp-check-data-links.py
 
-Iterates through JKAN markdown dataset files, tests each resource URL
-and optional maintainer_link, logs results, and prints a progress indicator.
+Checks every resource URL and maintainer_link in _datasets/ and every website in
+_organizations/, then writes a Markdown report (for a GitHub issue) and a CSV.
+
+    python import/odp-check-data-links.py                   # full run
+    python import/odp-check-data-links.py --limit 20        # first 20 datasets only
+    python import/odp-check-data-links.py --skip-metadata   # no headless browser
+
+metadata.phila.gov pages need a headless browser (pip install playwright &&
+playwright install chromium) because the site always returns a page, even when
+the record behind it is gone.
 """
 
-import logging
+import argparse
+import asyncio
+import csv
+import os
+import re
+import threading
 import time
+from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from functools import lru_cache
 from datetime import date
 from pathlib import Path
+from urllib.parse import parse_qs, urlparse
 
 import frontmatter
 import requests
+import yaml
 
-# --- Configuration ---
-TEST_MODE     = True           # If True, process only TEST_SIZE datasets
-TEST_SIZE     = 10             # Number of datasets to process in TEST_MODE
-FETCH_TIMEOUT = 10             # Seconds to wait for each HTTP response
-LOG_BASE_NAME = "odp-link-check"
+REPO_ROOT = Path(__file__).resolve().parent.parent
+IGNORE_FILE = Path(__file__).resolve().parent / "odp-check-data-links-ignore.yml"
+REPO = os.environ.get("GITHUB_REPOSITORY", "opendataphilly/opendataphilly-jkan")
+RUN_URL = (
+    f"{os.environ['GITHUB_SERVER_URL']}/{REPO}/actions/runs/{os.environ['GITHUB_RUN_ID']}"
+    if os.environ.get("GITHUB_RUN_ID") else None
+)
 
-# Paths are resolved relative to this script's parent directory so the script
-# works regardless of the working directory it is invoked from.
-_REPO_ROOT   = Path(__file__).resolve().parent.parent
-LOG_DIR      = _REPO_ROOT / "import/logs"
-DATASET_PATH = _REPO_ROOT / "_datasets"
+TIMEOUT = 15
+WORKERS = 8
+PER_HOST = 2           # parallel requests allowed per host
+METADATA_PAGES = 4     # parallel headless-browser pages
+ISSUE_LIMIT = 60000    # GitHub caps issue bodies at 65,536 characters
+# Some sites (e.g. SEPTA behind Cloudflare) block non-browser user agents
+HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                         "(KHTML, like Gecko) Chrome/130.0 Safari/537.36 odp-link-checker"}
+
+OK, REDIRECT, BROKEN, SERVER_ERROR, CHECK, SKIPPED = (
+    "ok", "redirect", "broken", "server error", "needs check", "skipped")
+
+HUB_ID_RE = re.compile(r"(?:hub|opendata)\.arcgis\.com/(?:.*/)?datasets/([0-9a-f]{32}(?:_\d+)?)")
+METADATA_RE = re.compile(r"metadata\.phila\.gov/#")
+CARTO_RE = re.compile(r"^https?://[\w.-]+\.carto\.com/api/v2/sql\?")
+
 
 # ---------------------------------------------------------------------------
+# Collect links
+# ---------------------------------------------------------------------------
 
-OK               = "OK"
-REDIRECT         = "REDIRECT"
-FORBIDDEN        = "FORBIDDEN"
-NOT_FOUND        = "NOT FOUND"
-SERVER_ERROR     = "SERVER ERROR"
-OTHER_ERROR      = "OTHER ERROR"
-TIMEOUT          = "TIMEOUT"
-CONNECTION_ERROR = "CONNECTION ERROR"
-
-ERROR_STATUSES = {FORBIDDEN, NOT_FOUND, SERVER_ERROR, OTHER_ERROR, TIMEOUT, CONNECTION_ERROR}
-
-
-def setup_logging() -> tuple[logging.Logger, Path]:
-    log_path = Path(LOG_DIR)
-    log_path.mkdir(parents=True, exist_ok=True)
-    log_file = log_path / f"{LOG_BASE_NAME}-{date.today().isoformat()}.log"
-
-    logger = logging.getLogger("odp")
-    logger.setLevel(logging.DEBUG)
-
-    handler = logging.FileHandler(log_file, encoding="utf-8")
-    handler.setFormatter(logging.Formatter("%(asctime)s %(levelname)s %(message)s"))
-    logger.addHandler(handler)
-
-    return logger, log_file
+def collect_links(limit=None):
+    """Return a list of dicts: file, title, name, url."""
+    links = []
+    dataset_files = sorted((REPO_ROOT / "_datasets").glob("*.md"))[:limit]
+    for path in dataset_files:
+        post = frontmatter.load(path)
+        title = post.get("title") or path.stem
+        for res in post.get("resources") or []:
+            if (res.get("url") or "").strip():
+                links.append(link(path, title, res.get("name") or "unnamed resource", res["url"]))
+        if (post.get("maintainer_link") or "").strip():
+            links.append(link(path, title, "maintainer_link", post["maintainer_link"]))
+    if limit is None:
+        for path in sorted((REPO_ROOT / "_organizations").glob("*.md")):
+            post = frontmatter.load(path)
+            if (post.get("website") or "").strip():
+                links.append(link(path, post.get("title") or path.stem, "website", post["website"]))
+    return links
 
 
-def fetch_url(url: str) -> tuple[str, str, str | None]:
+def link(path, title, name, url):
+    return {"file": path.relative_to(REPO_ROOT).as_posix(), "title": str(title),
+            "name": str(name), "url": str(url).strip()}
+
+
+def load_ignore():
+    if not IGNORE_FILE.exists():
+        return []
+    return [re.compile(p) for p in (yaml.safe_load(IGNORE_FILE.read_text()) or {}).get("ignore") or []]
+
+
+# ---------------------------------------------------------------------------
+# Checks. Each returns (status, detail, final_url)
+# ---------------------------------------------------------------------------
+
+def classify(code, redirected, final_url=None):
+    """Map an HTTP status code to a report status."""
+    if 200 <= code < 300:
+        return (REDIRECT, str(code), final_url) if redirected else (OK, str(code), None)
+    if code in (404, 410):
+        return BROKEN, str(code), final_url
+    if code >= 500:
+        return SERVER_ERROR, str(code), final_url
+    # 401/403/429 are usually auth or bot blocking, not a dead link
+    return CHECK, str(code), final_url
+
+
+_host_locks = defaultdict(lambda: threading.Semaphore(PER_HOST))
+
+
+def check_http(url):
+    if not url.startswith(("http://", "https://")):
+        return BROKEN, "not an http(s) URL", None
+    with _host_locks[urlparse(url).netloc]:
+        for attempt in range(2):
+            try:
+                resp = requests.head(url, timeout=TIMEOUT, allow_redirects=True, headers=HEADERS)
+                if not 200 <= resp.status_code < 300:
+                    # Many servers reject HEAD; stream=True fetches headers only
+                    resp = requests.get(url, timeout=TIMEOUT, allow_redirects=True,
+                                        headers=HEADERS, stream=True)
+                    resp.close()
+                result = classify(resp.status_code, bool(resp.history), resp.url)
+                if result[0] != SERVER_ERROR or attempt:
+                    return result
+            except requests.exceptions.Timeout:
+                if attempt:
+                    return CHECK, "timed out", None
+            except requests.exceptions.SSLError:
+                return CHECK, "SSL certificate error", None
+            except requests.exceptions.ConnectionError as exc:
+                if "NameResolution" in str(exc) or "Name or service not known" in str(exc):
+                    return BROKEN, "domain does not resolve", None
+                if attempt:
+                    return CHECK, "connection failed", None
+            except requests.exceptions.RequestException as exc:
+                return CHECK, type(exc).__name__, None
+            time.sleep(2)
+    return CHECK, "unknown", None  # unreachable
+
+
+@lru_cache(maxsize=None)  # many resources (CSV, SHP, GeoJSON) share one Hub item
+def check_hub(dataset_id):
+    """ArcGIS Hub downloads: check the item exists instead of triggering an export."""
+    status, detail, _ = check_http(f"https://hub.arcgis.com/api/v3/datasets/{dataset_id}")
+    if status == BROKEN:
+        return BROKEN, "ArcGIS Hub item not found", None
+    return (OK, "Hub item exists", None) if status in (OK, REDIRECT) else (status, detail, None)
+
+
+def check_carto(url):
     """
-    Return (status_label, details, final_url).
-    Tries HEAD first; falls back to GET on 405.
-    Retries once after a brief pause on network-level errors.
+    Carto SQL exports can take minutes to generate. Run the same query wrapped in
+    LIMIT 0 instead: it still fails if the table is gone, but returns instantly.
     """
-    def _attempt(method: str) -> requests.Response:
-        return requests.request(
-            method, url, timeout=FETCH_TIMEOUT,
-            allow_redirects=True,
-            headers={"User-Agent": "odp-link-checker/1.0"},
-        )
-
-    for attempt in range(2):
-        try:
-            resp = _attempt("HEAD")
-            if resp.status_code == 405:
-                resp = _attempt("GET")
-
-            redirected = len(resp.history) > 0
-            if redirected:
-                return REDIRECT, "", resp.url
-
-            code = resp.status_code
-            if 200 <= code < 300:
-                return OK, "", resp.url
-            if code == 403:
-                return FORBIDDEN, str(code), resp.url
-            if code == 404:
-                return NOT_FOUND, str(code), resp.url
-            if 500 <= code < 600:
-                return SERVER_ERROR, str(code), resp.url
-            return OTHER_ERROR, str(code), resp.url
-
-        except requests.exceptions.Timeout:
-            if attempt == 0:
-                time.sleep(1)
-                continue
-            return TIMEOUT, "Request timed out", None
-        except requests.exceptions.RequestException as exc:
-            if attempt == 0:
-                time.sleep(1)
-                continue
-            return CONNECTION_ERROR, str(exc), None
-
-    return CONNECTION_ERROR, "Unknown error", None  # unreachable
+    query = parse_qs(urlparse(url).query).get("q", [""])[0].strip().rstrip(";")
+    if not query:
+        return check_http(url)
+    try:
+        with _host_locks[urlparse(url).netloc]:
+            for attempt in range(2):
+                resp = requests.get(url.split("?")[0], params={"q": f"SELECT * FROM ({query}) t LIMIT 0"},
+                                    timeout=TIMEOUT, headers=HEADERS)
+                if resp.status_code != 429:
+                    break
+                time.sleep(10)  # Carto rate limit
+    except requests.exceptions.RequestException as exc:
+        return CHECK, type(exc).__name__, None
+    if resp.ok:
+        return OK, "query runs", None
+    try:
+        error = "; ".join(resp.json().get("error", []))[:120]
+    except ValueError:
+        error = ""
+    # A database error (missing table, bad SQL, private table) fails for users too
+    if error and resp.status_code != 429:
+        return BROKEN, f"Carto: {error}", None
+    return classify(resp.status_code, False)[0], f"{resp.status_code} {error}".strip(), None
 
 
-def log_result(
-    logger: logging.Logger,
-    title: str,
-    link_name: str,
-    label: str,
-    url: str,
-    details: str,
-    final_url: str | None,
-) -> None:
-    prefix = f"{title} | {link_name}"
-    if label == OK:
-        logger.info("%s | OK | %s", prefix, url)
-    elif label == REDIRECT:
-        logger.warning("%s | REDIRECT %s -> %s", prefix, url, final_url)
-    else:
-        logger.error("%s | %s | %s | %s", prefix, label, url, details)
-
-
-def check_dataset(dataset_file: Path, logger: logging.Logger) -> dict:
+async def check_metadata_pages(urls):
     """
-    Process one dataset file.
-    Returns {"errors": [...], "stats": {"total": n, "ok": n, "redirects": n}}.
+    Render metadata.phila.gov pages. The site always returns a page; when the
+    record is gone the title (#view_589) and details (#view_284) views are empty.
     """
-    post = frontmatter.load(str(dataset_file))
-    title = post.get("title") or dataset_file.stem
+    from playwright.async_api import async_playwright
 
-    urls: list[tuple[str, str]] = []
-    for resource in post.get("resources") or []:
-        url = (resource.get("url") or "").strip()
-        if url:
-            urls.append((resource.get("name") or "unnamed resource", url))
+    results = {}
+    sem = asyncio.Semaphore(METADATA_PAGES)
+    async with async_playwright() as p:
+        browser = await p.chromium.launch()
 
-    maintainer_link = (post.get("maintainer_link") or "").strip()
-    if maintainer_link:
-        urls.append(("maintainer_link", maintainer_link))
+        async def one(url):
+            async with sem:
+                page = await browser.new_page()
+                try:
+                    await page.goto(url, timeout=60000)
+                    # The Fields table renders (possibly with "no fields") once the record has loaded
+                    await page.wait_for_selector("#view_287 table", timeout=30000)
+                    await page.wait_for_timeout(1000)
+                    title = (await page.inner_text("#view_589")).strip()
+                    details = (await page.inner_text("#view_284")).strip()
+                    results[url] = ((OK, title[:80], None) if title or details
+                                    else (BROKEN, "metadata record is empty", None))
+                except Exception as exc:
+                    results[url] = (CHECK, f"page did not render ({type(exc).__name__})", None)
+                finally:
+                    await page.close()
 
-    errors: list[dict] = []
-    stats = {"total": 0, "ok": 0, "redirects": 0}
-
-    for link_name, url in urls:
-        label, details, final_url = fetch_url(url)
-        log_result(logger, title, link_name, label, url, details, final_url)
-        stats["total"] += 1
-        if label == OK:
-            stats["ok"] += 1
-        elif label == REDIRECT:
-            stats["redirects"] += 1
-        if label in ERROR_STATUSES:
-            errors.append({"title": title, "name": link_name, "label": label, "url": url})
-
-    return {"errors": errors, "stats": stats}
+        await asyncio.gather(*(one(u) for u in urls))
+        await browser.close()
+    return results
 
 
-def write_summary(
-    logger: logging.Logger,
-    dataset_count: int,
-    total_urls: int,
-    ok_count: int,
-    redirect_count: int,
-    errors: list[dict],
-) -> None:
-    lines = [
-        "========== RUN SUMMARY ==========",
-        f"Datasets processed : {dataset_count}",
-        f"Total URLs tested  : {total_urls}",
-        f"  OK               : {ok_count}",
-        f"  Redirects (WARN) : {redirect_count}",
-        f"  Errors           : {len(errors)}",
+def check_all(urls, skip_metadata=False):
+    ignore = load_ignore()
+    results, http_urls, meta_urls = {}, [], []
+    for url in urls:
+        if any(p.search(url) for p in ignore):
+            results[url] = (SKIPPED, "in odp-check-data-links-ignore.yml", None)
+        elif METADATA_RE.search(url):
+            meta_urls.append(url)
+        else:
+            http_urls.append(url)
+
+    def run(url):
+        m = HUB_ID_RE.search(url)
+        if m:
+            return url, check_hub(m.group(1))
+        return url, (check_carto(url) if CARTO_RE.search(url) else check_http(url))
+
+    done = 0
+    with ThreadPoolExecutor(WORKERS) as pool:
+        for future in as_completed([pool.submit(run, u) for u in http_urls]):
+            url, result = future.result()
+            results[url] = result
+            done += 1
+            if done % 100 == 0:
+                print(f"  {done}/{len(http_urls)} URLs checked", flush=True)
+
+    if skip_metadata:
+        results.update({u: (SKIPPED, "metadata check skipped", None) for u in meta_urls})
+    elif meta_urls:
+        print(f"Rendering {len(meta_urls)} metadata.phila.gov pages...", flush=True)
+        results.update(asyncio.run(check_metadata_pages(meta_urls)))
+    return results
+
+
+# ---------------------------------------------------------------------------
+# Report
+# ---------------------------------------------------------------------------
+
+SECTIONS = [
+    (BROKEN, "❌ Broken", "404/410, item gone from ArcGIS Hub, empty metadata record, or domain gone.", False),
+    (SERVER_ERROR, "🔥 Server errors", "5xx twice in a row. Often temporary; fix if it shows up again next month.", False),
+    (CHECK, "⚠️ Needs a manual check", "403/429, timeouts and certificate errors are often bot blocking or slow "
+                                     "servers. Open each in a browser before changing anything.", True),
+    (REDIRECT, "↪️ Redirects", "Link works, but could be updated to the final address.", True),
+]
+
+
+def write_report(links, results, out_prefix):
+    rows = [{**l, "status": results[l["url"]][0], "detail": results[l["url"]][1],
+             "final_url": results[l["url"]][2] or ""} for l in links]
+
+    with open(f"{out_prefix}.csv", "w", newline="", encoding="utf-8") as fh:
+        writer = csv.DictWriter(fh, fieldnames=list(rows[0].keys()))
+        writer.writeheader()
+        writer.writerows(rows)
+
+    counts = defaultdict(int)
+    for r in rows:
+        counts[r["status"]] += 1
+    n_files = len({r["file"] for r in rows})
+    head = [
+        f"# Broken data links — {date.today():%B %Y}",
         "",
-        "ERRORED URLs:",
+        f"Checked {len(rows):,} links ({len(results):,} unique) across {n_files} dataset and organization "
+        f"pages on {date.today().isoformat()}.",
+        f"❌ {counts[BROKEN]} broken · 🔥 {counts[SERVER_ERROR]} server errors · "
+        f"⚠️ {counts[CHECK]} need a manual check · ↪️ {counts[REDIRECT]} redirects · ✅ {counts[OK]} OK",
+        "",
+        "Tick a box once a link is fixed (or confirmed fine). This issue is rewritten by the "
+        "monthly link check, so links that still fail will reappear.",
     ]
-    if errors:
-        for e in errors:
-            lines.append(f"  - {e['title']} | {e['name']} | {e['label']} | {e['url']}")
-    else:
-        lines.append("  None")
-    lines.append("=================================")
-    logger.info("\n".join(lines))
+    if RUN_URL:
+        head.append(f"Full results (CSV) are attached to the [workflow run]({RUN_URL}).")
+
+    body, truncated = [], False
+    for status, heading, blurb, collapsed in SECTIONS:
+        section_rows = [r for r in rows if r["status"] == status]
+        if not section_rows:
+            continue
+        lines = ([f"<details><summary><b>{heading}: {len(section_rows)}</b></summary>", ""]
+                 if collapsed else [f"## {heading}: {len(section_rows)}"])
+        lines += [f"_{blurb}_", ""]
+        by_file = defaultdict(list)
+        for r in section_rows:
+            by_file[(r["file"], r["title"])].append(r)
+        for (file, title), items in by_file.items():
+            lines.append(f"**[{title}](https://github.com/{REPO}/blob/main/{file})**")
+            for r in items:
+                extra = f" → `{r['final_url']}`" if status == REDIRECT else ""
+                lines.append(f"- [ ] {r['name']}: {r['detail']}: `{r['url']}`{extra}")
+            lines.append("")
+        if collapsed:
+            lines.append("</details>")
+        lines.append("")
+        if len("\n".join(head + body + lines)) > ISSUE_LIMIT:
+            truncated = True
+            break
+        body += lines
+
+    if truncated:
+        body.append("_Report truncated to fit in an issue; see the CSV for the rest._")
+    Path(f"{out_prefix}.md").write_text("\n".join(head + [""] + body) + "\n", encoding="utf-8")
+    return counts
 
 
-def main() -> None:
-    logger, log_file = setup_logging()
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--limit", type=int, help="only check the first N dataset files (skips organizations)")
+    ap.add_argument("--skip-metadata", action="store_true", help="don't render metadata.phila.gov pages")
+    ap.add_argument("--output", default="link-report", help="output path prefix for .md and .csv")
+    args = ap.parse_args()
 
-    all_files = sorted(Path(DATASET_PATH).glob("*.md"))
-
-    if TEST_MODE:
-        files = all_files[:TEST_SIZE]
-        logger.info("TEST MODE: processing %d of %d datasets", len(files), len(all_files))
-    else:
-        files = all_files
-
-    total_datasets = len(files)
-    all_errors: list[dict] = []
-    total_urls = ok_count = redirect_count = 0
-
-    for idx, dataset_file in enumerate(files, start=1):
-        pct = int(idx / total_datasets * 100)
-        print(f"\rChecking links... {pct}% ({idx}/{total_datasets} datasets)", end="", flush=True)
-
-        result = check_dataset(dataset_file, logger)
-        all_errors.extend(result["errors"])
-        total_urls     += result["stats"]["total"]
-        ok_count       += result["stats"]["ok"]
-        redirect_count += result["stats"]["redirects"]
-
-    print(f"\nDone. Results written to {log_file.resolve()}")
-    write_summary(logger, total_datasets, total_urls, ok_count, redirect_count, all_errors)
+    links = collect_links(args.limit)
+    urls = list(dict.fromkeys(l["url"] for l in links))
+    print(f"Checking {len(links)} links ({len(urls)} unique)...", flush=True)
+    results = check_all(urls, args.skip_metadata)
+    counts = write_report(links, results, args.output)
+    print(f"Done: {dict(counts)}. Wrote {args.output}.md and {args.output}.csv")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,47 @@
+---
+name: Link check
+
+on:
+  schedule:
+    - cron: "0 9 1 * *" # 09:00 UTC on the 1st of each month
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  link-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          pip install -r import/requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Check links
+        run: python -u import/odp-check-data-links.py --output link-report
+      - name: Upload full results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: link-report
+          path: link-report.*
+      # One rolling issue: update the open "broken-links" issue, or create one
+      - name: Create or update issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create broken-links --color d73a4a \
+            --description "Found by the monthly link check" 2>/dev/null || true
+          title="Broken data links — $(date +'%B %Y')"
+          number=$(gh issue list --label broken-links --state open --json number --jq '.[0].number')
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --title "$title" --body-file link-report.md
+          else
+            gh issue create --title "$title" --label broken-links --body-file link-report.md
+          fi

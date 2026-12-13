@@ -1,0 +1,6 @@
+---
+# Regular expressions for URLs the monthly link check should skip.
+# Use for confirmed false positives only, with a comment saying why.
+ignore:
+  # Example:
+  # - '^https://example\.com/always-403/'
