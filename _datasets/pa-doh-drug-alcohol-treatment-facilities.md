@@ -14,33 +14,29 @@ notes: 'The PA Drug Alcohol Treatment Facilities dataset includes facilities tha
   The accuracy of geocoding is available in Geocoding Certainty attribute field (Geocoding Certainty: 
   Rooftop="00", Street="01", Zip Centroid="04", Not geocoded="99").'
 
-metadata_modified: null
-modified: null
+metadata_modified: 2026-12-13
+modified: 2025-12-01
 organization: PA Department of Health
 resources:
 - description: ''
   format: SHP
-  name: PA Drug Alcohol Treatment Facilities Shapefile
-  url: https://www.pasda.psu.edu/download/padoh/DOH_DrugAlcoholTreatmentFacilities202212.zip
+  name: PA Drug Alcohol Treatment Facilities 2025 (Shapefile)
+  url: https://www.pasda.psu.edu/download/padoh/DOH_DrugAlcoholTreatmentFacilities202512.zip
 - description: ''
   format: GeoJSON
-  name: PA Drug Alcohol Treatment Facilities GeoJSON
-  url: https://www.pasda.psu.edu/json/DOH_DrugAlcoholTreatmentFacilities202212.geojson
-- description: ''
-  format: API
-  name: PA Drug Alcohol Treatment Facilities REST API
-  url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/DepHealth/MapServer
+  name: PA Drug Alcohol Treatment Facilities 2025 (GeoJSON)
+  url: https://www.pasda.psu.edu/json/DOH_DrugAlcoholTreatmentFacilities202512.geojson
 - description: ''
   format: HTML
   name: PA Drug Alcohol Treatment Facilities Metadata
-  url: https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=DOH_DrugAlcoholTreatmentFacilities202212.xml
+  url: https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=DOH_DrugAlcoholTreatmentFacilities202512.xml
 schema: philadelphia
 source: null
 tags: 
 - alcohol treatment
 - drug treatment
 - substance treatment
-time_period: 2022
+time_period: null
 title: PA Drug Alcohol Treatment Facilities
-usage: Public use; free
+usage: Public use
 ---

@@ -20,7 +20,7 @@ resources:
 - description: 'Update Frequency: Weekly'
   format: SHP
   name: DOR Property Parcels (SHP)
-  url: https://hub.arcgis.com/api/v3/datasets/a0a3e45d53be426fbff0d37e6dea9376_0/downloads/data?format=shp&spatialRefId=3857&where=1%3D1
+  url: https://hub.arcgis.com/api/v3/datasets/a0a3e45d53be426fbff0d37e6dea9376_0/downloads/data?format=shp&spatialRefId=4326&where=1%3D1
 - description: 'Update Frequency: Weekly'
   format: GeoJSON
   name: DOR Property Parcels (GeoJSON)

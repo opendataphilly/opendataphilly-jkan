@@ -8,5 +8,5 @@ logo: img/organizations/logo-pa-dep.png
 schema: default
 tags: []
 title: PA Department of Environmental Protection
-website: https://www.depweb.state.pa.us/
+website: https://www.pa.gov/agencies/dep
 ---

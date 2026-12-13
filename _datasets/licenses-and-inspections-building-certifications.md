@@ -40,7 +40,7 @@ resources:
 - description: ''
   format: CSV
   name: L&I Building Certs (CSV)
-  url: https://hub.arcgis.com/api/v3/datasets/0d5f1b98872b4444aea641792be7d12b_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
+  url: https://hub.arcgis.com/api/v3/datasets/8f8608c4600f4d1db58a4a8a969d640f_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
 - description: ''
   format: API
   name: L&I Building Certs (API)

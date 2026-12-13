@@ -5,7 +5,7 @@ category:
 license: City of Philadelphia License
 maintainer: Seth Bluestein
 maintainer_email: seth.bluestein@phila.gov
-maintainer_link: "www.philadelphiavotes.com/\u200E"
+maintainer_link: "https://vote.phila.gov/"
 maintainer_phone: 215-557-3600
 notes: "The locations of polling places in Philadelphia, along with parking code and\
   \ building accessibility code attribute markers. Data is originally provided by\
@@ -50,5 +50,5 @@ tags:
 - polling places
 time_period: null
 title: Polling Places
-usage: Public Use; Free
+usage: Public Use
 ---

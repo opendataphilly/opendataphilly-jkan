@@ -4,13 +4,13 @@ category:
 - Planning / Zoning
 - Real Estate / Land Records
 license: City of Philadelphia License
-maintainer: ''
-maintainer_email: ''
-maintainer_link: http://www.phila.gov/dot/
+maintainer: null
+maintainer_email: 'ligisteam@phila.gov'
+maintainer_link: null
 maintainer_phone: null
 notes: "Planimetric Coverage containing the delineation of buildings or related structure\
   \ outlines that represent the footprints of buildings within the City of Philadelphia."
-metadata_modified: null
+metadata_modified: 2026-12-12
 modified: null
 organization: City of Philadelphia
 resources:
@@ -40,5 +40,5 @@ tags:
 - Office of Innovation and Technology
 time_period: null
 title: Building Footprints
-usage: Public use; Free
+usage: Public use
 ---

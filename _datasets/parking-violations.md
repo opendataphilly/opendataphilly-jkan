@@ -1,11 +1,11 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Transportation
-created: '2015-05-19T17:28:13.384290'
+created: '2015-05-19'
 license: City of Philadelphia License
-maintainer: ''
-maintainer_email: ''
+maintainer: null
+maintainer_email: 'jeremiah.connors@phila.gov'
 maintainer_link: null
 maintainer_phone: null
 notes: "**Please note that this is a very large dataset. To see all violations, download\

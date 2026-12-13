@@ -2,11 +2,11 @@
 area_of_interest: State of Pennsylvania
 category:
 - Health / Human Services
-created: '2014-12-08T22:27:45.870007'
+created: '2014-12-08'
 license: License Not Specified
-maintainer: ''
-maintainer_email: ''
-maintainer_link: http://www.dpw.state.pa.us/
+maintainer: null
+maintainer_email: null
+maintainer_link: https://www.pa.gov/agencies/dhs
 maintainer_phone: 1-800-692-7462
 notes: Child Care Search is a searchable database, which yields results on child care
   services suited to parameters first of child age, then desired program focus, and
@@ -15,8 +15,8 @@ notes: Child Care Search is a searchable database, which yields results on child
   closely. In addition to location and contact information, qualitative information
   about care centers (STAR rating system ran) are also available. All information
   results are freely viewable and printable, but not exportable.
-metadata_modified: null
-modified: null
+metadata_modified: 2026-12-12
+modified: R/P1D
 organization: PA Department of Human Services
 resources:
 - description: ''
@@ -30,5 +30,5 @@ tags:
 - early learning
 time_period: null
 title: Child Care Search
-usage: Public Use; Free
+usage: Public Use
 ---

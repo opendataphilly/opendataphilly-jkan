@@ -8,8 +8,8 @@ maintainer: ''
 maintainer_email: opendata@philasd.org
 maintainer_link: https://www.philasd.org/research/#opendata
 maintainer_phone: null
-metadata_modified: '2026-05-03'
-modified: '2026-02-12'
+metadata_modified: '2026-12-13'
+modified: '2026-05-08'
 notes: "- Alternative Education Progress Report (AEPR): includes program results from the Alternative Education Progress Report. Example metrics include: Credit Accumulation, Annual Graduation, Attendance \r\
 - District Graduates by Act 158 Pathway: Beginning with the graduating class of 2022-2023, students in Pennsylvania are required to demonstrate postsecondary preparedness in order to graduate from high school. Students can graduate via one of five pathways, or by meeting goals and objectives (for special education students only), or through a waiver (in limited circumstances). \r\
 - School Graduates by Act 158 Pathway: Reports on Act 158 by school \r\
@@ -157,7 +157,7 @@ resources:
 - description: ''
   format: CSV
   name: Out-of-school Suspensions - District-Level by Month - SY 2020-2021 through 2025-2026
-  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Suspensions/Suspensions_District_20260203.csv
+  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Suspensions/Suspensions_District_20260508.csv
 - description: ''
   format: ZIP
   name: Out-of-school Suspensions - School-Level by Year - Previously Published Archives
@@ -170,7 +170,7 @@ resources:
 - description: ''
   format: CSV
   name: Serious Incident Report Details - SY 2020-2021 through 2025-2026
-  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Serious_Incidents/Serious_Incident_Details_School_20260203.csv
+  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Serious_Incidents/Serious_Incident_Details_School_20260508.csv
 - description: ''
   format: ZIP
   name: Serious Incidents - Archive - Previously published incident counts

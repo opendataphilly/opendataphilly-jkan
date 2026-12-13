@@ -4,8 +4,8 @@ category:
 - Budget / Finance
 - Economy
 license: City of Philadelphia License
-maintainer: ''
-maintainer_email: ''
+maintainer: null
+maintainer_email: catherine.lamb@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "__This data does not necessarily represent current salaries of employees and\
@@ -18,21 +18,20 @@ notes: "__This data does not necessarily represent current salaries of employees
   \ of the BASE_SALARY field does not reflect the total budgeted amount. Also, when\
   \ the BASE_SALARY column is blank, it represents part-time, temporary, or seasonal\
   \ employees paid by the hour. Please see [metadata](https://metadata.phila.gov/#home/datasetdetails/5543865520583086178c4ebd/representationdetails/604284dc49a209001d746460/?view_287_per_page=25&view_287_page=1)\
-  \ for detailed explanations of each field.\r\n\r\n"
-metadata_modified: null
-modified: null
+  \ for detailed explanations of each field."
+metadata_modified: 2026-12-12
+modified: R/P3M
 organization: City of Philadelphia
 resources:
-- description: A visualization of the latest  available quarter's data on City of
-    Philadelphia employee earnings.
+- description: "A visualization of the latest  available quarter's data on City of Philadelphia employee earnings."
   format: HTML
   name: Employee Earnings (Visualization)
   url: https://data.phila.gov/visualizations/employee-earnings
-- description: 'Data from Calendar Year (CY) 2019 Q2 to the latest quarter. '
+- description: 'Data from Calendar Year (CY) 2019 Q2 to the latest quarter'
   format: CSV
-  name: Employee Earnings - 2019 to this year's most recent quarter (CSV)
+  name: "Employee Earnings - 2019 to this year's most recent quarter (CSV)"
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+employee_earnings&filename=employee_earnings&format=csv&skipfields=cartodb_id
-- description: "Data from Calendar Year (CY) 2019 Q2 to the latest quarter. \r\n"
+- description: "Data from Calendar Year (CY) 2019 Q2 to the latest quarter"
   format: API
   name: Employee Earnings - 2019 to this year's most recent quarter(API)
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#employee_earnings
@@ -40,27 +39,6 @@ resources:
   format: HTML
   name: Employee Earnings - 2019 to this year's most recent quarter (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543865520583086178c4ebd/representationdetails/604284dc49a209001d746460/?view_287_per_page=25&view_287_page=1
-- description: "Data from Calendar Year (CY) 2019 Q2 onwards is extracted from the\
-    \ newer OnePhilly payroll system and has a different data schema than the legacy\
-    \ payroll system. Therefore, one cannot and should not compare this previous earnings\
-    \ data (from 2016 to 2019 Q1) with the new data. \r\n"
-  format: CSV
-  name: 'ARCHIVED: Employee Salaries 2016 to CY2019 Q1 (CSV)'
-  url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+employee_salaries_archive&filename=employee_salaries_archive&format=csv&skipfields=cartodb_id,the_geom,the_geom_webmercator
-- description: 'Data from Calendar Year (CY) 2019 Q2 onwards is extracted from the
-    newer OnePhilly payroll system and has a different data schema than the legacy
-    payroll system. Therefore, one cannot and should not compare this previous earnings
-    data (from 2016 to 2019 Q1) with the new data. '
-  format: HTML
-  name: 'ARCHIVED: Employee Salaries 2016 to CY2019 Q1  (API)'
-  url: https://cityofphiladelphia.github.io/carto-api-explorer/#employee_salaries_archive
-- description: 'Data from Calendar Year (CY) 2019 Q2 onwards is extracted from the
-    newer OnePhilly payroll system and has a different data schema than the legacy
-    payroll system. Therefore, one cannot and should not compare this previous earnings
-    data (from 2016 to 2019 Q1) with the new data. '
-  format: HTML
-  name: 'ARCHIVED:  Employee Salaries 2016 - CY2019 Q1 (Metadata)'
-  url: https://metadata.phila.gov/#home/datasetdetails/5543865520583086178c4ebd/representationdetails/5702f25233ec3695104ca926/
 schema: philadelphia
 source: ''
 tags:
