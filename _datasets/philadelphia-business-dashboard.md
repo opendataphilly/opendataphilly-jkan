@@ -2,7 +2,7 @@
 area_of_interest: null
 category: 
 - Economy
-created: '2021-10-16T23:41:59.645713'
+created: '2021-10-16'
 license: License Not Specified
 maintainer: ''
 maintainer_email: ''
@@ -18,7 +18,7 @@ notes: "This interactive series of charts and maps was developed to track Philad
   \ Small Businesses\r\n - Pre-pandemic City and Zip Area Profiles\r\n - Pre-pandemic\
   \ Business Owner Profiles\r\n\r\nThe data can be filtered based on industry, location,\
   \ size, and gender."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: Pew Philadelphia Research and Policy Initiative
 resources:
@@ -30,7 +30,7 @@ resources:
 - description: ''
   format: PDF
   name: Economic Recovery Dashboard Data Methodology
-  url: https://www.pewtrusts.org/-/media/assets/2021/09/pew-philadelphia-business-dashboard-methodology.pdf
+  url: https://www.pew.org/-/media/assets/2021/09/pew-philadelphia-business-dashboard-methodology.pdf
 schema: philadelphia
 source: https://www.pewtrusts.org/en/research-and-analysis/data-visualizations/2021/pew-dashboard-tracks-philadelphias-economic-recovery-and-growth-in-the-age-of-covid
 tags:

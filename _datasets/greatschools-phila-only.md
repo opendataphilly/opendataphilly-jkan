@@ -27,21 +27,20 @@ resources:
 - description: ''
   format: HTML
   name: GreatSchools (Phila. only)
-  url: http://www.greatschools.org/pennsylvania/philadelphia/
+  url: https://www.greatschools.org/pennsylvania/philadelphia/
 - description: ''
   format: API
   name: GreatSchools API Registration
-  url: http://www.greatschools.org/api/registration.page
+  url: https://www.greatschools.org/api/
 - description: ''
   format: HTML
   name: GreatSchools API Documentation
-  url: https://www.greatschools.org/gk/api-developer-resources/
+  url: https://www.greatschools.org/gk/about/api-developer-resources/
 schema: philadelphia
 source: ''
 tags:
 - schools
 time_period: null
 title: GreatSchools (Phila. only)
-usage: Public Use; Free Free registration entails interactivity and extra privilegesAPI
-  structuring requires key, by request
+usage: Public Use. Free registration entails interactivity and extra privileges. API use requires key, by request
 ---

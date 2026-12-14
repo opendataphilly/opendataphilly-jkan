@@ -2,7 +2,7 @@
 area_of_interest: null
 category:
 - Transportation
-created: '2015-02-05T18:41:01.871763'
+created: '2015-02-05'
 license: License Not Specified
 maintainer: ''
 maintainer_email: ''
@@ -11,7 +11,7 @@ maintainer_phone: null
 notes: Reported crashes in the city of Philadelphia from 2008-2012. Original data
   source is  PennDOT, the data was geocoded and flag table merged with crash locations
   to provide a more complete dataset with incident information.
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: Azavea
 resources:

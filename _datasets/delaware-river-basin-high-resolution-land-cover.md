@@ -3,7 +3,7 @@ area_of_interest: null
 category: 
 - Environment
 - Planning / Zoning
-created: '2019-06-22T21:26:59.466035'
+created: '2019-06-22'
 license: License Not Specified
 maintainer: ''
 maintainer_email: ''
@@ -21,7 +21,7 @@ notes: "High-resolution land cover dataset for the Delaware River Basin develope
   \ over Structures\r\n11 - Tree Canopy over Other Impervious Surfaces\r\n12 - Tree\
   \ Canopy over Roads\r\n\r\nUVM Spatial Analysis Lab request attribution in any publications,\
   \ reports, derivative datasets, etc."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: University of Vermont Spatial Analysis Lab
 resources:

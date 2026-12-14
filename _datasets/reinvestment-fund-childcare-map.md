@@ -2,7 +2,7 @@
 area_of_interest: City of Philadelphia
 category:
 - Health / Human Services
-created: '2014-12-08T22:46:07.610642'
+created: '2014-12-08'
 license: License Not Specified
 maintainer: null
 maintainer_email: null
@@ -23,7 +23,7 @@ notes: "Childcare Map helps Philadelphians make decisions about childcare.\r\n\r
   \ is important for the well-being of neighborhoods and families.  By identifying\
   \ areas where shortages of high-quality childcare exist, policymakers and investors\
   \ can work towards increasing access for all."
-metadata_modified: '2026-08-06'
+metadata_modified: 2026-12-13
 modified: null
 organization: Reinvestment Fund
 resources:

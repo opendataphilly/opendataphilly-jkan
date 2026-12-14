@@ -3,7 +3,7 @@ area_of_interest: null
 category:
 - Arts / Culture / History
 - Real Estate / Land Records
-created: '2015-01-02T23:03:27.458077'
+created: '2015-01-02'
 license: License Not Specified
 maintainer: Ben Leech
 maintainer_email: info@preservationalliance.org
@@ -27,7 +27,7 @@ notes: "Founded as William Penn's \"Holy Experiment,\" Philadelphia has a centur
   \ 1960.\r\n\r\nData elements include:  current congregation, original congregation,\
   \ address, year of construction, original architect and whether or not the build\
   \ is on the Philadelphia or National Historic Registers.\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: Preservation Alliance for Greater Philadelphia
 resources:
@@ -45,5 +45,5 @@ tags:
 - National Historic Register
 time_period: null
 title: Inventory of Historic Religious Properties
-usage: Public Use; Free
+usage: Public Use
 ---

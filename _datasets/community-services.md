@@ -3,7 +3,7 @@ area_of_interest: null
 category:
 - Health / Human Services
 - Food
-created: '2016-05-16T17:24:13.649977'
+created: '2016-05-16'
 license: License Not Specified
 maintainer: Brad Steinberg
 maintainer_email: steinbergbrad@gmail.com
@@ -11,7 +11,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: A list of humanitarian resources within Philadelphia. Includes homeless shelters,
   health clinics, food pantries, soup kitchens, women and children shelters, etc.
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: Code for Philly
 resources:
