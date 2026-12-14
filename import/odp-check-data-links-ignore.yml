@@ -4,3 +4,19 @@
 ignore:
   # Example:
   # - '^https://example\.com/always-403/'
+
+  # DOIs always redirect to wherever the record is hosted (e.g. the Villanova
+  # Police Census Crosswalk goes to Harvard Dataverse), but we keep DOIs because
+  # they are the stable, citable link.
+  - '^https?://(dx\.)?doi\.org/'
+
+  # Census Data API examples (Census ACS 5-Year Estimates - Philadelphia) need a
+  # personal API key, so they carry a YOUR_KEY placeholder and redirect to
+  # invalid_key.html when clicked. Documentation pages without the placeholder
+  # are still checked.
+  - '^https://api\.census\.gov/data/.*[?&]key=YOUR_KEY'
+
+  # PhilaDox Property Documents (Department of Records): every page redirects
+  # first-time visitors to a disclaimer they must accept, so the check can't
+  # tell a working link from a broken one.
+  - '^https://epayss\.phila-records\.com/web/'
