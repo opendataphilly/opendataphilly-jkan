@@ -8,8 +8,8 @@ maintainer: ''
 maintainer_email: opendata@philasd.org
 maintainer_link: https://www.philasd.org/research/#opendata
 maintainer_phone: null
-metadata_modified: '2026-12-13'
-modified: '2026-05-08'
+metadata_modified: 2026-12-14
+modified: 2026-05-08
 notes: "- Alternative Education Progress Report (AEPR): includes program results from the Alternative Education Progress Report. Example metrics include: Credit Accumulation, Annual Graduation, Attendance \r\
 - District Graduates by Act 158 Pathway: Beginning with the graduating class of 2022-2023, students in Pennsylvania are required to demonstrate postsecondary preparedness in order to graduate from high school. Students can graduate via one of five pathways, or by meeting goals and objectives (for special education students only), or through a waiver (in limited circumstances). \r\
 - School Graduates by Act 158 Pathway: Reports on Act 158 by school \r\
@@ -121,26 +121,26 @@ resources:
   name: Aimsweb Star - SY 2019-2020 through 2020-2021
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Aimsweb_Star/SDP_Star_Math.csv
 
-- description: 'District-Level by Month'
-  format: CSV
-  name: Attendance - 90% Attendance within month - SY 2020-2021 through 2025-2026
-  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Attendance/Student_Attendance_90_District_20260203.csv
+#- description: 'District-Level by Month'
+#  format: CSV
+#  name: Attendance - 90% Attendance within month - SY 2020-2021 through 2025-2026
+#  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Attendance/Student_Attendance_90_District_20260203.csv
 - description: 'School-Level by Year'
   format: CSV
   name: Attendance - 90% Attendance - SY 2020-2021 through 2024-2025
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Attendance/Student_Attendance_90_School_20260203.csv
-- description: 'District-Level by Month'
-  format: CSV
-  name: Attendance - Average Daily Attendance within month - SY 2020-2021 through 2025-2026
-  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Attendance/Student_ADA_District_20260203.csv
+#- description: 'District-Level by Month'
+#  format: CSV
+#  name: Attendance - Average Daily Attendance within month - SY 2020-2021 through 2025-2026
+#  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Attendance/Student_ADA_District_20260203.csv
 - description: 'School-Level by Year'
   format: CSV
   name: Attendance - Average Daily Attendance - SY 2020-2021 through 2024-2025
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Attendance/Student_ADA_Yearly_School_20260211.csv
-- description: 'District-Level by Month'
-  format: CSV
-  name: Attendance - 95% Attendance cumulative by month - SY 2020-2021 through 2025-2026
-  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Attendance/Student_Attendance_95_District_20260203.csv
+#- description: 'District-Level by Month'
+#  format: CSV
+#  name: Attendance - 95% Attendance cumulative by month - SY 2020-2021 through 2025-2026
+#  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Attendance/Student_Attendance_95_District_20260203.csv
 - description: 'School-Level by Year'
   format: CSV
   name: Attendance - 95% Attendance - SY 2020-2021 through 2024-2025
@@ -163,10 +163,10 @@ resources:
   name: Out-of-school Suspensions - School-Level by Year - Previously Published Archives
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Suspensions/Archive_Suspensions.zip
 
-- description: ''
-  format: CSV
-  name: Serious Incident Counts by Type - SY 2020-2021 through 2024-2025
-  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Serious_Incidents/Serious_Incident_Counts_School_20260202.csv
+#- description: ''
+#  format: CSV
+#  name: Serious Incident Counts by Type - SY 2020-2021 through 2024-2025
+#  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Serious_Incidents/Serious_Incident_Counts_School_20260202.csv
 - description: ''
   format: CSV
   name: Serious Incident Report Details - SY 2020-2021 through 2025-2026
