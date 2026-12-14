@@ -25,23 +25,23 @@ organization: City of Philadelphia
 resources:
 - description: ''
   format: CSV
-  name: 'L&I Appeals (CSV) '
+  name: L&I Appeals (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+appeals&filename=appeals&format=csv&skipfields=cartodb_id
 - description: ''
   format: SHP
-  name: 'L&I Appeals (SHP) '
+  name: L&I Appeals (SHP)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+appeals&filename=appeals&format=shp&skipfields=cartodb_id
 - description: ''
   format: GeoJSON
-  name: 'L&I Appeals (GeoJSON) '
+  name: L&I Appeals (GeoJSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+appeals&filename=appeals&format=geojson&skipfields=cartodb_id
 - description: ''
   format: API
-  name: 'L&I Appeals (API) '
+  name: L&I Appeals (API)
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#appeals
 - description: ''
   format: HTML
-  name: 'L&I Appeals (Metadata) '
+  name: L&I Appeals (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543864d20583086178c4e9c/representationdetails/5e9751361ed3930016d62645/
 - description: ''
   format: CSV
@@ -78,8 +78,7 @@ resources:
 - description: ''
   format: API
   name: L&I Board Decisions (API)
-  url: https://cityofphiladelphia.github.io/carto-api-explorer/#board_decisions L&I
-    Board Decisions (Metadata)
+  url: https://cityofphiladelphia.github.io/carto-api-explorer/#board_decisions
 - description: ''
   format: HTML
   name: L&I Board Decisions (Metadata)
@@ -88,6 +87,7 @@ schema: philadelphia
 source: ''
 tags:
 - Department of Licenses and Inspections
+- appeals
 time_period: null
 title: Licenses and Inspections Appeals of Code Violations and Permit Refusals
 usage: null

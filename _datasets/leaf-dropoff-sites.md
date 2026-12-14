@@ -19,7 +19,7 @@ resources:
 - description: ''
   format: SHP
   name: Leaf Dropoff Locations (SHP)
-  url: 	https://hub.arcgis.com/api/v3/datasets/ecb6a9417aba44b5b36059691f8a153a_0/downloads/data?format=shp&spatialRefId=3857&where=1%3D1
+  url: https://hub.arcgis.com/api/v3/datasets/ecb6a9417aba44b5b36059691f8a153a_0/downloads/data?format=shp&spatialRefId=3857&where=1%3D1
 - description: ''
   format: GeoJSON
   name: Leaf Dropoff Locations (GeoJSON)

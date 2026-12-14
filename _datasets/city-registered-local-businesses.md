@@ -29,7 +29,6 @@ resources:
   format: API
   name: City-Registered Local Businesses (API)
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#registered_local_businesses
-    ORDER BY business_name ASC
 - description: ''
   format: HTML
   name: City-Registered Local Businesses (Metadata)

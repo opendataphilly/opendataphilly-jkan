@@ -136,7 +136,7 @@ resources:
 - description: ''
   format: API
   name: ' 2022 Properties Not Reported (API)'
-  url: 	https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Properties_Not_Reported_2022/FeatureServer/0/query?outFields=*&where=1%3D1
+  url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Properties_Not_Reported_2022/FeatureServer/0/query?outFields=*&where=1%3D1
 - description: ''
   format: HTML
   name: 2022 Properties Not Reported (Metadata)
