@@ -6,6 +6,8 @@ items:
     box: "39.867 -75.281 40.138 -74.956"
   - name: City of Philadelphia
     box: "39.867 -75.281 40.138 -74.956"
+  - name: Philadelphia County
+    box: "39.867 -75.281 40.138 -74.956"
   - name: Pennsylvania
     box: "39.7198 -80.5195 42.2694 -74.6895"
   - name: Delaware Valley
