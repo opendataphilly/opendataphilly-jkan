@@ -1,5 +1,5 @@
 ---
-area_of_interest: Philadelphia, Bucks, Chester, Delaware and Montgomery Counties
+area_of_interest: Southeast Pennsylvania
 category:
 - Arts / Culture / History
 - Real Estate / Land Records

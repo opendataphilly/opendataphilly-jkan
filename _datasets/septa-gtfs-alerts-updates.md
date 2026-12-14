@@ -1,5 +1,5 @@
 ---
-area_of_interest: Southeastern Pennsylvania (Bucks, Chester, Delaware, Montgomery, Philadelphia counties)
+area_of_interest: Southeast Pennsylvania
 category: 
 - Transportation
 created: '2020-01-01'
@@ -11,7 +11,7 @@ maintainer_phone: null
 notes: 'SEPTA publishes real-time alerts, updates, and vehicle positions as GTFS-RT 
   data feeds in protocol buffer (protobuf) format. A human-readable version is available 
   from each end-point using /print.php but will only have the most recent 5 records.'
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: SEPTA
 resources:

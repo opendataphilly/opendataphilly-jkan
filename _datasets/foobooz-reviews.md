@@ -1,6 +1,5 @@
 ---
-area_of_interest: Greater Philadelphia (City of Philadelphia, Main Line Suburbs, and
-  Southern Jersey)
+area_of_interest: Delaware Valley
 category:
 - Food
 - Arts / Culture / History

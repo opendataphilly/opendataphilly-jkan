@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Economy
 - Health / Human Services
@@ -16,7 +16,7 @@ notes: COVID datasets are now a snapshot in time from 2020 - December 2024.
   and death by race and hospitalizations are accumulated since 8/15/2020. Data is
   collected from the City's data published at https://www.opendataphilly.org/showcase/philadelphia-covid-19-information
   through a daily scrape of the web site.
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: Ambient Point
 resources:

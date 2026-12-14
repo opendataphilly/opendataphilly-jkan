@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: Southeast Pennsylvania
 category:
 - Environment
 created: '2014-12-08'

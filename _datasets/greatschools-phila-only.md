@@ -1,11 +1,11 @@
 ---
-area_of_interest: U.S. (National)
+area_of_interest: City of Philadelphia
 category:
 - Education
 created: '2014-12-08'
 license: License Not Specified
-maintainer: ''
-maintainer_email: ''
+maintainer: 'Great Schools'
+maintainer_email: null
 maintainer_link: https://www.greatschools.org/gk/about/contact/
 maintainer_phone: null
 notes: 'GreatSchools is an online database of school locations and relevant information,

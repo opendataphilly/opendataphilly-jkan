@@ -1,5 +1,5 @@
 ---
-area_of_interest: Southeastern Pennsylvania (Bucks, Chester, Delaware, Montgomery, Philadelphia counties)
+area_of_interest: Southeast Pennsylvania
 category:
 - Transportation
 created: '2014-12-08'
@@ -15,7 +15,7 @@ notes: 'Provides access to current SEPTA bus detours via an API. All detours for
    <br>
    Example: https://www3.septa.org/api/BusDetours/23
    '
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: R/P1D
 organization: SEPTA
 resources:

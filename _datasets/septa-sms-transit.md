@@ -1,5 +1,5 @@
 ---
-area_of_interest: Southeastern Pennsylvania (Bucks, Chester, Delaware, Montgomery, Philadelphia counties)
+area_of_interest: Southeast Pennsylvania
 category:
 - Transportation
 created: '2014-12-08'
@@ -67,7 +67,7 @@ notes: 'SEPTA SMS Transit enables users to request scheduled trip information vi
 
   </ol>
    '
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: R/PT1M
 organization: SEPTA
 resources:

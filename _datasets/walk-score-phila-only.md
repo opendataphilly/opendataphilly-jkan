@@ -1,5 +1,5 @@
 ---
-area_of_interest: National (City of Philadelphia)
+area_of_interest: City of Philadelphia
 category:
 - Environment
 - Parks / Recreation

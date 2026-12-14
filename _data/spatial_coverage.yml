@@ -18,3 +18,5 @@ items:
     box: "39.722 -76.138 40.171 -75.414"
   - name: Southeast Pennsylvania
     box: "39.721 -76.137 40.609 -74.721"
+  - name: Delaware River Basin
+    box: "38.684 -76.437 42.463 -74.352"

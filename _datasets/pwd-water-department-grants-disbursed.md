@@ -1,5 +1,5 @@
 ---
-area_of_interest: Grants
+area_of_interest: City of Philadelphia
 category:
 - Environment
 license: City of Philadelphia License
@@ -28,8 +28,7 @@ resources:
 - description: ''
   format: SHP
   name: Stormwater Grants Disbursed (SHP)
-  url: https://phl.carto.com/api/v2/sql?filename=stormwater_grants&format=shp&skipfields=cartodb_id&q=SELECT
-    * FROM stormwater_grants
+  url: https://phl.carto.com/api/v2/sql?filename=stormwater_grants&format=shp&skipfields=cartodb_id&q=SELECT * FROM stormwater_grants
 - description: ''
   format: GeoJSON
   name: Stormwater Grants Disbursed (GeoJSON)

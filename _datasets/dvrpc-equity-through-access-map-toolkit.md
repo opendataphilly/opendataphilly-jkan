@@ -1,6 +1,5 @@
 ---
-area_of_interest: "\tDelaware Valley (Camden; Gloucester; Mercer; Bucks; Chester;\
-  \ Delaware; Montgomery; Philadelphia counties)"
+area_of_interest: Delaware Valley
 category: 
 - Parks / Recreation
 - Health / Human Services

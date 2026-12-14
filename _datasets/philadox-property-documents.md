@@ -1,5 +1,5 @@
 ---
-area_of_interest: 'City of Philadelphia '
+area_of_interest: City of Philadelphia
 category:
 - Real Estate / Land Records
 created: '2014-12-08'

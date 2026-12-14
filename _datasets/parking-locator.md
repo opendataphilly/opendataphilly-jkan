@@ -1,5 +1,5 @@
 ---
-area_of_interest: City of Philadelphia (Center City and University City areas)
+area_of_interest: City of Philadelphia
 category:
 - Transportation
 created: '2014-12-08'
