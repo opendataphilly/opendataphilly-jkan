@@ -31,7 +31,6 @@ pip install -r requirements.txt
 
 ```bash
 cd scripts/python
-python3 check_urls.py
 
 # Limit for quick smoke test
 python3 check_urls.py --max-urls 200

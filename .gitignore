@@ -10,4 +10,5 @@ vendor
 linters_logs/
 megalinter-reports/
 *.code-workspace
+*.log
 .claude

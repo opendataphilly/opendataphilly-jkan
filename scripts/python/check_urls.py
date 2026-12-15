@@ -4,7 +4,7 @@
 import argparse
 import collections
 import concurrent.futures
-import json
+import csv
 import logging
 import os
 import re
@@ -15,6 +15,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from dataclasses import dataclass
+from datetime import date
 from pathlib import Path
 
 import urllib.robotparser
@@ -27,8 +28,11 @@ ATTR_RE = re.compile(r"(?:href|src)\s*=\s*[\"']([^\"']+)[\"']", re.I)
 SKIP_DIRS = {".git", "node_modules", ".bundle", "vendor"}
 
 BOT_NAME = "opendataphilly-link-check"
-BOT_PROTECTION_FILE = "scripts/python/bot_protection_domains.txt"
+SCRIPT_DIR = Path(__file__).resolve().parent
+BOT_PROTECTION_FILE = SCRIPT_DIR / "bot_protection_domains.csv"
 BOT_PROTECTION_CODES = {403, 429, 503}
+
+LOG_FILE = SCRIPT_DIR / "check_urls.log"
 
 
 @dataclass
@@ -40,9 +44,17 @@ class CheckResult:
 
 
 def strip_url(url: str) -> str:
-    """Strip quotes, whitespace, and trailing punctuation from a URL."""
-    url = url.strip().strip("\"'")
-    while url and url[-1] in "),;:!?:":
+    """Strip quotes, whitespace, and trailing markdown/prose contamination."""
+    url = url.strip()
+    # Markdown artifacts: [text](url) leftovers, backticks, possessives.
+    if "](" in url:
+        url = url.split("](", 1)[0]
+    url = url.strip("`\"'’”‘“ \t\r\n")
+    for suffix in ("’s", "'s", "’", "'"):
+        if url.endswith(suffix):
+            url = url[: -len(suffix)]
+            break
+    while url and url[-1] in ".,;:!?])`'\"”’":
         url = url[:-1]
     return url
 
@@ -55,34 +67,57 @@ def extract_urls(text: str) -> list[str]:
 
 
 def validate_url(url: str) -> str | None:
-    """Return error message if url is syntactically invalid, else None."""
-    if any(c in url for c in " \t\r\n<>\"{}|^`"):
-        return "invalid characters in URI"
+    """Return a specific error label if url is syntactically invalid, else None.
+
+    Labels name the offending characters and what to do about them, e.g.
+    ``"contains '|' (pipe) — percent-encode as %7C"``. Characters that the
+    web tolerates in queries/paths (``|``, ``[``, ``]``, ``{``, ``}``, ``^``)
+    are normalized by ``normalize_for_fetch()`` before the request, so they
+    do not fail here; they are reported only when they appear in the host or
+    when the percent-encoding would break template placeholders (``{{``).
+    """
+    if "{{" in url or "{%" in url or "${" in url:
+        return "contains template placeholder ({{...}}); fill in the real value or remove"
+    if any(c in url for c in " \t\r\n<>\"`"):
+        return "contains whitespace/markup characters; URL was probably truncated in source text — fix the source"
+    if any(ord(c) > 127 for c in url):
+        return "contains non-ASCII characters (e.g. smart quotes); use plain ASCII or percent-encode"
     p = urllib.parse.urlparse(url)
-    if p.scheme not in ("http", "https") or not p.netloc:
-        return "not an absolute http(s) URI"
+    if p.scheme not in ("http", "https"):
+        return f"not an http(s) URL (scheme is {p.scheme!r}); add https://"
+    if not p.netloc:
+        return "missing host; expected https://host[/path]"
+    if any(c in p.netloc for c in "|[]{}^<>\"` "):
+        return f"invalid characters in host {p.netloc!r}"
     try:
         _ = p.port
     except ValueError:
-        return "invalid port"
-    tail = p.path + (("?" + p.query) if p.query else "") + (("#" + p.fragment) if p.fragment else "")
-    if "[" in tail or "]" in tail:
-        return "unencoded brackets in URI (use %5B/%5D)"
+        return "invalid port (port must be a number)"
     return None
 
 
-def find_urls_in_json(value: object) -> list[str]:
-    """Collect clean absolute http(s) URLs from a JSON-like structure."""
-    urls: list[str] = []
-    if isinstance(value, str) and value.startswith(("http://", "https://")):
-        urls.append(strip_url(value))
-    elif isinstance(value, dict):
-        for v in value.values():
-            urls.extend(find_urls_in_json(v))
-    elif isinstance(value, list):
-        for v in value:
-            urls.extend(find_urls_in_json(v))
-    return urls
+def normalize_for_fetch(url: str) -> str:
+    """Percent-encode characters that servers tolerate but strict URLs forbid.
+
+    ``|``, ``[``, ``]``, ``{``, ``}``, ``^`` in the path/query are encoded so
+    the request is well-formed; the original URL is what gets reported.
+    Template placeholders (``{{...}}``) are left alone — ``validate_url``
+    already rejects those.
+    """
+    p = urllib.parse.urlparse(url)
+    encode_path = "|[]{}^"
+    path = "".join(
+        f"%{ord(ch):02X}" if ch in encode_path + '"' else ch for ch in p.path
+    )
+    query = "".join(
+        f"%{ord(ch):02X}" if ch in encode_path + '"' else ch for ch in p.query
+    )
+    fragment = "".join(
+        f"%{ord(ch):02X}" if ch in encode_path + '"' else ch for ch in p.fragment
+    )
+    return urllib.parse.urlunparse(
+        (p.scheme, p.netloc, path, p.params, query, fragment)
+    )
 
 
 def register_source(sources: dict[str, set[str]], urls: list[str], source: str) -> None:
@@ -101,28 +136,53 @@ def extract_urls_from_text(text: str) -> list[str]:
 
 
 def collect_whole_repo_sources(root: Path) -> dict[str, set[str]]:
-    """Collect all unique URLs from _site/data.json and HTML files in _site."""
+    """Collect all unique URLs from source files (.md, .html, .yml, .yaml, .json).
+
+    Reads source files directly rather than the generated ``_site/`` output,
+    which truncates URLs in meta tags (e.g. og:description).
+    """
     sources: dict[str, set[str]] = {}
-    data_path = root / "_site" / "data.json"
-    if data_path.is_file():
+    source_exts = {".md", ".html", ".htm", ".yml", ".yaml", ".json"}
+    excluded_dirs = SKIP_DIRS | {"_site"}
+    # Root-level files first
+    try:
+        root_files = sorted(p for p in root.iterdir() if p.is_file())
+    except OSError:
+        root_files = []
+    candidates: list[Path] = [
+        p for p in root_files if p.suffix.lower() in source_exts
+    ]
+    # Directories to walk recursively
+    walk_dirs = [
+        "_datasets",
+        "_organizations",
+        "_categories",
+        "_dataset_categories",
+        "_licenses",
+        "docs",
+        "_data",
+        "_includes",
+        "_layouts",
+    ]
+    for walk_dir in walk_dirs:
+        base = root / walk_dir
+        if not base.is_dir():
+            continue
+        for path in sorted(base.rglob("*")):
+            if not path.is_file() or path.suffix.lower() not in source_exts:
+                continue
+            candidates.append(path)
+    for path in candidates:
+        rel_path = path.relative_to(root)
+        if excluded_dirs & set(rel_path.parts):
+            continue
         try:
-            data = json.loads(data_path.read_text(errors="ignore"))
-        except Exception as exc:
-            LOGGER.warning("could not parse %s: %s", data_path, exc)
-        else:
-            urls = find_urls_in_json(data)
-            register_source(sources, urls, "_site/data.json")
-    for pattern in ("*.html", "*.htm"):
-        for path in sorted((root / "_site").rglob(pattern)):
-            if SKIP_DIRS & set(path.relative_to(root).parts):
-                continue
-            try:
-                text = path.read_text(errors="ignore")
-            except OSError:
-                continue
-            rel = str(path.relative_to(root))
-            for u in extract_urls_from_text(text):
-                sources.setdefault(u, set()).add(rel)
+            text = path.read_text(errors="ignore")
+        except OSError:
+            continue
+        rel = str(rel_path)
+        for u in extract_urls_from_text(text):
+            sources.setdefault(u, set()).add(rel)
     return sources
 
 
@@ -177,19 +237,36 @@ def classify_status(status: int | None) -> str:
     return "warn"
 
 
-def load_bot_protection_domains(root: Path) -> set[str]:
-    """Load previously saved domains to skip entirely."""
+def load_bot_protection_domains(root: Path) -> dict[str, str]:
+    """Load previously saved domains (domain -> date added) to skip entirely.
+
+    Domains without a recorded date are dated today.
+    """
     path = root / BOT_PROTECTION_FILE
-    if path.is_file():
-        return {line.strip() for line in path.read_text(errors="ignore").splitlines() if line.strip()}
-    return set()
+    today = date.today().isoformat()
+    domains: dict[str, str] = {}
+    if not path.is_file():
+        return domains
+    with path.open(newline="", encoding="utf-8") as f:
+        for row in csv.reader(f):
+            if not row or not row[0].strip():
+                continue
+            domain = row[0].strip()
+            if domain.lower() == "domain":
+                continue  # header row
+            added = row[1].strip() if len(row) > 1 and row[1].strip() else today
+            domains[domain] = added
+    return domains
 
-
-def save_bot_protection_domains(root: Path, domains: set[str]) -> None:
-    """Persist bot-protection domains across runs."""
+def save_bot_protection_domains(root: Path, domains: dict[str, str]) -> None:
+    """Persist bot-protection domains and their add dates across runs."""
     path = root / BOT_PROTECTION_FILE
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text("\n".join(sorted(domains)) + "\n")
+    with path.open("w", newline="", encoding="utf-8") as f:
+        writer = csv.writer(f)
+        writer.writerow(["domain", "date_added"])
+        for domain in sorted(domains):
+            writer.writerow([domain, domains[domain]])
 
 
 def fetch_robots_parser(netloc: str, timeout: float):
@@ -244,7 +321,7 @@ def robots_filtered_urls(urls: list[str], timeout: float, workers: int) -> tuple
 
 def probe_status(url: str, timeout: float) -> int:
     """Fetch the final status via a GET range request. Ignores content."""
-    req = urllib.request.Request(url, headers={**UA, "Range": "bytes=0-0"}, method="GET")
+    req = urllib.request.Request(normalize_for_fetch(url), headers={**UA, "Range": "bytes=0-0"}, method="GET")
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         resp.read(1)
         return resp.status
@@ -255,12 +332,13 @@ def check_url(url: str, timeout: float, retries: int) -> CheckResult:
     error = validate_url(url)
     if error:
         return CheckResult("fail", None, error, 0)
+    fetch_url = normalize_for_fetch(url)
     reason = ""
     attempts = 0
     for attempt in range(retries + 1):
         attempts = attempt + 1
         try:
-            req = urllib.request.Request(url, headers=UA, method="HEAD")
+            req = urllib.request.Request(fetch_url, headers=UA, method="HEAD")
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 status = resp.status
                 return CheckResult(classify_status(status), status, "", attempts)
@@ -274,35 +352,36 @@ def check_url(url: str, timeout: float, retries: int) -> CheckResult:
                 except Exception as exc2:
                     return CheckResult("warn", exc.code, f"HEAD {exc.code}; GET failed: {exc2}", attempts)
             return CheckResult(classify_status(exc.code), exc.code, "", attempts)
+        except UnicodeError:
+            # Host could not be IDNA-encoded (e.g. malformed hostname);
+            # label it plainly instead of surfacing urllib's codec error text.
+            return CheckResult(
+                "warn", None,
+                "host name is not a valid domain; fix the hostname",
+                attempts)
         except (urllib.error.URLError, TimeoutError, ssl.SSLError, OSError) as exc:
             reason = str(getattr(exc, "reason", exc))
     return CheckResult("warn", None, reason or "request failed", attempts)
 
 
 def setup_logging() -> None:
-    """Configure logging once; output goes to stderr (GitHub Actions captures it)."""
+    """Configure logging once; output goes to stderr (GitHub Actions captures it)
+    and also to a persistent log file next to the repo root."""
     logging.basicConfig(
         level=logging.INFO,
         format="[%(asctime)s] [%(levelname)s] %(message)s",
         datefmt="%Y-%m-%d %H:%M:%S",
         stream=sys.stderr,
     )
+    LOG_FILE.parent.mkdir(parents=True, exist_ok=True)
+    handler = logging.FileHandler(LOG_FILE, mode="w", encoding="utf-8")
+    handler.setFormatter(logging.Formatter("[%(asctime)s] [%(levelname)s] %(message)s"))
+    logging.getLogger().addHandler(handler)
 
 
-def report_results(results: dict[str, CheckResult], sources: dict[str, set[str]]) -> collections.Counter:
-    """Print pass/fail/warn summaries from structured results."""
+def report_results(results: dict[str, CheckResult]) -> collections.Counter:
+    """Log a succinct pass/fail/warn summary from structured results."""
     cats = collections.Counter(r.category for r in results.values())
-    codes = collections.Counter(str(r.status) for r in results.values() if r.status is not None)
-    for label in ("fail", "warn"):
-        items = [(u, r) for u, r in results.items() if r.category == label]
-        if items:
-            LOGGER.info("\n== %s (%s) ==", label.upper(), len(items))
-            for u, r in sorted(items):
-                src = ", ".join(sorted(sources[u])[:3])
-                LOGGER.info("[%s] %s  (%s)  attempts=%s  source: %s", r.category or "-", u, r.reason or "see status", r.attempts, src)
-    LOGGER.info("\nSummary: pass=%s fail=%s warn=%s total=%s", cats.get("pass", 0), cats.get("fail", 0), cats.get("warn", 0), len(results))
-    if codes:
-        LOGGER.info("Status codes: %s", ", ".join(f"{k}:{v}" for k, v in sorted(codes.items())))
     return cats
 
 
@@ -311,17 +390,69 @@ def bot_protection_warnings(results: dict[str, CheckResult]) -> list[tuple[str, 
     return [(u, r) for u, r in results.items() if r.category == "warn" and r.status in BOT_PROTECTION_CODES]
 
 
-def persist_bot_domains(root: Path, results: dict[str, CheckResult], blocked: set[str]) -> set[str]:
-    """Save newly detected bot-protection domains (whole-repo mode only)."""
-    existing = load_bot_protection_domains(root)
-    new_domains: set[str] = set()
-    for u, r in results.items():
-        if r.category == "warn" and r.status in BOT_PROTECTION_CODES:
-            new_domains.add(urllib.parse.urlparse(u).netloc)
-    new_domains |= blocked
-    all_domains = existing | new_domains
-    save_bot_protection_domains(root, all_domains)
-    return all_domains
+def persist_bot_domains(root: Path, results: dict[str, CheckResult], blocked: set[str]) -> dict[str, str]:
+    """Save newly detected bot-protection domains (whole-repo mode only).
+
+    Domains already in the CSV keep their original date; new domains or
+    blocked domains get today's date.
+    """
+    existing = load_bot_protection_domains(root)  # dict[str, str]
+    today = date.today().isoformat()
+    for u in results:
+        if results[u].category == "warn" and results[u].status in BOT_PROTECTION_CODES:
+            netloc = urllib.parse.urlparse(u).netloc
+            existing.setdefault(netloc, today)
+    for n in blocked:
+        existing.setdefault(n, today)
+    save_bot_protection_domains(root, existing)
+    return existing
+
+
+def format_source_files(sources: dict[str, set[str]] | None, url: str) -> str:
+    """Return sorted source filenames containing url, or 'unknown source'."""
+    files = sorted((sources or {}).get(url, ()))
+    return ", ".join(files) if files else "unknown source"
+
+
+def build_summary(results: dict[str, CheckResult], excluded: dict[str, str],
+                  sources: dict[str, set[str]] | None = None) -> str:
+    """
+    Build a copy-pasteable summary grouped by category.
+
+    Categories:
+    - 'pass'  : 2xx/3xx
+    - 'fail'  : 404/410 or invalid URL
+    - 'warn'  : other statuses or network errors
+    - 'skipped': URLs excluded before checking (robots.txt or bot-protection list)
+    """
+    cat_items: dict[str, list[str]] = collections.defaultdict(list)
+    for u in sorted(results.keys()):
+        r = results[u]
+        status_part = f"status={r.status}" if r.status is not None else "status=None"
+        reason_part = r.reason if r.reason else ""
+        line = f"- {u} ({status_part}"
+        if reason_part:
+            line += f", reason='{reason_part}'"
+        line += f", attempts={r.attempts}, files={format_source_files(sources, u)})"
+        cat_items[r.category].append(line)
+    for u in sorted(excluded.keys()):
+        reason = excluded[u]
+        line = f"- {u} (status=None, reason='{reason}', attempts=0, files={format_source_files(sources, u)})"
+        cat_items["skipped"].append(line)
+
+    total = sum(len(v) for v in cat_items.values())
+    counts = {cat: len(cat_items.get(cat, [])) for cat in ("pass", "fail", "warn", "skipped")}
+    # Summary header
+    header_parts = [f"{cat}={counts[cat]}" for cat in ("pass", "fail", "warn", "skipped") if counts[cat] or cat in ("pass", "fail", "warn")]
+    # Always show pass/fail/warn totals even if zero, for clarity
+    header = "Summary: " + " ".join(header_parts) + f" total={total}"
+    lines = [header]
+    for cat in ("fail", "warn", "pass", "skipped"):
+        if cat not in cat_items:
+            continue
+        lines.append(f"\n## {cat} ({len(cat_items[cat])})")
+        lines.extend(cat_items[cat])
+    return "\n".join(lines)
 
 
 def main(argv=None) -> int:
@@ -334,22 +465,23 @@ def main(argv=None) -> int:
                     help=f"repo root (default: {default_root})")
     ap.add_argument("--timeout", type=float, default=5.0,
                     help="per-request timeout seconds (default 5)")
-    ap.add_argument("--retries", type=int, default=1,
-                    help="retries on network errors (default 1)")
+    ap.add_argument("--retries", type=int, default=0,
+                    help="retries on network errors (default 0)")
     ap.add_argument("--workers", type=int, default=8,
                     help="concurrency (default 8)")
     ap.add_argument("--max-urls", type=int, default=0,
-                    help="limit number of URLs to check (0=all)")
+                    help="limit number of URLs to check (0=all, default 0)")
     args = ap.parse_args(argv)
     root = Path(args.root).resolve()
     setup_logging()
 
+    LOGGER.info("Step 1/5: Collecting URLs from sources")
     if args.ci:
         sources, base, files = collect_ci_sources(root)
         LOGGER.info("CI mode: base=%s, changed files=%s, unique URLs=%s", base, len(files), len(sources))
     else:
         sources = collect_whole_repo_sources(root)
-        LOGGER.info("Whole-repo mode: unique URLs=%s (_site/data.json + html files in _site)", len(sources))
+        LOGGER.info("Whole-repo mode: unique URLs=%s (source .md, .html, .yml, .json files)", len(sources))
 
     if not sources:
         LOGGER.info("No URLs found to check.")
@@ -357,12 +489,16 @@ def main(argv=None) -> int:
 
     urls = list(sources.keys())
 
+    LOGGER.info("Step 2/5: Checking robots.txt policies")
     # Phase 1: robots.txt filtering (runs in both CI and whole-repo modes).
     kept, skipped, blocked = robots_filtered_urls(urls, args.timeout, args.workers)
+    excluded: dict[str, str] = {}
+    for u in skipped:
+        excluded[u] = "robots.txt disallows"
     LOGGER.info("Robots.txt policy: %s URLs disallowed across %s fully-blocked domains", len(skipped), len(blocked))
-    for n in sorted(blocked):
-        LOGGER.info("DO NOT CHECK: https://%s/ — robots.txt disallows crawling this site", n)
     urls = kept
+
+    LOGGER.info("Step 3/5: Applying known bot-protection domain list")
 
     # Phase 2: skip domains known to block bots (whole-repo mode only).
     if not args.ci:
@@ -373,6 +509,7 @@ def main(argv=None) -> int:
             for u in urls:
                 netloc = urllib.parse.urlparse(u).netloc
                 if netloc in bot_domains:
+                    excluded[u] = "domain in bot-protection list"
                     skipped_count += 1
                 else:
                     filtered.append(u)
@@ -385,26 +522,39 @@ def main(argv=None) -> int:
         urls = urls[: args.max_urls]
         LOGGER.info("Limiting to first %s URLs (--max-urls=%s)", len(urls), args.max_urls)
 
+    LOGGER.info("Step 4/5: Checking %s URLs (workers=%s, timeout=%ss, retries=%s)", len(urls), args.workers, args.timeout, args.retries)
     # Phase 4: check every URL.
     results: dict[str, CheckResult] = {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as executor:
         futures = {executor.submit(check_url, u, args.timeout, args.retries): u for u in urls}
         done = 0
         for future in concurrent.futures.as_completed(futures):
-            results[futures[future]] = future.result()
+            url = futures[future]
+            try:
+                res = future.result()
+            except Exception as exc:
+                res = CheckResult("warn", None, str(exc), 0)
+            results[url] = res
             done += 1
             if done % 100 == 0 or done == len(futures):
                 LOGGER.info("checked %s/%s", done, len(futures))
 
     # Phase 5: report and (whole-repo mode only) persist bot domains.
-    cats = report_results(results, sources)
+    LOGGER.info("Step 5/5: Building summary results")
+    cats = report_results(results)
+
+    # Build and emit the final summary (copy/pasteable into a GitHub comment).
+    summary = build_summary(results, excluded, sources)
+    LOGGER.info("\n%s", summary)
+
     if not args.ci:
         persist_bot_domains(root, results, blocked)
         bot_items = bot_protection_warnings(results)
         if bot_items:
             LOGGER.info("\nBot-protection warnings (%s URLs):", len(bot_items))
             for u, r in sorted(bot_items):
-                LOGGER.info("[%s] %s — likely bot protection; recommend manual verification", r.status, u)
+                LOGGER.info("[%s] %s — likely bot protection; recommend manual verification; files=%s",
+                            r.status, u, format_source_files(sources, u))
             LOGGER.info("\nRecommendation: manually check the above URLs in a browser — these domains block automated requests.")
 
     return 1 if cats.get("fail", 0) else 0
