@@ -13,13 +13,13 @@ maintainer_phone: null
 notes: "The Department of Licenses and Inspections accepts applications for appeals\
   \ of various violations, refusals, revocations, and denials to the following Boards:\r\
   \n*Board of Building Standards \r\n*Licenses and Inspections (L&I) Review Board\r\
-  \n*Zoning Board of Adjustments \r\n\r\nFor more information, please visit http://www.phila.gov/li/Pages/Appeals.aspx\r\
+  \n*Zoning Board of Adjustments \r\n\r\nFor more information, please visit https://www.phila.gov/departments/department-of-licenses-and-inspections/appeals/ \r\
   \n\r\nThe Court Appeals datasets provides details about Appeals that went to court\
   \ and what the status/results of the court proceedings are. Some Appeal numbers\
   \ could have multiple appeal types, so those are provided as a dataset below as\
   \ well. \r\n\r\nThe Board Decisions datasets shows the decisions made by the Appeal\
   \ Boards (LIRB, ZBA, BBS).\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-15
 modified: null
 organization: City of Philadelphia
 resources:
