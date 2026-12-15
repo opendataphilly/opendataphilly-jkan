@@ -20,6 +20,10 @@ redirect_from:
 - /datasets/municipal-waste-operations/
 resources:
 - description: ''
+  format: HTML
+  name: Municipal Waste Operations Text Metadata
+  url: http://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=MunicipalWasteOperations2026_10.xml
+- description: ''
   format: SHP
   name: Municipal Waste Operations 2026 (Shapefile)
   url: https://www.pasda.psu.edu/download/dep/MunicipalWasteOperations2026_10.zip
@@ -28,9 +32,9 @@ resources:
   name: Municipal Waste Operations 2026 (GeoJSON)
   url: https://www.pasda.psu.edu/json/MunicipalWasteOperations2026_10.geojson
 - description: ''
-  format: HTML
-  name: Municipal Waste Operations Text Metadata
-  url: http://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=MunicipalWasteOperations2026_10.xml
+  format: CSV
+  name: Municipal Waste Operations 2025 (CSV)
+  url: https://www.pasda.psu.edu/spreadsheet/MunicipalWasteOperations2025_07.csv
 schema: philadelphia
 source: null
 tags: 

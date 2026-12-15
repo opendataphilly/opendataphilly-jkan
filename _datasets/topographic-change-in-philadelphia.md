@@ -2,7 +2,7 @@
 area_of_interest: City of Philadelphia
 category:
 - Environment
-created: '2000-12-01'
+created: 2000-12-01
 license: License Not Specified
 maintainer: null
 maintainer_email: pchirico@usgs.gov
@@ -31,6 +31,10 @@ modified: null
 organization: US Geological Survey
 resources:
 - description: ''
+  format: HTML
+  name: Fault Lines and Topographic Change Metadata
+  url: https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=PHIL_faults.xml
+- description: ''
   format: SHP
   name: Fault Lines and Topographic Change Shapefile
   url: https://www.pasda.psu.edu/download/usgs/faults.zip
@@ -40,8 +44,8 @@ resources:
   url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/USGSPhillyTopographic/MapServer
 - description: ''
   format: HTML
-  name: Fault Lines and Topographic Change Metadata
-  url: https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=PHIL_faults.xml
+  name: Topographic Change Fill Areas Metadata
+  url: https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=PHIL_fillpoly.xml
 - description: ''
   format: SHP
   name: Topographic Change Fill Areas Shapefile
@@ -50,10 +54,6 @@ resources:
   format: API
   name: Topographic Change Fill Areas REST API
   url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/USGSPhillyTopographic/MapServer
-- description: ''
-  format: HTML
-  name: Topographic Change Fill Areas Metadata
-  url: https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=PHIL_fillpoly.xml
 
 schema: philadelphia
 source: null

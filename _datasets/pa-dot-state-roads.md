@@ -2,7 +2,7 @@
 area_of_interest: State of Pennsylvania
 category:
 - Transportation
-created: '2024-03-01'
+created: 2024-03-01
 license: License Not Specified
 maintainer: 'PA Department of Transportation Bureau of Planning and Research'
 maintainer_email: pkielty@pa.gov
@@ -12,34 +12,34 @@ notes: 'State-owned and maintained public roads within Pennsylvania as extracted
 the PENNDOT Roadway Management System (RMS). Includes fields describing pavement type, 
 traffic volumes and other information. The Administrative version is used for reporting 
 purposeslike the federal aid system and federal functional classification.'
-metadata_modified: 2026-12-12
-modified: 2026-07-01
+metadata_modified: 2026-12-15
+modified: 2026-10-01
 organization: PA Department of Transportation
 resources:
 - description: ''
+  format: HTML
+  name: PA State Roads Metadata
+  url: https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=PaStateRoads2026_10.xml
+- description: ''
   format: SHP
   name: PA State Roads 2026 (Shapefile)
-  url: https://www.pasda.psu.edu/download/padot/state/PaStateRoads2026_07.zip
+  url: https://www.pasda.psu.edu/download/padot/state/PaStateRoads2026_10.zip
 - description: ''
   format: GeoJSON
   name: PA State Roads 2026 (GeoJSON)
-  url: https://www.pasda.psu.edu/json/PaStateRoads2026_07.geojson
-- description: ''
-  format: HTML
-  name: PA State Roads Metadata
-  url: https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=PaStateRoads2026_07.xml
-- description: ''
-  format: SHP
-  name: PA State Roads Administrative 2026 (Shapefile)
-  url: https://www.pasda.psu.edu/download/padot/state/PaAdministrativeState_Roads2026_07.zip
-- description: ''
-  format: GeoJSON
-  name: PA State Roads Administrative 2026 (GeoJSON)
-  url: https://www.pasda.psu.edu/json/PaAdministrativeState_Roads2026_07.geojson
+  url: https://www.pasda.psu.edu/json/PaStateRoads2026_10.geojson
 - description: ''
   format: HTML
   name: PA State Roads Administrative Metadata
-  url: https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=PaAdministrativeState_Roads2026_07.xml
+  url: https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=PaAdministrativeState_Roads2026_10.xml
+- description: ''
+  format: SHP
+  name: PA State Roads Administrative 2026 (Shapefile)
+  url: https://www.pasda.psu.edu/download/padot/state/PaAdministrativeState_Roads2026_10.zip
+- description: ''
+  format: GeoJSON
+  name: PA State Roads Administrative 2026 (GeoJSON)
+  url: https://www.pasda.psu.edu/json/PaAdministrativeState_Roads2026_10.geojson
 schema: philadelphia
 source: null
 tags: 
