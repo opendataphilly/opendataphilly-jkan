@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 import argparse, collections, concurrent.futures, json, os, re, ssl, subprocess, sys, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
+import urllib.robotparser
 
 UA = {"User-Agent": "Mozilla/5.0 (compatible; opendataphilly-link-check/1.0)", "Accept": "*/*"}
 URL_RE = re.compile(r"https?://[^\s\"'<>\\]+")
 ATTR_RE = re.compile(r"(?:href|src)\s*=\s*[\"']([^\"']+)[\"']", re.I)
 SKIP_DIRS = {".git", "node_modules", ".bundle", "vendor"}
 
+BOT_NAME = "opendataphilly-link-check"
 BOT_PROTECTION_FILE = "scripts/python/bot_protection_domains.txt"
 BOT_PROTECTION_CODES = {403, 429, 503}
 
@@ -115,10 +117,6 @@ def save_bot_protection_domains(root, domains):
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text("\n".join(sorted(domains)) + "\n")
 
-import urllib.robotparser
-
-BOT_NAME = "opendataphilly-link-check"
-
 def fetch_robotparser(netloc, timeout):
     """Fetch robots.txt once for a domain. Returns RobotFileParser, or None if no robots.txt (allow)."""
     for scheme in ("https", "http"):
@@ -154,7 +152,7 @@ def robots_filtered_urls(urls, timeout, workers):
         rp = parsers.get(n)
         if rp is not None and not rp.can_fetch(BOT_NAME, u):
             skipped.append(u)
-            if not rp.can_fetch(BOT_NAME, f"https://{n}/robots.txt".replace("/robots.txt", "/")):
+            if not rp.can_fetch(BOT_NAME, f"https://{n}/"):
                 blocked.add(n)
         else:
             kept.append(u)
@@ -211,14 +209,14 @@ def main(argv=None):
         return 0
     urls = list(sources.keys())
 
-    if not args.ci:
-        # Respect robots.txt for every domain before checking any URL
-        kept, skipped, blocked = robots_filtered_urls(urls, args.timeout, args.workers)
-        print(f"Robots.txt policy: {len(skipped)} URLs disallowed across {len(blocked)} fully-blocked domains")
-        for n in sorted(blocked):
-            print(f"  DO NOT CHECK: https://{n}/ — robots.txt disallows crawling this site")
-        urls = kept
+    # Respect robots.txt for every domain before checking any URL
+    kept, skipped, blocked = robots_filtered_urls(urls, args.timeout, args.workers)
+    print(f"Robots.txt policy: {len(skipped)} URLs disallowed across {len(blocked)} fully-blocked domains")
+    for n in sorted(blocked):
+        print(f"  DO NOT CHECK: https://{n}/ — robots.txt disallows crawling this site")
+    urls = kept
 
+    if not args.ci:
         bot_domains = load_bot_protection_domains(root)
         if bot_domains:
             filtered = []
