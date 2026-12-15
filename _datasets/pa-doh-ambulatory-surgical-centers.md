@@ -18,7 +18,7 @@ redirect_from:
 resources:
 - description: ''
   format: HTML
-  name: PA Ambulatory Service Centers HTML Metadata
+  name: PA Ambulatory Surgical Centers Metadata
   url: http://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=DOH_Ambulatory_Surgery_Centers202509.xml
 - description: ''
   format: SHP

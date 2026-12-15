@@ -20,19 +20,19 @@ organization: PA Department of Environmental Protection
 resources:
 - description: ''
   format: HTML
-  name: Residual Waste Operations Text Metadata
+  name: PA Residual Waste Operations Metadata
   url: https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=ResidualWasteOperations2026_10.xml
 - description: ''
   format: SHP
-  name: Residual Waste Operations 2026 (Shapefile)
+  name: PA Residual Waste Operations 2026 (Shapefile)
   url: https://www.pasda.psu.edu/download/dep/ResidualWasteOperations2026_10.zip
 - description: ''
   format: GeoJSON
-  name: Residual Waste Operations 2026 (GeoJSON)
+  name: PA Residual Waste Operations 2026 (GeoJSON)
   url: https://www.pasda.psu.edu/json/ResidualWasteOperations2026_10.geojson
 - description: ''
   format: CSV
-  name: Residual Waste Operations 2025 (CSV)
+  name: PA Residual Waste Operations 2025 (CSV)
   url: https://www.pasda.psu.edu/spreadsheet/ResidualWasteOperations2025_07.csv
 schema: philadelphia
 source: https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=286

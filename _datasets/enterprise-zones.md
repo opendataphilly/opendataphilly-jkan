@@ -5,7 +5,7 @@ category:
 - Planning / Zoning
 created: 2012-01-01
 license: City of Philadelphia License
-maintainer: ''
+maintainer: null
 maintainer_email: brian.ivey@phila.gov
 maintainer_link: null
 maintainer_phone: 215-686-8287
@@ -22,15 +22,15 @@ organization: City of Philadelphia
 resources:
 - description: ''
   format: HTML
-  name: Enterprise Zones Text (Metadata)
+  name: Philadelphia Enterprise Zones Metadata
   url: http://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=PhiladelphiaEnterpriseZones201201.xml
 - description: ''
   format: SHP
-  name: 'Enterprise Zones '
+  name: PhiladelphiaEnterprise Zones (SHP)
   url: http://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=342
 - description: ''
   format: CSV
-  name: Enterprise Zones (CSV)
+  name: PhiladelphiaEnterprise Zones (CSV)
   url: https://www.pasda.psu.edu/spreadsheet/PhiladelphiaEnterpriseZones201201.csv
 schema: philadelphia
 source: ''
