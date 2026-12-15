@@ -94,10 +94,10 @@ def register_source(sources: dict[str, set[str]], urls: list[str], source: str) 
 
 def extract_urls_from_text(text: str) -> list[str]:
     """Extract unique HTTP(S) URLs from attribute values and free text."""
-    urls = [strip_url(v) for v in ATTR_RE.findall(text)]
-    urls.extend(extract_urls(text))
-    urls = [u if u.startswith("http") else "https:" + u for u in urls if u.startswith("//")]
-    return [u for u in urls if u.startswith("http")]
+    attribute_urls = [strip_url(v) for v in ATTR_RE.findall(text)]
+    attribute_urls = ["https:" + u if u.startswith("//") else u for u in attribute_urls]
+    free_text_urls = extract_urls(text)
+    return [u for u in attribute_urls + free_text_urls if u.startswith("http")]
 
 
 def collect_whole_repo_sources(root: Path) -> dict[str, set[str]]:

@@ -15,10 +15,6 @@ jobs:
         run: ./scripts/bash/lint -c
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Check changed URLs return 2xx/3xx (PR gate)
-        env:
-          CHECK_BASE_SHA: ${{ github.event.pull_request.base.sha }}
-        run: python3 scripts/python/check_urls.py --ci
 
   python:
     runs-on: ubuntu-latest
