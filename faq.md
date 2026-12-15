@@ -4,15 +4,14 @@ layout: default
 permalink: /FAQ/
 ---
 
-* TOC
+- TOC
 {:toc}
 
 ## Why was OpenDataPhilly created?
--------------------------------
 
 OpenDataPhilly seeks to improve access to data about Philadelphia, increase government transparency and accountability, drive and encourage innovative uses of the data, and inform citizens about our region's trends.
 
-For several years, municipal governments have sought to improve government transparency by releasing data sets for public use. While the City of Philadelphia made much of its GIS data available nearly ten years ago via [PASDA](http://www.pasda.psu.edu/), the Pennsylvania state data clearinghouse, Philadelphia lacked its own a website to provide easy access to a variety of open data sources with a Philadelphia focus. OpenDataPhilly.org is the result of an effort to make data about Philadelphia more readily available.
+For several years, municipal governments have sought to improve government transparency by releasing data sets for public use. While the City of Philadelphia made much of its GIS data available nearly ten years ago via [PASDA](https://www.pasda.psu.edu/), the Pennsylvania state data clearinghouse, Philadelphia lacked its own website to provide easy access to a variety of open data sources with a Philadelphia focus. OpenDataPhilly.org is the result of an effort to make data about Philadelphia more readily available.
 
 OpenDataPhilly.org features data sets, applications, and APIs that provide access to useful and significant data on the Philadelphia region. The site enables users to quickly search through available data sets and access links where they can download the data. By increasing access to open data, OpenDataPhilly encourages better and more open government and a more engaged and knowledgeable citizenry.
 
@@ -26,20 +25,19 @@ OpenDataPhilly also includes more than just downloadable data sets. It also incl
 
 Data sets needed to meet several guidelines.
 
-*   Specific to Philadelphia
-*   Is available online
-*   Is the best source available for the type of data
-*   Provides or is based on structured, machine-readable data
-*   Contributes to the public good and/or civic engagement
-*   Is documented (pertains to downloadable data)
-*   Is available on an ongoing basis from a reliable source
+- Specific to Philadelphia
+- Is available online
+- Is the best source available for the type of data
+- Provides or is based on structured, machine-readable data
+- Contributes to the public good and/or civic engagement
+- Is documented (pertains to downloadable data)
+- Is available on an ongoing basis from a reliable source
 
 We'll continue to use this list of guidelines, and potentially add to it, when reviewing public submissions of data for inclusion in OpenDataPhilly.
 
 ## What are people supposed to do with this data?
 
-Data on its own is not really helpful. To be truly useful, data needs to be sorted, analyzed, and transformed in new applications, visualizations, and stories. Our hope is that OpenDataPhilly will serve as a portal for users to find data sets that inspire them to connect with the data and creatively imagine how it can be re-used. 
-
+Data on its own is not really helpful. To be truly useful, data needs to be sorted, analyzed, and transformed in new applications, visualizations, and stories. Our hope is that OpenDataPhilly will serve as a portal for users to find data sets that inspire them to connect with the data and creatively imagine how it can be re-used.
 
 ## What are the restrictions on how I can use this data?
 
@@ -47,7 +45,7 @@ OpenDataPhilly features data that is available to the general public, usually at
 
 ## Are you getting an error downloading geospatial data?
 
-If you receive a 'processing' download message for GIS data, this may be the result of the service providing the data. Please refresh this web page until the file downloads. If you continue to have trouble downloading this dataset, email maps@Phila.gov.
+If you receive a 'processing' download message for GIS data, this may be the result of the service providing the data. Please refresh this web page until the file downloads. If you continue to have trouble downloading this dataset, email [maps@phila.gov](mailto:maps@phila.gov).
 
 ## Who built and maintains OpenDataPhilly?
 
@@ -57,11 +55,11 @@ The catalog is currently being maintained by volunteers and the City of Philadel
 
 ## Feedback and How do I contact you?
 
-*   Got data to contribute? Either:
-  *  Fill out the [New Organization Submission Form](https://goo.gl/forms/i84wdlqgrMsNgkIh1).
-  *   Email information about the data set, application, or API to [info@opendataphilly.org](mailto:info@opendataphilly.org)
-*   Have you used Philly data in useful and inspiring ways? Email it to [info@opendataphilly.org](mailto:info@opendataphilly.org)
-*   Other questions or ideas? Contact us at [info@opendataphilly.org](mailto:info@opendataphilly.org)
+- Got data to contribute? Either:
+  - Fill out the [New Organization Submission Form](https://goo.gl/forms/i84wdlqgrMsNgkIh1).
+  - Email information about the data set, application, or API to [info@opendataphilly.org](mailto:info@opendataphilly.org)
+- Have you used Philly data in useful and inspiring ways? Email it to [info@opendataphilly.org](mailto:info@opendataphilly.org)
+- Other questions or ideas? Contact us at [info@opendataphilly.org](mailto:info@opendataphilly.org)
 
 ## How do I submit a new data set for inclusion on OpenDataPhilly?
 
@@ -69,8 +67,8 @@ If you have a data set you'd like to have included in the OpenDataPhilly catalog
 
 ## How do I join the Community?
 
-*   Contact the [Google discussion group for Open Data Philly and government transparency in Philadelphia](https://groups.google.com/g/opendataphilly).
-* Create PRs to improve this site in the [Open Data Philly GitHub repo](https://github.com/opendataphilly/opendataphilly-jkan) or improve the [JKAN software](https://github.com/timwis/jkan) we use.
+- Contact the [Google discussion group for Open Data Philly and government transparency in Philadelphia](https://groups.google.com/g/opendataphilly).
+- Create PRs to improve this site in the [Open Data Philly GitHub repo](https://github.com/opendataphilly/opendataphilly-jkan) or improve the [JKAN software](https://github.com/timwis/jkan) we use.
 
 ## Open Data Request Procedure
 
@@ -86,28 +84,25 @@ The city’s Data Services Team began compiling a citywide data inventory - a de
 
 ## What software can I use to process this data?
 
-- CSV, XLS – [Excel](https://office.microsoft.com/en-us/exc
-el/?ofcresset=1), [LibreOffice Calc](https://www.libreoffice.org/discover/calc/)
-- [Tableau](https://public.tableau.com/)
-- [OpenRefine](https://openrefine.org/) - open source tools for cleaning data
-- [Processing](https://processing.org/) - open source tools for data visualization
-
-- Shapefiles and Geodatabases
-    
-    We list a few tools but a much more complete list can be found on [Wikipedia](https://en.wikipedia.org/wiki/Geographic_information_system_software#Open_source_software).
-    - [QGIS](https://www.qgis.org/) - open source desktop tools
-    - [Felt](https://felt.com/)
-    - [CARTO](https://carto.com/)
-    - [Mapbox](https://www.mapbox.com/)
+- CSV, XLS
+  - [Excel](https://www.microsoft.com/en-us/microsoft-365/excel)
+  - [Google Sheets](https://workspace.google.com/products/sheets/)
+  - [LibreOffice Calc](https://www.libreoffice.org/discover/calc/)
+  - [OpenRefine](https://openrefine.org/) - open source tools for cleaning data
+- Shapefiles and Geodatabases (a much more complete list can be found on [Wikipedia](https://en.wikipedia.org/wiki/Geographic_information_system_software#Open_source_software))
+  - [QGIS](https://www.qgis.org/) - open source desktop tools
+  - [Felt](https://felt.com/)
+  - [CARTO](https://carto.com/)
 
 ## Where can I find more data?
 
-**Data Portal Indexes**
-- [Wikipedia - List of open government data sites](https://en.wikipedia.org/wiki/List_of_open_government_data_sites) 
-- [Data.gov map of other data sites](https://data.gov/open-gov/) 
+### Data Portal Indexes
+
+- [Wikipedia - List of open government data sites](https://en.wikipedia.org/wiki/List_of_open_government_data_sites)
+- [Data.gov map of other data sites](https://data.gov/open-gov/)
 - [Data Portals](https://dataportals.org/)
 
-**Other Public Data Catalogs**
+### Other Public Data Catalogs
 
 We have elected to not include comprehensive state and national data sets that are available through other resources. There are many such catalogs, but a few important ones include:
 
@@ -121,7 +116,7 @@ We have elected to not include comprehensive state and national data sets that a
 
 We believe that better data about our society and planet will help us both make better decisions and more effectively engage in our communities. These are some of the organizations that promote open data policies and we encourage you to support them:
 
-- [Center for Response Politics](https://www.opensecrets.org/)
+- [OpenSecrets (formerly Center for Responsive Politics)](https://www.opensecrets.org/)
 - [Center for Democracy and Technology](https://cdt.org/)
 - [Code For America](https://codeforamerica.org/)
 - [Center for Effective Government](https://www.foreffectivegov.org/)

@@ -156,9 +156,13 @@
          {%- endif # close dist_format conditional -%}
 
          {% comment %}
-            PASDA references require a subsequent click to download
+            PASDA metadata/landing pages require a subsequent click to download.
+            Only "FullMetadataDisplay" pages are landing pages; direct PASDA
+            downloads (.zip, .geojson) must stay downloadURL. Brackets in PASDA
+            filenames (e.g. _[2026-09-09].zip) must be percent-encoded or the
+            result fails DCAT-US format:"uri" validation under either field.
          {% endcomment %}
-         {%- if dist_download_url contains "pasda"  -%}
+         {%- if dist_download_url contains "pasda" and dist_download_url contains "FullMetadataDisplay" -%}
             {% assign access_flag = true -%}
          {%- endif -%}
 
@@ -168,6 +172,8 @@
             {%- assign dist_download_url = dist_download_url | replace: "*", "%2A" -%}
             {%- assign dist_download_url = dist_download_url | replace: "<", "%3C" -%}
             {%- assign dist_download_url = dist_download_url | replace: ">", "%3E" -%}
+            {%- assign dist_download_url = dist_download_url | replace: "[", "%5B" -%}
+            {%- assign dist_download_url = dist_download_url | replace: "]", "%5D" -%}
             "title": {{ dist_title | jsonify }},
             {%- if access_flag %}
             "accessURL": {{ dist_download_url | jsonify }},

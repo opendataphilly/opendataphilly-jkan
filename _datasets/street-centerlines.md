@@ -7,14 +7,14 @@ category:
 license: City of Philadelphia License
 maintainer: Dominick Cassise
 maintainer_email: dominick.cassise@phila.gov
-maintainer_link: http://www.phila.gov/streets/
+maintainer_link: null
 maintainer_phone: 215-686-8287
 notes: "Used citywide as base layer for many purposes/applications. The street centerline\
   \ is available for reference purposes only and does not represent exact engineering\
   \ specifiactions. The Philadelphia Streets Department makes no guarantees as to\
   \ the accuracy of the layer. Associated tables can be found here: https://www.opendataphilly.org/datasets/street-place-names\
   \  \r\nhttps://www.opendataphilly.org/datasets/street-name-alias-list "
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -37,12 +37,12 @@ resources:
 - description: ''
   format: HTML
   name: Street Centerlines (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/555f8133f15fcb6c6ed44132/representationdetails/556dd4da3da941e307401194/
+  url: https://metadata.phila.gov/#home/datasetdetails/555f8133f15fcb6c6ed44132/representationdetails/556dd4da3da941e307401194/
 schema: philadelphia
 source: ''
 tags:
 - Streets Department
 time_period: null
 title: Street Centerlines
-usage: Public Use; Free
+usage: Public Use
 ---

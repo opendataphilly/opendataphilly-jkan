@@ -5,12 +5,12 @@ category:
 license: City of Philadelphia License
 maintainer: Darshna Patel
 maintainer_email: darshna.patel@phila.gov
-maintainer_link: http://www.philaplanning.org
+maintainer_link: null
 maintainer_phone: 215-683-4600
 notes: "To provide a base for very generalized maps or used as an outline in conjunction\
   \ with other data layers.  Establishes City Limits for City's Standard Boundary\
   \ Format. This layer was updated on July 22, 2012.\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -41,5 +41,5 @@ tags:
 - municipal boundary
 time_period: null
 title: City Limits
-usage: Public use; Free
+usage: Public Use
 ---

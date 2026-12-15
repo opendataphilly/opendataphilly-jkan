@@ -6,11 +6,11 @@ category:
 license: City of Philadelphia License
 maintainer: Darshna Patel
 maintainer_email: darshna.patel@phila.gov
-maintainer_link: http://www.philaplanning.org
+maintainer_link: null
 maintainer_phone: null
 notes: "To illustrate the outlines of the 18 Districts for Philadelphia2035 District\
   \ Plans."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -40,5 +40,5 @@ tags:
 - Department of Planning and Development
 time_period: null
 title: Planning Districts
-usage: Public Use; Free
+usage: Public Use
 ---

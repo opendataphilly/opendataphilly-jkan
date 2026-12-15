@@ -6,7 +6,7 @@ created: '2000-12-01'
 license: License Not Specified
 maintainer: null
 maintainer_email: pchirico@usgs.gov
-maintainer_link: http://geology.er.usgs.gov/eespteam/
+maintainer_link: null
 maintainer_phone: null
 notes: 'A scope of work was developed in response to a request by the
 U.S. Army Corps of Engineers, Philadelphia District. The request was to perform a
@@ -26,7 +26,7 @@ of uncertainties. The following report is in fulfillment of the tasks outlined i
 this scope of work and was performed by the U. S. Geological Survey for the U. S.
 Army Corps of Engineers, Philadelphia District under MIPR agreement number: W25PHS93358288.'
 
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: US Geological Survey
 resources:
@@ -62,5 +62,5 @@ tags:
 - elevation
 time_period: 1901-2000
 title: Topographic Change in Philadelphia
-usage: Public Use; Free
+usage: Public Use
 ---

@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Boundaries
 - Environment
@@ -12,7 +12,7 @@ maintainer_phone: null
 notes: PWD Parcels with fields added that help categorize parcels by Green Stormwater
   Infrastructure (GSI) Planning program and standardize ownership or ownership category
   and summarize impervious cover by surface type.
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category: 
 - Transportation
 license: City of Philadelphia License
@@ -10,7 +10,7 @@ maintainer_phone: null
 notes: "This is one of the planimetric coverages developed as part of the aerial survey\
   \ project of 1996 and updated using new aerial photography collected between 25\
   \ March 2004 and 23 April 2004."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -33,7 +33,7 @@ resources:
 - description: ''
   format: HTML
   name: Railroad Lines (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543866120583086178c4eea/representationdetails/55438aa19b989a05172d0d32/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543866120583086178c4eea/representationdetails/55438aa19b989a05172d0d32/
 schema: philadelphia
 source: ''
 tags:

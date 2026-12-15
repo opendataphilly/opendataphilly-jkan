@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Planning / Zoning
 - Real Estate / Land Records
@@ -11,7 +11,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "A 'by-right' sidewalk cafe area refers to a designated, compliant outdoor dining space on a public sidewalk that a restaurant 
   operator may utilize upon obtaining a license, without needing special, discretionary approval from City Council."
-metadata_modified: '2026-08-21'
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

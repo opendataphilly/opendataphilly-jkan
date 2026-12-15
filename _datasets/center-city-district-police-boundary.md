@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Boundaries
 - Public Safety
@@ -12,7 +12,7 @@ notes: "The Center City District (CCD) is a business improvement district. The m
   \ is to keep Center City clean, safe, and fun. CCD also makes phyiscal improvements\
   \ to center city by installing and maintain lighting, signs, banners trees and landscape.\
   \ This layer displays their policing boundary.\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Transportation
 license: City of Philadelphia License
@@ -9,7 +9,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "This layer shows the Philadelphia Gas Works (PGW) Emergency Utility Network\
   \ (EUN) with Excavation points.  "
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

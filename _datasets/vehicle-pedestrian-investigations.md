@@ -1,8 +1,8 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Public Safety
-created: null
+created: '2016-04-21'
 license: City of Philadelphia License
 maintainer: publicsafetygis@phila.gov
 maintainer_email: publicsafetygis@phila.gov
@@ -14,7 +14,7 @@ notes: "Police investigations of pedestrians and vehicles from the Philadelphia 
   can't use the API and you have trouble downloading the full CSV or SHP files, we split up the datasets by year. Please be sure to download data for all of the
   years to see the full dataset. You can learn more about how to use the API at [Carto's SQL API site](https://carto.com/developers/sql-api/) and in the
    [Carto guide in the section on making calls to the API](https://carto.com/developers/sql-api/guides/making-calls/).**"
-metadata_modified: null
+metadata_modified: 2026-12-15
 modified: null
 organization: City of Philadelphia
 resources:
@@ -25,11 +25,11 @@ resources:
 - description: 'Interactive visualization of the data. '
   format: HTML
   name: Vehicle & Pedestrian Inv. (Visualization)
-  url: https://data.phila.gov/visualizations/vehicle-pedestrian-investigations
+  url: https://data.phila.gov/visualizations/vehicle-pedestrian-investigations/
 - description: 2014-Present
   format: HTML
   name: About this dataset (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/571787614fc865407e3cf2b4/representationdetails/571787614fc865407e3cf2b8/
+  url: https://metadata.phila.gov/#home/datasetdetails/571787614fc865407e3cf2b4/representationdetails/571787614fc865407e3cf2b8/
 - description: ''
   format: CSV
   name: All Years Vehicle & Pedestrian Inv.(CSV)
@@ -39,7 +39,7 @@ resources:
   name: All Years Vehicle & Pedestrian Inv. (GeoJSON)
   url: https://opendata-downloads.citygeo.phila.city/car_ped_stops.geojson.gz
 - description: ''
-  format: FGDP
+  format: GDB
   name: All Years Vehicle & Pedestrian Inv. (File Geodatabase)
   url: https://opendata-downloads.citygeo.phila.city/car_ped_stops.gdb.zip
 - description: ''

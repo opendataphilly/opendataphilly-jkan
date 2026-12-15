@@ -3,7 +3,7 @@ area_of_interest: City of Philadelphia
 category:
 - Parks / Recreation
 - Planning / Zoning
-created: '2014-12-08T21:53:34.729974'
+created: '2014-12-08'
 license: City of Philadelphia License
 maintainer: Chris Park
 maintainer_email: chris.park@phila.gov
@@ -16,27 +16,27 @@ notes: "The Philadelphia Land Cover Raster provides data on the types of surface
   \ covers another surface type, that area is placed in the tree canopy category.\
   \ The data was gathered with the assistance of the University of Vermont Spatial\
   \ Analysis Laboratory.\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
 - description: Multiple download formats available as well as ArcGIS services and
     REST API
   format: GDB
-  name: 2018 Land Cover Raster (Imagery)
+  name: Land Cover Raster 2018 (Imagery)
   url: https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=1587
 - description: ''
   format: HTML
-  name: 2018 Land Cover Raster (Metadata)
+  name: Land Cover Raster 2018 (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5e32fe6927a32c0018b07da1/representationdetails/5e32fe6d27a32c0018b07dab/
 - description: Multiple download formats available as well as ArcGIS services and
     REST API
   format: ZIP
-  name: 2008  Land Cover Raster (ArcInfo GRID
+  name: Land Cover Raster 2008 (ArcInfo GRID)
   url: http://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=138
 - description: ''
   format: HTML
-  name: 2008 Land Cover Raster (Metadata)
+  name: Land Cover Raster 2008 (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5e32fe6927a32c0018b07da1/representationdetails/55438a7f9b989a05172d0cf2/
 schema: philadelphia
 source: ''
@@ -44,5 +44,5 @@ tags:
 - Philadelphia Parks and Recreation
 time_period: null
 title: Philadelphia Land Cover Raster
-usage: Public Use; Free
+usage: Public Use
 ---

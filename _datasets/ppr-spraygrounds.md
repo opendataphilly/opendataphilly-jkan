@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Parks / Recreation
 license: City of Philadelphia License
@@ -8,7 +8,7 @@ maintainer_email: chris.park@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "The location of spraygrounds in Philadelphia run by Parks and Recreation."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -31,7 +31,7 @@ resources:
 - description: ''
   format: HTML
   name: PPR Spraygrounds (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5d35ebf988c50300165e5076/representationdetails/5d35ebfc88c50300165e507f/
+  url: https://metadata.phila.gov/#home/datasetdetails/5d35ebf988c50300165e5076/representationdetails/5d35ebfc88c50300165e507f/
 schema: philadelphia
 source: ''
 tags:

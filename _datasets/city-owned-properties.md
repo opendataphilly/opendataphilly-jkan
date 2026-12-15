@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category: 
 - Real Estate / Land Records
 - Planning / Zoning
@@ -14,7 +14,7 @@ notes: "The application below was a point-in-time analysis and has been archived
   If you're instead looking for an inventory of buildings and other fixed assets owned, leased, or operated by the
   City, please see the [City Facilities dataset]([https://www.opendataphilly.org/datasets/litter-index]
   (https://opendataphilly.org/datasets/city-facilities-master-facilities-database/)."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

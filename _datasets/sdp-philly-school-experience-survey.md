@@ -8,15 +8,19 @@ maintainer: ''
 maintainer_email: opendata@philasd.org
 maintainer_link: https://www.philasd.org/research/#opendata
 maintainer_phone: null
-metadata_modified: '2026-05-03'
-modified: '2025-09-01'
+metadata_modified: '2026-12-13'
+modified: '2025-10-01'
 notes: "Contains Student, Parent/Guardian, Teacher, Principal, and Support Staff results and response rates from the Philly School Experience Survey. Note that data for each respondent group or level of aggregation (i.e. school, network, sector) is available only when a minimum response rate threshold is met."
 organization: School District of Philadelphia
 resources:
 - description: 'Topic & Subtopic Scores'
   format: ZIP
-  name: PSES Survey - SY 2019-2020 through 2024-2025
-  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/District_Wide_Survey/Topic_Subtopic_Scores_2019-2020_to_2024-2025.zip
+  name: PSES Survey - SY 2021-2022 through 2025-2026
+  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/District_Wide_Survey/Topic_Subtopic_Scores_2021-2022_to_2025-2026.zip
+- description: 'Cross-Sectional'
+  format: ZIP
+  name: PSES Survey - SY 2025-2026
+  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/District_Wide_Survey/2025_2026_All_Respondent_Data.zip
 - description: 'Cross-Sectional'
   format: ZIP
   name: PSES Survey - SY 2024-2025

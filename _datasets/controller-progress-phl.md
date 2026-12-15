@@ -2,13 +2,13 @@
 area_of_interest: City of Philadelphia
 category:
 - Real Estate / Land Records
-created: '2026-08-07'
+created: 2026-08-07
 license: License Not Specified
 maintainer: Office of the Controller
 maintainer_email: controller@phila.gov
 maintainer_link: null
 maintainer_phone: null
-metadata_modified: '2026-08-07'
+metadata_modified: 2026-12-13
 modified: null
 notes: 'The ProgressPHL web application enables you to explore social and environmental wellbeing and compare 
 Social Progress Index (SPI) data at the Census Tract level. ProgressPHL is a joint effort by the Office of the Controller
@@ -28,7 +28,7 @@ resources:
 - description: ''
   format: HTML
   name: ProgressPHL Methodology
-  url:  https://controller.phila.gov/philadelphia-reports/progressphl/#/abouts
+  url:  https://controller.phila.gov/philadelphia-reports/progressphl/#/about
 
 schema: philadelphia
 source: none
@@ -37,5 +37,5 @@ tags:
 - City Controller
 time_period: null
 title: ProgressPHL Social Progress Index Explorer
-usage: Public Use; Free
+usage: Public Use
 ---

@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category: 
 - Public Safety
 license: City of Philadelphia License
@@ -9,7 +9,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "These layers illustrate 10 correctional facilities in the City, administered\
   \ by the Philadelphia Prisons System.\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -52,7 +52,7 @@ resources:
 - description: 'Update Frequency: As Needed'
   format: HTML
   name: Correctional Facilities - Polygons (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/55774240220d94f32b2107a6/representationdetails/56731bc259baa355023e2867/
+  url: https://metadata.phila.gov/#home/datasetdetails/55774240220d94f32b2107a6/representationdetails/56731bc259baa355023e2867/
 schema: philadelphia
 source: ''
 tags:

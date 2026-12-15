@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Planning / Zoning
 - Transportation
@@ -14,7 +14,7 @@ notes: "The Complete Streets Layer combines the Street Types developed by the Ci
   \ developers, planners, engineers and community groups to easily identify their\
   \ street type and associated pedestrian, bicycle and other travel priorities to\
   \ be included during the planning of new streets or large developments."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

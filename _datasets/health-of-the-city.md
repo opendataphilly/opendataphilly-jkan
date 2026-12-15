@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Economy
 - Education
@@ -14,7 +14,7 @@ notes: "The Health of the City report summarizes data on community health in Phi
   \ through interactive charts and maps. The Health of the City table contains aggregate\
   \ metrics on population statistics, social determinants of health, and health outcomes\
   \ that were used to build this report."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

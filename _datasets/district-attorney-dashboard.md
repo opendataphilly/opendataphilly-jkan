@@ -1,12 +1,12 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
  - Public Safety
 created: '2024-04-12'
 license: City of Philadelphia License
 maintainer: "Philadelphia District Attorney's Office DATA Lab"
 maintainer_email: ''
-maintainer_link: https://phillyda.org/data-lab/
+maintainer_link: null
 maintainer_phone: null
 notes: "Interactive data reports on the Philadelphia District Attorney's Office's
   work, including incidents (from the Philadelphia Police Department),
@@ -18,7 +18,7 @@ notes: "Interactive data reports on the Philadelphia District Attorney's Office'
   an interactive map displaying the data by police districts.
 
   The dashboard does not provide for downloading data. Data downloads can be found at https://opendataphilly.org/datasets/district-attorney/"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

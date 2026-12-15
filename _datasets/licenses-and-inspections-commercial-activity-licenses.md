@@ -1,8 +1,8 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Economy
-created: '2016-09-22T15:36:26.156628'
+created: '2016-09-22'
 license: City of Philadelphia License
 maintainer: ligisteam@phila.gov
 maintainer_email: LIGISTEAM@phila.gov
@@ -11,14 +11,14 @@ maintainer_phone: null
 notes: "Commercial Activity Licenses are required by entities doing business in the\
   \ City of Philadelphia. Information includes license number, application date, issuance\
   \ date, applicant information, business entity name and other related information."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: R/P1D
 organization: City of Philadelphia
 resources:
 - description: ''
   format: HTML
   name: L&I Commercial Activity Licenses (Visualization)
-  url: https://data.phila.gov/visualizations/li-commercial-activity-licenses
+  url: https://data.phila.gov/visualizations/li-commercial-activity-licenses/
 - description: ''
   format: CSV
   name: L&I Commercial Activity Licenses (CSV)

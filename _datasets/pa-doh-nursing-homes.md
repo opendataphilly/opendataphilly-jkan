@@ -14,31 +14,27 @@ notes: >
   to confirm the rooftop location of each nursing home. The accuracy of geocoding is 
   available in Geocoding Certainty attribute field (Geocoding Certainty: Rooftop="00", 
   Street="01", Zip Centroid="04", Not geocoded="99").
-metadata_modified: null
-modified: null
+metadata_modified: 2026-12-13
+modified: 2026-09-01
 organization: PA Department of Health
 resources:
 - description: ''
   format: SHP
-  name: PA Nursing Homes Shapefile
-  url: https://www.pasda.psu.edu/download/padoh/DOH_NursingHome202206.zip
+  name: PA Nursing Homes 2026 (Shapefile)
+  url: https://www.pasda.psu.edu/download/padoh/DOH_NursingHome202609.zip
 - description: ''
   format: GeoJSON
-  name: PA Nursing Homes GeoJSON
-  url: https://www.pasda.psu.edu/json/DOH_NursingHome202206.geojson
-- description: ''
-  format: API
-  name: PA Nursing Homes REST API
-  url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/DepHealth/MapServer
+  name: PA Nursing Homes 2026 (GeoJSON)
+  url: https://www.pasda.psu.edu/json/DOH_NursingHome202609.geojson
 - description: ''
   format: HTML
   name: PA Nursing Homes Metadata
-  url: https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=DOH_NursingHome202206.xml
+  url: https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=DOH_NursingHome202609.xml
 schema: philadelphia
 source: null
 tags: 
 - nursing homes
-time_period: June 2022
+time_period: null
 title: PA Nursing Homes
-usage: Public use; free
+usage: Public use
 ---

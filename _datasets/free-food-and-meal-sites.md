@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Health / Human Services
 license: City of Philadelphia License
@@ -10,7 +10,7 @@ maintainer_phone: null
 notes: "The City of Philadelphia Office of Children and Families (OCF) partners with local food banks to find locations in the city for meal sites. The food banks provide information
   such as address, hours of operation, and eligibility that OCF enters to feed the meal site finder application. As needed,
   OCF updates the active status of each site."
-metadata_modified: '2026-10-03'
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

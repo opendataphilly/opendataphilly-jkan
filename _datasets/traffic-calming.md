@@ -5,9 +5,9 @@ category:
 license: City of Philadelphia License
 maintainer: Mike Matela
 maintainer_email: michael.matela@phila.gov
-maintainer_link: http://www.phila.gov/streets/
+maintainer_link: null
 notes: "Point-based dataset showing the approximate locations where Traffic Calming Devices exist in the street to reduce speeding of motor vehicles. Traffic Calming Devices examples are speed cushions, speed humps, and speed tables. These devices could be made of asphalt or rubber materials."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -44,5 +44,5 @@ tags:
 - speed bumps
 time_period: null
 title: Traffic Calming Devices
-usage: Public Use; Free
+usage: Public Use
 ---

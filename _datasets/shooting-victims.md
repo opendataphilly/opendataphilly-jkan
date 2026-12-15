@@ -1,15 +1,15 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Public Safety
-created: '2016-04-21T22:38:08.194327'
+created: '2016-04-21'
 license: City of Philadelphia License
 maintainer: publicsafetygis@phila.gov
 maintainer_email: publicsafetygis@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "City-wide shooting victims, including Police Officer-involved shootings"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -20,7 +20,7 @@ resources:
 - description: ''
   format: HTML
   name: Shooting Victims (Visualization)
-  url: https://data.phila.gov/visualizations/shooting-victims
+  url: https://data.phila.gov/visualizations/shooting-victims/
 - description: ''
   format: CSV
   name: Shooting Victims (CSV)
@@ -40,7 +40,7 @@ resources:
 - description: ''
   format: HTML
   name: Shooting Victims (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5719551277d6389f3005a610/representationdetails/5719551277d6389f3005a614/
+  url: https://metadata.phila.gov/#home/datasetdetails/5719551277d6389f3005a610/representationdetails/5719551277d6389f3005a614/
 schema: philadelphia
 source: ''
 tags:

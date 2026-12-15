@@ -2,7 +2,7 @@
 area_of_interest: City of Philadelphia
 category:
 - Environment
-created: '2014-12-08T22:08:29.229053'
+created: '2014-12-08'
 license: City of Philadelphia License
 maintainer: Office of Innovation & Technology
 maintainer_email: maps@phila.gov
@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "LiDAR and LAS data was gathered for the City of Philadelphia in April 2008,\
   \ April 2010, 2015, April 2018, and 2022."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -37,7 +37,7 @@ resources:
 - description: ''
   format: HTML
   name: 2015 LiDAR - LAS Files (Metadata)
-  url: http://metadata.phila.gov/index.html#home/datasetdetails/5543864520583086178c4e76/representationdetails/59286d0789a4c247661fe373/
+  url: https://metadata.phila.gov/index.html#home/datasetdetails/5543864520583086178c4e76/representationdetails/59286d0789a4c247661fe373/
 - description: ''
   format: GDB
   name: 2015 LiDAR - Terrain Products (GeoDatabase)
@@ -53,7 +53,7 @@ resources:
 - description: ''
   format: HTML
   name: 2010 LiDAR - LAS Files (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543864520583086178c4e76/representationdetails/55438a809b989a05172d0cf5/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543864520583086178c4e76/representationdetails/55438a809b989a05172d0cf5/
 - description: ''
   format: LAS
   name: 2008 LiDAR - LAS Files (LAS files)
@@ -61,7 +61,7 @@ resources:
 - description: ''
   format: HTML
   name: 2008  LiDAR - LAS Files (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543864520583086178c4e76/representationdetails/55438a809b989a05172d0cf6/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543864520583086178c4e76/representationdetails/55438a809b989a05172d0cf6/
 schema: philadelphia
 source: ''
 tags:

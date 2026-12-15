@@ -1,11 +1,11 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Economy
 - Planning / Zoning
 - Public Safety
 - Real Estate / Land Records
-created: '2017-11-02T18:34:24.957412'
+created: '2017-11-02'
 license: City of Philadelphia License
 maintainer: ligisteam@phila.gov
 maintainer_email: LIGISTEAM@phila.gov
@@ -15,7 +15,7 @@ notes: "Inventory of building demolitions occurring within the City of Philadelp
   \ This includes both demolitions performed by private owners/contractors and by\
   \ the Department of Licenses and Inspections due to dangerous building conditions.\
   \ \r\n\r\nUpdated daily."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

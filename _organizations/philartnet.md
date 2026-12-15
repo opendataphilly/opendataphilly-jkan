@@ -5,5 +5,5 @@ logo: img/organizations/logo-philart-net.jpg
 schema: default
 tags: []
 title: Philart.net
-website: https://philart.net/
+website: https://www.philart.net/
 ---

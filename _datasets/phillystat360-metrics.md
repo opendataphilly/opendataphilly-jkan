@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Economy
 - Health / Human Services
@@ -12,7 +12,7 @@ maintainer: null
 maintainer_email: henry.bernberg@phila.gov
 maintainer_link: null
 maintainer_phone: null
-metadata_modified: '2026-04-02'
+metadata_modified: 2026-12-13
 modified: null
 notes: "Aggregated data used to populate cards and charts on the Philly Stat 360 dashbaord."
 organization: City of Philadelphia

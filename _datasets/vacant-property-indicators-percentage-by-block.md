@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Planning / Zoning
 - Real Estate / Land Records
@@ -11,7 +11,7 @@ maintainer_phone: null
 notes: "Block by block percentages across Philadelphia showing the percentages of\
   \ properties (buildings and lots) in each block considered likely to be vacant by\
   \ the city's Vacant Property Indicators Model."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,7 +34,7 @@ resources:
 - description: ''
   format: HTML
   name: VPI Percentage by Block - Building (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/589b73c13137e2175f6e3169/representationdetails/589b76067de40dd96079c39e/
+  url: https://metadata.phila.gov/#home/datasetdetails/589b73c13137e2175f6e3169/representationdetails/589b76067de40dd96079c39e/
 - description: ''
   format: CSV
   name: VPI Percentage by Block - Land (CSV)
@@ -54,7 +54,7 @@ resources:
 - description: ''
   format: HTML
   name: VPI Percentage by Block - Land (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/589b73c13137e2175f6e3169/representationdetails/589b75e58f712f194c6413d4/
+  url: https://metadata.phila.gov/#home/datasetdetails/589b73c13137e2175f6e3169/representationdetails/589b75e58f712f194c6413d4/
 - description: ''
   format: CSV
   name: VPI Percentage by Block - Combined (CSV)
@@ -74,7 +74,7 @@ resources:
 - description: ''
   format: HTML
   name: VPI Percentage by Block - Combined (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/589b73c13137e2175f6e3169/representationdetails/589b75c1418c8e8c5bc5aabf/
+  url: https://metadata.phila.gov/#home/datasetdetails/589b73c13137e2175f6e3169/representationdetails/589b75c1418c8e8c5bc5aabf/
 schema: philadelphia
 source: ''
 tags:

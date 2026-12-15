@@ -8,8 +8,8 @@ maintainer: ''
 maintainer_email: opendata@philasd.org
 maintainer_link: https://www.philasd.org/research/#opendata
 maintainer_phone: null
-metadata_modified: '2026-05-03'
-modified: '2026-01-01'
+metadata_modified: '2026-12-13'
+modified: '2026-10-01'
 notes: "- Employee Information: all active employees, including name, pay rate, title, and location - does not include charter schools \r\
 - Teacher Attendance: includes three metrics: Average Daily Attendance (ADA), 90% or more attendance (90%+), and 95% or more attendance (95%+) - does not include charter schools \r\
 - Teacher demographics: the number and percentages of teachers in each racial/ethnic and gender category - does not include charter schools \r\
@@ -18,6 +18,10 @@ notes: "- Employee Information: all active employees, including name, pay rate, 
 - Full-Time Employees (FTEs) \r\ "
 organization: School District of Philadelphia
 resources:
+- description: 
+  format: ZIP
+  name: Employee Information SY 2026-2027
+  url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/Employee_Data/Employee_Data_2026-2027.zip
 - description: 
   format: ZIP
   name: Employee Information SY 2025-2026
@@ -68,8 +72,8 @@ resources:
   url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/Employee_Data/Employee_Data_2014_2015.zip
 - description: 
   format: ZIP
-  name: Employee Information All Available Years
-  url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/Employee_Data/Employee_Data_All_Years_20260115.zip
+  name: Employee Information All Available Years (through Oct 2026)
+  url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/Employee_Data/Employee_Data_All_Years_20261019.zip
 
 - description: School-Level
   format: CSV
@@ -82,7 +86,7 @@ resources:
 - description: District Level within Month
   format: CSV
   name: Teacher Attendance - SY 2019-2020 through SY 2025-2026
-  url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/Teacher_Attendance/OD_Teacher_Attendance_District_Monthly_20260206.csv
+  url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/Teacher_Attendance/OD_Teacher_Attendance_District_Monthly_20260508.csv
 - description: School and District level
   format: ZIP
   name: Teacher Attendance - Archive 95% and ADA - SY 2012-2023 through SY 2022-2023
@@ -113,7 +117,7 @@ resources:
 
 - description: 
   format: CSV
-  name: Full-time Employees (FTE) - 2014-2015
+  name: Full-time Employees (FTE) - 2014-2015 (Discontinued)
   url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/FTE/fte_information.csv
 schema: philadelphia
 source: ''

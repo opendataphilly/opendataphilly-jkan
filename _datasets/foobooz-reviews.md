@@ -1,25 +1,24 @@
 ---
-area_of_interest: Greater Philadelphia (City of Philadelphia, Main Line Suburbs, and
-  Southern Jersey)
+area_of_interest: Delaware Valley
 category:
 - Food
 - Arts / Culture / History
-created: '2014-12-08T22:35:18.640966'
+created: '2014-12-08'
 license: License Not Specified
 maintainer: null
 maintainer_email: tips@foobooz.com
-maintainer_link: http://philadelphia.foobooz.com/
+maintainer_link: 
 maintainer_phone: 215-564-7700
 notes: An RSS feed of reviews and features about Philadelphia restaurants/bars and
   Philadelphia-related food culture developments.
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: Foobooz
 resources:
 - description: ''
   format: RSS
   name: Foobooz Reviews, RSS
-  url: http://feeds2.feedburner.com/Foobooz
+  url: https://feeds2.feedburner.com/Foobooz
 schema: philadelphia
 source: null
 tags: 
@@ -27,5 +26,5 @@ tags:
 - bars
 time_period: null
 title: FooBooz Reviews
-usage: Public Use; Free
+usage: Public Use
 ---

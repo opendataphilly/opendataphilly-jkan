@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Environment
 - Health / Human Services
@@ -13,7 +13,7 @@ notes: "Locations where PWD has conducted surface water quality sampling and oth
   \ types of stream assessments. Sampling activities may include water quality grab\
   \ sampling, habitat assessment, and sampling of invertebrates, fish and algae from\
   \ wadeable streams. Not all assessment activities are performed at all sites."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -36,7 +36,7 @@ resources:
 - description: ''
   format: HTML
   name: PWD Stream Sampling Locations (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5601853b077169215719b5ce/representationdetails/5618031f275ce6a93cac81be/
+  url: https://metadata.phila.gov/#home/datasetdetails/5601853b077169215719b5ce/representationdetails/5618031f275ce6a93cac81be/
 schema: philadelphia
 source: ''
 tags:

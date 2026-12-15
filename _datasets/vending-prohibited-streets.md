@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Economy
 - Food
@@ -13,7 +13,7 @@ notes: Streets where vending is prohibited.  Used citywide as base layer for man
   purposes/applications. The street centerline is available for reference purposes
   only and does not represent exact engineering specifications. The Philadelphia Streets
   Department makes no guarantees as to the accuracy of the layer.
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -36,7 +36,7 @@ resources:
 - description: ''
   format: HTML
   name: Vending Prohibited Streets (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543867520583086178c4f3d/representationdetails/55438ac69b989a05172d0d73/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543867520583086178c4f3d/representationdetails/55438ac69b989a05172d0d73/
 schema: philadelphia
 source: ''
 tags:

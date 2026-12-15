@@ -5,5 +5,5 @@ logo: img/organizations/logo-heritage-conservancy.png
 schema: default
 tags: []
 title: Heritage Conservancy
-website: https://www.heritageconservancy.org/
+website: https://heritageconservancy.org/
 ---

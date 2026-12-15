@@ -1,9 +1,9 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Health / Human Services
 - Public Safety
-created: '2018-03-08T20:43:51.618312'
+created: '2018-03-08'
 license: City of Philadelphia License
 maintainer: Aviva Tevah
 maintainer_email: Aviva.Tevah@Phila.gov
@@ -16,7 +16,7 @@ notes: "This dataset includes people released to Philadelphia from the Philadelp
   \ the year analyzed. The dataset also only includes people released to Philadelphia\
   \ who have been charged with a criminal non-summary type offense in the Philadelphia\
   \ adult criminal justice system."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -43,7 +43,7 @@ resources:
 - description: 'Update Frequency: As needed'
   format: HTML
   name: 2015 releases (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5aa2d3a0fa1ccb42fc2b00df/representationdetails/5aa2d3a1fa1ccb42fc2b00e3/
+  url: https://metadata.phila.gov/#home/datasetdetails/5aa2d3a0fa1ccb42fc2b00df/representationdetails/5aa2d3a1fa1ccb42fc2b00e3/
 schema: philadelphia
 source: ''
 tags:

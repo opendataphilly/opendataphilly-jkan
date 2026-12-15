@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Economy
 - Planning / Zoning
@@ -11,7 +11,7 @@ maintainer_email: max.steinbrenner@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "To map streets with no through trucks in the City of Philadelphia. "
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,7 +34,7 @@ resources:
 - description: ''
   format: HTML
   name: Non-Thru Streets for Trucks (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/555f812cf15fcb6c6ed44113/representationdetails/5571b1b9e4fb1d91393c214d/?view_287_page=1&view_287_per_page=25
+  url: https://metadata.phila.gov/#home/datasetdetails/555f812cf15fcb6c6ed44113/representationdetails/5571b1b9e4fb1d91393c214d/?view_287_page=1&view_287_per_page=25
 schema: philadelphia
 source: ''
 tags:

@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Health / Human Services
 - Planning / Zoning
@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Dataset with the contact information for Housing Counseling Agencies, Neighborhood\
   \ Advisory Committees, and Neighborhood Energy Centers.\r\n\r\n."
-metadata_modified: '2026-12-12'
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

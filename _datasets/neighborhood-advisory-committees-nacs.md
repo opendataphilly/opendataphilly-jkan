@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Arts / Culture / History
 - Health / Human Services
@@ -11,7 +11,7 @@ maintainer_phone: null
 notes: "DHCD\u2019s Neighborhood Advisory Committee (NAC) Program offers community-based\
   \ non-profit organizations the opportunity to lead and engage neighborhood residents\
   \ in activities that support the City\u2019s core objectives.\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,7 +34,7 @@ resources:
 - description: ''
   format: HTML
   name: NAC Offices (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/56537f150c82f165614f3075/representationdetails/5d5b143a05c1fa0010df9988/
+  url: https://metadata.phila.gov/#home/datasetdetails/56537f150c82f165614f3075/representationdetails/5d5b143a05c1fa0010df9988/
 - description: ''
   format: CSV
   name: NAC Service Areas (CSV)
@@ -54,7 +54,7 @@ resources:
 - description: ''
   format: HTML
   name: NAC Service Areas (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/56537f150c82f165614f3075/representationdetails/565c9d9fd2abd2457e91e93d/
+  url: https://metadata.phila.gov/#home/datasetdetails/56537f150c82f165614f3075/representationdetails/565c9d9fd2abd2457e91e93d/
 schema: philadelphia
 source: ''
 tags:

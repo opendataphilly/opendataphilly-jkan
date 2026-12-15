@@ -41,5 +41,5 @@ tags:
 - Fire Department
 time_period: null
 title: Narcan Administrations By ZIP Code
-usage: Public Use; Free
+usage: Public Use
 ---

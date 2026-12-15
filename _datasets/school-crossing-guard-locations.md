@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Public Safety
 - Transportation
@@ -11,7 +11,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "School crossing guard location data is used by Engineers and Public Safety to ensure the safety of children 
   and other pedestrians when they cross streets around school zones."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

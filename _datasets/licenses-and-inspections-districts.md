@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Boundaries
 - Economy
@@ -12,7 +12,7 @@ maintainer_phone: null
 notes: "District Boundaries for the Department of Licenses & Inspections are pre 2014.\r\
   \nDistricts Broad refers to the five districts which contain their own district\
   \ offices and are a method the department uses to assign and analyze work."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -35,7 +35,7 @@ resources:
 - description: ''
   format: HTML
   name: L&I Districts - Broad (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/55676856609f65a12174370b/representationdetails/5571b1b3e4fb1d91393c213b/
+  url: https://metadata.phila.gov/#home/datasetdetails/55676856609f65a12174370b/representationdetails/5571b1b3e4fb1d91393c213b/
 - description: ''
   format: CSV
   name: L&I Districts (CSV)
@@ -55,7 +55,7 @@ resources:
 - description: ''
   format: HTML
   name: L&I Districts (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/55676856609f65a12174370b/representationdetails/5567692969e261cf61e0d589/
+  url: https://metadata.phila.gov/#home/datasetdetails/55676856609f65a12174370b/representationdetails/5567692969e261cf61e0d589/
 schema: philadelphia
 source: ''
 tags:
