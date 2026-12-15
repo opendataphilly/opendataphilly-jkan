@@ -2,18 +2,18 @@
 area_of_interest: City of Philadelphia
 category:
 - Environment
-created: '2014-12-08T22:22:40.010029'
+created: '2014-12-08'
 license: City of Philadelphia License
 maintainer: ''
 maintainer_email: brian.ivey@phila.gov
-maintainer_link: http://www.phila.gov/water
+maintainer_link: null
 maintainer_phone: 215-686-8287
 notes: "This dataset is a contour data line segments representing the elevation of\
   \ features covering the City of Philadelphia, PA, approximately 196 sq miles total.\
   \ Data is typically collected during the month of April. Data Development: Vector\
   \ (line) data representing the elevation of natural and artificial features in the\
   \ project area."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -92,5 +92,5 @@ tags:
 - Philadelphia Water Department
 time_period: null
 title: Topographic Contours
-usage: Public use; Free
+usage: Public Use
 ---

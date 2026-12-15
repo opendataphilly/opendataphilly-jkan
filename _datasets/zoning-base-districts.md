@@ -7,13 +7,13 @@ category:
 license: City of Philadelphia License
 maintainer: Darshna Patel
 maintainer_email: darshna.patel@phila.gov
-maintainer_link: http://www.phila.gov/cityplanning
+maintainer_link: null
 maintainer_phone: 215-683-4600
 notes: 'Polygon boundaries of Zoning Base Districts based on existing City zoning\
   districts with revised codes applied per enactment of the new Zoning Code of December\
   2011, made effective August 22, 2012. District boundaries are unchanged from the previous\
   zoning with the exception of certain CMX2 / CMX2.5 splits.'
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -284,5 +284,5 @@ tags:
 - zoning
 time_period: null
 title: Zoning Base Districts
-usage: Public Use; Free
+usage: Public Use
 ---

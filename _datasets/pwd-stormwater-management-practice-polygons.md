@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Environment
 license: City of Philadelphia License
@@ -11,7 +11,7 @@ notes: "This layer represents Green Stormwater Infrastructure Stormwater Managem
   \ Practice types. Integrating Green Stormwater Infrastructure (GSI) into a highly\
   \ developed area such as Philadelphia requires a decentralized and creative approach\
   \ to planning and design.\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,7 +34,7 @@ resources:
 - description: ''
   format: HTML
   name: Stormwater Management Practice Polygons (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543864320583086178c4e6f/representationdetails/56eaddf28597748205e975da/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543864320583086178c4e6f/representationdetails/56eaddf28597748205e975da/
 schema: philadelphia
 source: ''
 tags:

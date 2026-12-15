@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Health / Human Services
 - Parks / Recreation
@@ -15,10 +15,14 @@ notes: "The streets involved in the PPR Playstreets\
   \ summer months when school meals are not available. Two datasets are provided: \
   \ one based on the center point of platystreet blocks and one that represents the \
   \ road centerline segment (a line). \r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
+- description: ''
+  format: HTML
+  name: Playstreet Locations (Metadata)
+  url: https://metadata.phila.gov/#home/datasetdetails/5f650e12864f2d0016b813e5/representationdetails/5f650e12864f2d0016b813ea/
 - description: ''
   format: CSV
   name: Playstreet Locations (CSV)
@@ -36,10 +40,6 @@ resources:
   name: Playstreet Locations (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/ArcGIS/rest/services/PPR_Playstreets_Locations/FeatureServer/0/query?where=1%3D1
 - description: ''
-  format: HTML
-  name: Playstreet Locations (Metadata)
-  url: https://metadata.phila.gov/#home/datasetdetails/5f650e12864f2d0016b813e5/representationdetails/5f650e12864f2d0016b813ea/
-- description: ''
   format: CSV
   name: Playstreet Locations as Road Centerlines  (CSV)
   url: https://hub.arcgis.com/api/v3/datasets/f90a55af1e544aae8a4ced89c11ad7cb_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
@@ -55,10 +55,6 @@ resources:
   format: API
   name: Playstreet Locations as Road Centerlines  (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/ppr_play_streets_centerline/FeatureServer/0/query?outFields=*&where=1%3D1
-- description: ''
-  format: HTML
-  name: Playstreet Locations as Road Centerlines (Metadata)
-  url: https://metadata.phila.gov/#home/datasetdetails/692075f4beb6c64b8210251b/representationdetails/692075f4beb6c64b8210252a/
 schema: philadelphia
 source: ''
 tags:

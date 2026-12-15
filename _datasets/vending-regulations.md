@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Boundaries
 - Economy
@@ -16,7 +16,7 @@ notes: "This dataset shows areas where vending activity is regulated by Chapter 
   the locations of vending prohibitions, exceptions to vending prohibitions, and neighborhood business districts (AKA special vending districts). The polygons 
   in this dataset show the locations of vending regulations and relevant details like code references, links to the code reference, and regulation types
   (prohibitions, exceptions, or special vending districts). This dataset is updated on an as needed basis as governing legislation is passed."
-metadata_modified: '2026-12-12'
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

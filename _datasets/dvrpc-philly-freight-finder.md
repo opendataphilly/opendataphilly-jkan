@@ -1,9 +1,8 @@
 ---
-area_of_interest: Delaware Valley (Camden; Gloucester; Mercer; Bucks; Chester; Delaware;
-  Montgomery; Philadelphia counties)
+area_of_interest: Delaware Valley
 category:
 - Transportation
-created: '2016-08-15T17:19:42.213814'
+created: '2016-08-15'
 license: License Not Specified
 maintainer: Sean Lawrence
 maintainer_email: slawrence@dvrpc.org
@@ -30,14 +29,14 @@ notes: "Freight Data Portal for the Delaware Valley.\r\n\r\nThe Delaware Valley 
   \ across the country. Open Freight App would serve as a self-hosted solution to\
   \ offer these datasets to other planners, economic developers, public officials,\
   \ decision-makers and the general public."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: Freight mapping and data platform for the Delaware Valley
   format: HTML
   name: Philly Freight Finder
-  url: http://dvrpc.org/webmaps/PhillyFreightFinder/
+  url: https://www.dvrpc.org/webmaps/PhillyFreightFinder/
 schema: philadelphia
 source: https://github.com/DVRPCfreight/open-freight-app/
 tags:

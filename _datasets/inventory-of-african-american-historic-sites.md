@@ -1,9 +1,9 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Arts / Culture / History
 - Real Estate / Land Records
-created: '2014-12-08T22:01:11.368428'
+created: '2014-12-08'
 license: License Not Specified
 maintainer: ''
 maintainer_email: 'info@preservationalliance.com'
@@ -14,7 +14,7 @@ notes: An inventory compiled by the Preservation Alliance for Greater Philadelph
   for each site include Site Name, Address, Neighborhood, Significance, Site Type,
   Date Built, and Architect.   This inventory of 400+ structures includes churches,
   schools, businesses, homes, clubs, benevolent associations, and more.
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: Preservation Alliance for Greater Philadelphia
 resources:

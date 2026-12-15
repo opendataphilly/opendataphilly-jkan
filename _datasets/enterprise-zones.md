@@ -3,11 +3,11 @@ area_of_interest: City of Philadelphia
 category:
 - Economy
 - Planning / Zoning
-created: '2012'
+created: 2012-01-01
 license: City of Philadelphia License
 maintainer: ''
 maintainer_email: brian.ivey@phila.gov
-maintainer_link: http://www.philaplanning.org
+maintainer_link: null
 maintainer_phone: 215-686-8287
 notes: "Please note that the enterprise zones expired in the early 2000s, therefore\
   \ this dataset has been archived, and will not be updated, but remains for historical\
@@ -16,7 +16,7 @@ notes: "Please note that the enterprise zones expired in the early 2000s, theref
   \ businesses in blighted areas. Blighted areas are defined as meeting one of seven\
   \ city mandated criteria, including unsafe, unsanitary and inadequate conditions;\
   \ economically or socially undesirable land use; and faulty street and lot layout."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -35,5 +35,5 @@ tags:
 - PASDA
 time_period: null
 title: Enterprise Zones
-usage: Public Use; Free
+usage: Public Use
 ---

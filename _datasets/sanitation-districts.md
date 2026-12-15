@@ -6,11 +6,11 @@ category:
 license: City of Philadelphia License
 maintainer: Max Steinbrenner
 maintainer_email: max.steinbrenner@phila.gov
-maintainer_link: http://www.phila.gov/streets/
+maintainer_link: null
 maintainer_phone: 215-686-8287
 notes: "Boundaries of city sanitation districts.  Collection areas are subdivisions\
   \ of districts.  Districts are aggregated up to Sanitation Areas. "
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -60,5 +60,5 @@ tags:
 - Streets Department
 time_period: null
 title: Sanitation Districts
-usage: Public Use; Free
+usage: Public Use
 ---

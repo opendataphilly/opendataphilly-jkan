@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category: 
 - Health / Human Services
 - Food
@@ -22,7 +22,7 @@ Healthy Chinese Takeout participants as of 2/5/15.The Philadelphia Healthy Chine
   \ other retailers. To date, 200 Chinese take-out restaurants have enrolled in the\
   \ initiative, participated in a low-sodium healthy cooking training with a professional\
   \ chef, and received education about complying with the Tobacco Youth Sales Law."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -45,7 +45,7 @@ resources:
 - description: ''
   format: HTML
   name: ARCHIVED - 2015 Healthy Chinese Takeout (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/555d710ffc0eee467ebcedd8/representationdetails/555d7150e23ac33e7ed09122/
+  url: https://metadata.phila.gov/#home/datasetdetails/555d710ffc0eee467ebcedd8/representationdetails/555d7150e23ac33e7ed09122/
 schema: philadelphia
 source: ''
 tags:

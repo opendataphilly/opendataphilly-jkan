@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Economy
 - Real Estate / Land Records
@@ -11,7 +11,7 @@ maintainer_phone: null
 notes: "Commercial Real Estate Acquisition Loan Program (CREAL) is a City of Philadelphia program administered through a CDFI, 
   currently the Women's Opportunities Resource Center (WORC). This program is designed to assist undercapitalized business owners 
   in securing loans to purchase commercial spaces for their operations."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

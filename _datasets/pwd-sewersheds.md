@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Environment
 - Planning / Zoning
@@ -12,7 +12,7 @@ notes: A sewershed is the area of land where all the sewers flow to a single end
   in most cases it is a regulator/permitted outfall, but in cases when the flow can
   be split between multiple regulators/permitted outfalls, the area above the point
   of split is treated as a separate sewershed.
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -35,7 +35,7 @@ resources:
 - description: ''
   format: HTML
   name: Sewersheds (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5d9ca890f062300010d99a25/representationdetails/5d9ca890f062300010d99a29/
+  url: https://metadata.phila.gov/#home/datasetdetails/5d9ca890f062300010d99a25/representationdetails/5d9ca890f062300010d99a29/
 schema: philadelphia
 source: ''
 tags:

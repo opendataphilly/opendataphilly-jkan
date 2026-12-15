@@ -3,16 +3,16 @@ area_of_interest: City of Philadelphia
 category:
 - Environment
 - Real Estate / Land Records
-created: '2014-12-08T22:54:44.588037'
+created: '2014-12-08'
 license: City of Philadelphia License
 maintainer: Brian Ivey
 maintainer_email: brian.ivey@phila.gov
-maintainer_link: http://www.phila.gov/water/
+maintainer_link: null
 maintainer_phone: 215-686-8287
 notes: "This is one of the planimetric coverages developed as part of the aerial survey\
   \ project of 1996 and updated using new aerial photography collected between 25\
   \ March 2004 and 23 April 2004."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -31,12 +31,12 @@ resources:
 - description: ''
   format: HTML
   name: Impervious Surfaces (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543868720583086178c4f88/representationdetails/55438ada9b989a05172d0d91/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543868720583086178c4f88/representationdetails/55438ada9b989a05172d0d91/
 schema: philadelphia
 source: ''
 tags:
 - Philadelphia Water Department
 time_period: null
 title: Impervious Surfaces
-usage: Public Use; Free
+usage: Public Use
 ---

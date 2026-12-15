@@ -1,9 +1,9 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Public Safety
 - Transportation
-created: '2017-10-02T18:20:34.562755'
+created: '2017-10-02'
 license: City of Philadelphia License
 maintainer: ''
 maintainer_email: ''
@@ -13,7 +13,7 @@ notes: "This dataset contains a modified version of street centerlines used for 
   \ analysis to derive the High Injury Network (HIN). This version has been arrived\
   \ at, using steps described in the methodology for High Injury Network. See the\
   \ Metadata link for an attached PDF describing the methodology.\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

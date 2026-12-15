@@ -38,5 +38,5 @@ tags:
 - Philadelphia Police Department
 time_period: null
 title: Police Divisions
-usage: Public Use; Free
+usage: Public Use
 ---

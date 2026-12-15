@@ -1,12 +1,12 @@
 ---
-area_of_interest: City of Philadelphia (Center City and University City areas)
+area_of_interest: City of Philadelphia
 category:
 - Transportation
-created: '2014-12-08T22:16:17.914093'
+created: '2014-12-08'
 license: License Not Specified
 maintainer: null
 maintainer_email: rmorrotto@philapark.org
-maintainer_link: http://www.philapark.org/contact_us.aspx
+maintainer_link: https://philapark.org/contact/
 maintainer_phone: null
 notes: 'An online parking facility information and look-up tool developed by the Philadelphia
   Parking Authority (PPA) for the Center City and University City areas. Users browse
@@ -16,14 +16,14 @@ notes: 'An online parking facility information and look-up tool developed by the
   and popular destination markers. Clicking on each location-point, yields information
   about different rates, type of facility (garage/lot), total spaces, distance to
   entered destination, and operator name. '
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: Philadelphia Parking Authority
 resources:
 - description: ''
   format: HTML
   name: Parking Locator
-  url: http://philapark.org/locator/
+  url: https://autoparkexpress.j-pass.com/
 schema: philadelphia
 source: null
 tags: 
@@ -31,5 +31,5 @@ tags:
 - parking
 time_period: null
 title: Parking Locator
-usage: Public Use; Free
+usage: Public Use
 ---

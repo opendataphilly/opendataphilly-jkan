@@ -44,5 +44,5 @@ tags:
 - Department of Planning and Development
 time_period: null
 title: Existing Trails
-usage: Public Use; Free
+usage: Public Use
 ---

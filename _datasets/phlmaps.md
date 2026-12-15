@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Arts / Culture / History
 - Boundaries
@@ -15,7 +15,7 @@ category:
 - Public Safety
 - Real Estate / Land Records
 - Transportation
-created: '2018-04-30T16:07:10.734070'
+created: '2018-04-30'
 license: City of Philadelphia License
 maintainer: CityGeo
 maintainer_email: maps@phila.gov
@@ -25,7 +25,7 @@ notes: "The City of Philadelphia's ArcGIS Online organization that hosts referen
   \ to open data releases as feature services and AGO map applications shared with\
   \ the public.  Maintained by the City's Office of Innovation and Technology's CityGeo\
   \ team."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

@@ -1,5 +1,5 @@
 ---
-area_of_interest: Southeastern Pennsylvania (Bucks, Chester, Delaware, Montgomery, Philadelphia counties)
+area_of_interest: Southeast Pennsylvania
 category:
 - Transportation
 created: '2014-12-08'
@@ -27,7 +27,7 @@ notes: '
   Please refer to the Regional Rail Inputs page (see below) to see all valid inputs.
 '
 
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: R/PT5M
 organization: SEPTA
 resources:

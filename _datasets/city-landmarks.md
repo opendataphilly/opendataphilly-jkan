@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Arts / Culture / History
 - Parks / Recreation
@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "An inventory of cultural landmarks found within the borders of the City of\
   \ Philadelphia. This data is used to populate the [City's basemap](https://opendataphilly.org/datasets/philadelphia-basemaps/)."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

@@ -1,25 +1,29 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Economy
 - Planning / Zoning
 - Real Estate / Land Records
 - Transportation
-created: '2015-09-22T15:46:11.217666'
+created: '2015-09-22'
 license: City of Philadelphia License
 maintainer: Max Steinbrenner
 maintainer_email: max.steinbrenner@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "A listing of \"places\" and their corresponding addresses to be used for geocoding."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
 - description: 'Update Frequency: As Needed'
   format: CSV
   name: Street Place Names (CSV)
-  url: http://gis.phila.gov/gisdata/ODP/STR_PlaceNames.csv
+  url: https://hub.arcgis.com/api/v3/datasets/9f7e5ca06f5c47218e6df5567aa16a62_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
+- description: ''
+  format: API
+  name: Street Place Names (API)
+  url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/place_names/FeatureServer/0/query?outFields=*&where=1%3D1
 - description: ''
   format: HTML
   name: Street Place Names (Metadata)
@@ -28,6 +32,8 @@ schema: philadelphia
 source: ''
 tags:
 - Streets Department
+- place name alias
+- geocoding
 time_period: null
 title: Street Place Names
 usage: null

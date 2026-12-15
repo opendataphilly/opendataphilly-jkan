@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Environment
 license: City of Philadelphia License
@@ -10,7 +10,7 @@ maintainer_phone: null
 notes: "The Office of Clean & Green Initiatives perform two 13-week Citywide Intergovernmental Cleaning events a year. 
   The event includes 13 (or more) City agencies, Departments and partners working together to clean the City of Quality
   of Life issues."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

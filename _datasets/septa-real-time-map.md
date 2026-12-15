@@ -1,5 +1,5 @@
 ---
-area_of_interest: Southeastern Pennsylvania (Bucks, Chester, Delaware, Montgomery, Philadelphia counties)
+area_of_interest: Southeast Pennsylvania
 category:
 - Transportation
 created: '2020-01-01'
@@ -10,7 +10,7 @@ maintainer_link: https://wwww.septa.org/open-data/
 maintainer_phone: null
 notes: 'The SEPTA Real-time Map combines the results of several APIs, 
 including bus, trolley and regional rail locations and alerts.'
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: R/PT5M
 organization: SEPTA
 resources:

@@ -1,16 +1,15 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Environment
 - Parks / Recreation
 license: City of Philadelphia License
 maintainer: 'Chris Park'
-maintainer_email: '	chris.park@phila.gov'
+maintainer_email: chris.park@phila.gov
 maintainer_link: null
 maintainer_phone: null
-notes: "Linear representation of Philadelphia Parks and Recreation (PPR) trails. Not\
-  \ designed for networking."
-metadata_modified: '2026-12-12'
+notes: "Linear representation of Philadelphia Parks and Recreation (PPR) trails. Not designed for networking."
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

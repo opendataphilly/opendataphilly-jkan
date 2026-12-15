@@ -1,8 +1,8 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Elections / Politics
-created: '2015-03-17T18:21:14.123118'
+created: '2015-03-17'
 license: City of Philadelphia License
 maintainer: Seth Bluestein
 maintainer_email: seth.bluestein@phila.gov
@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "This data reflects which Election Board Officials worked on Election Day and\
   \ received payment for their services.\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -25,7 +25,7 @@ resources:
 - description: ''
   format: HTML
   name: Election Board Officials... Metadata
-  url: http://metadata.phila.gov/#home/datasetdetails/5543867920583086178c4f52/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543867920583086178c4f52/
 schema: philadelphia
 source: ''
 tags:

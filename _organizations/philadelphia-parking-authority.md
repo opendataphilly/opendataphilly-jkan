@@ -9,5 +9,5 @@ logo: img/organizations/logo-phila-parking-authority.jpg
 schema: default
 tags: []
 title: Philadelphia Parking Authority
-website: https://www.philapark.org/
+website: https://philapark.org/
 ---

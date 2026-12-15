@@ -1,16 +1,16 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Economy
 - Health / Human Services
 license: City of Philadelphia License
-maintainer: Deise.Rodrigues@Phila.gov
+maintainer: null
 maintainer_email: Deise.Rodrigues@Phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "This dataset tracks usage of the City's language access services through contracts\
   \ with external vendors for translation and interpretation."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -23,7 +23,7 @@ resources:
 - description: ''
   format: HTML
   name: Language Usage Dashboard (Visualization)
-  url: http://www.phila.gov/language-usage-dashboard
+  url: https://experience.arcgis.com/experience/51923768a6b14d5bb773bfcc1cf74cd1/
 - description: ''
   format: CSV
   name: Language Usage (CSV)

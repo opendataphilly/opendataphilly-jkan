@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Environment
 - Real Estate / Land Records
@@ -14,7 +14,7 @@ notes: "This layer is dissolved and queried from PWD's internal sewer shed featu
   \ models. Data DevelopmentBase Modelsheds are maintained regularly and delineate\
   \ waste water and stormwater and combined sewer catchments in Philadelphia. Storm\
   \ water and waste water pipe flow are analyzed to delineate the shed boundaries."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -44,5 +44,5 @@ tags:
 - Philadelphia Water Department
 time_period: null
 title: Combined Sewer Service Area
-usage: Public Use; Free
+usage: Public Use
 ---

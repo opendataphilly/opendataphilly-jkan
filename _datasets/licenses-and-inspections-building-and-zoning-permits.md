@@ -22,14 +22,14 @@ notes: "The Department of Licenses & Inspections reviews construction plans and 
   \ the API links to access this data. You can learn more about how to use the API\
   \ at Carto\u2019s SQL API site and in the Carto guide in the section on making calls\
   \ to the API.**"
-metadata_modified: '2026-12-06'
+metadata_modified: 2026-12-13
 modified: R/P1D
 organization: City of Philadelphia
 resources:
 - description: ''
   format: HTML
   name: L&I Building & Zoning Permits (Visualization)
-  url: https://data.phila.gov/visualizations/li-building-permits
+  url: https://data.phila.gov/visualizations/li-building-permits/
 - description: ''
   format: CSV
   name: L&I Building & Zoning Permits - 2025 to 2027 (CSV)

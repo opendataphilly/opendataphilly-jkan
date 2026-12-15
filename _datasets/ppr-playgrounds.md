@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Parks / Recreation
 license: City of Philadelphia License
@@ -10,7 +10,7 @@ maintainer_phone: null
 notes: Displays the locations of playgrounds within PPR Boundaries. Playgrounds ARE
   designated as similar age range equipment within a definable distance (not each
   piece of equipment).
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -33,7 +33,7 @@ resources:
 - description: ''
   format: HTML
   name: PPR Playgrounds (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5d35e2ef41b8af0010e65660/representationdetails/5d35e2ef41b8af0010e65664/
+  url: https://metadata.phila.gov/#home/datasetdetails/5d35e2ef41b8af0010e65660/representationdetails/5d35e2ef41b8af0010e65664/
 schema: philadelphia
 source: ''
 tags:

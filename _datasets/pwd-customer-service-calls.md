@@ -1,8 +1,8 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Environment
-created: '2015-10-15T02:19:34.441360'
+created: '2015-10-15'
 license: City of Philadelphia License
 maintainer: Angeline Zamorski
 maintainer_email: angeline.zamorski@phila.gov
@@ -12,7 +12,7 @@ notes: "Every call received by the Customer Information Unit for issues like ope
   \ hydrants, cave ins, and more. Calls are categorized as to the type of issue at\
   \ hand. Includes outcomes of calls. Billing matters are referred to the Water Revenue\
   \ Bureau."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -27,7 +27,7 @@ resources:
 - description: ''
   format: HTML
   name: Customer Service Calls (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/560184fc077169215719b5a5/representationdetails/561f12d775d3fc3a4c7beb7b/
+  url: https://metadata.phila.gov/#home/datasetdetails/560184fc077169215719b5a5/representationdetails/561f12d775d3fc3a4c7beb7b/
 schema: philadelphia
 source: ''
 tags:

@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Environment
 license: City of Philadelphia License
@@ -9,7 +9,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Philadelphia streams as mapped by Charles Ellet in 1842 and Previous study\
   \ of historic streams conducted by PWD.\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -32,7 +32,7 @@ resources:
 - description: ''
   format: HTML
   name: Historic Streams - Line (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5617d2dafbc5055b2b20f416/representationdetails/5617fe4de1618da03c3e12e4/
+  url: https://metadata.phila.gov/#home/datasetdetails/5617d2dafbc5055b2b20f416/representationdetails/5617fe4de1618da03c3e12e4/
 - description: ''
   format: CSV
   name: Historic Streams - Polygon (CSV)
@@ -52,7 +52,7 @@ resources:
 - description: ''
   format: HTML
   name: Historic Streams - Polygon (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5617d2dafbc5055b2b20f416/representationdetails/5617fea5cf9bd9e60261d92e/
+  url: https://metadata.phila.gov/#home/datasetdetails/5617d2dafbc5055b2b20f416/representationdetails/5617fea5cf9bd9e60261d92e/
 schema: philadelphia
 source: ''
 tags:

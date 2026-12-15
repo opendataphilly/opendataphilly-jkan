@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Environment
 license: City of Philadelphia License
@@ -8,7 +8,7 @@ maintainer_email: ''
 maintainer_link: null
 maintainer_phone: null
 notes: 'Bagged leaf dropoff locations operated by the Streets Department during 7-week period in autumn.'
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -19,7 +19,7 @@ resources:
 - description: ''
   format: SHP
   name: Leaf Dropoff Locations (SHP)
-  url: 	https://hub.arcgis.com/api/v3/datasets/ecb6a9417aba44b5b36059691f8a153a_0/downloads/data?format=shp&spatialRefId=3857&where=1%3D1
+  url: https://hub.arcgis.com/api/v3/datasets/ecb6a9417aba44b5b36059691f8a153a_0/downloads/data?format=shp&spatialRefId=3857&where=1%3D1
 - description: ''
   format: GeoJSON
   name: Leaf Dropoff Locations (GeoJSON)

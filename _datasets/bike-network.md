@@ -5,12 +5,12 @@ category:
 - Transportation
 license: City of Philadelphia License
 maintainer: Streets Department
-maintainer_email: ''
-maintainer_link: http://www.phila.gov/streets/
+maintainer_email: null
+maintainer_link: null
 maintainer_phone: 215-686-5560
 notes: "Line data includes the network of both streets with bike lanes and streets\
   \ considered bicycle-friendly. Also known as the bicycle network. "
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -45,5 +45,5 @@ tags:
 - bicycle network
 time_period: null
 title: Bike Network
-usage: Public Use; Free
+usage: Public Use
 ---

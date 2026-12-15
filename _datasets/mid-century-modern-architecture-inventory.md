@@ -1,9 +1,9 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Arts / Culture / History
 - Real Estate / Land Records
-created: '2014-12-08T22:44:19.744996'
+created: '2014-12-08'
 license: License Not Specified
 maintainer: Ben Leech
 maintainer_email: info@preservationalliance.com
@@ -18,7 +18,7 @@ notes: Mid-century modern architecture and buildings of the recent past are enjo
   or other purposes, nor does its absence imply a lack of significance. Rather, the
   list is meant to illustrate the breadth and depth of design from an era often overshadowed
   by earlier periods and styles.
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: Preservation Alliance for Greater Philadelphia
 resources:
@@ -35,5 +35,5 @@ tags:
 - historic preservation
 time_period: null
 title: Mid-Century Modern Architecture Inventory
-usage: Public Use; Free;
+usage: Public Use
 ---

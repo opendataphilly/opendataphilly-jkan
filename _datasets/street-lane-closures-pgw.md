@@ -1,8 +1,8 @@
 ---
-area_of_interest: PGW Service Area
+area_of_interest: City of Philadelphia
 category:
 - Transportation
-created: '2014-12-08T22:41:06.582162'
+created: '2014-12-08'
 license: License Not Specified
 maintainer: null
 maintainer_email: nimeshkumar.patel@pgworks.com
@@ -15,7 +15,7 @@ notes: "This is an API for querying street lane closures made by PGW for mainten
   \ closures.  Both methods return data for the Project Number, Address, EUN Number,\
   \ Construction Start/End date, reason for the work, degree of closure, and contact\
   \ information for the responsible party at PGW.\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: Philadelphia Gas Works
 resources:

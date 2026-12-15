@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Planning / Zoning
 license: City of Philadelphia License
@@ -10,7 +10,7 @@ maintainer_phone: null
 notes: "Boundaries of Registered Community Organizations (RCO) as established under\
   \ the City of Philadelphia Zoning Code enacted December 15, 2011 and made effective\
   \ August 22, 2012.\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -40,5 +40,5 @@ tags:
 - Department of Planning and Development
 time_period: null
 title: Registered Community Organizations (RCO) Boundaries
-usage: Public Use; Free
+usage: Public Use
 ---

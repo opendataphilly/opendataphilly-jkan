@@ -175,13 +175,6 @@ resources:
     format: PDF
     name: What is the American Community Survey?
     url: https://www.census.gov/programs-surveys/acs/about.html
-  - description: >
-      Python examples and Jupyter notebooks demonstrating how to access
-      Census API data, perform analysis, and create visualizations. Includes
-      examples for joining with geographic data.
-    format: HTML
-    name: Census API Examples (GitHub)
-    url: https://github.com/uscensusbureau/census-api-notebook
 schema: philadelphia
 source_url: https://www.census.gov/programs-surveys/acs
 tags:

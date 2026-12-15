@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category: 
 - Environment
 - Planning / Zoning
@@ -19,7 +19,7 @@ notes: "BACKGROUND - The objective of geotechnical testing is to help determine 
   \ and subsurface lithology results such as depth to bedrock and depth to groundwater\
   \ may be helpful for other users of this layer, but it is important to note that\
   \ these values can vary widely from location to location, even for nearby sites."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Environment
 license: City of Philadelphia License
@@ -9,7 +9,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Rain Barrels installed under PWD's Rain Barrel Workshop and Installation program,\
   \ which ran from 2006 to 2014."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -32,7 +32,7 @@ resources:
 - description: ''
   format: HTML
   name: Rain Barrels (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543866120583086178c4eeb/representationdetails/561804f9f061d8707502e475/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543866120583086178c4eeb/representationdetails/561804f9f061d8707502e475/
 schema: philadelphia
 source: ''
 tags:

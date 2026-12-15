@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Economy
 license: City of Philadelphia License
@@ -10,7 +10,7 @@ maintainer_phone: null
 notes: "This dataset reflects the recipients, award amounts, and business sites for grant money disbursed by the PIDC and the
   Philadelphia Department of Commerce for the Quality Jobs Grant Program. Eligible for-profit businesses are awarded for their
   efforts to create new quality jobs with benefits for Philadelphia residents."
-metadata_modified: '2026-12-12'
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Elections / Politics
 - Boundaries
@@ -9,7 +9,7 @@ maintainer: Robert Cheetham
 maintainer_email: 'info@opendataphilly.org'
 maintainer_link: null
 maintainer_phone: null
-metadata_modified: '2026-05-09'
+metadata_modified: 2026-12-13
 modified: '2024-06-25'
 notes: 'Election results are published at the Ward and Ward-Division levels.
   However, wards and ward divisions are adjusted on an ongoing bsais, and in order to

@@ -1,11 +1,11 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Arts / Culture / History
 - Economy
 - Health / Human Services
 - Planning / Zoning
-created: '2020-07-02T20:13:46.923823'
+created: '2020-07-02'
 license: City of Philadelphia License
 maintainer: Dan Whaland
 maintainer_email: daniel.whaland@phila.gov
@@ -13,7 +13,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Locations and basic information on public art that is part of the Percent\
   \ for Art program. Updated as needed. \r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

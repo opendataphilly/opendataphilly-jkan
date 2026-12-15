@@ -1,5 +1,5 @@
 ---
-area_of_interest: Southeastern Pennsylvania (Bucks, Chester, Delaware, Montgomery, Philadelphia counties)
+area_of_interest: Southeast Pennsylvania
 category:
 - Transportation
 created: '2014-12-08'
@@ -13,7 +13,7 @@ notes: 'TransitView provides real-time information about SEPTA buses and trolley
   a route number and retuns locations for all vehicles on that route.
   
   Example: https://www3.septa.org/api/TransitView/index.php?route=33 returns all vehicles on bus route 33' 
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: R/PT1M
 organization: SEPTA
 resources:

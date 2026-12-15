@@ -2,7 +2,7 @@
 area_of_interest: State of Pennsylvania
 category:
 - Health / Human Services
-created: '2014-12-08T22:23:43.111147'
+created: '2014-12-08'
 license: License Not Specified
 maintainer: 'PA Department of Health Bureau of Informatics and Information Technology'
 maintainer_email: RA-DHICONTACTUS@pa.gov
@@ -15,31 +15,27 @@ notes: 'The PA Hospitals layer contains the latitude and longitude coordinates o
   attribute field (Geocoding Certainty: Rooftop="00", Street="01", Zip Centroid="04",
   Not geocoded="99").'
   
-metadata_modified: null
-modified: null
+metadata_modified: 2026-12-13
+modified: 2025-11-01
 organization: PA Department of Health
 resources:
 - description: ''
   format: SHP
-  name: PA Hospitals Shapefile
-  url: https://www.pasda.psu.edu/download/padoh/DOH_Hospitals202311.zip
+  name: PA Hospitals 2025 (Shapefile)
+  url: https://www.pasda.psu.edu/download/padoh/DOH_Hospitals202511.zip
 - description: ''
   format: GeoJSON
-  name: PA Hospitals GeoJSON
-  url: https://www.pasda.psu.edu/json/DOH_Hospitals202311.geojson
-- description: ''
-  format: API
-  name: PA Hospitals REST API
-  url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/DepHealth/MapServer
+  name: PA Hospitals 2025 (GeoJSON)
+  url: https://www.pasda.psu.edu/json/DOH_Hospitals202511.geojson
 - description: ''
   format: HTML
   name: PA Hospitals Metadata
-  url: https://pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=DOH_Hospitals202311.xml
+  url: https://pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=DOH_Hospitals202511.xml
 schema: philadelphia
 source: null
 tags: 
 - hospitals
-time_period: 2023
+time_period: null
 title: PA Hospitals
-usage: Public use; free
+usage: Public use
 ---

@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Environment
 - Health / Human Services
@@ -9,7 +9,7 @@ maintainer_email: null
 maintainer_link: null
 maintainer_phone: null
 notes: "A dataset of the places to donate or recycle items in Philadelphia."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -28,7 +28,7 @@ resources:
 - description: ''
   format: GeoJSON
   name: Recycling and Donations Resources (GeoJSON)
-  url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+recycling_and_donations+WHERE+=&filename=recycling_and_donations&format=geojson&skipfields=cartodb_id
+  url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+recycling_and_donations&filename=recycling_and_donations&format=geojson&skipfields=cartodb_id
 - description: ''
   format: API
   name: Recycling and Donations Resources (API)

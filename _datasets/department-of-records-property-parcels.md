@@ -5,11 +5,11 @@ category:
 license: City of Philadelphia License
 maintainer: Tracy Dandridge
 maintainer_email: tracy.dandridge@phila.gov
-maintainer_link: http://www.phila.gov/records/
+maintainer_link: null
 maintainer_phone: null
 notes: "Department of Records (DOR) Boundaries of real estate property parcels derived\
   \ from legal recorded deed documents. \r\n\r\n"
-metadata_modified: '2026-12-12'
+metadata_modified: 2026-12-13
 modified: R/P1W
 organization: City of Philadelphia
 resources:
@@ -20,7 +20,7 @@ resources:
 - description: 'Update Frequency: Weekly'
   format: SHP
   name: DOR Property Parcels (SHP)
-  url: https://hub.arcgis.com/api/v3/datasets/a0a3e45d53be426fbff0d37e6dea9376_0/downloads/data?format=shp&spatialRefId=3857&where=1%3D1
+  url: https://hub.arcgis.com/api/v3/datasets/a0a3e45d53be426fbff0d37e6dea9376_0/downloads/data?format=shp&spatialRefId=4326&where=1%3D1
 - description: 'Update Frequency: Weekly'
   format: GeoJSON
   name: DOR Property Parcels (GeoJSON)

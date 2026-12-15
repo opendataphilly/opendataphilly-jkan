@@ -1,10 +1,10 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Environment
 - Health / Human Services
 - Parks / Recreation
-created: '2019-06-18T15:51:31.276548'
+created: '2019-06-18'
 license: City of Philadelphia License
 maintainer: Chris Park
 maintainer_email: chris.park@phila.gov
@@ -12,7 +12,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: Displays the locations of adult exercise equipment located within or are maintained
   by Philadelphia Parks and Recreation (PPR).
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -35,7 +35,7 @@ resources:
 - description: ''
   format: HTML
   name: PPR Adult Exercise Equipment (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5ce2e5bf7be0b90007a9fd88/representationdetails/5ce2e5c07be0b90007a9fda0/
+  url: https://metadata.phila.gov/#home/datasetdetails/5ce2e5bf7be0b90007a9fd88/representationdetails/5ce2e5c07be0b90007a9fda0/
 schema: philadelphia
 source: ''
 tags:

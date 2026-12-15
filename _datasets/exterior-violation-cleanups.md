@@ -1,8 +1,8 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Real Estate / Land Records
-created: '2015-01-14T20:40:39.894443'
+created: '2015-01-14'
 license: City of Philadelphia License
 maintainer: ''
 maintainer_email: ''
@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Dates and locations of when lots were cleaned (removing weeds, debris, etc.)\
   \ through the City of Philadelphia's Community Life Improvement Program."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

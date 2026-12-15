@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Environment
 - Food
@@ -11,7 +11,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Urban agriculture projects located within Philadelphia Parks and Recreation\
   \ sites."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,7 +34,7 @@ resources:
 - description: ''
   format: HTML
   name: Urban Agriculture Projects (Metadata)
-  url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/ArcGIS/rest/services/PPR_Urban_Agriculture_Projects/FeatureServer/0/query?where=1%3D1https://metadata.phila.gov/#home/datasetdetails/6176ecc6ddaefc00212c9124/representationdetails/6176ecc6ddaefc00212c9128/
+  url: https://metadata.phila.gov/#home/datasetdetails/6176ecc6ddaefc00212c9124/representationdetails/6176ecc6ddaefc00212c9128/
 schema: philadelphia
 source: ''
 tags:

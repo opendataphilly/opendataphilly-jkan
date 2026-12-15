@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category: 
 - Planning / Zoning
 - Real Estate / Land Records
@@ -12,7 +12,7 @@ notes: "Location and contact information for the L&I district offices.\r\n\r\nFo
   \ all L&I data related inquiries contact ligisteam@phila.gov. For all other L&I\
   \ related services (including eCLIPSE troubleshooting) please contact Philly311:\r\
   \n*Inside City Limits: 311\r\n*Outside City Limits: 215-686-8686"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -35,7 +35,7 @@ resources:
 - description: ''
   format: HTML
   name: L&I District Offices (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5d264d8353325f0010bac4de/representationdetails/5d264d8453325f0010bac4e2/
+  url: https://metadata.phila.gov/#home/datasetdetails/5d264d8353325f0010bac4de/representationdetails/5d264d8453325f0010bac4e2/
 schema: philadelphia
 source: ''
 tags:

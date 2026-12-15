@@ -6,7 +6,7 @@ category:
 license: City of Philadelphia License
 maintainer: Darshna Patel
 maintainer_email: darshna.patel@phila.gov
-maintainer_link: http://philaplanning.org/
+maintainer_link: null
 maintainer_phone: 215-683-4600
 notes: "The parcel locations of public (School District of Philadelphia), charter, private and archdiocesan schools
 in the City of Philadelphia. Please keep in mind that this data, particularly with regards to enrollment, is constantly
@@ -15,7 +15,7 @@ changing or is not publicly available. If you have specific questions about a sc
 This dataset includes the location of schools in the City of Philadelphia with attribute information for address, 
 grade level, type, and status. The institution types are displayed by default using the following subtypes: 
 district (public schools), charter and private (including archdiocesan). There is also a point layer of [Schools](https://opendataphilly.org/datasets/schools/) available."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -45,5 +45,5 @@ tags:
 - Department of Planning and Development
 time_period: null
 title: Schools Parcels
-usage: Public Use; Free
+usage: Public Use
 ---
