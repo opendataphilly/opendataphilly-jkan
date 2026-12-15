@@ -1,34 +1,34 @@
-#!/usr/bin/python3
+#!/usr/bin/env python3
+"""Convert CKAN dataset metadata in JSON into JKAN frontmatter."""
 
 import argparse
 import json
-import os
+import logging
 import re
-import shutil
+import sys
 import unicodedata
+from dataclasses import dataclass
 from pathlib import Path
+from typing import Any
 
-import requests
 import yaml
 
-working_files_dir = "working_files"
-datasets_output_dir = f"{working_files_dir}/_datasets"
-organizations_output_dir = f"{working_files_dir}/_organizations"
-img_output_dir = f"{working_files_dir}/img"
-organization_logos_output_path = "img/organizations"
-organization_logos_output_dir = f"{working_files_dir}/{organization_logos_output_path}"
-organizations_logos_input_url = "https://ckan.opendataphilly.org/uploads/group"
+
+LOGGER = logging.getLogger("ckan2jkan")
 
 
-# Copied Django's slugify from https://github.com/django/django/blob/main/django/utils/text.py
-# It's somewhat overkill for our case (which is just generating valid filenames), but it's relatively
-# short, we're familiar with it, and it should be thoroughly battle-tested at this point.
-def slugify(value, allow_unicode=False):
-    """
-    Convert to ASCII if 'allow_unicode' is False. Convert spaces or repeated
-    dashes to single dashes. Remove characters that aren't alphanumerics,
-    underscores, or hyphens. Convert to lowercase. Also strip leading and
-    trailing whitespace, dashes, and underscores.
+@dataclass
+class ResourceInfo:
+    name: str | None = None
+    url: str | None = None
+    format: str | None = None
+
+
+def slugify(value: str, allow_unicode: bool = False) -> str:
+    """Convert to ASCII if allowed; otherwise strip non-alphanumerics.
+
+    Spaces and repeated dashes become single dashes.
+    Leading/trailing whitespace/dashes/underscores are stripped.
     """
     value = str(value)
     if allow_unicode:
@@ -40,45 +40,31 @@ def slugify(value, allow_unicode=False):
             .decode("ascii")
         )
     value = re.sub(r"[^\w\s-]", "", value.lower())
-    return re.sub(r"[-\s]+", "-", value).strip("-_")
+    value = re.sub(r"[-\s]+", "-", value).strip("-_")
+    return value
 
 
-def make_resource(ckan_resource):
-    """Convert a CKAN resource metadata into JKAN frontmatter"""
-    return {
-        "name": ckan_resource.get("name"),
-        "url": ckan_resource.get("url"),
-        "format": ckan_resource.get("format"),
-        "description": ckan_resource.get("description"),
-    }
+def make_resource(ckan_resource: dict[str, Any]) -> ResourceInfo:
+    """Convert a CKAN resource metadata dict into a ResourceInfo dataclass."""
+    return ResourceInfo(
+        name=ckan_resource.get("name"),
+        url=ckan_resource.get("url"),
+        format=ckan_resource.get("format"),
+    )
 
 
-def download_organization_logo(image_url):
-    url = f"{organizations_logos_input_url}/{image_url}"
-    try:
-        from urllib3.exceptions import InsecureRequestWarning
+def make_dataset_frontmatter(ckan_ds: dict[str, Any]) -> dict[str, Any]:
+    """Formats a CKAN dataset metadata dict into JKAN frontmatter.
 
-        requests.packages.urllib3.disable_warnings(category=InsecureRequestWarning)
-        r = requests.get(
-            url, stream=True, verify=False
-        )  # stream so image isn't downloaded to memory
-        if r.status_code == 200:
-            with open(f"{organization_logos_output_dir}/{image_url}", "wb") as f:
-                r.raw.decode_content = True
-                shutil.copyfileobj(r.raw, f)
-            return True
-        else:
-            print(f"Failed with {r.status_code}: {url}")
-            return False
-    except Exception as e:
-        print(f"Failed with url: {url}\n{e}")
-        return False
-
-
-def make_dataset_frontmatter(ckan_ds):
-    """Formats a CKAN dataset metadata into JKAN frontmatter for a dataset"""
-    data = ckan_ds["result"]
-    extras = {extra.get("key"): extra.get("value") for extra in data.get("extras", [])}
+    Returns a dict ready for yaml.dump; title must be present or will throw.
+    """
+    data = ckan_ds.get("result", ckan_ds)
+    extras = {}
+    if data.get("extras"):
+        extras = {
+            extra.get("key", ""): extra.get("value", "")
+            for extra in data["extras"]
+        }
 
     return {
         "area_of_interest": extras.get("Area of Interest"),
@@ -86,7 +72,6 @@ def make_dataset_frontmatter(ckan_ds):
         "maintainer_phone": extras.get("Maintainer Phone"),
         "opendataphilly_rating": extras.get("OpenDataPhilly Rating"),
         "time_period": extras.get("Time Period"),
-        "usage": extras.get("Usage"),
         "category": [group.get("title") for group in data.get("groups", [])],
         "created": data.get("metadata_created"),
         "license": data.get("license_title"),
@@ -95,80 +80,96 @@ def make_dataset_frontmatter(ckan_ds):
         "notes": data.get("notes"),
         "source": data.get("url"),
         "organization": data.get("organization", {}).get("title", None),
-        "resources": [
-            make_resource(resource) for resource in data.get("resources", [])
-        ],
+        "resources": [make_resource(r) for r in data.get("resources", [])],
         "schema": "philadelphia",
         "tags": [tag.get("display_name") for tag in data.get("tags", [])],
-        "title": data[
-            "title"
-        ],  # title is required by write_yaml; throw if it's missing
+        "title": data["title"],  # title is required by write_yaml; throw if it's missing
     }
 
 
-def make_organization_frontmatter(ckan_ds):
-    """Formats a CKAN dataset metadata into JKAN frontmatter for an organization"""
-    data = ckan_ds["result"]
+def make_organization_frontmatter(ckan_ds: dict[str, Any]) -> dict[str, Any]:
+    """Formats a CKAN organization metadata dict into JKAN frontmatter."""
+    data = ckan_ds.get("result", ckan_ds)
     org = data.get("organization", {})
-    image_url = org.get("image_url", None)
-    if download_organization_logo(image_url) is True:
-        # if download_organization_logo is successful, treat image_url as internal url
-        # otherwise, try it as an external url
-        image_url = f"{organization_logos_output_path}/{image_url}"
-
     return {
         "description": org.get("description", None),
-        "logo": image_url,
+        "logo": org.get("logo"),
         "schema": "default",
-        "tags": [tag.get("display_name") for tag in data.get("tags")],
+        "tags": [tag.get("display_name") for tag in data.get("tags", [])],
         "title": org.get("title", None),
     }
 
 
-def write_frontmatter(metadata, output_path):
-    filename = (
-        slugify(metadata.get("name", metadata["title"]), allow_unicode=True) + ".md"
-    )
-    with open((Path(output_path) / filename), "w") as outfile:
+def write_frontmatter(metadata: dict[str, Any], output_path: Path) -> None:
+    """Write YAML frontmatter to a markdown file.
+
+    Empty body; frontmatter only.
+    """
+    filename = slugify(metadata.get("name", metadata["title"]), allow_unicode=True) + ".md"
+    with open(output_path / filename, "w", encoding="utf-8") as outfile:
         outfile.write("---\n")
         outfile.write(yaml.dump(metadata))
         outfile.write("---\n")
 
 
-if __name__ == "__main__":
-    # Parse args
-    parser = argparse.ArgumentParser(
-        description="Convert CKAN dataset metadat in JSON into JKAN frontmatter"
+def main(argv: list[str] | None = None) -> int:
+    """Entry point: convert CKAN dataset JSON into JKAN frontmatter files.
+
+    Returns exit code: 0 on success, 1 on error.
+    """
+    ap = argparse.ArgumentParser(
+        description="Convert CKAN dataset metadata in JSON into JKAN frontmatter"
     )
-    parser.add_argument(
+    ap.add_argument(
         "--input_file",
         help="Path to a dump of CKAN datasets, in JSON format",
-        default=f"{working_files_dir}/odp_datasets.json",
-        action="store",
+        default="working_files/odp_datasets.json",
     )
-    args = parser.parse_args()
-    # Create output paths if they don't already exist
-    if not Path(working_files_dir).is_dir():
-        os.makedirs(working_files_dir)
-    if not Path(datasets_output_dir).is_dir():
-        os.makedirs(datasets_output_dir)
-    if not Path(organizations_output_dir).is_dir():
-        os.makedirs(organizations_output_dir)
-    if not Path(img_output_dir).is_dir():
-        os.makedirs(img_output_dir)
-    if not Path(organization_logos_output_dir).is_dir():
-        os.makedirs(organization_logos_output_dir)
+    args = ap.parse_args(argv)
+
+    # Setup logging once at entry point
+    logging.basicConfig(
+        level=logging.INFO,
+        format="[%(asctime)s] [%(levelname)s] %(message)s",
+        datefmt="%Y-%m-%d %H:%M:%S",
+        stream=sys.stderr,
+    )
+
+    # Create output directories if needed
+    working_dir = Path(args.input_file).parent
+    for d in [working_dir, working_dir / "_datasets", working_dir / "_organizations", working_dir / "img"]:
+        d.mkdir(parents=True, exist_ok=True)
 
     # Open input
-    with open(args.input_file) as input_file:
-        dataset_json_array = json.load(input_file)
-        for dataset_json in dataset_json_array:
-            if dataset_json["result"]["type"] == "dataset":
-                # Generate output
-                dataset_frontmatter = make_dataset_frontmatter(dataset_json)
-                organization_frontmatter = make_organization_frontmatter(dataset_json)
-                # Write output
-                write_frontmatter(dataset_frontmatter, datasets_output_dir)
-                write_frontmatter(organization_frontmatter, organizations_output_dir)
+    try:
+        with open(args.input_file, encoding="utf-8") as f:
+            dataset_json_array = json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError) as exc:
+        LOGGER.error("Could not read input file %s: %s", args.input_file, exc)
+        return 1
 
-    print("Done! Look in the import README to see what to do with these files")
+    # Process each dataset
+    for dataset_json in dataset_json_array:
+        if dataset_json.get("result", {}).get("type") != "dataset":
+            continue
+
+        try:
+            dataset_frontmatter = make_dataset_frontmatter(dataset_json)
+            organization_frontmatter = make_organization_frontmatter(dataset_json)
+
+            # Write dataset frontmatter
+            write_frontmatter(dataset_frontmatter, working_dir / "_datasets")
+
+            # Write organization frontmatter
+            write_frontmatter(organization_frontmatter, working_dir / "_organizations")
+
+        except KeyError as exc:
+            LOGGER.warning("Skipping dataset missing required field %s", exc)
+            continue
+
+    LOGGER.info("Done! Look in the import README to see what to do with these files")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

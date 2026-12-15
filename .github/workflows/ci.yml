@@ -1,4 +1,3 @@
----
 name: CI
 
 on:
@@ -16,11 +15,43 @@ jobs:
         run: ./scripts/bash/lint -c
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
       - name: Check changed URLs return 2xx/3xx (PR gate)
         env:
           CHECK_BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: python3 scripts/python/check_urls.py --ci
+
+  python:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: pip install -r scripts/python/requirements.txt
+      - name: Build site (Jekyll)
+        run: bundle exec jekyll build
+      - name: Check URLs
+        run: |
+          python3 scripts/python/check_urls.py --ci 2>&1 | tee check-urls.log
+          if [ ${PIPESTATUS[0]} -ne 0 ]; then
+            echo "## URL Check Failed" >> $GITHUB_STEP_SUMMARY
+            echo "" >> $GITHUB_STEP_SUMMARY
+            tail -50 check-urls.log >> $GITHUB_STEP_SUMMARY
+            exit 1
+          else
+            echo "## URL Check Passed" >> $GITHUB_STEP_SUMMARY
+          fi
+      - name: Upload check logs artifact on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: check-logs
+          path: check-urls.log
 
   node:
     runs-on: ubuntu-latest
@@ -32,9 +63,13 @@ jobs:
         with:
           node-version: 20
           cache: "npm"
-
       - name: Make sure Node build is up to date
         run: |
           npm ci
           npm run build
           git diff --exit-code
+
+# Global concurrency configuration (applied to all jobs):
+concurrency:
+  group: ${{ github.ref }}
+  cancel-in-progress: true

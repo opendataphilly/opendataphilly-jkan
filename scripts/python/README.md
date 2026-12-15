@@ -1,15 +1,89 @@
-## How to import data from a CKAN site
+# Python Scripts — OpenDataPhilly JKAN
 
-### Steps
+This directory contains three utility scripts for maintaining the OpenDataPhilly JKAN site. All scripts run from the **repo root** and share a common virtual environment.
 
-- Open a shell here, at `/import`
-- Run `./import_from_ckan.sh https://www.opendataphilly.org/api/action/package_list?all_fields=False` to generate working_files from `opendataphilly-ckan`, including:
-  - A file enumerating the names to fetch metadata for: `import/working_files/all_dataset_names.txt`
-  - A file containing the fetched dataset metadata: `import/working_files/odp_datasets.txt`
-  - A JSON equivalent of the above: `import/working_files/odp_datasets.json`
-  - Running this command command also creates `import/working_files/_datasets` and fills it with YAML front matter based on the above JSON datasets file; likewise for `import/working_files/_organizations`; `import/working_files/img/organizations` contains the organization logos.
-- Take a look and make sure you're happy with the output in `_datasets`
-  - `ls working_files/_datasets | wc -l` can help you verify that you got everything
-- Run `mv working_files/_datasets/* ../_datasets` to move generated datasets to where JKAN expects them. This may overwrite the contents of `_datasets`.
-- Run `mv working_files/_organizations/* ../_organizations` to move generated organizations to where JKAN expects them. This may overwrite the contents of `_organizations`.
-- Run `mv working_files/img/organizations/* ../img/organizations` to move downloaded organization logos to where JKAN expects them. This may overwrite the contents of `img/organizations`.
+---
+
+## Quick Start — Developer Environment
+
+```bash
+git clone git@github.com:opendataphilly/opendataphilly-jkan.git
+cd opendataphilly-jkan
+
+cd scripts/python
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+## Scripts Overview
+
+| Script | Purpose | CI Integration |
+|--------|---------|----------------|
+| `check_urls.py` | Validate all external URLs in `_site/` (HTML + `data.json`) against robots.txt, with retries and bot-protection handling | Runs on every PR via `.github/workflows/ci.yml` (see below) |
+| `ckan2jkan.py` | Convert CKAN dataset JSON → JKAN frontmatter markdown | Manual only; not in CI |
+| `import-chester-county.py` | Sync Chester County ArcGIS Hub datasets → JKAN frontmatter | Manual only; not in CI |
+
+## `check_urls.py` — URL Health Check
+
+**Validates all external links in the built site.** Enforces `robots.txt`, skips known bot-protection domains, retries failures, and reports dead links.
+
+### Manual Usage
+
+```bash
+cd scripts/python
+python3 check_urls.py
+
+# Limit for quick smoke test
+python3 check_urls.py --max-urls 200
+
+python3 check_urls.py
+```
+
+### CI Integration
+Runs automatically on **every pull request** via `.github/workflows/ci.yml`: executes with `--ci`, fails the workflow if any URL returns 4xx/5xx, uploads full log as artifact on failure, posts summary to GitHub Step Summary
+
+## `ckan2jkan.py` — CKAN → JKAN Frontmatter
+
+**Converts a CKAN dataset JSON dump into JKAN-ready markdown files** with YAML frontmatter. Input is a JSON array of CKAN `package_show` responses.
+
+### Manual Usage
+
+```bash
+cd scripts/python
+curl "https://www.opendataphilly.org/api/action/package_list?all_fields=False" | jq -r '.result[]' \
+  | xargs -I{} curl -s "https://www.opendataphilly.org/api/action/package_show?id={}" \
+  > working_files/odp_datasets.json
+
+python3 ckan2jkan.py \
+  --input_file working_files/odp_datasets.json
+
+# Promote to site (overwrites existing!)
+mv working_files/_datasets/* _datasets/
+mv working_files/_organizations/* _organizations/
+mv working_files/img/organizations/* img/organizations/
+```
+
+**Outputs**: `working_files/_datasets/*.md` (datasets), `working_files/_organizations/*.md` (organizations), `working_files/img/organizations/*` (logos).
+
+> ⚠️ **Not in CI** — run manually when importing a full catalog from CKAN
+
+## `import-chester-county.py` — Chester County ArcGIS Sync
+
+**Synchronizes Chester County, PA open datasets** from ArcGIS Hub API into JKAN frontmatter. Creates, updates, or deletes markdown files in `_datasets/` based on the current ArcGIS catalog.
+
+### Manual Usage
+
+```bash
+cd scripts/python
+# Dry run first (no writes)
+python3 import-chester-county.py --dry-run
+
+# Creates/updates/deletes files in _datasets/
+python3 import-chester-county.py
+```
+
+> ⚠️ **Not in CI** — run manually to import Chester County datasets
+
+## CI Workflow — `.github/workflows/ci.yml`
+
+The current CI runs **only `check_urls.py`** on every PR.

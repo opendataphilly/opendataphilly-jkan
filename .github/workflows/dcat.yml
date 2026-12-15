@@ -1,4 +1,4 @@
-name: CI
+name: DCAT-US Validator
 
 on:
   pull_request:
