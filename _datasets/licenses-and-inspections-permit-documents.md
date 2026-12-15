@@ -38,10 +38,6 @@ resources:
   format: API
   name: L&I Permit Documents (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/permit_documents/FeatureServer/0/query?outFields=*&where=1%3D1
-- description: ''
-  format: HTML
-  name: L&I Permit Documents (Metadata)
-  url: https://metadata.phila.gov/#home/datasetdetails/699741913d4799933dab34fb/
 schema: philadelphia
 source: ''
 tags:
