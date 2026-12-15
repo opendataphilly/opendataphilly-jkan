@@ -42,9 +42,9 @@ JKAN is a [Jekyll](http://jekyllrb.com/) site that uses JavaScript for enhanced 
 ## JavaScript
 
 ### Directory structure
-The `scripts/dist` directory contains only the compiled/minified JavaScript files. The source resides inside the `scripts/src` directory:
+The `scripts/nodejs/dist` directory contains only the compiled/minified JavaScript files. The source resides inside the `scripts/nodejs/src` directory:
 ```
-scripts/src
+scripts/nodejs/src
 ├── index.js
 ├── util.js
 ├── components

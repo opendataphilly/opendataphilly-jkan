@@ -2,8 +2,8 @@
   "name": "jkan",
   "description": "A lightweight, backend-free open data portal, powered by Jekyll",
   "scripts": {
-    "watch": "parcel watch scripts/src/index.js --dist-dir _site/scripts/dist",
-    "build": "parcel build scripts/src/index.js --dist-dir scripts/dist"
+    "watch": "parcel watch scripts/nodejs/src/index.js --dist-dir _site/scripts/nodejs/dist",
+    "build": "parcel build scripts/nodejs/src/index.js --dist-dir scripts/nodejs/dist"
   },
   "targets": {
     "modern": {
