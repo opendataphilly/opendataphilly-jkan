@@ -11,4 +11,3 @@ linters_logs/
 megalinter-reports/
 *.code-workspace
 .claude
-scripts/python/__pycache__

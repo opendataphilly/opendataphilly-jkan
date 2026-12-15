@@ -10,3 +10,4 @@ _datasets
 _organizations
 img
 logs/
+__pycache__/
