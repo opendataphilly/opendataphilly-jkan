@@ -2,9 +2,9 @@
 area_of_interest: City of Philadelphia
 category:
 - Public Safety
-created: '2016-04-21'
+created: 2016-04-21
 license: City of Philadelphia License
-maintainer: publicsafetygis@phila.gov
+maintainer: null
 maintainer_email: publicsafetygis@phila.gov
 maintainer_link: null
 maintainer_phone: null
@@ -18,18 +18,18 @@ metadata_modified: 2026-12-15
 modified: null
 organization: City of Philadelphia
 resources:
-- description: Guided tour of the data, contextualized with other datasets
-  format: HTML
-  name: Vehicle & Pedestrian Inv. (Map Journal)
-  url: http://philadelphia.maps.arcgis.com/apps/MapJournal/index.html?appid=d498be2dde18426193679f5e9ce0e6e5
-- description: 'Interactive visualization of the data. '
-  format: HTML
-  name: Vehicle & Pedestrian Inv. (Visualization)
-  url: https://data.phila.gov/visualizations/vehicle-pedestrian-investigations/
 - description: 2014-Present
   format: HTML
   name: About this dataset (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/571787614fc865407e3cf2b4/representationdetails/571787614fc865407e3cf2b8/
+#- description: Guided tour of the data, contextualized with other datasets
+#  format: HTML
+#  name: Vehicle & Pedestrian Inv. (Map Journal)
+#  url: https://philadelphia.maps.arcgis.com/apps/MapJournal/index.html?appid=d498be2dde18426193679f5e9ce0e6e5
+- description: 'Interactive visualization of the data'
+  format: HTML
+  name: Vehicle & Pedestrian Inv. (Visualization)
+  url: https://data.phila.gov/visualizations/vehicle-pedestrian-investigations/
 - description: ''
   format: CSV
   name: All Years Vehicle & Pedestrian Inv.(CSV)
