@@ -2,7 +2,7 @@
 area_of_interest: State of Pennsylvania
 category:
 - Environment
-created: '2014-12-08'
+created: 2014-12-08
 license: License Not Specified
 maintainer: null
 maintainer_email: ra-epgeospatialdatacenter@state.pa.us
@@ -13,7 +13,7 @@ notes: Data includes point-locations and names of Municipal Waste Operations, or
   Waste Management Municipal Waste Program. Related subtypes included are composting
   facilities, abandoned landfills, active landfills, and transfer stations.  Originally
   released in 2006.  Updated quarterly.
-metadata_modified: 2026-12-12
+metadata_modified: 2026-12-15
 modified: 2026-10-01
 organization: PA Department of Environmental Protection
 redirect_from:
@@ -39,6 +39,6 @@ tags:
 - recycling
 - waste transfer stations
 time_period: null
-title: Municipal Waste Operations
+title: PA Municipal Waste Operations
 usage: Public Use
 ---
