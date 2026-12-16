@@ -18,7 +18,7 @@ notes: "Information regarding applications for licenses required by the City to 
   \ includes license application type, applicant, property for which the license would\
   \ be issued, application date, issue date, and expiration date. Data is accurate;\
   \ however, it may be misinterpreted by an unfamiliar user.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-16
 modified: R/P1D
 organization: City of Philadelphia
 resources:
@@ -46,6 +46,16 @@ resources:
   format: HTML
   name: L&I Business Licenses (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543865a20583086178c4ed2/representationdetails/5e985a5e344ed50018936bb8/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Licenses and Inspections Business Licenses (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/li_business_licenses/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/li_business_licenses/li_business_licenses.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Licenses and Inspections Business Licenses (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/li_business_licenses/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/li_business_licenses/li_business_licenses.pmtiles
 schema: philadelphia
 source: ''
 tags:

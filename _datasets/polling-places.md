@@ -12,7 +12,7 @@ notes: "The locations of polling places in Philadelphia, along with parking code
   \ building accessibility code attribute markers. Data is originally provided by\
   \ the Philadelphia City Commissioners and is continuously updated in correspondence\
   \ with the City Commissioners website, www.philadelphiavotes.com."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-16
 modified: null
 organization: City of Philadelphia
 resources:
@@ -44,6 +44,16 @@ resources:
   format: HTML
   name: Polling Places (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543867e20583086178c4f68/representationdetails/5571b1bce4fb1d91393c2157/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Polling Places (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/elections_politics/polling_places/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/elections_politics/polling_places/polling_places.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Polling Places (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/elections_politics/polling_places/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/elections_politics/polling_places/polling_places.pmtiles
 schema: philadelphia
 source: ''
 tags:
