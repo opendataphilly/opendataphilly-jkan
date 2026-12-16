@@ -16,31 +16,60 @@ notes: 'Stop summary files represent average daily ridership at the stop level o
   for Fall 2020 due to a malware attack. APC bus data was also not available for 
   articulated vehicles and the Boulevard Direct from August 2020 through February 2022
   due to the malware attack. Some data excludes 2020 and 2021 due to COVID'
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-15
 modified: R/P6M
 organization: SEPTA
 resources:
 - description: ''
   format: CSV
+  group: 'Average Daily Ridership by Mode'
   name: Average Daily Ridership by Mode (Monthly Summary) - 2019-Current Year (CSV)
   url: https://hub.arcgis.com/api/v3/datasets/6a90b08258ba42359bffaded8d6494d4_0/downloads/data?format=csv&spatialRefId=4326&where=1%3D1
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  group: 'Average Daily Ridership by Mode'
+  name: SEPTA Ridership Statistics - Average Daily Ridership by Mode (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_ridership_by_mode/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_ridership_by_mode/septa_ridership_by_mode.parquet
 - description: ''
   format: CSV
+  group: 'Average Daily Ridership by Route'
   name: Average Daily Ridership by Route (Monthly Summary) - 2019-Current Year (CSV)
   url: https://hub.arcgis.com/api/v3/datasets/c1652a165e6f40f887cd76191063d0ec_0/downloads/data?format=csv&spatialRefId=4326&where=1%3D1
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  group: 'Average Daily Ridership by Route'
+  name: SEPTA Ridership Statistics - Average Daily Ridership by Route (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_ridership_by_route/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_ridership_by_route/septa_ridership_by_route.parquet
 
 - description: 'Excludes 2020-2021 due to COVID'
   format: CSV
+  group: 'Regional Rail Station Summary'
   name: Regional Rail Ridership by Station Summary - 2017-2024 (CSV)
   url: https://hub.arcgis.com/api/v3/datasets/281807e0099f461c8ae3db9ef4347970_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
 - description: 'Excludes 2020-2021 due to COVID'
   format: SHP
+  group: 'Regional Rail Station Summary'
   name: Regional Rail Ridership by Station Summary - 2017-2024 (Shapefile)
   url: https://hub.arcgis.com/api/v3/datasets/281807e0099f461c8ae3db9ef4347970_0/downloads/data?format=shp&spatialRefId=3857&where=1%3D1
 - description: 'Excludes 2020-2021 due to COVID'
   format: GeoJSON
+  group: 'Regional Rail Station Summary'
   name: Regional Rail Ridership by Station Summary - 2017-2024 (GeoJSON)
   url: https://hub.arcgis.com/api/v3/datasets/281807e0099f461c8ae3db9ef4347970_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Regional Rail Station Summary'
+  name: SEPTA Ridership Statistics - Regional Rail Station Summary (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_regional_rail_station_summary/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_regional_rail_station_summary/septa_regional_rail_station_summary.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Regional Rail Station Summary'
+  name: SEPTA Ridership Statistics - Regional Rail Station Summary (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_regional_rail_station_summary/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/septa_regional_rail_station_summary/septa_regional_rail_station_summary.pmtiles
 
 - description: ''
   format: CSV

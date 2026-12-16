@@ -9,7 +9,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Department of Records (DOR) Boundaries of real estate property parcels derived\
   \ from legal recorded deed documents. \r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-15
 modified: R/P1W
 organization: City of Philadelphia
 resources:
@@ -33,6 +33,16 @@ resources:
   format: HTML
   name: DOR Property Parcels (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543867020583086178c4f2a/representationdetails/55438aba9b989a05172d0d61/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Department of Records Property Parcels (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/dor_parcel/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/dor_parcel/dor_parcel.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Department of Records Property Parcels (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/dor_parcel/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/dor_parcel/dor_parcel.pmtiles
 schema: philadelphia
 source: ''
 tags:

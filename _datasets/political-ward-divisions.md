@@ -11,7 +11,7 @@ maintainer_phone: null
 notes: "Boundaries of the ward divisions (subunits of wards) in Philadelphia. The\
   \ first two numbers of a four number division identifier indicates the ward in which\
   \ the specific division is located.\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-15
 modified: null
 organization: City of Philadelphia
 resources:
@@ -35,6 +35,16 @@ resources:
   format: HTML
   name: Political Ward Divisions (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543866f20583086178c4f25/representationdetails/55438ab79b989a05172d0d5c/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Political Ward Divisions (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_divisions/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_divisions/political_divisions.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Political Ward Divisions (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_divisions/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_divisions/political_divisions.pmtiles
 schema: philadelphia
 source: ''
 tags:

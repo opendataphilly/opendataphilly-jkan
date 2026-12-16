@@ -16,7 +16,7 @@ notes: "The Philadelphia Lead Paint Disclosure and Certification Law requires ow
   in the city by OPA account number, based on the information submitted to the Lead and Healthy Homes Program. Note 
   that the certification information must be consistent with the details of the rental license in order for the rental 
   license to be granted."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-15
 modified: null
 organization: City of Philadelphia
 resources:
@@ -32,6 +32,11 @@ resources:
   format: HTML
   name: Lead Paint Certifications (Metadata)
   url: https://metadata.phila.gov/index.html#home/datasetdetails/67e305ddcd04851f076dc40f/representationdetails/67e305ddcd04851f076dc422/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: Lead Paint Certifications (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/lhhp_lead_certifications/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/lhhp_lead_certifications/lhhp_lead_certifications.parquet
 schema: philadelphia
 source: ''
 tags:

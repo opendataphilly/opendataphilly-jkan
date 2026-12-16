@@ -9,7 +9,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Boundaries of the City of Philadelphia Zoning Overlay Districts enacted December\
   \ 15, 2011 and made effective August 22, 2012."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-15
 modified: null
 organization: City of Philadelphia
 resources:
@@ -33,6 +33,16 @@ resources:
   format: HTML
   name: Zoning Overlays (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543864920583086178c4e89/representationdetails/55438a899b989a05172d0d09/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Zoning Overlays (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/zoning_overlays/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/zoning_overlays/zoning_overlays.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Zoning Overlays (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/zoning_overlays/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/zoning_overlays/zoning_overlays.pmtiles
 schema: philadelphia
 source: ''
 tags:

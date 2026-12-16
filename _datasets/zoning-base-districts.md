@@ -13,7 +13,7 @@ notes: 'Polygon boundaries of Zoning Base Districts based on existing City zonin
   districts with revised codes applied per enactment of the new Zoning Code of December\
   2011, made effective August 22, 2012. District boundaries are unchanged from the previous\
   zoning with the exception of certain CMX2 / CMX2.5 splits.'
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-15
 modified: null
 organization: City of Philadelphia
 resources:
@@ -277,6 +277,16 @@ resources:
   format: HTML
   name: Pre August 2012 Zoning Base Districts (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543864920583086178c4e88/representationdetails/55ad4037d9d387ba1648d2b9/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Zoning Base Districts (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/zoning_basedistricts/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/zoning_basedistricts/zoning_basedistricts.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Zoning Base Districts (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/zoning_basedistricts/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/zoning_basedistricts/zoning_basedistricts.pmtiles
 schema: philadelphia
 source: ''
 tags:

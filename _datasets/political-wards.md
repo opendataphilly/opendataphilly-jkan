@@ -37,6 +37,16 @@ resources:
   format: HTML
   name: Political Wards (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543866f20583086178c4f26/representationdetails/55438ab89b989a05172d0d5d/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Political Wards (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_wards/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_wards/political_wards.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Political Wards (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_wards/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/political_wards/political_wards.pmtiles
 schema: philadelphia
 source: ''
 tags:
