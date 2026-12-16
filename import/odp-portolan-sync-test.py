@@ -27,7 +27,7 @@ assert sync.match_group("Bus Stop Summary - Spring 2024 (CSV)", labels) is None
 assert sync.match_group("City Landmarks Polygons (SHP)", ["Points", "Areas", "Aliases"]) == "Areas"
 assert sync.match_group("Census Tracts- 2010 (CSV)", ["2010", "2000", "1990"]) == "2010"
 
-# text edit: groups City resources, inserts after its group, replaces old portolan blocks, keeps comments
+# text edit: groups City resources, inserts after its group, keeps comments; --prune drops collections gone from the catalog
 src = """---
 title: Census Tracts
 metadata_modified: 2026-01-01
@@ -54,7 +54,8 @@ schema: philadelphia
 entries = [("2010", "https://c/2010/collection.json", [("GeoParquet", "https://c/2010.parquet")]),
            ("2000", "https://c/2000/collection.json", [("GeoParquet", "https://c/2000.parquet"),
                                                        ("PMTiles", "https://c/2000.pmtiles")])]
-out, unmatched = sync.sync_text(src, "Census Tracts", entries, "2026-12-15")
+out, unmatched, stale = sync.sync_text(src, "Census Tracts", entries, "2026-12-15", prune=True)
+assert stale == ["https://x/collection.json"]
 res = yaml.safe_load(out.split("---")[1])["resources"]
 assert [r["name"] for r in res] == [
     "Census Tracts - 2010 (CSV)", "Census Tracts - 2010 (GeoParquet)",
@@ -64,5 +65,13 @@ assert "#- description: hidden" in out and "\n\n- description: ''" in out and un
 assert "metadata_modified: 2026-12-15" in out
 # idempotent: a second run changes nothing
 assert sync.sync_text(out, "Census Tracts", entries, "2027-01-01")[0] == out
+
+# without --prune, a collection gone from the catalog is kept (it may be the only archive) and reported
+kept, _, stale = sync.sync_text(src, "Census Tracts", entries, "2026-12-15")
+names = [r["name"] for r in yaml.safe_load(kept.split("---")[1])["resources"]]
+assert "stale" in names and len(names) == 6 and stale == ["https://x/collection.json"], names
+assert "group" not in yaml.safe_load(kept.split("---")[1])["resources"][names.index("stale")]  # not regrouped
+# a dataset with no collections left in the catalog is untouched, metadata_modified included
+assert sync.sync_text(src, "Census Tracts", [], "2026-12-15") == (src, [], ["https://x/collection.json"])
 
 print("self-check ok")
