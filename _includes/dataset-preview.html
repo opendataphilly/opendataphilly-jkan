@@ -1,0 +1,38 @@
+{% comment %}Map and table preview, shown when the sync script has added Portolan resources.{% endcomment %}
+{% assign preview_collections = page.resources | map: "portolan" | compact | uniq %}
+{% if preview_collections.size > 0 %}
+<section class="card mb-4" data-component="dataset-preview" aria-labelledby="preview-heading">
+  <div class="card-header d-flex flex-wrap align-items-center gap-2">
+    <h2 id="preview-heading" class="h5 mb-0 me-auto">Preview</h2>
+    <label for="preview-select" class="visually-hidden">Layer to preview</label>
+    <select id="preview-select" class="form-select form-select-sm w-auto" data-hook="preview-select" autocomplete="off"{% if preview_collections.size < 2 %} hidden{% endif %}>
+      {% for collection in preview_collections %}
+        {% assign collection_resources = page.resources | where: "portolan", collection %}
+        {% assign parquet = collection_resources | where: "format", "GeoParquet" | first %}
+        {% unless parquet %}{% assign parquet = collection_resources | where: "format", "Parquet" | first %}{% endunless %}
+        {% assign tiles = collection_resources | where: "format", "PMTiles" | first %}
+        <option value="{{ collection }}" data-parquet="{{ parquet.url }}" data-pmtiles="{{ tiles.url }}">{{ collection_resources.first.group | default: page.title }}</option>
+      {% endfor %}
+    </select>
+  </div>
+  <div class="card-body">
+    <ul class="nav nav-tabs mb-2" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active" id="preview-map-tab" data-hook="preview-map-tab" data-bs-toggle="tab" data-bs-target="#preview-map-pane" type="button" role="tab" aria-controls="preview-map-pane" aria-selected="true">Map</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="preview-table-tab" data-hook="preview-table-tab" data-bs-toggle="tab" data-bs-target="#preview-table-pane" type="button" role="tab" aria-controls="preview-table-pane" aria-selected="false">Table</button>
+      </li>
+    </ul>
+    <div class="tab-content">
+      <div class="tab-pane show active" id="preview-map-pane" role="tabpanel" aria-labelledby="preview-map-tab">
+        <div class="dataset-preview-map" data-hook="preview-map" role="region" aria-label="Map preview"></div>
+      </div>
+      <div class="tab-pane" id="preview-table-pane" role="tabpanel" aria-labelledby="preview-table-tab" tabindex="0">
+        <div class="dataset-preview-table" data-hook="preview-table"></div>
+      </div>
+    </div>
+    <p class="small text-muted mb-0 mt-2" data-hook="preview-summary" aria-live="polite">The preview needs JavaScript.</p>
+  </div>
+</section>
+{% endif %}

@@ -6,6 +6,7 @@ import DatasetsList from './components/datasets-list'
 import CategoriesFilter from './components/categories-filter'
 import OrganizationsFilter from './components/organizations-filter'
 import DatasetDisplay from './components/dataset-display'
+import DatasetPreview from './components/dataset-preview'
 import {queryByComponent} from './util'
 
 const urlSearchParams = new URLSearchParams(window.location.search)
@@ -24,6 +25,7 @@ function getDatasets () {
 // Check for these components on the page and initialize them
 const components = [
   {tag: 'dataset-display', class: DatasetDisplay},
+  {tag: 'dataset-preview', class: DatasetPreview},
   {tag: 'datasets-list', class: DatasetsList, usesDatasets: true},
   {tag: 'categories-filter', class: CategoriesFilter, usesDatasets: true},
   {tag: 'organizations-filter', class: OrganizationsFilter, usesDatasets: true}

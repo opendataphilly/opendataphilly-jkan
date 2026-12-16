@@ -317,3 +317,36 @@ nav {
   outline: none;
   top: 0;
 }
+
+.dataset-preview-map {
+  height: 400px;
+}
+
+/* Let wide preview tables scroll instead of pushing the column under the sidebar */
+[data-component="dataset-display"] .col {
+  min-width: 0;
+}
+
+.dataset-preview-table {
+  max-height: 400px;
+  overflow: auto;
+}
+
+.dataset-preview-table td {
+  white-space: nowrap;
+}
+
+.dataset-preview-table thead th {
+  position: sticky;
+  top: 0;
+  background: var(--bs-body-bg);
+}
+
+.dataset-preview-table caption {
+  caption-side: top;
+}
+
+.resource-group summary {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
