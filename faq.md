@@ -98,7 +98,6 @@ The city’s Data Services Team began compiling a citywide data inventory - a de
 
 ### Data Portal Indexes
 
-- [Wikipedia - List of open government data sites](https://en.wikipedia.org/wiki/List_of_open_government_data_sites)
 - [Data.gov map of other data sites](https://data.gov/open-gov/)
 - [Data Portals](https://dataportals.org/)
 
