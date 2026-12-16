@@ -20,14 +20,14 @@ notes: "**This data has stopped receiving updates. We're working to reestablish 
   \ consented to share their information publicly and thus this list may not be a\
   \ comprehensive list of all who have registered. \r\n\r\n[Find out more about the\
   \ Philadelphia Beverage Tax here](https://www.phila.gov/services/payments-assistance-taxes/business-taxes/philadelphia-beverage-tax/)."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-15
 modified: null
 organization: City of Philadelphia
 resources:
 - description: ''
   format: HTML
   name: Registered Distributors (Application)
-  url: https://www.phila.gov/pbt-registered-distributors/#/
+  url: https://www.phila.gov/pbt-registered-distributors/
 - description: ''
   format: CSV
   name: Registered Distributors (CSV)

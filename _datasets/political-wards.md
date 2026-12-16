@@ -12,8 +12,8 @@ notes: "Boundaries of wards (political units) in the City of Philadelphia. Data 
   \ developed by the Office of the City Commissioners. Each ward contains no fewer\
   \ than 10 and no more than 50 divisions. Ward leaders are elected by their party's\
   \ committeepeople. Learn more about Democratic Ward Leaders and Committeepeople\
-  \ : http://www.seventy.org/Resources_Ward_Leaders_and_Committeepeople.aspx"
-metadata_modified: null
+  \ : https://seventy.org/get-informed/philadelphia-ward-leaders-committeepeople/"
+metadata_modified: 2026-12-15
 modified: null
 organization: City of Philadelphia
 resources:
