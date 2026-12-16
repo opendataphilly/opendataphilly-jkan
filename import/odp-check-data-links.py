@@ -1,8 +1,8 @@
 """
 odp-check-data-links.py
 
-Checks every resource URL and maintainer_link in _datasets/ and every website in
-_organizations/, then writes import/logs/link-report.md (broken links, server errors,
+Checks every resource URL and maintainer_link in _datasets/, every website in
+_organizations/ and every http(s) link in docs/, faq.md and about.md, then writes import/logs/link-report.md (broken links, server errors,
 manual checks and redirects, grouped by organization) and link-report.csv.
 
     python import/odp-check-data-links.py                   # full run
@@ -54,6 +54,9 @@ OK, REDIRECT, BROKEN, SERVER_ERROR, CHECK, SKIPPED = (
 HUB_ID_RE = re.compile(r"(?:hub|opendata)\.arcgis\.com/(?:.*/)?datasets/([0-9a-f]{32}(?:_\d+)?)")
 METADATA_RE = re.compile(r"metadata\.phila\.gov/#")
 CARTO_RE = re.compile(r"^https?://[\w.-]+\.carto\.com/api/v2/sql\?")
+# Stops at Markdown/HTML delimiters, so "(https://x).__" yields https://x
+PAGE_URL_RE = re.compile(r"https?://[^\s<>\"'`()\[\]{}]+")
+PAGE_FILES = ["about.md", "faq.md", "docs/*.md"]
 
 
 # ---------------------------------------------------------------------------
@@ -79,7 +82,23 @@ def collect_links(limit=None):
             if (post.get("website") or "").strip():
                 title = post.get("title") or path.stem
                 links.append(link(path, title, title, "website", post["website"]))
+        for path in sorted(p for pattern in PAGE_FILES for p in REPO_ROOT.glob(pattern)):
+            post = frontmatter.load(path)
+            title = post.get("title") or path.stem
+            for url in page_urls(post.content):
+                links.append(link(path, "Site pages", title, "page link", url))
     return links
+
+
+def page_urls(text):
+    """Absolute links in a Markdown page, skipping fenced code blocks; unique, in order."""
+    urls, fenced = [], False
+    for line in text.splitlines():
+        if line.lstrip().startswith("```"):
+            fenced = not fenced
+        elif not fenced:
+            urls += [u.rstrip(".,;:!?*_") for u in PAGE_URL_RE.findall(line)]
+    return list(dict.fromkeys(urls))
 
 
 def link(path, org, title, name, url):
@@ -302,8 +321,8 @@ def write_report(links, results, out_prefix):
     head = [
         f"# Data link report — {date.today():%B %Y}",
         "",
-        f"Checked {len(rows):,} links ({len(results):,} unique) across {n_files} dataset and organization "
-        f"pages on {date.today().isoformat()}.",
+        f"Checked {len(rows):,} links ({len(results):,} unique) across {n_files} dataset, organization "
+        f"and site pages on {date.today().isoformat()}.",
         f"❌ {counts[BROKEN]} broken · 🔥 {counts[SERVER_ERROR]} server errors · "
         f"⚠️ {counts[CHECK]} need a manual check · ↪️ {counts[REDIRECT]} redirects · ✅ {counts[OK]} OK",
         "",

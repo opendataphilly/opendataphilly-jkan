@@ -30,4 +30,12 @@ blocks = m.render_sections([row("PA Department of Transportation", m.BROKEN), ro
 assert [b[0].split(":")[0] for b in blocks] == ["## ❌ Broken", "## ↪️ Redirects"]  # broken first, empty sections skipped
 text = "\n".join(blocks[0])
 assert text.index("### City of Philadelphia") < text.index("### PA Department of Transportation")
+page = """See [API](https://a.org/x).__ and `https://b.org/y`, or https://c.org/z.
+Built to be [DCAT](https://d.org/dcat)-compliant, again https://c.org/z.
+```
+curl http://localhost:4000/
+```
+<a href="https://e.org/p?q=1">e</a>"""
+assert m.page_urls(page) == ["https://a.org/x", "https://b.org/y", "https://c.org/z", "https://d.org/dcat",
+                             "https://e.org/p?q=1"]  # code fences skipped, trailing punctuation dropped
 print("self-check ok")

@@ -20,3 +20,18 @@ ignore:
   # first-time visitors to a disclaimer they must accept, so the check can't
   # tell a working link from a broken one.
   - '^https://epayss\.phila-records\.com/web/'
+
+  # Bluesky profiles (e.g. PhilArt.net's maintainer_link) load in a browser but
+  # block scripted requests. (#809)
+  - '^https://bsky\.app/'
+
+  # SEPTA SMS Transit notes: an API URL template with var1..var5 placeholders.
+  # Dataset notes aren't scanned today; kept for if they are. (#809)
+  - '^https://www3\.septa\.org/sms/var1/'
+  # docs/content.md and docs/running-locally.md: local Jekyll server.
+  - '^https?://(localhost|0\.0\.0\.0)[:/]'
+  # docs/installation.md example and placeholder URLs.
+  - '^https://api\.netlify\.com/auth/done$'
+  - '^https://genuine-tapioca-7d69fa\.netlify\.app'
+  - '^https://username\.github\.io/jkan'
+  - '^https://your-netlify-cms-oauth-app\.vercel\.app'
