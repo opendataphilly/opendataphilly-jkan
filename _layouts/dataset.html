@@ -42,6 +42,8 @@ layout: default
         </h1>
         <p property="dct:description" style="text-align: justify; overflow-wrap: break-word;">{{ page.notes | markdownify }}</p>
 
+        {% include dataset-preview.html %}
+
         <h2>Resources</h2>
         {% assign resource_groups = page.resources | map: "group" | compact | uniq %}
         {% if resource_groups.size > 0 %}
