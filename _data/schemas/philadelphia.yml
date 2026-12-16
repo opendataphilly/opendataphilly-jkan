@@ -78,9 +78,11 @@ resource_fields:
       - csv
       - json
       - geojson
+      - geoparquet
       - html
       - kml
       - kmz
+      - pmtiles
       - shp
       - xml
       - ecw
@@ -99,6 +101,10 @@ resource_fields:
       - txt
       - xlsx
       - zip
+  - field_name: group
+    label: Group
+  - field_name: portolan
+    label: Portolan Collection
 
 organization_fields:
   - field_name: title

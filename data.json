@@ -123,6 +123,8 @@
                {% assign media_type = "application/geopackage+sqlite3" -%}
             {%- when "PARQUET", "GEOPARQUET" -%}
                {% assign media_type = "application/vnd.apache.parquet" -%}
+            {%- when "PMTILES" -%}
+               {% assign media_type = "application/vnd.pmtiles" -%}
             {%- when "GTFS-RT" -%}
                {% assign media_type = "application/octet-stream" -%}
             {%- when "JPEG", "JPG" -%}
