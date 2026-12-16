@@ -96,7 +96,8 @@
          {%- assign access_flag = false -%}
 
          {%- if dist_format -%}
-            {%- case dist_format | upcase -%}
+            {%- assign dist_format_uc = dist_format | upcase -%}
+            {%- case dist_format_uc -%}
             {%- when "HTML", "APP", "APPLICATION" -%}
                {% assign media_type = "text/html" -%} 
                {% assign access_flag = true -%}
@@ -121,6 +122,8 @@
                {% assign media_type = "application/geopackage+sqlite3" -%}
             {%- when "PARQUET", "GEOPARQUET" -%}
                {% assign media_type = "application/vnd.apache.parquet" -%}
+            {%- when "PMTILES" -%}
+               {% assign media_type = "application/vnd.pmtiles" -%}
             {%- when "GTFS-RT" -%}
                {% assign media_type = "application/octet-stream" -%}
             {%- when "JPEG", "JPG" -%}
@@ -141,7 +144,7 @@
                {% assign media_type = "application/zip" -%}
             {%- when "PDF" -%}
                {% assign media_type = "application/pdf" -%}
-            {%- when "XSLX" -%}
+            {%- when "XLSX", "XSLX" -%}
                {% assign media_type = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" -%}
             {%- when "DOCX" -%}
                {% assign media_type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document" -%}
