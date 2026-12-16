@@ -15,10 +15,10 @@ notes: "***COVID datasets are now a snapshot in time from 2020 - December 2024.\
   \ for example, the count of cases for each day. PDPH has also added 376 confirmed\
   \ COVID-19 cases (positive tests) that were previously missing from the data.**\r\
   \n\r\nDeidentified, aggregate datasets showing COVID deaths by date, zip, race,\
-  \ or age. You can [find COVID cases datasets here](https://www.opendataphilly.org/datasets/covid-cases).\
+  \ or age. You can [find COVID cases datasets here](https://www.opendataphilly.org/datasets/covid-tests-and-cases).\
   \ To protect the confidentiality of residents, PDPH suppresses the exact data for\
   \ any categories that have less than 6 counts (i.e. of cases or fatalities)."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-15
 modified: null
 organization: City of Philadelphia
 resources:
