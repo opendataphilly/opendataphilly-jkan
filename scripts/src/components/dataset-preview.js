@@ -6,7 +6,8 @@ const PMTILES = `${CDN}/pmtiles@4.5.0/+esm`
 const HYPARQUET = `${CDN}/hyparquet@1.35.1/+esm`
 const COMPRESSORS = `${CDN}/hyparquet-compressors@1.1.5/+esm` // Portolan files use ZSTD
 const TABLE_ROWS = 100
-const BASEMAP_STYLE = 'https://tiles.openfreemap.org/styles/positron' // free, no API key
+// Protomaps basemap served by Portolan Tiles. Other styles: protomaps-light, protomaps-white, protomaps-dark
+const BASEMAP_STYLE = 'https://tiles.portolan-sdi.org/basemaps/styles/protomaps-grayscale.json'
 
 const load = (url) => import(/* webpackIgnore: true */ url)
 const memo = (fn, cache = new Map()) => (key) => {
@@ -17,6 +18,46 @@ const getJSON = memo((url) => fetch(url).then((r) => {
   if (!r.ok) throw new Error(`${r.status} ${url}`)
   return r.json()
 }))
+
+// [label, text, href?] rows describing one Portolan file, for its resource's Details table
+export async function portolanDetails (collectionUrl, fileUrl) {
+  const collection = await getJSON(collectionUrl)
+  const asset = Object.values(collection.assets || {})
+    .find((a) => new URL(a.href, collectionUrl).href === fileUrl) || {}
+  const isTiles = asset.type === 'application/vnd.pmtiles'
+  const date = (v) => v && String(v).slice(0, 10)
+  const rows = [
+    ['Rows', !isTiles && asset['table:row_count'] != null && Number(asset['table:row_count']).toLocaleString()],
+    ['Projection', isTiles ? 'Web Mercator (EPSG:3857) vector tiles' : await parquetCrs(fileUrl).catch(() => null)],
+    ['File size', asset['file:size'] && formatBytes(asset['file:size'])],
+    ['Source last updated', date(asset['odp:source_updated'] || collection['odp:source_updated'])],
+    ['Copy made', date(asset.created || asset.version || collection.updated)],
+    ['Portolan collection', collection.title || collection.id, collectionUrl]
+  ]
+  return rows.filter((r) => r[1])
+}
+
+// GeoParquet keeps its CRS in the file's "geo" metadata; absent means OGC:CRS84 (WGS 84 lon/lat)
+async function parquetCrs (url) {
+  const hyparquet = await load(HYPARQUET)
+  const metadata = await hyparquet.parquetMetadataAsync(await hyparquet.asyncBufferFromUrl({url}))
+  const geo = (metadata.key_value_metadata || []).find((kv) => kv.key === 'geo')
+  if (!geo) return 'None (table without geometry)'
+  const {columns, primary_column: primary} = JSON.parse(geo.value)
+  const crs = columns[primary].crs
+  if (crs === undefined) return 'WGS 84 longitude/latitude (OGC:CRS84)'
+  if (crs === null) return 'Not specified'
+  if (typeof crs === 'string') return crs
+  const id = crs.id ? `${crs.id.authority}:${crs.id.code}` : ''
+  return [crs.name, id && `(${id})`].filter(Boolean).join(' ') || 'Custom'
+}
+
+function formatBytes (bytes) {
+  const units = ['bytes', 'KB', 'MB', 'GB']
+  let i = 0
+  for (; bytes >= 1024 && i < units.length - 1; i++) bytes /= 1024
+  return `${i ? bytes.toFixed(1) : bytes} ${units[i]}`
+}
 
 export default class {
   constructor (opts) {

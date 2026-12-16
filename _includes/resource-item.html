@@ -1,4 +1,4 @@
-          <li data-hook="resource-item" property='dcat:distribution' typeof='dcat:Distribution'>
+          <li data-hook="resource-item" property='dcat:distribution' typeof='dcat:Distribution'{% if resource.portolan %} data-portolan="{{ resource.portolan }}"{% endif %}>
             <a href="{{ resource.url }}" property='dcat:accessURL'><span property="dct:title">{{ resource.name }}</span></a>
             {% if resource.format %}<span class="badge bg-secondary" property='dcat:mediaType'>{{ resource.format}}</span>{% endif %}
             {% if resource.portolan %}<span class="badge text-bg-info" title="Cloud-native copy from the OpenDataPhilly Portolan catalog on Source Cooperative">Cloud-native</span>{% endif %}
