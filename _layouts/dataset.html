@@ -6,7 +6,7 @@ layout: default
 {% assign dataset_fields = site.data.schemas[schema].dataset_fields %}
 {% assign dataset_system_fields = "title|organization|notes" | split: "|" %}
 {% assign resource_fields = site.data.schemas[schema].resource_fields %}
-{% assign resource_system_fields = "name|url|format|description" | split: "|" %}
+{% assign resource_system_fields = "name|url|format|description|group|portolan" | split: "|" %}
 
 {% assign organization = site.organizations | where:"title",page.organization | first %}
 {% capture organization_url %}{{ site.baseurl }}{{ organization.url }}{% endcapture %}
