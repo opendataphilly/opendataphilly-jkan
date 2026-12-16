@@ -11,11 +11,15 @@ has several collections (years or layers).
 - Resources carrying a `portolan:` key are owned by this script and are
   replaced on every run. Other resources are never rewritten, except that a
   missing `group:` line is added when the resource name matches a group label.
+- A collection that is no longer in the catalog is kept and reported, because
+  Portolan copies can be the only archive of data the source has removed.
+  Remove its resources with `--prune <slug>`.
 - Files are edited as text so comments, blank-line separators and quoting in
   hand-maintained front matter survive.
 
 Usage:
     python import/odp-portolan-sync.py [--dry-run] [--catalog URL] [--today YYYY-MM-DD]
+                                       [--prune SLUG ...]
 
 Requires PyYAML.
 """
@@ -172,10 +176,11 @@ def build_block(nl, fmt, url, name, collection_url, group):
     return [l + nl for l in lines]
 
 
-def sync_text(text, title, entries, today):
+def sync_text(text, title, entries, today, prune=False):
     """
     entries: [(group_or_None, collection_url, [(fmt, url)])] for one dataset.
-    Returns (new_text, unmatched_resource_names).
+    Resources of collections not in entries are kept in place unless prune is set.
+    Returns (new_text, unmatched_resource_names, stale_collection_urls).
     """
     nl = "\r\n" if "\r\n" in text else "\n"
     lines = text.splitlines(keepends=True)
@@ -185,14 +190,17 @@ def sync_text(text, title, entries, today):
     while blocks and blocks[-1] and not blocks[-1][-1].strip():  # keep trailing blank lines last
         tail_blank.insert(0, blocks[-1].pop())
 
-    kept = [b for b in blocks if "portolan" not in parse_block(b)]
+    current = {url for _, url, _ in entries}
+    stale = list(dict.fromkeys(
+        u for u in (parse_block(b).get("portolan") for b in blocks) if u and u not in current))
+    kept = [b for b in blocks if parse_block(b).get("portolan") in (None, *([] if prune else stale))]
     labels = [g for g, _, _ in entries if g]
     unmatched = []
     groups = []
     for b in kept:
         data = parse_block(b)
         g = data.get("group")
-        if g is None and labels:
+        if g is None and labels and not data.get("portolan"):
             g = match_group(str(data.get("name", "")), labels)
             if g:
                 i = next((i for i, l in enumerate(b) if l.startswith("  name:")), 1)
@@ -217,7 +225,7 @@ def sync_text(text, title, entries, today):
     new_text = "".join(lines[:start] + body + lines[end:])
     if new_text != text:
         new_text = re.sub(r"(?m)^metadata_modified: .*$", f"metadata_modified: {today}", new_text, count=1)
-    return new_text, unmatched
+    return new_text, unmatched, stale
 
 
 # --- main ------------------------------------------------------------------
@@ -242,10 +250,16 @@ def main():
     ap.add_argument("--dry-run", action="store_true", help="report changes without writing files")
     ap.add_argument("--today", default=datetime.date.today().isoformat(),
                     help="metadata_modified date (YYYY-MM-DD); pass the local date when running in a UTC container")
+    ap.add_argument("--prune", action="append", default=[], metavar="SLUG",
+                    help="remove resources of collections no longer in the catalog from this dataset (repeatable)")
     args = ap.parse_args()
     today = args.today
 
     by_slug = collect(args.catalog)
+    # Datasets whose collections have all left the catalog still need visiting, to report or prune them
+    for path in (REPO_ROOT / "_datasets").glob("*.md"):
+        if path.stem not in by_slug and re.search(r"(?m)^  portolan: ", path.read_text(encoding="utf-8")):
+            by_slug[path.stem] = []
     changed = 0
     for slug, cols in sorted(by_slug.items()):
         path = REPO_ROOT / "_datasets" / f"{slug}.md"
@@ -256,7 +270,8 @@ def main():
         title = str(yaml.safe_load(text.split("---")[1]).get("title", slug)).strip()
         entries = [(derive_label(title, cid, ctitle) if len(cols) > 1 else None, url, assets)
                    for cid, ctitle, url, assets in cols]
-        new_text, unmatched = sync_text(text, title, entries, today)
+        prune = slug in args.prune
+        new_text, unmatched, stale = sync_text(text, title, entries, today, prune)
         status = "unchanged"
         if new_text != text:
             changed += 1
@@ -264,10 +279,16 @@ def main():
             if not args.dry_run:
                 path.write_text(new_text, encoding="utf-8", newline="")
         groups = ", ".join(g for g, _, _ in entries if g)
-        print(f"{status}: {slug} ({len(cols)} collection{'s' if len(cols) > 1 else ''}{': ' + groups if groups else ''})")
+        print(f"{status}: {slug} ({len(cols)} collection{'s' if len(cols) != 1 else ''}{': ' + groups if groups else ''})")
+        for url in stale:
+            print(f"    {'PRUNED' if prune else 'KEPT, no longer in catalog'}: {url}")
+        if stale and not prune:
+            print(f"    to remove these, rerun with --prune {slug}")
         for name in unmatched:
             print(f"    no group for resource: {name}")
     print(f"{len(by_slug)} datasets, {sum(len(c) for c in by_slug.values())} collections, {changed} files {'to change' if args.dry_run else 'changed'}")
+    for slug in sorted(set(args.prune) - set(by_slug)):
+        print(f"--prune {slug}: no such dataset with Portolan resources")
 
 
 if __name__ == "__main__":
