@@ -6,6 +6,7 @@ category:
 - Education
 - Health / Human Services
 - Planning / Zoning
+- Real Estate / Land Records
 created: null
 license: City of Philadelphia License
 maintainer: Darshna Patel
@@ -17,82 +18,83 @@ notes: "For matching and analyzing demographic data collected and compiled by th
   \ Block Group boundaries within the City of Philadelphia. These boundaries can change\
   \ every ten years when the decennial census is conducted. Adjusted to City's Standard\
   \ Boundary Format.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-16
 modified: null
 organization: City of Philadelphia
 resources:
-- description: 'Update Frequency: When the Census changes boundaries for each data
-    release, new layers will be added to reflect those boundaries.'
+- description: ''
   format: CSV
-  name: Census Tracts- 2010 (CSV)
-  url: https://hub.arcgis.com/api/v3/datasets/8bc0786524a4486bb3cf0f9862ad0fbf_0/downloads/data?format=csv&spatialRefId=2272&where=1%3D1
-- description: 'Update Frequency: When the Census changes boundaries for each data
-    release, new layers will be added to reflect those boundaries.'
+  name: Census Tracts - 2020 (CSV)
+  url: https://opendata-downloads.s3.amazonaws.com/census_tracts_2020.csv
+- description: ''
+  format: SHP
+  name: Census Tracts - 2020 (SHP)
+  url: https://opendata-downloads.s3.amazonaws.com/census_tracts_2020.shp.zip
+- description: ''
+  format: GeoJSON
+  name: Census Tracts - 2020 (GeoJSON, gzip)
+  url: https://opendata-downloads.s3.amazonaws.com/census_tracts_2020.geojson.gz
+- description: ''
+  format: API
+  name: Census Tracts - 2020 (API)
+  url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Census_Tracts_2020/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: ''
+  format: CSV
+  name: Census Tracts - 2010 (CSV)
+  url: https://opendata-downloads.s3.amazonaws.com/census_tracts_2010.csv
+- description: ''
   format: SHP
   name: Census Tracts - 2010 (SHP)
-  url: https://hub.arcgis.com/api/v3/datasets/8bc0786524a4486bb3cf0f9862ad0fbf_0/downloads/data?format=shp&spatialRefId=2272&where=1%3D1
-- description: 'Update Frequency: When the Census changes boundaries for each data
-    release, new layers will be added to reflect those boundaries.'
+  url: https://opendata-downloads.s3.amazonaws.com/census_tracts_2010.shp.zip
+- description: ''
   format: GeoJSON
-  name: Census Tracts - 2010 (GeoJSON)
-  url: https://hub.arcgis.com/api/v3/datasets/8bc0786524a4486bb3cf0f9862ad0fbf_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
-- description: 'Update Frequency: When the Census changes boundaries for each data
-    release, new layers will be added to reflect those boundaries.'
+  name: Census Tracts - 2010 (GeoJSON, gzip)
+  url: https://opendata-downloads.s3.amazonaws.com/census_tracts_2010.geojson.gz
+- description: ''
   format: API
   name: Census Tracts - 2010 (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Census_Tracts_2010/FeatureServer/0/query?outFields=*&where=1%3D1
-- description: 'Update Frequency: When the Census changes boundaries for each data
-    release, new layers will be added to reflect those boundaries.'
+- description: ''
   format: HTML
   name: Census Tracts - 2010 (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543867720583086178c4f47/representationdetails/55438aca9b989a05172d0d7a/
-- description: 'Update Frequency: When the Census changes boundaries for each data
-    release, new layers will be added to reflect those boundaries.'
+- description: ''
   format: CSV
   name: Census Tracts - 2000 (CSV)
-  url: https://hub.arcgis.com/api/v3/datasets/a3c0cee49de447be9fd0d5820f9e930f_0/downloads/data?format=csv&spatialRefId=2272&where=1%3D1
-- description: 'Update Frequency: When the Census changes boundaries for each data
-    release, new layers will be added to reflect those boundaries.'
+  url: https://hub.arcgis.com/api/download/v1/items/a3c0cee49de447be9fd0d5820f9e930f/csv?redirect=true&layers=0
+- description: ''
   format: SHP
   name: Census Tracts - 2000 (SHP)
-  url: https://hub.arcgis.com/api/v3/datasets/a3c0cee49de447be9fd0d5820f9e930f_0/downloads/data?format=shp&spatialRefId=2272&where=1%3D1
-- description: 'Update Frequency: When the Census changes boundaries for each data
-    release, new layers will be added to reflect those boundaries.'
+  url: https://hub.arcgis.com/api/download/v1/items/a3c0cee49de447be9fd0d5820f9e930f/shapefile?redirect=true&layers=0
+- description: ''
   format: GeoJSON
   name: Census Tracts - 2000 (GeoJSON)
-  url: https://hub.arcgis.com/api/v3/datasets/a3c0cee49de447be9fd0d5820f9e930f_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
-- description: 'Update Frequency: When the Census changes boundaries for each data
-    release, new layers will be added to reflect those boundaries.'
+  url: https://hub.arcgis.com/api/download/v1/items/a3c0cee49de447be9fd0d5820f9e930f/geojson?redirect=true&layers=0
+- description: ''
   format: API
   name: Census Tracts - 2000 (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Census_Tracts_2000/FeatureServer/0/query?outFields=*&where=1%3D1
-- description: 'Update Frequency: When the Census changes boundaries for each data
-    release, new layers will be added to reflect those boundaries. '
+- description: ''
   format: HTML
   name: Census Tracts - 2000 (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543867720583086178c4f47/representationdetails/5570ac9b920a36dd4da7fede/
-- description: 'Update Frequency: When the Census changes boundaries for each data
-    release, new layers will be added to reflect those boundaries.'
+- description: ''
   format: CSV
   name: Census Tracts - 1990 (CSV)
-  url: https://hub.arcgis.com/api/v3/datasets/ccdc0d022f4949a7b11333bd37231aef_0/downloads/data?format=csv&spatialRefId=2272&where=1%3D1
-- description: 'Update Frequency: When the Census changes boundaries for each data
-    release, new layers will be added to reflect those boundaries.'
+  url: https://hub.arcgis.com/api/download/v1/items/ccdc0d022f4949a7b11333bd37231aef/csv?redirect=true&layers=0
+- description: ''
   format: SHP
   name: Census Tracts - 1990 (SHP)
-  url: https://hub.arcgis.com/api/v3/datasets/ccdc0d022f4949a7b11333bd37231aef_0/downloads/data?format=shp&spatialRefId=2272&where=1%3D1
-- description: 'Update Frequency: When the Census changes boundaries for each data
-    release, new layers will be added to reflect those boundaries.'
+  url: https://hub.arcgis.com/api/download/v1/items/ccdc0d022f4949a7b11333bd37231aef/shapefile?redirect=true&layers=0
+- description: ''
   format: GeoJSON
   name: Census Tracts - 1990 (GeoJSON)
-  url: https://hub.arcgis.com/api/v3/datasets/ccdc0d022f4949a7b11333bd37231aef_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
-- description: 'Update Frequency: When the Census changes boundaries for each data
-    release, new layers will be added to reflect those boundaries.'
+  url: https://hub.arcgis.com/api/download/v1/items/ccdc0d022f4949a7b11333bd37231aef/geojson?redirect=true&layers=0
+- description: ''
   format: API
   name: Census Tracts - 1990 (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Census_Tracts_1990/FeatureServer/0/query?outFields=*&where=1%3D1
-- description: 'Update Frequency: When the Census changes boundaries for each data
-    release, new layers will be added to reflect those boundaries.'
+- description: ''
   format: HTML
   name: Census Tracts - 1990 (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543867720583086178c4f47/representationdetails/557aec124f54f30b1472293c/
