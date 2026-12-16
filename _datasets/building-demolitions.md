@@ -15,7 +15,7 @@ notes: "Inventory of building demolitions occurring within the City of Philadelp
   \ This includes both demolitions performed by private owners/contractors and by\
   \ the Department of Licenses and Inspections due to dangerous building conditions.\
   \ \r\n\r\nUpdated daily."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-16
 modified: null
 organization: City of Philadelphia
 resources:
@@ -43,6 +43,16 @@ resources:
   format: HTML
   name: L&I Demolitions (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/58dbd271fe779d33cf0e8cad/representationdetails/5e989bd68d478300195737b0/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Building Demolitions (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/li_demolitions/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/li_demolitions/li_demolitions.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Building Demolitions (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/li_demolitions/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/li_demolitions/li_demolitions.pmtiles
 schema: philadelphia
 source: ''
 tags:

@@ -17,7 +17,7 @@ notes: "***Some of the information in the open data files below may not yet refl
   \ on the quality of assessments. \r\n\r\n***This data updates nightly. Please ignore\
   \ the 'created by' date below - the date of August 2015 shows when this webpage,\
   \ not the data, was created.*** "
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-16
 modified: R/P1D
 organization: City of Philadelphia
 resources:
@@ -80,6 +80,16 @@ resources:
   format: HTML
   name: Property Assessment History (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543865f20583086178c4ee5/representationdetails/55d62f07ee9c74144746ccfd/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Philadelphia Properties and Assessment History (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/opa_properties_public/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/opa_properties_public/opa_properties_public.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Philadelphia Properties and Assessment History (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/opa_properties_public/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/opa_properties_public/opa_properties_public.pmtiles
 schema: philadelphia
 source: ''
 tags:

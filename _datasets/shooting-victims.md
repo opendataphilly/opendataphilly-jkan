@@ -9,7 +9,7 @@ maintainer_email: publicsafetygis@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "City-wide shooting victims, including Police Officer-involved shootings"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-16
 modified: null
 organization: City of Philadelphia
 resources:
@@ -41,6 +41,16 @@ resources:
   format: HTML
   name: Shooting Victims (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5719551277d6389f3005a610/representationdetails/5719551277d6389f3005a614/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Shooting Victims (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/shooting_victims/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/shooting_victims/shooting_victims.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Shooting Victims (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/shooting_victims/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/shooting_victims/shooting_victims.pmtiles
 schema: philadelphia
 source: ''
 tags:

@@ -16,7 +16,7 @@ notes: "Violations issued by the Department of Licenses and Inspections in refer
   \ use the API at Carto\u2019s SQL API site and in the Carto guide in the section\
   \ on making calls to the API.**\r\
   \n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-16
 modified: R/P1D
 organization: City of Philadelphia
 resources:
@@ -111,52 +111,87 @@ resources:
   url: https://metadata.phila.gov/#home/datasetdetails/5543ca7a5c4ae4cd66d3ff86/representationdetails/5e99bab227c80700158695b0/
 - description: ''
   format: HTML
+  group: 'L&I Unsafe Buildings'
   name: L&I Unsafe Buildings (Visualization)
   url: https://data.phila.gov/visualizations/li-unsafe/
 - description: ''
   format: CSV
+  group: 'L&I Unsafe Buildings'
   name: L&I Unsafe Buildings (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+unsafe&filename=unsafe&format=csv&skipfields=cartodb_id
 - description: ''
   format: SHP
+  group: 'L&I Unsafe Buildings'
   name: L&I Unsafe Buildings (SHP)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+unsafe&filename=unsafe&format=shp&skipfields=cartodb_id
 - description: ''
   format: GeoJSON
+  group: 'L&I Unsafe Buildings'
   name: L&I Unsafe Buildings (GeoJSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+unsafe&filename=unsafe&format=geojson&skipfields=cartodb_id
 - description: ''
   format: API
+  group: 'L&I Unsafe Buildings'
   name: L&I Unsafe Buildings (API)
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#unsafe
 - description: ''
   format: HTML
+  group: 'L&I Unsafe Buildings'
   name: L&I Unsafe Buildings (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543ca7a5c4ae4cd66d3ff86/representationdetails/5e98b247c4d4770015ca69f7/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'L&I Unsafe Buildings'
+  name: Licenses and Inspections Code Violations - L&I Unsafe Buildings (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_unsafe/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_unsafe/li_unsafe.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'L&I Unsafe Buildings'
+  name: Licenses and Inspections Code Violations - L&I Unsafe Buildings (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_unsafe/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_unsafe/li_unsafe.pmtiles
 - description: ''
   format: HTML
   name: L&I Imminently Dangerous (Visualization)
   url: https://data.phila.gov/visualizations/li-imminently-dangerous/
 - description: ''
   format: CSV
+  group: 'L&I Imminently Dangerous Buildings'
   name: L&I Imminently Dangerous Buildings (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+imm_dang&filename=imm_dang&format=csv&skipfields=cartodb_id
 - description: ''
   format: SHP
+  group: 'L&I Imminently Dangerous Buildings'
   name: L&I Imminently Dangerous Buildings (SHP)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+imm_dang&filename=imm_dang&format=shp&skipfields=cartodb_id
 - description: ''
   format: GeoJSON
+  group: 'L&I Imminently Dangerous Buildings'
   name: L&I Imminently Dangerous Buildings (GeoJSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+imm_dang&filename=imm_dang&format=geojson&skipfields=cartodb_id
 - description: ''
   format: API
+  group: 'L&I Imminently Dangerous Buildings'
   name: L&I Imminently Dangerous Buildings (API)
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#imm_dang
 - description: ''
   format: HTML
+  group: 'L&I Imminently Dangerous Buildings'
   name: L&I Imminently Dangerous Buildings (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543ca7a5c4ae4cd66d3ff86/representationdetails/5e98add33441510015135305/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'L&I Imminently Dangerous Buildings'
+  name: Licenses and Inspections Code Violations - L&I Imminently Dangerous Buildings (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_imm_dang/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_imm_dang/li_imm_dang.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'L&I Imminently Dangerous Buildings'
+  name: Licenses and Inspections Code Violations - L&I Imminently Dangerous Buildings (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_imm_dang/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_imm_dang/li_imm_dang.pmtiles
 - description: ''
   format: CSV
   name: L&I Violation Definition (CSV)
