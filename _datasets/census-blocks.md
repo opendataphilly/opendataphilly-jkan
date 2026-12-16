@@ -22,6 +22,10 @@ metadata_modified: 2026-12-16
 modified: null
 organization: City of Philadelphia
 resources:
+#- description: ''
+#  format: HTML
+#  name: Census Blocks - 2020 (Metadata)
+#  url: MISSING
 - description: ''
   format: CSV
   name: Census Blocks - 2020 (CSV)
