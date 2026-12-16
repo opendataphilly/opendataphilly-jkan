@@ -12,7 +12,7 @@ maintainer_phone:
 notes: 'This is a table listing all of the [Zoning Base District](https://opendataphilly.org/datasets/zoning-base-districts/) Zoning Codes
   and the description of each. The table can be joined via the New_Code field in this table and the Long_Code field in the
   Zoning_BaseDistricts feature class.'
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-15
 modified: null
 organization: City of Philadelphia
 resources:
@@ -28,6 +28,11 @@ resources:
   format: HTML
   name: Zoning Descriptions (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/56b8ba3a0d7b466a5733d482/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: Zoning Descriptions (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/zoning_descriptions/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/zoning_descriptions/zoning_descriptions.parquet
 schema: philadelphia
 source: ''
 tags:

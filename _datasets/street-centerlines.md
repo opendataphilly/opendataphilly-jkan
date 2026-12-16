@@ -15,7 +15,7 @@ notes: "Used citywide as base layer for many purposes/applications. The street c
   \ specifiactions. The Philadelphia Streets Department makes no guarantees as to\
   \ the accuracy of the layer. Associated tables can be found here: https://www.opendataphilly.org/datasets/street-place-names\
   \  \r\nhttps://www.opendataphilly.org/datasets/street-name-alias-list "
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-15
 modified: null
 organization: City of Philadelphia
 resources:
@@ -39,6 +39,16 @@ resources:
   format: HTML
   name: Street Centerlines (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/555f8133f15fcb6c6ed44132/representationdetails/556dd4da3da941e307401194/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Street Centerlines (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/street_centerline/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/street_centerline/street_centerline.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Street Centerlines (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/street_centerline/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/street_centerline/street_centerline.pmtiles
 schema: philadelphia
 source: ''
 tags:

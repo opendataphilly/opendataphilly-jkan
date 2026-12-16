@@ -15,7 +15,7 @@ notes: "City of Philadelphia land use as ascribed to individual parcel boundarie
   \ nine major classifications of land use (2-digit code), and where possible a more\
   \ narrowly defined sub-classification (3-digit code). The land use feature class\
   \ has been field checked and corrected for the following Planning Districts. "
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-15
 modified: null
 organization: City of Philadelphia
 resources:
@@ -63,6 +63,16 @@ resources:
   format: HTML
   name: 2012-2018 Land Use (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543864420583086178c4e74/representationdetails/6679cce2eae40a02d29eb194/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Land Use (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/land_use/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/land_use/land_use.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Land Use (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/land_use/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/land_use/land_use.pmtiles
 schema: philadelphia
 source: ''
 tags:

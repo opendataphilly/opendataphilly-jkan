@@ -11,7 +11,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Planimetric Coverage containing the delineation of buildings or related structure\
   \ outlines that represent the footprints of buildings within the City of Philadelphia."
-metadata_modified: 2026-12-12
+metadata_modified: 2026-12-15
 modified: null
 organization: City of Philadelphia
 resources:
@@ -35,6 +35,16 @@ resources:
   format: HTML
   name: Building Footprints (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543864f20583086178c4ea5/representationdetails/595e8e85ac27025c82c53c7c/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Building Footprints (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/li_building_footprints/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/li_building_footprints/li_building_footprints.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Building Footprints (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/li_building_footprints/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/li_building_footprints/li_building_footprints.pmtiles
 schema: philadelphia
 source: ''
 tags:

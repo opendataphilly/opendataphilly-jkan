@@ -11,7 +11,7 @@ maintainer_link: null
 maintainer_phone: 215-686-5560
 notes: "Line data includes the network of both streets with bike lanes and streets\
   \ considered bicycle-friendly. Also known as the bicycle network. "
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-15
 modified: null
 organization: City of Philadelphia
 resources:
@@ -39,6 +39,16 @@ resources:
   format: HTML
   name: Bike Network (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543867620583086178c4f44/representationdetails/55438ac89b989a05172d0d77/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Bike Network (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/bike_network/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/bike_network/bike_network.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Bike Network (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/bike_network/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/bike_network/bike_network.pmtiles
 schema: philadelphia
 source: ''
 tags:
