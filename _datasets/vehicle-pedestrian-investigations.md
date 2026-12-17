@@ -14,7 +14,7 @@ notes: "Police investigations of pedestrians and vehicles from the Philadelphia 
   can't use the API and you have trouble downloading the full CSV or SHP files, we split up the datasets by year. Please be sure to download data for all of the
   years to see the full dataset. You can learn more about how to use the API at [Carto's SQL API site](https://carto.com/developers/sql-api/) and in the
    [Carto guide in the section on making calls to the API](https://carto.com/developers/sql-api/guides/making-calls/).**"
-metadata_modified: 2026-12-15
+metadata_modified: 2026-12-17
 modified: null
 organization: City of Philadelphia
 resources:
@@ -48,153 +48,190 @@ resources:
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#car_ped_stops
 - description: ''
   format: CSV
+  group: '2026'
   name: 2026 Vehicle & Pedestrian Inv.(CSV)
   url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2026.csv.gz
 - description: ''
-  format: CSV
-  name: 2025 Vehicle & Pedestrian Inv.(CSV)
-  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2025.csv.gz
-- description: ''
-  format: CSV
-  name: 2024 Vehicle & Pedestrian Inv.(CSV)
-  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2024.csv.gz
-- description: ''
-  format: CSV
-  name: 2023 Vehicle & Pedestrian Inv.(CSV)
-  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2023.csv.gz
-- description: ''
-  format: CSV
-  name: 2022 Vehicle & Pedestrian Inv.(CSV)
-  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2022.csv.gz
-- description: ''
-  format: CSV
-  name: 2021 Vehicle & Pedestrian Inv.(CSV)
-  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2021.csv.gz
-- description: ''
-  format: CSV
-  name: 2020 Vehicle & Pedestrian Inv. (CSV)
-  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2020.csv.gz
-- description: ''
-  format: CSV
-  name: 2019 Vehicle & Pedestrian Inv. (CSV)
-  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2019.csv.gz
-- description: ''
-  format: CSV
-  name: 2018 Vehicle & Pedestrian Inv. (CSV)
-  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2018.csv.gz
-- description: ''
-  format: CSV
-  name: 2017 Vehicle & Pedestrian Inv. (CSV)
-  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2017.csv.gz
-- description: ''
-  format: CSV
-  name: 2016 Vehicle & Pedestrian Inv. (CSV)
-  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2016.csv.gz
-- description: ''
-  format: CSV
-  name: 2015 Vehicle & Pedestrian Inv. (CSV)
-  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2015.csv.gz
-- description: ''
-  format: CSV
-  name: 2014 Vehicle & Pedestrian Inv. (CSV)
-  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2014.csv.gz
-- description: ''
   format: GeoJSON
+  group: '2026'
   name: 2026 Vehicle & Pedestrian Inv. (GeoJSON)
   url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2026.geojson.gz 
 - description: ''
+  format: CSV
+  group: '2025'
+  name: 2025 Vehicle & Pedestrian Inv.(CSV)
+  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2025.csv.gz
+- description: ''
   format: GeoJSON
+  group: '2025'
   name: 2025 Vehicle & Pedestrian Inv. (GeoJSON)
   url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2025.geojson.gz
 - description: ''
+  format: CSV
+  group: '2024'
+  name: 2024 Vehicle & Pedestrian Inv.(CSV)
+  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2024.csv.gz
+- description: ''
   format: GeoJSON
+  group: '2024'
   name: 2024 Vehicle & Pedestrian Inv. (GeoJSON)
   url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2024.geojson.gz
 - description: ''
-  format: GeoJSON
-  name: 2023 Vehicle & Pedestrian Inv. (GeoJSON)
-  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2023.geojson.gz
-- description: ''
-  format: GeoJSON
-  name: 2022 Vehicle & Pedestrian Inv. (GeoJSON)
-  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2022.geojson.gz
-- description: ''
-  format: GeoJSON
-  name: 2021 Vehicle & Pedestrian Inv. (GeoJSON)
-  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2021.geojson.gz
-- description: ''
-  format: GeoJSON
-  name: 2020 Vehicle & Pedestrian Inv. (GeoJSON)
-  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2020.geojson.gz
-- description: ''
-  format: GeoJSON
-  name: 2019 Vehicle & Pedestrian Inv. (GeoJSON)
-  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2019.geojson.gz
-- description: ''
-  format: GeoJSON
-  name: 2018 Vehicle & Pedestrian Inv. (GeoJSON)
-  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2018.geojson.gz
-- description: ''
-  format: GeoJSON
-  name: 2017 Vehicle & Pedestrian Inv. (GeoJSON)
-  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2017.geojson.gz
-- description: ''
-  format: GeoJSON
-  name: 2016 Vehicle & Pedestrian Inv. (GeoJSON)
-  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2016.geojson.gz
-- description: ''
-  format: GeoJSON
-  name: 2015 Vehicle & Pedestrian Inv. (GeoJSON)
-  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2015.geojson.gz
-- description: ''
-  format: GeoJSON
-  name: 2014 Vehicle & Pedestrian Inv. (GeoJSON)
-  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2014.geojson.gz
-- description: ''
   format: SHP
+  group: '2024'
   name: 2024 Vehicle & Pedestrian Inv. (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=car_ped_stops&format=SHP&skipfields=cartodb_id&q=SELECT%20*%20FROM%20car_ped_stops%20WHERE%20datetimeoccur%20%3E=%20%272024-01-01%27%20AND%20datetimeoccur%20%3C%20%272025-01-01%27
 - description: ''
+  format: CSV
+  group: '2023'
+  name: 2023 Vehicle & Pedestrian Inv.(CSV)
+  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2023.csv.gz
+- description: ''
+  format: GeoJSON
+  group: '2023'
+  name: 2023 Vehicle & Pedestrian Inv. (GeoJSON)
+  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2023.geojson.gz
+- description: ''
   format: SHP
+  group: '2023'
   name: 2023 Vehicle & Pedestrian Inv. (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=car_ped_stops&format=SHP&skipfields=cartodb_id&q=SELECT%20*%20FROM%20car_ped_stops%20WHERE%20datetimeoccur%20%3E=%20%272023-01-01%27%20AND%20datetimeoccur%20%3C%20%272024-01-01%27
 - description: ''
+  format: CSV
+  group: '2022'
+  name: 2022 Vehicle & Pedestrian Inv.(CSV)
+  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2022.csv.gz
+- description: ''
+  format: GeoJSON
+  group: '2022'
+  name: 2022 Vehicle & Pedestrian Inv. (GeoJSON)
+  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2022.geojson.gz
+- description: ''
   format: SHP
+  group: '2022'
   name: 2022 Vehicle & Pedestrian Inv. (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=car_ped_stops&format=SHP&skipfields=cartodb_id&q=SELECT%20*%20FROM%20car_ped_stops%20WHERE%20datetimeoccur%20%3E=%20%272022-01-01%27%20AND%20datetimeoccur%20%3C%20%272023-01-01%27
 - description: ''
+  format: CSV
+  group: '2021'
+  name: 2021 Vehicle & Pedestrian Inv.(CSV)
+  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2021.csv.gz
+- description: ''
+  format: GeoJSON
+  group: '2021'
+  name: 2021 Vehicle & Pedestrian Inv. (GeoJSON)
+  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2021.geojson.gz
+- description: ''
   format: SHP
+  group: '2021'
   name: 2021 Vehicle & Pedestrian Inv. (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=car_ped_stops&format=SHP&skipfields=cartodb_id&q=SELECT%20*%20FROM%20car_ped_stops%20WHERE%20datetimeoccur%20%3E=%20%272021-01-01%27%20AND%20datetimeoccur%20%3C%20%272022-01-01%27
 - description: ''
+  format: CSV
+  group: '2020'
+  name: 2020 Vehicle & Pedestrian Inv. (CSV)
+  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2020.csv.gz
+- description: ''
+  format: GeoJSON
+  group: '2020'
+  name: 2020 Vehicle & Pedestrian Inv. (GeoJSON)
+  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2020.geojson.gz
+- description: ''
   format: SHP
+  group: '2020'
   name: 2020 Vehicle & Pedestrian Inv. (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=car_ped_stops&format=shp&skipfields=cartodb_id&q=SELECT%20*%20FROM%20car_ped_stops%20WHERE%20datetimeoccur%20%3E=%20%272020-01-01%27%20AND%20datetimeoccur%20%3C%20%272021-01-01%27
 - description: ''
+  format: CSV
+  group: '2019'
+  name: 2019 Vehicle & Pedestrian Inv. (CSV)
+  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2019.csv.gz
+- description: ''
+  format: GeoJSON
+  group: '2019'
+  name: 2019 Vehicle & Pedestrian Inv. (GeoJSON)
+  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2019.geojson.gz
+- description: ''
   format: SHP
+  group: '2019'
   name: 2019 Vehicle & Pedestrian Inv. (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=car_ped_stops&format=shp&skipfields=cartodb_id&q=SELECT%20*%20FROM%20car_ped_stops%20WHERE%20datetimeoccur%20%3E=%20%272019-01-01%27%20AND%20datetimeoccur%20%3C%20%272020-01-01%27
 - description: ''
+  format: CSV
+  group: '2018'
+  name: 2018 Vehicle & Pedestrian Inv. (CSV)
+  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2018.csv.gz
+- description: ''
+  format: GeoJSON
+  group: '2018'
+  name: 2018 Vehicle & Pedestrian Inv. (GeoJSON)
+  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2018.geojson.gz
+- description: ''
   format: SHP
+  group: '2018'
   name: 2018 Vehicle & Pedestrian Inv. (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=car_ped_stops&format=shp&skipfields=cartodb_id&q=SELECT%20*%20FROM%20car_ped_stops%20WHERE%20datetimeoccur%20%3E=%20%272018-01-01%27%20AND%20datetimeoccur%20%3C%20%272019-01-01%27
 - description: ''
+  format: CSV
+  group: '2017'
+  name: 2017 Vehicle & Pedestrian Inv. (CSV)
+  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2017.csv.gz
+- description: ''
+  format: GeoJSON
+  group: '2017'
+  name: 2017 Vehicle & Pedestrian Inv. (GeoJSON)
+  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2017.geojson.gz
+- description: ''
   format: SHP
+  group: '2017'
   name: 2017 Vehicle & Pedestrian Inv. (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=car_ped_stops&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM car_ped_stops WHERE datetimeoccur >= '2017-01-01' AND datetimeoccur < '2018-01-01'
 - description: ''
+  format: CSV
+  group: '2016'
+  name: 2016 Vehicle & Pedestrian Inv. (CSV)
+  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2016.csv.gz
+- description: ''
+  format: GeoJSON
+  group: '2016'
+  name: 2016 Vehicle & Pedestrian Inv. (GeoJSON)
+  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2016.geojson.gz
+- description: ''
   format: SHP
+  group: '2016'
   name: 2016 Vehicle & Pedestrian Inv. (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=car_ped_stops&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM car_ped_stops WHERE datetimeoccur >= '2016-01-01' AND datetimeoccur < '2017-01-01'
 - description: ''
+  format: CSV
+  group: '2015'
+  name: 2015 Vehicle & Pedestrian Inv. (CSV)
+  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2015.csv.gz
+- description: ''
+  format: GeoJSON
+  group: '2015'
+  name: 2015 Vehicle & Pedestrian Inv. (GeoJSON)
+  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2015.geojson.gz
+- description: ''
   format: SHP
+  group: '2015'
   name: 2015 Vehicle & Pedestrian Inv. (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=car_ped_stops&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM car_ped_stops WHERE datetimeoccur >= '2015-01-01' AND datetimeoccur < '2016-01-01'
 - description: ''
+  format: CSV
+  group: '2014'
+  name: 2014 Vehicle & Pedestrian Inv. (CSV)
+  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2014.csv.gz
+- description: ''
+  format: GeoJSON
+  group: '2014'
+  name: 2014 Vehicle & Pedestrian Inv. (GeoJSON)
+  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2014.geojson.gz
+- description: ''
   format: SHP
+  group: '2014'
   name: 2014 Vehicle & Pedestrian Inv. (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=car_ped_stops&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM car_ped_stops WHERE datetimeoccur >= '2014-01-01' AND datetimeoccur < '2015-01-01'
