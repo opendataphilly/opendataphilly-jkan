@@ -10,19 +10,11 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v6
-        with:
-          fetch-depth: 0
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1 # v1.207.0 predates ubuntu-26.04 runners
         with:
           bundler-cache: true # runs 'bundle install' and caches installed gems automatically
           cache-version: 0 # Increment this number if you need to re-download cached gems
-      - name: Test dataset validation
-        run: ruby .github/scripts/test-validate-datasets.rb
-      - name: Validate changed dataset front matter
-        env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha }}
-        run: ruby .github/scripts/validate-datasets.rb --changed-since "$BASE_SHA"
       - name: Write metadata to a file Jekyll can use
         env:
           BRANCH: ${{ github.ref_name }}

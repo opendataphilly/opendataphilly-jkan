@@ -176,6 +176,7 @@ exclude:
   - vendor
   - node_modules
   - scripts/src
+  - scripts/python
   - package.json
   - package-lock.json
   - README.md
