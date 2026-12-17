@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Environment
 license: City of Philadelphia License
@@ -8,7 +8,7 @@ maintainer_email: max.steinbrenner@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "Big Belly brand waste baskets maintained/collected by the City of Philadelphia."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

@@ -2,7 +2,7 @@
 area_of_interest: Philadelphia
 category:
 - Arts / Culture / History
-created: '2014-12-08T22:53:07.053906'
+created: '2014-12-08'
 license: License Not Specified
 maintainer: Flickr
 maintainer_email: null

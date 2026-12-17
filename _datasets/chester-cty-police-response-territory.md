@@ -4,14 +4,14 @@ category:
 - Public Safety
 - Health / Human Services
 created: '2025-03-21'
-license: null
+license: Chester County GIS Data Usage Policy
 maintainer: Chester County GIS
 maintainer_email: gis@chesco.org
 maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/
 maintainer_phone: null
 metadata_modified: '2025-03-21'
 modified: '2025-04-10'
-notes: ''
+notes: Police Emergency Service Zones and Territories for Chester County, PA
 organization: Chester County GIS
 resources:
 - format: CSV

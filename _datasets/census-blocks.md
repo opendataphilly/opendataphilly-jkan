@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Boundaries
 - Economy
@@ -11,14 +11,14 @@ category:
 license: City of Philadelphia License
 maintainer: ''
 maintainer_email: 'darshna.patel@phila.gov'
-maintainer_link: http://www.philaplanning.org
+maintainer_link: null
 maintainer_phone: 215-683-4600
 notes: "The basic unit of aggregation published by the US Census Bureau.  Population\
   \ statistics published for redistricting are distributed at the block level.  In\
   \ an urban area, this corresponds to approximately one city block.  This block map\
   \ has been altered to improve accuracy and align with the City of Philadelphia's\
   \ street centerline.\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Public Safety
 license: City of Philadelphia License
@@ -7,7 +7,7 @@ maintainer: null
 maintainer_email: "henry.bernberg@phila.gov"
 maintainer_link: null
 maintainer_phone: null
-metadata_modified: '2026-03-28'
+metadata_modified: 2026-12-13
 modified: null
 notes: "The number of 911 calls received categorized by priority and aggregated into hex bins. \
   The hex bins have an average side length of 1,743 ft and an area of 0.29 square miles."

@@ -16,26 +16,26 @@ notes: "The 2017 Community Health Assessment datasets are a snapshot in time and
   \ informing local public health programs, policies, and partnerships. The CHA included\
   \ indicators reflecting health behaviors, health conditions, health care factors,\
   \ and social and environmental determinants of health."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
 - description: ''
   format: CSV
   name: 2017 Planning Districts (CSV)
-  url: https://github.com/CityOfPhiladelphia/community-health-explorer/raw/gh-pages/_data/2017/planning_district.csv
+  url: https://raw.githubusercontent.com/CityOfPhiladelphia/community-health-explorer/gh-pages/_data/2017/planning_district.csv
 - description: ''
   format: CSV
   name: 2017 Citywide Disparity (CSV)
-  url: https://github.com/CityOfPhiladelphia/community-health-explorer/raw/gh-pages/_data/2017/racial_disparity.csv
+  url: https://raw.githubusercontent.com/CityOfPhiladelphia/community-health-explorer/gh-pages/_data/2017/racial_disparity.csv
 - description: ''
   format: CSV
   name: 2017 Citywide Over Time (CSV)
-  url: https://github.com/CityOfPhiladelphia/community-health-explorer/raw/gh-pages/_data/2017/citywide_over_time.csv
+  url: https://raw.githubusercontent.com/CityOfPhiladelphia/community-health-explorer/gh-pages/_data/2017/citywide_over_time.csv
 - description: ''
   format: CSV
   name: 2017 10 Largest US Cities Comparison (CSV)
-  url: https://github.com/CityOfPhiladelphia/community-health-explorer/raw/gh-pages/_data/2017/top_10_cities.csv
+  url: https://raw.githubusercontent.com/CityOfPhiladelphia/community-health-explorer/gh-pages/_data/2017/top_10_cities.csv
 - description: ''
   format: HTML
   name: Community Health Assessment (Metadata)

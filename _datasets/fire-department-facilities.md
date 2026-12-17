@@ -5,11 +5,10 @@ category:
 license: City of Philadelphia License
 maintainer: ''
 maintainer_email: 'andrew.newell@phila.gov'
-maintainer_link: http://www.phila.gov/fire/
+maintainer_link: null
 maintainer_phone: null
-notes: "Locations of Philadelphia Fire Department stations. Data originates from the\
-  \ City of Philadelphia Fire Department.\r\n\r\n"
-metadata_modified: null
+notes: "Locations of Philadelphia Fire Department stations. Data originates from the City of Philadelphia Fire Department."
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -39,5 +38,5 @@ tags:
 - Fire Department
 time_period: null
 title: Fire Department Facilities
-usage: Public Use; Free
+usage: Public Use
 ---

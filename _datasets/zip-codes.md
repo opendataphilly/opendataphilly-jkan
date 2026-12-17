@@ -1,16 +1,16 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Boundaries
 license: City of Philadelphia License
 maintainer: Max Steinbrenner
 maintainer_email: max.steinbrenner@phila.gov
-maintainer_link: http://www.philaplanning.org
+maintainer_link: null
 maintainer_phone: 215-686-8287
 notes: "The purpose of this dataset is to represent the Zip Code areas for the City\
   \ of Philadelphia.  The edges of Zip Codes are slightly modified for logical and\
   \ cartographic purposes.\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -60,5 +60,5 @@ tags:
 - Streets Department
 time_period: null
 title: Zip Codes
-usage: Public use
+usage: Public Use
 ---

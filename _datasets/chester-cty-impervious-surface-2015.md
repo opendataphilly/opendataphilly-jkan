@@ -5,14 +5,17 @@ category:
 - Real Estate / Land Records
 - Boundaries
 created: '2021-09-08'
-license: null
+license: Chester County GIS Data Usage Policy
 maintainer: Chester County GIS
 maintainer_email: gis@chesco.org
 maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/
 maintainer_phone: null
 metadata_modified: '2021-09-08'
 modified: '2021-09-08'
-notes: ''
+notes: 'This dataset contains impervious landbase features updated using digital orthoimagery
+  acquired in 2015 by the Delaware Valley Regional Regional Planning Commission (DVRPC)
+  and its partners. This is an update of existing features originally captured in
+  2013 using 2010 orthoimagery. '
 organization: Chester County GIS
 resources:
 - format: CSV

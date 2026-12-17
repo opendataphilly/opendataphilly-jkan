@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Economy
 - Planning / Zoning
@@ -11,7 +11,7 @@ maintainer_phone: null
 notes: "This table provides review times for L&I plan reviews. This does not reflect total permit review times,
   only L&I-specific review times. Total review times are affected by factors outside of L&I's control. Note that
   review times are delayed on permits with variances, so records where variance = 'Y' show longer review periods."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: R/P1D
 organization: City of Philadelphia
 resources:

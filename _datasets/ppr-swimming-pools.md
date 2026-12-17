@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Environment
 - Parks / Recreation
@@ -9,7 +9,7 @@ maintainer_email: chris.park@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "The location of swimming pools in Philadelphia run by Parks and Recreation."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -32,7 +32,7 @@ resources:
 - description: ''
   format: HTML
   name: PPR Swimming Pools (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5d35e6b36d677c001141e1f3/representationdetails/5d35e6b46d677c001141e1f7/
+  url: https://metadata.phila.gov/#home/datasetdetails/5d35e6b36d677c001141e1f3/representationdetails/5d35e6b46d677c001141e1f7/
 schema: philadelphia
 source: ''
 tags:

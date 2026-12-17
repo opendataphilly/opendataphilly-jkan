@@ -1,8 +1,8 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Transportation
-created: '2015-06-02T18:32:53.895509'
+created: '2015-06-02'
 license: City of Philadelphia License
 maintainer: ''
 maintainer_email: ''
@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: Trouble downloading or have questions about this City dataset? Visit the [OpenDataPhilly
   Discussion Group](http://www.phila.gov/data/discuss/)
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -25,7 +25,7 @@ resources:
 - description: ''
   format: HTML
   name: Active Residential Parking Permits Metadata
-  url: http://metadata.phila.gov/#home/datasetdetails/556dfd5f6c7888b92ed5a363/
+  url: https://metadata.phila.gov/#home/datasetdetails/556dfd5f6c7888b92ed5a363/
 schema: philadelphia
 source: ''
 tags:

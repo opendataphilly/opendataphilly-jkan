@@ -1,13 +1,12 @@
 ---
-area_of_interest: Delaware Valley (Camden; Gloucester; Mercer; Bucks; Chester; Delaware;
-  Montgomery; Philadelphia counties)
+area_of_interest: Delaware Valley
 category:
 - Transportation
-created: '2014-12-08T22:13:13.063910'
+created: '2014-12-08'
 license: License Not Specified
-maintainer: ''
+maintainer: null
 maintainer_email: chenry@dvrpc.org
-maintainer_link: http://www.dvrpc.org/Traffic/
+maintainer_link: null
 maintainer_phone: 215-592-1800
 notes: 'Traffic Count Viewer is an online mapping application, which users can use
   to explore traffic count reports in different locations within the Delaware Valley,
@@ -21,14 +20,14 @@ notes: 'Traffic Count Viewer is an online mapping application, which users can u
   are available for export in multiple formats (including basic .doc and .rtf outputs.)
   Traffic count data is collected by the Delaware Valley Regional Planning Commission
   and other agencies. '
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: Delaware Valley Regional Planning Commission (DVRPC)
 resources:
 - description: ''
   format: HTML
   name: Traffic Count Viewer
-  url: http://www.dvrpc.org/webmaps/trafficcounts/
+  url: https://www.dvrpc.org/webmaps/trafficcounts/
 schema: philadelphia
 source: ''
 tags:
@@ -40,5 +39,5 @@ tags:
 - vehicle
 time_period: null
 title: DVRPC Traffic Count Viewer
-usage: Public Use; Free
+usage: Public Use
 ---

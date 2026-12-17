@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category: 
 - Economy
 - Real Estate / Land Records
@@ -12,22 +12,22 @@ notes: "This dataset contains details and locations related to investigations co
   a program run by the Department of Licenses and Inspections Quality of Life and the Commerce Department. The program educates businesses on the
   law, ensures the businesses have the proper licenses and permits, and tells the businesses to fix any issues that are not meeting the standards
   required in Philadelphia. Learn more at [Philly Stat 360](https://philly-stat-360.phila.gov/pages/bee~)"
-metadata_modified: null
+metadata_modified: 2026-12-12
 modified: R/P1D
 organization: City of Philadelphia
 resources:
 - description: ''
   format: CSV
   name: L&I BEE Case Inspections (CSV)
-  url: https://hub.arcgis.com/api/v3/datasets/3780533d9caa44cc8f29361a5c33299c_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
+  url: https://hub.arcgis.com/api/v3/datasets/b4a99f4f5b17449488e7390a5294d209_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
 - description: ''
   format: SHP
   name: L&I BEE Case Inspections (SHP)
-  url: https://hub.arcgis.com/api/v3/datasets/3780533d9caa44cc8f29361a5c33299c_0/downloads/data?format=shp&spatialRefId=3857&where=1%3D1
+  url: https://hub.arcgis.com/api/v3/datasets/b4a99f4f5b17449488e7390a5294d209_0/downloads/data?format=shp&spatialRefId=3857&where=1%3D1
 - description: ''
-  format: SHP
+  format: GeoJSON
   name: L&I BEE Case Inspections (GeoJSON)
-  url: https://hub.arcgis.com/api/v3/datasets/3780533d9caa44cc8f29361a5c33299c_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
+  url: https://hub.arcgis.com/api/v3/datasets/b4a99f4f5b17449488e7390a5294d209_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
 - description: ''
   format: API
   name: L&I BEE Case Inspections (API)
@@ -40,6 +40,9 @@ schema: philadelphia
 source: ''
 tags:
 - Department of Licenses and Inspections
+- Commerce Department
+- business
+- law
 time_period: null
 title: 'Licenses and Inspections: BEE Case Inspections'
 usage: null

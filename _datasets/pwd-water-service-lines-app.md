@@ -27,5 +27,5 @@ tags:
 - water quality
 time_period: null
 title: Water Service Lines
-usage: Public Use; Free
+usage: Public Use
 ---

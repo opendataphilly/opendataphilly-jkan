@@ -18,7 +18,7 @@ notes: "This represents all service and information requests since December 8th,
   \ links to access this data. You can learn more about how to use the API at [Carto\u2019\
   s SQL API site](https://carto.com/developers/sql-api/)  and in the [CARTO guide\
   \ in the section on making calls to the API](https://carto.com/developers/sql-api/guides/making-calls/).**"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: R/P1D
 organization: City of Philadelphia
 resources:
@@ -177,7 +177,7 @@ resources:
 - description: ''
   format: HTML
   name: 311 Requests (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543864d20583086178c4e98/representationdetails/5762e19fa237544b2ecfe722/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543864d20583086178c4e98/representationdetails/5762e19fa237544b2ecfe722/
 schema: philadelphia
 source: ''
 tags: 

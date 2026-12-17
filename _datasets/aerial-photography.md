@@ -10,7 +10,7 @@ maintainer_email: brian.ivey@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "Data includes aerial photography of the City of Philadelphia."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -151,10 +151,6 @@ resources:
   name: 2017 Aerial Photography Tile Index (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Tile_Index_2017_3in/FeatureServer
 - description: ''
-  format: HTML
-  name: 2017 Aerial Photography Tile Index (Metadata)
-  url: https://metadata.phila.gov/#home/datasetdetails/5543864c20583086178c4e94/representationdetails/5b92dbe3a412c70a59599b7c/
-- description: ''
   format: TIFF
   name: 2016 Aerial Photography (TIFF images)
   url: https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=1020
@@ -174,10 +170,6 @@ resources:
   format: API
   name: 2016 Aerial Photography Tile Index (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Tile_Index_2016_3in/FeatureServer
-- description: ''
-  format: HTML
-  name: 2016 Aerial Photography Tile Index (Metadata)
-  url: https://metadata.phila.gov/#home/datasetdetails/5543864c20583086178c4e94/representationdetails/5b92db5aa7ba452d034c776e/
 - description: ''
   format: TIFF
   name: 2015 Aerial Photography (TIFF images)
@@ -526,7 +518,7 @@ resources:
 - description: ''
   format: HTML
   name: Aerial Photography (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543864c20583086178c4e94/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543864c20583086178c4e94/
 schema: philadelphia
 source: ''
 tags:

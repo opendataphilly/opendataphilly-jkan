@@ -41,5 +41,5 @@ tags:
 - Opioids
 time_period: null
 title: Overdose deaths and outreach by ZIP code
-usage: Public Use; Free
+usage: Public Use
 ---

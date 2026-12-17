@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Public Safety
 - Transportation
@@ -8,7 +8,7 @@ maintainer: null
 maintainer_email: "michael.matela@phila.gov"
 maintainer_link: null
 maintainer_phone: null
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 notes: "Count of traffic calming devices aggregated into hex bins for visualization for Philly Stat 360."
 organization: City of Philadelphia

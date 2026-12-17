@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Economy
 license: City of Philadelphia License
@@ -10,14 +10,14 @@ maintainer_phone: null
 notes: "A database of all Minority/Women/Disable Owned (MWD) owned businesses that\
   \ are registered with the City of Philadelphia's Office of Economic Opportunity\
   \ (OEO)."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
 - description: ''
   format: HTML
   name: OEO Search App (Application)
-  url: https://phila.mwdsbe.com/
+  url: https://phila.sbecompliance.com/
 - description: ''
   format: CSV
   name: Registered MWD Owned Businesses (CSV)

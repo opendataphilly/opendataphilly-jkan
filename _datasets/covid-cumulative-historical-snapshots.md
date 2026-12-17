@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Economy
 - Health / Human Services
@@ -14,9 +14,9 @@ notes: COVID datasets are now a snapshot in time from 2020 - December 2024.
   accumulated into historical data sets of the daily snapshots collected. The cases
   and deaths by date, zip code, and age/sex are accumulated since 6/4/2020. Cases
   and death by race and hospitalizations are accumulated since 8/15/2020. Data is
-  collected from the City's data published at https://www.opendataphilly.org/showcase/philadelphia-covid-19-information
+  collected from the City's data published at https://www.phila.gov/programs/coronavirus-disease-2019-covid-19/
   through a daily scrape of the web site.
-metadata_modified: null
+metadata_modified: 2026-12-15
 modified: null
 organization: Ambient Point
 resources:
@@ -81,7 +81,7 @@ resources:
   name: 2020 - 2024 COVID-19 Hospitalizations by Zipcode
   url: https://github.com/ambientpointcorp/covid19-philadelphia/tree/master/hospitalizations_by_zipcode
 schema: philadelphia
-source: https://www.opendataphilly.org/showcase/philadelphia-covid-19-information
+source: https://www.phila.gov/programs/coronavirus-disease-2019-covid-19/
 tags:
 - public health
 time_period: null

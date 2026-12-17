@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Environment
 - Real Estate / Land Records
@@ -12,7 +12,7 @@ notes: "This dataset contains annual building and performance data for those pro
   \ required to report. Property data is pulled from the Office of Property Assessment.\
   \ Energy and water data is self-reported by building owners using the EPA Portfolio\
   \ Manager tool. This data will be updated annually.\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -136,7 +136,7 @@ resources:
 - description: ''
   format: API
   name: ' 2022 Properties Not Reported (API)'
-  url: 	https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Properties_Not_Reported_2022/FeatureServer/0/query?outFields=*&where=1%3D1
+  url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Properties_Not_Reported_2022/FeatureServer/0/query?outFields=*&where=1%3D1
 - description: ''
   format: HTML
   name: 2022 Properties Not Reported (Metadata)
@@ -300,7 +300,7 @@ resources:
 - description: ''
   format: HTML
   name: 2018 Properties Not Reported (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543865220583086178c4eb2/representationdetails/5df00609abae000015f05d5f/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543865220583086178c4eb2/representationdetails/5df00609abae000015f05d5f/
 - description: ''
   format: CSV
   name: 2017 Properties Reported (CSV)
@@ -340,7 +340,7 @@ resources:
 - description: ''
   format: HTML
   name: 2017 Properties Not Reported (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543865220583086178c4eb2/representationdetails/5be5db39186a021cb4cb595b/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543865220583086178c4eb2/representationdetails/5be5db39186a021cb4cb595b/
 - description: ''
   format: CSV
   name: 2016 Properties Reported (CSV)
@@ -360,7 +360,7 @@ resources:
 - description: ''
   format: HTML
   name: 2016 Properties Reported (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543865220583086178c4eb2/representationdetails/59f0a3d49b418b4b8056ba87/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543865220583086178c4eb2/representationdetails/59f0a3d49b418b4b8056ba87/
 - description: ''
   format: CSV
   name: 2016 Properties Not Reported (CSV)
@@ -380,7 +380,7 @@ resources:
 - description: ''
   format: HTML
   name: 2016 Properties Not Reported (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543865220583086178c4eb2/representationdetails/59f347fa90674b4b96e21e8b/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543865220583086178c4eb2/representationdetails/59f347fa90674b4b96e21e8b/
 - description: ''
   format: CSV
   name: 2015 Properties Reported (CSV)
@@ -400,7 +400,7 @@ resources:
 - description: ''
   format: HTML
   name: 2015 Properties Reported (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543865220583086178c4eb2/representationdetails/59b83b64aec9593d1300fdcd/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543865220583086178c4eb2/representationdetails/59b83b64aec9593d1300fdcd/
 - description: ''
   format: CSV
   name: 2015 Properties Not Reported (CSV)
@@ -420,7 +420,7 @@ resources:
 - description: ''
   format: HTML
   name: 2015 Properties Not Reported (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543865220583086178c4eb2/representationdetails/59b842e8135e434164aa8e1b/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543865220583086178c4eb2/representationdetails/59b842e8135e434164aa8e1b/
 - description: ''
   format: CSV
   name: 2014 Properties Reported (CSV)
@@ -440,7 +440,7 @@ resources:
 - description: ''
   format: HTML
   name: 2014 Properties Reported (Metadata)
-  url: http://cityofphiladelphia.github.io/metadata-catalog/#home/datasetdetails/5543865220583086178c4eb2/representationdetails/563a118a48849f2d3bae3518/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543865220583086178c4eb2/representationdetails/563a118a48849f2d3bae3518/
 - description: ''
   format: CSV
   name: 2014 Properties Not Reported (CSV)
@@ -460,7 +460,7 @@ resources:
 - description: ''
   format: HTML
   name: 2014 Properties Not Reported (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543865220583086178c4eb2/representationdetails/563a665f50972cc83e4ec2ee/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543865220583086178c4eb2/representationdetails/563a665f50972cc83e4ec2ee/
 - description: ''
   format: CSV
   name: 2013 Properties Reported (CSV)
@@ -480,7 +480,7 @@ resources:
 - description: ''
   format: HTML
   name: 2013 Properties Reported (Metadata)
-  url: http://cityofphiladelphia.github.io/metadata-catalog/#home/datasetdetails/5543865220583086178c4eb2/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543865220583086178c4eb2/
 - description: ''
   format: CSV
   name: 2013 Properties Not Reported (CSV)
@@ -500,7 +500,7 @@ resources:
 - description: ''
   format: HTML
   name: 2013 Properties Not Reported (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543865220583086178c4eb2/representationdetails/559305dedf3100a66b20774c/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543865220583086178c4eb2/representationdetails/559305dedf3100a66b20774c/
 schema: philadelphia
 source: ''
 tags:

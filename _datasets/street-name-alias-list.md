@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Planning / Zoning
 - Real Estate / Land Records
@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Table to display street names which have aliased street names associated with\
   \ them."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -25,7 +25,7 @@ resources:
 - description: ''
   format: HTML
   name: Street Name Alias List (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/555f8134f15fcb6c6ed44137/representationdetails/56004525cb3762684f57a3b0/
+  url: https://metadata.phila.gov/#home/datasetdetails/555f8134f15fcb6c6ed44137/representationdetails/56004525cb3762684f57a3b0/
 schema: philadelphia
 source: ''
 tags:

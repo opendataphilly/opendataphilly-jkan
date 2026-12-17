@@ -1,9 +1,9 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category: 
 - Planning / Zoning
 - Real Estate / Land Records
-created: '2016-09-22T18:07:28.682465'
+created: '2016-09-22'
 license: City of Philadelphia License
 maintainer: ligisteam@phila.gov
 maintainer_email: LIGISTEAM@phila.gov
@@ -12,14 +12,14 @@ maintainer_phone: null
 notes: "Address, date of abatement, and more for properties that have been cleaned\
   \ and sealed by the L&I Clean & Seal Unit.\r\n\r\n\r\
   \n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: R/P1D
 organization: City of Philadelphia
 resources:
 - description: ''
   format: HTML
   name: L&I Clean and Seal (Visualization)
-  url: https://data.phila.gov/visualizations/li-clean-seal
+  url: https://data.phila.gov/visualizations/li-clean-seal/
 - description: ''
   format: CSV
   name: L&I Clean and Seal (CSV)

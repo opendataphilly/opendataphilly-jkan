@@ -14,14 +14,14 @@ notes: Philadelphia Public Art @philart.net includes photographs, descriptive in
   exhibits. A search function is also available. An read-only, RESTful JSON API provides 
   access to art and collections. The site is not affiliated with
   any non-profit, public, or governmental arts organization.
-metadata_modified: '2026-08-06'
+metadata_modified: 2026-12-13
 modified: null
 organization: Philart.net
 resources:
 - description: ''
   format: HTML
   name: Philadelphia Public Art @philart.net
-  url: http://philart.net/
+  url: https://www.philart.net/
 - description: 'Documentation page for the Philadelphia Public Art API'
   format: HTML
   name: Philadelphia Public Art API Documentation

@@ -1,8 +1,8 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category: 
 - Public Safety
-created: '2018-03-25T22:50:41.004949'
+created: '2018-03-25'
 license: License Not Specified
 maintainer: ''
 maintainer_email: ''
@@ -21,8 +21,8 @@ notes: "Late last year, the City of Philadelphia began posting online certain da
   \ indicate the month that the files in question were uploaded by the City. In other\
   \ words, the file labeled \"Complaints Against Police March 2018 Data\" was uploaded\
   \ by the City in March 2018 before being replaced the next month.\r\n\r\nThe original\
-  \ data are available here: https://www.opendataphilly.org/datasets/police-complaints"
-metadata_modified: null
+  \ data are available here: https://www.opendataphilly.org/datasets/complaints-against-police"
+metadata_modified: 2026-12-15
 modified: null
 organization: Philly Declaration
 resources:

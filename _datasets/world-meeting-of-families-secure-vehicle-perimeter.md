@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category: 
 - Public Safety
 - Transportation
@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Secure vehicle perimeter for the 2015 World Meeting of Families in Philadelphia,\
   \ PA."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -33,7 +33,7 @@ resources:
 - description: ''
   format: HTML
   name: WMoF Secure Vehicle Perimeter (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/55e0bb7fa08fd3ab7a6bcd25/representationdetails/55e0bc1fa08fd3ab7a6bcd2c/
+  url: https://metadata.phila.gov/#home/datasetdetails/55e0bb7fa08fd3ab7a6bcd25/representationdetails/55e0bc1fa08fd3ab7a6bcd2c/
 schema: philadelphia
 source: ''
 tags:

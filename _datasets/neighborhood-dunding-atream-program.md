@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Economy
 - Environment
@@ -11,7 +11,7 @@ maintainer_phone: null
 notes: 'This data reflects the businesses that received grant funding through the Neighborhood Funding Stream Program. 
   The program is administered and funded by the Philadelphia Department of Commerce to support businesses. Grants are 
   designed for commercial development, beautification, and financial empowerment opportunities.'
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

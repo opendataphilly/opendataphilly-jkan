@@ -9,7 +9,7 @@ maintainer_email: 'ppr.gis@phila.gov'
 maintainer_link: null
 maintainer_phone: null
 notes: "A comprehensive inventory of all trees within the limits of the City of Philadelphia. This dataset is a snapshot in time from 2021 and will update yearly."
-metadata_modified: '2026-11-05'
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -132,7 +132,7 @@ resources:
 - description: ""
   format: HTML
   name: 2021 Philadelphia Street Tree Inventory (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/57a0e1d5aa8882104134830e/representationdetails/57a0e1d6aa88821041348312/
+  url: https://metadata.phila.gov/#home/datasetdetails/57a0e1d5aa8882104134830e/representationdetails/57a0e1d6aa88821041348312/
 schema: philadelphia
 source: ''
 tags:

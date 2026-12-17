@@ -1,9 +1,9 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category: 
 - Planning / Zoning
 - Real Estate / Land Records
-created: '2016-09-22T16:17:08.376879'
+created: '2016-09-22'
 license: City of Philadelphia License
 maintainer: ligisteam@phila.gov
 maintainer_email: LIGISTEAM@phila.gov
@@ -16,14 +16,14 @@ notes: "All investigations completed on a property with property maintenance vio
   \ the API links to access this data. You can learn more about how to use the API\
   \ at Carto\u2019s SQL API site and in the Carto guide in the section on making calls\
   \ to the API.**"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: R/P1D
 organization: City of Philadelphia
 resources:
 - description: ''
   format: HTML
   name: L&I Inspections (Visualization)
-  url: https://data.phila.gov/visualizations/li-inspections
+  url: https://data.phila.gov/visualizations/li-inspections/
 - description: ''
   format: CSV
   name: L&I Case investigations - 2019 to present (CSV)

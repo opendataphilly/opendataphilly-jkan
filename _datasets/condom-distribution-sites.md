@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Health / Human Services
 license: City of Philadelphia License
@@ -9,7 +9,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Street location and hours of stores and organizations that distribute PDPH\
   \ Freedom Condom-branded condoms."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

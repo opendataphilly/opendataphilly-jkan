@@ -2,7 +2,7 @@
 area_of_interest: City of Philadelphia
 category:
 - Real Estate / Land Records
-created: '2014-12-08T22:08:45.966395'
+created: '2014-12-08'
 license: License Not Specified
 maintainer: null
 maintainer_email: ''
@@ -14,18 +14,18 @@ notes: 'Searchable online database of homes for sale, rent, and not currently on
   specifications, pricing, and keyword. Registration allows for favorite listing saving,
   customized property e-mail alerts, and other privileges. Users can also access real-estate
   listing data through an API. '
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: Zillow
 resources:
 - description: ''
   format: HTML
   name: Zillow (Phila. only)
-  url: http://www.zillow.com/homes/Philadelphia-County-PA/
+  url: https://www.zillow.com/philadelphia-county-pa/
 - description: ''
   format: HTML
   name: Zillow API Documentation
-  url: http://www.zillow.com/howto/api/APIOverview.htm
+  url: https://www.zillowgroup.com/developers/
 schema: philadelphia
 source: null
 tags: 

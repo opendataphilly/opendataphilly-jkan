@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Parks / Recreation
 - Planning / Zoning
@@ -11,7 +11,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: Locations and boundaries for properties that Philadelphia Parks and Recreation
   (PPR) has responsibility for or has a distinct role in the maintenance or management.
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,7 +34,7 @@ resources:
 - description: ''
   format: HTML
   name: PPR Properties (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5dc1aeb93741fa001504b10b/representationdetails/5dc1aeb93741fa001504b10f/
+  url: https://metadata.phila.gov/#home/datasetdetails/5dc1aeb93741fa001504b10b/representationdetails/5dc1aeb93741fa001504b10f/
 schema: philadelphia
 source: ''
 tags:

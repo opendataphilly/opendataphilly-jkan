@@ -1,8 +1,8 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Transportation
-created: '2015-06-02T18:35:01.828590'
+created: '2015-06-02'
 license: City of Philadelphia License
 maintainer: ''
 maintainer_email: ''
@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: Trouble downloading or have questions about this City dataset? Visit the [OpenDataPhilly
   Discussion Group](http://www.phila.gov/data/discuss/)
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -33,7 +33,7 @@ resources:
 - description: ''
   format: HTML
   name: Residential Parking Permit Blocks Metadata
-  url: http://metadata.phila.gov/#home/datasetdetails/556dfd836c7888b92ed5a367/representationdetails/556dfe215b3f4fa164630a33/
+  url: https://metadata.phila.gov/#home/datasetdetails/556dfd836c7888b92ed5a367/representationdetails/556dfe215b3f4fa164630a33/
 schema: philadelphia
 source: ''
 tags:

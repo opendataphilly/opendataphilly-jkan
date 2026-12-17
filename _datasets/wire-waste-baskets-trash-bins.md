@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category: 
 - Environment
 license: City of Philadelphia License
@@ -8,7 +8,7 @@ maintainer_email: max.steinbrenner@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "Non Big Belly waste baskets maintained/collected by the City of Philadelphia.\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -31,7 +31,7 @@ resources:
 - description: ''
   format: HTML
   name: Wire Waste Baskets (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/555f813af15fcb6c6ed44150/representationdetails/55438ad79b989a05172d0d8e/
+  url: https://metadata.phila.gov/#home/datasetdetails/555f813af15fcb6c6ed44150/representationdetails/55438ad79b989a05172d0d8e/
 schema: philadelphia
 source: ''
 tags:

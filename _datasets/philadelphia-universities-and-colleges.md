@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Education
 license: City of Philadelphia License
@@ -11,7 +11,7 @@ notes: "The purpose of this dataset is to provide the geographic locations of th
   \ college and universities in Philadelphia along with their attribute data attached\
   \ to each polygon.\r\n\r\n\r\
   \n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,7 +34,7 @@ resources:
 - description: 'Update Frequency: As needed'
   format: HTML
   name: Universities and Colleges (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/56ccbdb319eb87e11e04a201/representationdetails/56ccbdb319eb87e11e04a203/
+  url: https://metadata.phila.gov/#home/datasetdetails/56ccbdb319eb87e11e04a201/representationdetails/56ccbdb319eb87e11e04a203/
 schema: philadelphia
 source: ''
 tags:

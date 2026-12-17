@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Economy
 - Real Estate / Land Records
@@ -13,7 +13,7 @@ notes: 'The purpose of this grant program is to support and encourage the growth
   manufacturing companies in the city. For the purpose of this grant program, the manufacturing industry is
   defined as companies engaged in the production of goods through the use of tools, labor, and machinery.
   This includes but is not limited to companies producing consumer goods, industrial goods, and medical devices.'
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

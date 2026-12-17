@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Elections / Politics
 license: City of Philadelphia License
@@ -8,7 +8,7 @@ maintainer_email: 'vote@phila.gov'
 maintainer_link: null
 maintainer_phone: null
 notes: "Certified election results for both primary and general elections.\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

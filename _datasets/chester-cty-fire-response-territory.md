@@ -4,14 +4,15 @@ category:
 - Public Safety
 - Health / Human Services
 created: '2021-11-18'
-license: null
+license: Chester County GIS Data Usage Policy
 maintainer: Chester County GIS
 maintainer_email: gis@chesco.org
 maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/
 maintainer_phone: null
-metadata_modified: '2026-06-01'
-modified: '2026-06-01'
-notes: ''
+metadata_modified: '2026-10-21'
+modified: '2026-10-21'
+notes: Fire Emergency Service Zones and Fire Response Territories for Chester County,
+  PA
 organization: Chester County GIS
 resources:
 - format: CSV

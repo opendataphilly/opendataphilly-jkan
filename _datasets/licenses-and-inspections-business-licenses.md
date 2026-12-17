@@ -1,10 +1,10 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Economy
 - Planning / Zoning
 - Real Estate / Land Records
-created: '2016-09-22T21:14:38.869844'
+created: '2016-09-22'
 license: City of Philadelphia License
 maintainer: ligisteam@phila.gov
 maintainer_email: LIGISTEAM@phila.gov
@@ -18,14 +18,14 @@ notes: "Information regarding applications for licenses required by the City to 
   \ includes license application type, applicant, property for which the license would\
   \ be issued, application date, issue date, and expiration date. Data is accurate;\
   \ however, it may be misinterpreted by an unfamiliar user.\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: R/P1D
 organization: City of Philadelphia
 resources:
 - description: ''
   format: HTML
   name: Business Licenses (Visualization)
-  url: https://data.phila.gov/visualizations/li-business-licenses
+  url: https://data.phila.gov/visualizations/li-business-licenses/
 - description: ''
   format: CSV
   name: L&I Business Licenses (CSV)

@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Environment
 license: City of Philadelphia License
@@ -9,7 +9,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Rain Check is a Philadelphia Water Department program that helps residents\
   \ manage stormwater and beautify their homes."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -32,7 +32,7 @@ resources:
 - description: ''
   format: HTML
   name: Rain Check Installation Sites (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5617d44a99b28d6875595bee/representationdetails/561805edf061d8707502e48a/
+  url: https://metadata.phila.gov/#home/datasetdetails/5617d44a99b28d6875595bee/representationdetails/561805edf061d8707502e48a/
 schema: philadelphia
 source: ''
 tags:

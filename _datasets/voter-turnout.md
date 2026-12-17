@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Elections / Politics
 license: City of Philadelphia License
@@ -10,7 +10,7 @@ maintainer_phone: null
 notes: "The current dataset captures voter registration counts and voter 'turnout', or the percentage of registered voters who voted in each election, since 2015.
   The data is aggregated at various levels including the political precinct (division), political ward, and city-wide and shows results for different elections (primary, general,
   special). Historical releases of this data prior to 2015 were separate datasets, one for voter turnout and one for voter registration."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -73,7 +73,7 @@ resources:
 - description: ''
   format: HTML
   name: 2014 Voter Registry (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543868620583086178c4f83/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543868620583086178c4f83/
 - description: ''
   format: CSV
   name: 2014 Voter Turnout General Election (CSV)
@@ -85,7 +85,7 @@ resources:
 - description: ''
   format: HTML
   name: 2014 Voter Turnout General (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543868120583086178c4f73/representationdetails/55438acf9b989a05172d0d82/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543868120583086178c4f73/representationdetails/55438acf9b989a05172d0d82/
 schema: philadelphia
 source: ''
 tags:

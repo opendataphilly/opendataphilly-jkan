@@ -14,34 +14,38 @@ notes: "This dataset contains information about eCLIPSE permit documents of the 
   available when related to completed permits that were initially denied by the Board of Building Standards (BBS) or 
   Plumbing Advisory Board (PAB). Similarly, denial documents are only available for BBS or PAB denials related to completed 
   permits."
-metadata_modified: null
+metadata_modified: 2026-12-12
 modified: R/P1D
 organization: City of Philadelphia
 resources:
 - description: ''
+  format: HTML
+  name: L&I Permit Documents (Metadata)
+  url: https://metadata.phila.gov/#home/datasetdetails/699741913d4799933dab34fb/
+- description: ''
   format: CSV
   name: L&I Permit Documents (CSV)
-  url: https://hub.arcgis.com/api/v3/datasets/8d18914ff740444793937d8724c64da8_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
+  url: https://hub.arcgis.com/api/v3/datasets/5a283d68a2cd4442be45bc8448374e4c_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
 - description: ''
-  format: API
-  name: L&I Permit Documents (SHP)
-  url: https://hub.arcgis.com/api/v3/datasets/8d18914ff740444793937d8724c64da8_0/downloads/data?format=shp&spatialRefId=3857&where=1%3D1
+  format: SHP
+  name: L&I Permit Documents (Shapefile)
+  url: https://hub.arcgis.com/api/v3/datasets/5a283d68a2cd4442be45bc8448374e4c_0/downloads/data?format=shp&spatialRefId=3857&where=1%3D1
 - description: ''
-  format: API
+  format: GeoJSON
   name: L&I Permit Documents (GeoJSON)
-  url: https://hub.arcgis.com/api/v3/datasets/8d18914ff740444793937d8724c64da8_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
+  url: https://hub.arcgis.com/api/v3/datasets/5a283d68a2cd4442be45bc8448374e4c_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
 - description: ''
   format: API
   name: L&I Permit Documents (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/permit_documents/FeatureServer/0/query?outFields=*&where=1%3D1
-- description: ''
-  format: HTML
-  name: L&I Permit Documents (Metadata)
-  url: 
 schema: philadelphia
 source: ''
 tags:
 - Department of Licenses and Inspections
+- permit documents
+- certificate of occupancy
+- variances
+- denials
 time_period: null
 title: Licenses and Inspections Permit Documents
 usage: null

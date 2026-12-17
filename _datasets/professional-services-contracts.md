@@ -1,9 +1,9 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Budget / Finance
 - Economy
-created: '2014-12-08T22:38:54.946558'
+created: '2014-12-08'
 license: City of Philadelphia License
 maintainer: T. David Williams
 maintainer_email: t.david.williams@phila.gov
@@ -20,7 +20,7 @@ notes: "The entire dataset for Professional Services Contracts by fiscal quarter
   \ a breakdown of contract dollars by vendor, department and service type. It also\
   \ features a \u201Cfrequently asked questions\u201D section to help users understand\
   \ the available data: http://cityofphiladelphia.github.io/contracts/.  "
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -201,7 +201,7 @@ resources:
 - description: ''
   format: HTML
   name: Professional Services Contracts Metadata
-  url: http://metadata.phila.gov/#home/datasetdetails/5543868420583086178c4f7c/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543868420583086178c4f7c/
 - description: 'An app to view professional services contracts.  '
   format: HTML
   name: Procurement contracts application

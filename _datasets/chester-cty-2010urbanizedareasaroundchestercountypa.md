@@ -5,7 +5,7 @@ category:
 - Real Estate / Land Records
 - Economy
 created: '2015-06-23'
-license: null
+license: Chester County GIS Data Usage Policy
 maintainer: Chester County GIS
 maintainer_email: gis@chesco.org
 maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/
@@ -42,21 +42,21 @@ notes: '<br/><b>Metadata:</b> Review and/or download a <a href=''http://www.che
 organization: Chester County GIS
 resources:
 - format: CSV
-  name: 2010UrbanizedAreasAroundChesterCountyPA (CSV)
+  name: 2010 Urbanized Areas Around Chester County PA (CSV)
   url: https://hub.arcgis.com/api/v3/datasets/0e728b7df59c40d9a8160ee8cb9cbd1c_0/downloads/data?format=csv&spatialRefId=4326&where=1%3D1
 - format: GeoJSON
-  name: 2010UrbanizedAreasAroundChesterCountyPA (GeoJSON)
+  name: 2010 Urbanized Areas Around Chester County PA (GeoJSON)
   url: https://hub.arcgis.com/api/v3/datasets/0e728b7df59c40d9a8160ee8cb9cbd1c_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
 - format: SHP
-  name: 2010UrbanizedAreasAroundChesterCountyPA (SHP)
+  name: 2010 Urbanized Areas Around Chester County PA (SHP)
   url: https://hub.arcgis.com/api/v3/datasets/0e728b7df59c40d9a8160ee8cb9cbd1c_0/downloads/data?format=shp&spatialRefId=4326&where=1%3D1
 - format: HTML
-  name: 2010UrbanizedAreasAroundChesterCountyPA (Metadata)
+  name: 2010 Urbanized Areas Around Chester County PA (Metadata)
   url: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/0e728b7df59c40d9a8160ee8cb9cbd1c_0/about
 source: Chester County GIS
 tags:
 - Urbanized Area
 time_period: null
-title: 2010UrbanizedAreasAroundChesterCountyPA
+title: 2010 Urbanized Areas Around Chester County PA
 usage: null
 ---

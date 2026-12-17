@@ -5,11 +5,11 @@ category:
 created: '2018-06-08'
 license: License Not Specified
 maintainer: 'School District of Philadelphia'
-maintainer_email: ''
+maintainer_email: null
 maintainer_link: https://www.philasd.org/research/#opendata
 maintainer_phone: null
-metadata_modified: '2026-05-03'
-modified: '2026-02-01'
+metadata_modified: '2026-12-13'
+modified: '2026-04-01'
 notes: "School Progress Report on Education and Equity (SPREE). Example metrics include: Student Attendance, Graduation Rates, and PSSA/Keystone results. Use the link in the sidebar to view more information about the SPREE.
 
 SPR files (discontinued) structured as one row per school-report from the School Progress Report. Example Metrics include: PSSA Math Prof/Adv, Retention, Out of School Suspension, Graduate, Attendance."
@@ -18,7 +18,7 @@ resources:
 - description: ''
   format: CSV
   name: SPREE - SY 2024-2025
-  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/SPREE/SPREE_SY2024-2025_School_Metric_Scores.csv
+  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/SPREE/SPREE_2024-2025_School_Metric_Scores_Updated_April2026.csv
 - description: ''
   format: CSV
   name: SPREE - SY 2023-2024

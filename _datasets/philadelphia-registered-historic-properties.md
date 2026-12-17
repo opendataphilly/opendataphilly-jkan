@@ -5,20 +5,28 @@ category:
 - Parks / Recreation
 - Planning / Zoning
 - Real Estate / Land Records
-created: '2014-12-08T21:51:59.418960'
+created: '2014-12-08'
 license: City of Philadelphia License
-maintainer: ''
-maintainer_email: ''
-maintainer_link: http://www.philaplanning.org
+maintainer: Philadelphia Historical Commission
+maintainer_email: preservation@phila.gov
+maintainer_link: https://www.phila.gov/departments/philadelphia-historical-commission/
 maintainer_phone: null
-notes: "Historic sites listed on the Philadelphia Register. Data was updated by the\
+notes: "Historic sites listed on the Philadelphia Register of Historic Places. Data was updated by the\
   \ Philadelphia City Planning Commission in July 2017.  The public should confirm\
   \ a property\u2019s historic status by contacting the Historical Commission at 215-686-7660.\r\
   \n\r\nYou can also download a dataset of the [Historic districts](https://www.opendataphilly.org/datasets/philadelphia-registered-historic-districts)."
-metadata_modified: null
+metadata_modified: 2026-12-15
 modified: null
 organization: City of Philadelphia
 resources:
+- description: ''
+  format: HTML
+  name: Historic Sites (Metadata)
+  url: https://metadata.phila.gov/#home/datasetdetails/56ccbb09aee332736b6edc20/representationdetails/56ccbb0aaee332736b6edc22/
+- description: ''
+  format: HTML
+  name: Map of Properties on the Register of Historic Places
+  url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+historic_sites_philreg&filename=historic_sites_philreg&format=csv&skipfields=cartodb_id,the_geom,the_geom_webmercator
 - description: ''
   format: CSV
   name: Philadelphia Registered Historic Sites (CSV)
@@ -35,10 +43,6 @@ resources:
   format: API
   name: Philadelphia Registered Historic Sites (API)
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#historic_sites_philreg
-- description: ''
-  format: HTML
-  name: Historic Sites (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/56ccbb09aee332736b6edc20/representationdetails/56ccbb0aaee332736b6edc22/
 schema: philadelphia
 source: ''
 tags:

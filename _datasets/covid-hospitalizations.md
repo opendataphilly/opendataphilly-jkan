@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Health / Human Services
 license: City of Philadelphia License
@@ -9,7 +9,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "***COVID datasets are now a snapshot in time from 2020 - December 2024.***\r\n\r\n
   A break down by census categories of the hospitalizations to date within the city limits."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

@@ -1,10 +1,10 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Education
 - Health / Human Services
 - Public Safety
-created: '2017-09-29T14:10:55.762595'
+created: '2017-09-29'
 license: City of Philadelphia License
 maintainer: ''
 maintainer_email: ''
@@ -16,7 +16,7 @@ notes: "This dataset includes the number of newly identified (incident) children
   \ is for 2015 and the census tract data is for 2013-2015.\r\n\r\nCell counts with\
   \ missing values are those with less than six observations, which was truncated\
   \ to ensure confidentiality. Cells with values of zero were included."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -63,7 +63,7 @@ resources:
 - description: ''
   format: HTML
   name: Philadelphia Child Blood Lead Levels (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/594d26988d68a4593a61bcf0/
+  url: https://metadata.phila.gov/#home/datasetdetails/594d26988d68a4593a61bcf0/
 schema: philadelphia
 source: ''
 tags:

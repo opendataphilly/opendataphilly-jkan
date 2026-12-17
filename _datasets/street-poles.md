@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Economy
 - Planning / Zoning
@@ -14,7 +14,7 @@ notes: "This layer was developed to aid the Street Lighting Division in planning
   \ referencing, and maintaining the active street poles within the City of Philadelphia.\
   \  Examples include: providing information regarding group replacement projects\
   \ and any individual edits, using tables from layer for billing, and aiding cityworks."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

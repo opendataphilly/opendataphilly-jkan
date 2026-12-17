@@ -1,17 +1,17 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Transportation
 - Boundaries
 license: City of Philadelphia License
 maintainer: Michael Matela
 maintainer_email: michael.matela@phila.gov
-maintainer_link: http://www.phila.gov/streets
+maintainer_link: null
 maintainer_phone: null
 notes: "Please note that the dataset below is a snapshot of data captured at one time\
   \ and does not receive regular updates.\r\n\r\nThe Highway Districts dataset shows\
   \ the boundaries of highway districts used for managing maintenance of roads. "
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -61,5 +61,5 @@ tags:
 - Streets Department
 time_period: null
 title: Highway Districts
-usage: Public use; Free
+usage: Public Use
 ---

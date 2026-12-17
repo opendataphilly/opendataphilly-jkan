@@ -4,14 +4,15 @@ category:
 - Public Safety
 - Health / Human Services
 created: '2024-01-12'
-license: null
+license: Chester County GIS Data Usage Policy
 maintainer: Chester County GIS
 maintainer_email: gis@chesco.org
 maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/
 maintainer_phone: null
 metadata_modified: '2024-01-12'
 modified: '2024-01-12'
-notes: ''
+notes: Public Safety Answering Point (PSAP) Boundary defines the geographic extent
+  of Chester County 911
 organization: Chester County GIS
 resources:
 - format: CSV

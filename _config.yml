@@ -70,6 +70,9 @@ hero_images:
   - image: /img/hero-images/hero-image-public-safety-guide.png
     alt: Map of crime by police district from the Philadelphia Public Safety Guide
     url: https://opendataphilly.org/datasets/ppdonline-public-safety-guide/
+  - image: /img/hero-images/hero-image-build-philly-now.png
+    alt: Build Philly Now charts of property transfers, permits, zoning appeals and code violations in Philadelphia
+    url: https://opendataphilly.org/datasets/build-philly-now/
 
 strict_front_matter: true
 

@@ -41,5 +41,5 @@ tags:
 - Managing Directors Office
 time_period: null
 title: Philly Rising Boundaries
-usage: Public Use; Free
+usage: Public Use
 ---

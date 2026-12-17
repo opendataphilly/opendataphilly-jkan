@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Economy
 - Real Estate / Land Records
@@ -21,7 +21,7 @@ notes: "Certain buildings in the City of Philadelphia require periodic inspectio
   \ This dataset contains records related to these building certifications.\r\n\r\n\
   You can find out more information about [fire protection certifications](https://www.phila.gov/departments/department-of-licenses-and-inspections/inspections/fire-protection-certifications/)\
   \ and [maintenance inspections](https://www.phila.gov/departments/department-of-licenses-and-inspections/inspections/maintenance-inspections/)."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -40,7 +40,7 @@ resources:
 - description: ''
   format: CSV
   name: L&I Building Certs (CSV)
-  url: https://hub.arcgis.com/api/v3/datasets/0d5f1b98872b4444aea641792be7d12b_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
+  url: https://hub.arcgis.com/api/v3/datasets/8f8608c4600f4d1db58a4a8a969d640f_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
 - description: ''
   format: API
   name: L&I Building Certs (API)

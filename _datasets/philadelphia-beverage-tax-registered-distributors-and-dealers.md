@@ -1,11 +1,11 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Budget / Finance
 - Economy
 - Food
 - Health / Human Services
-created: '2019-10-08T18:23:41.220926'
+created: '2019-10-08'
 license: City of Philadelphia License
 maintainer: Rebecca Lopez-Kriss
 maintainer_email: rebecca.lopezkriss@phila.gov
@@ -20,14 +20,14 @@ notes: "**This data has stopped receiving updates. We're working to reestablish 
   \ consented to share their information publicly and thus this list may not be a\
   \ comprehensive list of all who have registered. \r\n\r\n[Find out more about the\
   \ Philadelphia Beverage Tax here](https://www.phila.gov/services/payments-assistance-taxes/business-taxes/philadelphia-beverage-tax/)."
-metadata_modified: null
+metadata_modified: 2026-12-15
 modified: null
 organization: City of Philadelphia
 resources:
 - description: ''
   format: HTML
   name: Registered Distributors (Application)
-  url: https://www.phila.gov/pbt-registered-distributors/#/
+  url: https://www.phila.gov/pbt-registered-distributors/
 - description: ''
   format: CSV
   name: Registered Distributors (CSV)
@@ -47,7 +47,7 @@ resources:
 - description: ''
   format: HTML
   name: Registered Distributors (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5d1bb61aa234db0010b16483/representationdetails/5d1bb61ba234db0010b16487/
+  url: https://metadata.phila.gov/#home/datasetdetails/5d1bb61aa234db0010b16483/representationdetails/5d1bb61ba234db0010b16487/
 schema: philadelphia
 source: ''
 tags:

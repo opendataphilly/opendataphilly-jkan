@@ -5,13 +5,13 @@ category:
 - Health / Human Services
 - Transportation
 created: '2016-02-03'
-license: null
+license: Chester County GIS Data Usage Policy
 maintainer: Chester County GIS
 maintainer_email: gis@chesco.org
 maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/
 maintainer_phone: null
-metadata_modified: '2026-02-24'
-modified: '2026-02-24'
+metadata_modified: '2026-10-26'
+modified: '2026-10-26'
 notes: Chester County Fire Hydrants
 organization: Chester County GIS
 resources:

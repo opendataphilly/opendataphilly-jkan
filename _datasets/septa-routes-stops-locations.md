@@ -1,5 +1,5 @@
 ---
-area_of_interest: Southeastern Pennsylvania (Bucks, Chester, Delaware, Montgomery, Philadelphia counties)
+area_of_interest: Southeast Pennsylvania
 category:
 - Transportation
 created: ''
@@ -9,7 +9,7 @@ maintainer_email: planning@septa.org
 maintainer_link: https://wwww.septa.org/open-data/
 maintainer_phone: null
 notes: "Geographic (GIS) data for SEPTA routes, stops, and locations is available in a variety of formats."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: SEPTA
 resources:

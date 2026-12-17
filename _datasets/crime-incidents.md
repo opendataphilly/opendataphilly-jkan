@@ -1,8 +1,8 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Public Safety
-created: '2016-04-21T22:27:16.878591'
+created: '2016-04-21'
 license: City of Philadelphia License
 maintainer: publicsafetygis@phila.gov
 maintainer_email: publicsafetygis@phila.gov
@@ -16,18 +16,18 @@ notes: "Crime incidents from the Philadelphia Police Department. Part I crimes i
   \ you can also use the API links to access this data. You can learn more about how\
   \ to use the API at Carto\u2019s SQL API site and in the Carto guide in the section\
   \ on making calls to the API.**"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: R/P1D
 organization: City of Philadelphia
 resources:
 - description: 'An online appication that displays summary statistics and enables mapping of recent incidents within a radius of an address.'
   format: HTML
   name: Crime Maps and Stats Application
-  url: https://www.phillypolice.com/crimestats
+  url: https://www.phillypolice.com/crime-data/crime-statistics/
 - description: ''
   format: HTML
   name: Crime Incidents (Visualization)
-  url: https://data.phila.gov/visualizations/crime-incidents
+  url: https://data.phila.gov/visualizations/crime-incidents/
 - description: ''
   format: CSV
   name: Crime Incidents from 2026 (CSV)
@@ -261,7 +261,7 @@ resources:
 - description: 2006 - Present
   format: HTML
   name: Crime Incidents (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543868920583086178c4f8e/representationdetails/570e7621c03327dc14f4b68d/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543868920583086178c4f8e/representationdetails/570e7621c03327dc14f4b68d/
 schema: philadelphia
 source: ''
 tags:

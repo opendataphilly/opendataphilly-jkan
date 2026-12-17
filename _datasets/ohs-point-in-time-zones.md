@@ -40,5 +40,5 @@ tags:
 - Unhoused
 time_period: null
 title: OHS Point-in-Time (PIT) Zones
-usage: Public Use; Free
+usage: Public Use
 ---

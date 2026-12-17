@@ -1,10 +1,10 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Environment
 - Health / Human Services
 - Parks / Recreation
-created: '2019-06-18T15:26:54.259554'
+created: '2019-06-18'
 license: City of Philadelphia License
 maintainer: Chris Park
 maintainer_email: chris.park@phila.gov
@@ -12,7 +12,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: Displays the locations of picnic sites located within Philadelphia Parks and
   Recreation boundaries. Picnic sites are denoted as any location with a picnic table.
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -35,7 +35,7 @@ resources:
 - description: ''
   format: HTML
   name: Picnic Sites (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5ce320f835d1480006084e0a/representationdetails/5ce320f835d1480006084e0e/
+  url: https://metadata.phila.gov/#home/datasetdetails/5ce320f835d1480006084e0a/representationdetails/5ce320f835d1480006084e0e/
 schema: philadelphia
 source: ''
 tags:

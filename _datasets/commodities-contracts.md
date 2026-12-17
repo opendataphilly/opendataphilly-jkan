@@ -1,8 +1,8 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Budget / Finance
-created: '2015-03-09T20:26:30.123356'
+created: '2015-03-09'
 license: City of Philadelphia License
 maintainer: Office of Innovation & Technology
 maintainer_email: ''
@@ -15,7 +15,7 @@ notes: "Commodities contracts are bid and awarded by the Procurement Department,
   \ a new tab, simple right click on the page, and choose 'save as.' When the save\
   \ as dialog box appears, make sure the 'save as type' is Microsoft Excel Comma Separated\
   \ Values File. You should then be able to open in excel.\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

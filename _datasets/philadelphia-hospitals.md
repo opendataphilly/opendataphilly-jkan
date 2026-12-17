@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Health / Human Services
 license: City of Philadelphia License
@@ -8,7 +8,7 @@ maintainer_email: ''
 maintainer_link: null
 maintainer_phone: null
 notes: "A list of hospitals and their location in Philadelphia."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -31,7 +31,7 @@ resources:
 - description: ''
   format: HTML
   name: Philadelphia Hospitals (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5543867420583086178c4f38/representationdetails/55438ac29b989a05172d0d6e/
+  url: https://metadata.phila.gov/#home/datasetdetails/5543867420583086178c4f38/representationdetails/55438ac29b989a05172d0d6e/
 schema: philadelphia
 source: ''
 tags:
@@ -39,5 +39,5 @@ tags:
 - hospitals
 time_period: null
 title: Philadelphia Hospitals
-usage: Public Use; Free
+usage: Public Use
 ---

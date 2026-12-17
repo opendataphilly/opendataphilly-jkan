@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Boundaries
 - Economy
@@ -17,7 +17,7 @@ notes: "For matching and analyzing demographic data collected and compiled by th
   \ U.S. Census Bureau & American Community Survey(ACS) to the geography of Census\
   \ Block Group boundaries within the City of Philadelphia. These boundaries can change\
   \ every ten years when the decennial census is conducted."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -43,7 +43,7 @@ resources:
     will be added to reflect those boundaries.
   format: HTML
   name: Census Block Groups - 2010 (Metadata)
-  url: -https://metadata.phila.gov/#home/datasetdetails/5543867720583086178c4f46/representationdetails/55438ac99b989a05172d0d79/?view_287_per_page=25&view_287_page=1
+  url: https://metadata.phila.gov/#home/datasetdetails/5543867720583086178c4f46/representationdetails/55438ac99b989a05172d0d79/?view_287_per_page=25&view_287_page=1
 - description: 'Update Frequency: When the Census changes boundaries for each data
     release, new layers will be added to reflect those boundaries.'
   format: CSV

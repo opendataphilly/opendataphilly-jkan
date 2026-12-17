@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category: 
 - Public Safety
 license: City of Philadelphia License
@@ -9,8 +9,8 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Point data of all First Judicial District of PA courts. Aside from the courts\
   \ and locations, a main telephone number was added for each court. All information\
-  \ was provided by http://www.courts.phila.gov/locations.asp\r\n\r\n"
-metadata_modified: null
+  \ was provided by https://www.courts.phila.gov/locations/\r\n\r\n"
+metadata_modified: 2026-12-15
 modified: null
 organization: City of Philadelphia
 resources:
@@ -35,7 +35,7 @@ resources:
   name: Court Locations (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/557f30c6dcec614c29ce8b70/representationdetails/557f30e4c579ea311699bb4d/
 schema: philadelphia
-source: http://www.courts.phila.gov/locations.asp
+source: https://www.courts.phila.gov/locations/
 tags:
 - Philadelphia Police Department
 time_period: null

@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Real Estate / Land Records
 license: City of Philadelphia License
@@ -17,7 +17,7 @@ notes: "***Some of the information in the open data files below may not yet refl
   \ on the quality of assessments. \r\n\r\n***This data updates nightly. Please ignore\
   \ the 'created by' date below - the date of August 2015 shows when this webpage,\
   \ not the data, was created.*** "
-metadata_modified: '2026-09-13'
+metadata_modified: 2026-12-13
 modified: R/P1D
 organization: City of Philadelphia
 resources:
@@ -30,7 +30,7 @@ resources:
     \n\r\n\r\n\r\n\r\n"
   format: HTML
   name: Properties (Visualization)
-  url: https://data.phila.gov/visualizations/property-assessments
+  url: https://data.phila.gov/visualizations/property-assessments/
 - description: '***This data updates nightly. Please ignore the ''created by'' date
     below - the date of August 2015 shows when this webpage, not the data, was created.***'
   format: CSV

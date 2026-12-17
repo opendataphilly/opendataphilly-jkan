@@ -7,12 +7,12 @@ category:
 license: City of Philadelphia License
 maintainer: Phil Pierdomenico
 maintainer_email: raymond.pierdomenico@phila.gov
-maintainer_link: http://www.phila.gov/water/
+maintainer_link: null
 maintainer_phone: null
 notes: "Locations of surface water features (rivers, creeks, ponds, reservoirs) and\
   \ water beneath city bridges and adjacent to city borders. Separate files are available\
   \ for each waterbody (and watershed) in KML form, or as a whole in Shapefile form."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -55,7 +55,7 @@ resources:
 - description: ''
   format: HTML
   name: Hydrology - Polygon (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/557f30c6dcec614c29ce8b6d/representationdetails/557f30e3c579ea311699bb49/
+  url: https://metadata.phila.gov/#home/datasetdetails/557f30c6dcec614c29ce8b6d/representationdetails/557f30e3c579ea311699bb49/
 schema: philadelphia
 source: ''
 tags:
@@ -65,5 +65,5 @@ tags:
 - rivers
 time_period: null
 title: Hydrology
-usage: Public Use; Free
+usage: Public Use
 ---

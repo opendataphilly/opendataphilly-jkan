@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Economy
 - Health / Human Services
@@ -11,9 +11,8 @@ maintainer_phone: null
 notes: "Retailers apply for a tobacco permit through an online application system,\
   \ entering name, address, and other relevant business information. These data are\
   \ cleaned and stored in a database maintained by the Department of Public Health.\r\
-  \n\r\nRelated datasets include the [Tobacco Youth Sales Violations](https://www.opendataphilly.org/datasets/tobacco-youth-sales-violations)\
-  \ and [Tobacco-Free School Zones](https://www.opendataphilly.org/datasets/tobacco-free-school-zones)."
-metadata_modified: null
+  \n\r\nA related dataset is the [Tobacco-Free School Zones](https://www.opendataphilly.org/datasets/tobacco-free-school-zones)."
+metadata_modified: 2026-12-15
 modified: null
 organization: City of Philadelphia
 resources:
@@ -36,7 +35,7 @@ resources:
 - description: ''
   format: HTML
   name: Tobacco Retailer Permits (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5db340d6b0726100151aa15c/representationdetails/5db340d7b0726100151aa162/
+  url: https://metadata.phila.gov/#home/datasetdetails/5db340d6b0726100151aa15c/representationdetails/5db340d7b0726100151aa162/
 schema: philadelphia
 source: ''
 tags:

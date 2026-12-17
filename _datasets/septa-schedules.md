@@ -1,5 +1,5 @@
 ---
-area_of_interest: Southeastern Pennsylvania (Bucks, Chester, Delaware, Montgomery, Philadelphia counties)
+area_of_interest: Southeast Pennsylvania
 category:
 - Transportation
 created: '2014-12-08'
@@ -21,7 +21,7 @@ notes: 'Provides API access to SEPTA regional rail, bus, and trolley schedules.
   returns scheduled stops for Ridge Av & Walnut Ln
   <br>
   '
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: SEPTA
 resources:

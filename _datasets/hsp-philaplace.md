@@ -1,13 +1,12 @@
 ---
-area_of_interest: City of Philadelphia (Old Southwark and Greater Northern Liberties
-  Areas)
+area_of_interest: City of Philadelphia
 category:
 - Arts / Culture / History
-created: '2014-12-08T22:22:17.755927'
+created: '2014-12-08'
 license: License Not Specified
 maintainer: ''
 maintainer_email: philaplace@hsp.org
-maintainer_link: https://phila.place/contact/
+maintainer_link: null
 maintainer_phone: 215-732-6200
 notes: PhilaPlace is an online interactive database of both contemporary and historical
   multimedia record, including personal/neighborhood stories, photography, and video,
@@ -17,7 +16,7 @@ notes: PhilaPlace is an online interactive database of both contemporary and his
   communities. Entries in the database are visualized as feature markers in an interactive
   map tool, accompanying the search.  PhilaPlace was developed by the Historical Society
   of Pennsylvania.
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: Historical Society of Pennsylvania
 resources:
@@ -32,5 +31,5 @@ tags:
 - neighborhoods
 time_period: null
 title: PhilaPlace
-usage: Public Use; Free
+usage: Public Use
 ---

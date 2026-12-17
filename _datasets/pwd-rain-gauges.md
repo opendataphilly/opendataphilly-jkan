@@ -1,5 +1,5 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Environment
 license: City of Philadelphia License
@@ -10,7 +10,7 @@ maintainer_phone: null
 notes: "The purpose of this data is to describe the Rain Gauges both locationally\
   \ and via their attributes. This data shows the location and attributes of Rain\
   \ Gauges throughout the City of Philadelphia."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -33,7 +33,7 @@ resources:
 - description: ''
   format: HTML
   name: Rain Gauge Network (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5601852f077169215719b5c5/representationdetails/5612c96db96c129517118d00/
+  url: https://metadata.phila.gov/#home/datasetdetails/5601852f077169215719b5c5/representationdetails/5612c96db96c129517118d00/
 schema: philadelphia
 source: ''
 tags:

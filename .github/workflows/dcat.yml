@@ -13,7 +13,7 @@ jobs:
         with:
           fetch-depth: 0
       - name: Setup Ruby
-        uses: ruby/setup-ruby@4a9ddd6f338a97768b8006bf671dfbad383215f4 # v1.207.0
+        uses: ruby/setup-ruby@v1 # v1.207.0 predates ubuntu-26.04 runners
         with:
           bundler-cache: true # runs 'bundle install' and caches installed gems automatically
           cache-version: 0 # Increment this number if you need to re-download cached gems
@@ -44,25 +44,29 @@ jobs:
         with:
           version: "0.11.2"
 
+      # Pinned: upstream restructured in Aug 2026 and broke the unpinned clone.
+      # To upgrade, change the commit and check the schema path below still exists.
       - name: Clone DCATUS-Validator repository
-        run: git clone https://github.com/nasa/DCATUS-Validator.git
+        env:
+          DCATUS_VALIDATOR_COMMIT: 65de16aabb0c95e421428d705f085d4607eeeb4c # v0.2.0+ (2026-11-06)
+        run: |
+          git clone https://github.com/nasa/DCATUS-Validator.git
+          git -C DCATUS-Validator checkout --quiet "$DCATUS_VALIDATOR_COMMIT"
 
       - name: Install packages with uv
         working-directory: ./DCATUS-Validator
         run: uv sync
 
-      - name: Modify DCATUS-Validator schema
+      # Non-federal catalog: our copy of the v1.1 dataset schema makes the
+      # federal-only bureauCode, programCode and modified fields optional.
+      - name: Use non-federal DCAT-US v1.1 dataset schema
         run: |
-          mv .github/dcat-workflow-non-federal-schema.json ./DCATUS-Validator/schemas/gsa-dcat.json
+          cp .github/dcat-workflow-non-federal-schema.json ./DCATUS-Validator/src/dcatus_validator/schemas/dcat1/dataset.json
 
       - name: Run dcat-validator
         working-directory: ./DCATUS-Validator
         run: |
-          source .venv/bin/activate
-          python validate.py  ../_site/data.json
-          if [ -f "./invalid_datasets.json" ]; then
-              cat ./invalid_datasets.json
+          if ! uv run dcatus-validate ../_site/data.json --schema-version v1.1; then
+              [ -f invalid_datasets.json ] && cat invalid_datasets.json
               exit 1
-          else
-              exit 0
           fi

@@ -1,8 +1,8 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category: 
 - Education
-created: '2017-06-05T13:45:27.838672'
+created: '2017-06-05'
 license: City of Philadelphia License
 maintainer: Office of Adult Education
 maintainer_email: catherine.freimiller@phila.gov
@@ -11,7 +11,7 @@ maintainer_phone: null
 notes: "Location of English as a Second Language (ESL) classes in Philadelphia. To\
   \ find the best site to visit for ESL classes, or to enroll in training for volunteers\
   \ to become an ESL tutor, please contact the Office of Adult Education at 215-686-5250."
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:

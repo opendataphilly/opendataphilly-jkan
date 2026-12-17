@@ -1,9 +1,9 @@
 ---
-area_of_interest: null
+area_of_interest: City of Philadelphia
 category:
 - Health / Human Services
 - Parks / Recreation
-created: '2019-06-18T15:06:01.708170'
+created: '2019-06-18'
 license: City of Philadelphia License
 maintainer: Chris Park
 maintainer_email: chris.park@phila.gov
@@ -11,7 +11,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: Displays the locations of tennis courts located within properties maintained
   by Philadelphia Parks and Recreation (PPR).
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,7 +34,7 @@ resources:
 - description: ''
   format: HTML
   name: Tennis Courts (Metadata)
-  url: http://metadata.phila.gov/#home/datasetdetails/5ce2faa71f71bc045f20aac7/representationdetails/5ce2faa91f71bc045f20aade/
+  url: https://metadata.phila.gov/#home/datasetdetails/5ce2faa71f71bc045f20aac7/representationdetails/5ce2faa91f71bc045f20aade/
 schema: philadelphia
 source: ''
 tags:

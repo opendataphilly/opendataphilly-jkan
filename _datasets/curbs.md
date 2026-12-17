@@ -5,12 +5,12 @@ category:
 license: City of Philadelphia License
 maintainer: Dominick Cassise
 maintainer_email: dominick.cassise@phila.gov
-maintainer_link: http://www.phila.gov/streets
+maintainer_link: null
 maintainer_phone: null
 notes: "This data includes curb edges with cartways and curb edges without cartways\
   \ to represent travelways within the City of Philadelphia and it aids in placement\
   \ of street centerline.\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
@@ -80,5 +80,5 @@ tags:
 - Streets Department
 time_period: null
 title: Curbs
-usage: Public Use; Free
+usage: Public Use
 ---

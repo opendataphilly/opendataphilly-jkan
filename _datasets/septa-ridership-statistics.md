@@ -1,5 +1,5 @@
 ---
-area_of_interest: Southeastern Pennsylvania (Bucks, Chester, Delaware, Montgomery, Philadelphia counties)
+area_of_interest: Southeast Pennsylvania
 category:
 - Transportation
 created: '2014-12-08'
@@ -16,7 +16,7 @@ notes: 'Stop summary files represent average daily ridership at the stop level o
   for Fall 2020 due to a malware attack. APC bus data was also not available for 
   articulated vehicles and the Boulevard Direct from August 2020 through February 2022
   due to the malware attack. Some data excludes 2020 and 2021 due to COVID'
-metadata_modified: null
+metadata_modified: 2026-12-13
 modified: R/P6M
 organization: SEPTA
 resources:
@@ -67,9 +67,11 @@ resources:
   format: CSV
   name: Trolley Stop Summary - Summer 2025 (CSV)
   url: https://hub.arcgis.com/api/v3/datasets/7b31ef6b84744c1d8eba890a0456e5f0_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
+- description: ''
   format: SHP
   name: Trolley Stop Summary - Summer 2025 (Shapefile)
   url: https://hub.arcgis.com/api/v3/datasets/7b31ef6b84744c1d8eba890a0456e5f0_0/downloads/data?format=shp&spatialRefId=3857&where=1%3D1
+- description: ''
   format: GeoJSON
   name: Trolley Stop Summary - Summer 2025 (GeoJSON)
   url: https://hub.arcgis.com/api/v3/datasets/7b31ef6b84744c1d8eba890a0456e5f0_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
@@ -77,9 +79,11 @@ resources:
   format: CSV
   name: Trolley Stop Summary - Spring 2025 (CSV)
   url: https://hub.arcgis.com/api/v3/datasets/229cdf760a214f36bada825f0ab8be54_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
+- description: ''
   format: SHP
   name: Trolley Stop Summary - Spring 2025 (Shapefile)
   url: https://hub.arcgis.com/api/v3/datasets/229cdf760a214f36bada825f0ab8be54_0/downloads/data?format=shp&spatialRefId=3857&where=1%3D1
+- description: ''
   format: GeoJSON
   name: Trolley Stop Summary - Spring 2025 (GeoJSON)
   url: https://hub.arcgis.com/api/v3/datasets/229cdf760a214f36bada825f0ab8be54_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
@@ -87,9 +91,11 @@ resources:
   format: CSV
   name: Trolley Stop Summary - Fall 2024 (CSV)
   url: https://hub.arcgis.com/api/v3/datasets/66730b1604964c748e82c6449cfe3390_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
+- description: ''
   format: SHP
   name: Trolley Stop Summary - Fall 2024 (Shapefile)
   url: https://hub.arcgis.com/api/v3/datasets/66730b1604964c748e82c6449cfe3390_0/downloads/data?format=shp&spatialRefId=3857&where=1%3D1
+- description: ''
   format: GeoJSON
   name: Trolley Stop Summary - Fall 2024 (GeoJSON)
   url: https://hub.arcgis.com/api/v3/datasets/66730b1604964c748e82c6449cfe3390_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
