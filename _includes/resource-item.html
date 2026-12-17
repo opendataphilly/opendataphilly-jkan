@@ -7,7 +7,7 @@
               {% for field in resource_fields %}
                 {% unless resource_system_fields contains field.field_name %}
                   {% assign value = resource[field[field_name]] %}
-                  {% if value %}
+                  {% if value and value != "" %}
                     {% if field.display_template %}
                       {% include {{ field.display_template }} field=field value=value %}
                     {% else %}
