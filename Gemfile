@@ -7,3 +7,5 @@ gem "jekyll-relative-links"
 gem "jekyll-titles-from-headings"
 gem 'jekyll-sitemap'
 
+
+gem "tomlrb", ">= 3.0"
