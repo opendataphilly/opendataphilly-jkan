@@ -49,7 +49,7 @@ While developing, listen for changes to JavaScript files and automatically rebui
 npm run watch
 ```
 
-(Note that the `watch` command skips the `scripts/dist` directory and puts the built files directly into `_site/scripts/dist` for efficiency while developing)
+(Note that the `watch` command skips the `scripts/nodejs/dist` directory and puts the built files directly into `_site/scripts/nodejs/dist` for efficiency while developing)
 
 When you're ready to commit your changes, create a production build using:
 
@@ -57,7 +57,7 @@ When you're ready to commit your changes, create a production build using:
 npm run build
 ```
 
-The built JavaScript is placed in the `scripts/dist` directory and is committed to source control (this part's easy to forget).
+The built JavaScript is placed in the `scripts/nodejs/dist` directory and is committed to source control (this part's easy to forget).
 
 If you're running JKAN inside docker, you should just be able to prefix these commands with `docker compose exec jekyll`, e.g. `docker compose exec jekyll npm install`.
 

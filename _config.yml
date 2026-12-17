@@ -175,7 +175,9 @@ exclude:
   - Gemfile.lock
   - vendor
   - node_modules
-  - scripts/src
+  - scripts/nodejs/src
+  - scripts/python
+  - scripts/bash
   - package.json
   - package-lock.json
   - README.md

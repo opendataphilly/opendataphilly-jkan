@@ -4,15 +4,8 @@ import-chester-county.py
 Synchronizes Chester County, PA open datasets from the ArcGIS Hub API into
 the OpenDataPhilly JKAN repository by creating, updating, or removing dataset
 markdown files in the _datasets directory.
-
-Usage:
-    python import/import-chester-county.py
-
-Prerequisites:
-    pip install requests python-frontmatter python-slugify
 """
 
-import os
 import re
 import sys
 import time

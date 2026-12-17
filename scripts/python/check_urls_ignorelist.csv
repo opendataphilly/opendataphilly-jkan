@@ -1,0 +1,53 @@
+date_added,pattern,skip_type,reason,needs_playwright,bypass_skip
+2026-12-15,api.censusreporter.org,domain,Bot-protection list,false,false
+2026-12-15,api.flickr.com,domain,Bot-protection list,false,false
+2026-12-15,autoparkexpress.j-pass.com,domain,Bot-protection list,false,false
+2026-12-15,cdt.org,domain,Bot-protection list,false,false
+2026-12-15,codeforamerica.org,domain,Bot-protection list,false,false
+2026-12-15,codelibrary.amlegal.com,domain,Bot-protection list,false,false
+2026-12-15,connectthecircuit.org,domain,Bot-protection list,false,false
+2026-12-15,dap.digitalgov.gov,domain,Bot-protection list,false,false
+2026-12-15,data.centerforlanduse.org,domain,Bot-protection list,false,false
+2026-12-15,data.pa.gov,domain,Bot-protection list,false,false
+2026-12-15,data.phila.gov,domain,Bot-protection list,false,false
+2026-12-15,data.worldbank.org,domain,Bot-protection list,false,false
+2026-12-15,dev.seeclickfix.com,domain,Bot-protection list,false,false
+2026-12-15,en.seeclickfix.com,domain,Bot-protection list,false,false
+2026-12-15,github.com,domain,Bot-protection list,false,false
+2026-12-15,libwww.freelibrary.org,domain,Bot-protection list,false,false
+2026-12-15,metadata.phila.gov,domain,Pages render empty without headless browser,true,false
+2026-12-15,opendata-downloads.citygeo.phila.city,domain,Bot-protection list,false,false
+2026-12-15,opendata-downloads.s3.amazonaws.com,domain,Bot-protection list,false,false
+2026-12-15,opendata.pgworks.com,domain,Bot-protection list,false,false
+2026-12-15,phila.mwdsbe.com,domain,Bot-protection list,false,false
+2026-12-15,phila.sbecompliance.com,domain,Bot-protection list,false,false
+2026-12-15,philadelphiapublichealth.shinyapps.io,domain,Bot-protection list,false,false
+2026-12-15,phl.carto.com,domain,Bot-protection list,false,false
+2026-12-15,plan.septa.org,domain,Bot-protection list,false,false
+2026-12-15,property.phila.gov,domain,Bot-protection list,false,false
+2026-12-15,recovery.septa.org,domain,Bot-protection list,false,false
+2026-12-15,services.arcgis.com,domain,Bot-protection list,false,false
+2026-12-15,streetsmartphl.phila.gov,domain,Bot-protection list,false,false
+2026-12-15,vote.phila.gov,domain,Bot-protection list,false,false
+2026-12-15,www.chesco.org,domain,Bot-protection list,false,false
+2026-12-15,www.flickr.com,domain,Bot-protection list,false,false
+2026-12-15,www.foreffectivegov.org,domain,Bot-protection list,false,false
+2026-12-15,www.freelibrary.org,domain,Bot-protection list,false,false
+2026-12-15,www.philaathenaeum.org,domain,Bot-protection list,false,false
+2026-12-15,www.philadelphiabuildings.org,domain,Bot-protection list,false,false
+2026-12-15,www.philadelphiavotes.com,domain,Bot-protection list,false,false
+2026-12-15,www.philageohistory.org,domain,Bot-protection list,false,false
+2026-12-15,www.philapark.org,domain,Bot-protection list,false,false
+2026-12-15,www.policymap.com,domain,Bot-protection list,false,false
+2026-12-15,www.seeclickfix.com,domain,Bot-protection list,false,false
+2026-12-15,www.spc.noaa.gov,domain,Bot-protection list,false,false
+2026-12-15,^https?://(dx\.)?doi\.org/,regex,DOIs always redirect,false,false
+2026-12-15,^https://api\.census\.gov/data/.*[?&]key=YOUR_KEY,regex,Census API key placeholder,false,false
+2026-12-15,^https://epayss\.phila-records\.com/web/,regex,PhilaDox property docs,false,false
+2026-12-15,^https://bsky\.app/,regex,Bluesky profiles block scripts,false,false
+2026-12-15,^https://www3\.septa\.org/sms/var1/,regex,SEPTA SMS notes,false,false
+2026-12-15,^https?://(localhost|0\.0\.0\.0)[:/],regex,Local Jekyll server,false,false
+2026-12-15,^https://api\.netlify\.com/auth/done$,regex,Netlify auth callback,false,false
+2026-12-15,^https://genuine-tapioca-7d69fa\.netlify\.app,regex,Genuine TAPIOCA app,false,false
+2026-12-15,^https://username\.github\.io/jkan,regex,GitHub username placeholder,false,false
+2026-12-15,^https://your-netlify-cms-oauth-app\.vercel\.app,regex,Netlify CMS OAuth placeholder,false,false
