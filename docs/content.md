@@ -8,32 +8,9 @@ Editable JKAN content comprises datasets and organizations, and these live in th
 
 ## Adding content
 
-In order to add an organization, for example, you just need to create a new markdown file under `_organizations` and fill it with YAML following the schema of the sample organization. Datasets work the same way but with their respective directories.
+In order to add an organization, for example, you just need to create a new markdown file under `_organizations` and fill it with YAML following the schema of the sample organization.
 
-### Dataset template
-
-```
----
-category:
-- A category matching a file in _dataset_categories (see name property)
-- You can apply multiple categories just by adding another line
-maintainer: Put the maintainer name here
-maintainer_email: Put the maintainer email here
-notes: "This will become the description on the detail page"
-organization: An organization matching a file in _organizations (see title property)
-resources:
-- description: Optionally, put a resource description here
-  format: Put the resource format here, e.g. CSV, API Documentation (shows as a tag after the name)
-  name: Put the resource name here
-  url: Put the resource URL here
-- description: Optionally, put a resource description here
-  format: Put another resource format here, e.g. CSV, API Documentation (shows as a tag after the name)
-  name: Put another resource name here
-  url: Put another resource URL here
-schema: default
-title: The title of your dataset
----
-```
+Datasets work the same way, but their front matter is TOML between `+++` lines and is checked against a schema. See [Adding and editing datasets](datasets.md) for the template and the checks.
 
 ### Organization template
 

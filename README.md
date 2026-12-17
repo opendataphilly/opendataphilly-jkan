@@ -10,3 +10,6 @@ A lightweight, backend-free open data portal, powered by Jekyll
 
 ## [How to Build](docs/running-locally.md)
 
+
+
+## [Adding and editing datasets](docs/datasets.md)
