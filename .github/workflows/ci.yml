@@ -38,25 +38,20 @@ jobs:
       - name: Build site (Jekyll)
         run: bundle exec jekyll build
       - name: Check URLs
-        run: |
-          python3 scripts/python/check_urls.py --ci 2>&1 | tee check-urls.log
-          rc=${PIPESTATUS[0]}
-          if [ "$rc" -ne 0 ]; then
-            {
-              echo "## URL Check Failed"
-              echo ""
-              tail -50 check-urls.log
-            } >> "$GITHUB_STEP_SUMMARY"
-            exit 1
-          else
-            echo "## URL Check Passed" >> "$GITHUB_STEP_SUMMARY"
-          fi
-      - name: Upload check logs artifact on failure
-        if: failure()
+        run: python3 scripts/python/check_urls.py --ci
+      - name: Upload URL reports artifact
+        if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: check-logs
-          path: check-urls.log
+          name: check-reports
+          path: scripts/python/check-urls-report.*
+      - name: Add URL report to step summary
+        if: always()
+        run: |
+          if [ -f scripts/python/check-urls-report.md ]; then
+            echo "## URL Check Report" >> "$GITHUB_STEP_SUMMARY"
+            cat scripts/python/check-urls-report.md >> "$GITHUB_STEP_SUMMARY"
+          fi
 
   node:
     runs-on: ubuntu-latest

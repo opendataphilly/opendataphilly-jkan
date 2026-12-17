@@ -2,8 +2,6 @@
 
 This directory contains three utility scripts for maintaining the OpenDataPhilly JKAN site. All scripts run from the **repo root** and share a common virtual environment.
 
----
-
 ## Quick Start — Developer Environment
 
 ```bash
@@ -15,35 +13,51 @@ python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 ```
-## Scripts Overview
-
-| Script | Purpose | CI Integration |
-|--------|---------|----------------|
-| `check_urls.py` | Validate all external URLs in `_site/` (HTML + `data.json`) against robots.txt, with retries and bot-protection handling | Runs on every PR via `.github/workflows/ci.yml` (see below) |
-| `ckan2jkan.py` | Convert CKAN dataset JSON → JKAN frontmatter markdown | Manual only; not in CI |
-| `import-chester-county.py` | Sync Chester County ArcGIS Hub datasets → JKAN frontmatter | Manual only; not in CI |
 
 ## `check_urls.py` — URL Health Check
 
-**Validates all external links in the built site.** Enforces `robots.txt`, skips known bot-protection domains, retries failures, and reports dead links.
+Validates all external links in the built site against robots.txt, skips known bot-protection domains, retries failures, and reports dead links.
+
+Skip rules come from `check_urls_ignorelist.csv` and are applied before any HTTP request:
+
+| Column | Meaning |
+|--------|---------|
+| `date_added` | ISO date the rule was added |
+| `pattern` | Domain, regex, or exact URL to match |
+| `skip_type` | `domain`, `regex`, or `exact` |
+| `reason` | Why the URL is skipped |
+| `needs_playwright` | Default `false`. Set `true` for URLs that render empty without a headless browser. These are skipped when `--skip-playwright` is used, checked normally otherwise. |
+| `bypass_skip` | Default `false` → rule **skips** the URL. Set `true` to ignore this rule. |
 
 ### Manual Usage
 
 ```bash
 cd scripts/python
 
-# Limit for quick smoke test
+# Quick smoke test
 python3 check_urls.py --max-urls 200
 
+# Full run (CI mode uses --ci)
 python3 check_urls.py
+
+# Skip URLs that need a headless browser (e.g., metadata.phila.gov)
+python3 check_urls.py --skip-playwright
 ```
 
 ### CI Integration
-Runs automatically on **every pull request** via `.github/workflows/ci.yml`: executes with `--ci`, fails the workflow if any URL returns 4xx/5xx, uploads full log as artifact on failure, posts summary to GitHub Step Summary
+Runs automatically on every pull request via `.github/workflows/ci.yml` with `--ci`, fails on any 4xx/5xx result, and uploads the full log as an artifact on failure. Reports are written to `scripts/python/check-urls-report.md` and `check-urls-report.csv`.
+
+## `check_urls_ignorelist.csv` — Unified Skip Configuration
+
+Combines domain‑level bot‑protection skips and regex URL patterns into one CSV, sorted by `date_added` most recent first.
+
+**Default behavior:** a row with `bypass_skip=false` (or omitted) skips matching URLs entirely. Set `bypass_skip=true` to *bypass* the skip so the URL is checked normally.
+
+To add your own skip, append a line; `bypass_skip` is optional and defaults to `false`.
 
 ## `ckan2jkan.py` — CKAN → JKAN Frontmatter
 
-**Converts a CKAN dataset JSON dump into JKAN-ready markdown files** with YAML frontmatter. Input is a JSON array of CKAN `package_show` responses.
+Converts a CKAN dataset JSON dump into JKAN‑ready markdown files with YAML frontmatter. Input is a JSON array of CKAN `package_show` responses.
 
 ### Manual Usage
 
@@ -53,36 +67,29 @@ curl "https://www.opendataphilly.org/api/action/package_list?all_fields=False" |
   | xargs -I{} curl -s "https://www.opendataphilly.org/api/action/package_show?id={}" \
   > working_files/odp_datasets.json
 
-python3 ckan2jkan.py \
-  --input_file working_files/odp_datasets.json
+python3 ckan2jkan.py --input_file working_files/odp_datasets.json
 
-# Promote to site (overwrites existing!)
 mv working_files/_datasets/* _datasets/
 mv working_files/_organizations/* _organizations/
 mv working_files/img/organizations/* img/organizations/
 ```
 
-**Outputs**: `working_files/_datasets/*.md` (datasets), `working_files/_organizations/*.md` (organizations), `working_files/img/organizations/*` (logos).
-
 > ⚠️ **Not in CI** — run manually when importing a full catalog from CKAN
 
 ## `import-chester-county.py` — Chester County ArcGIS Sync
 
-**Synchronizes Chester County, PA open datasets** from ArcGIS Hub API into JKAN frontmatter. Creates, updates, or deletes markdown files in `_datasets/` based on the current ArcGIS catalog.
+Synchronizes Chester County, PA open datasets from ArcGIS Hub API into JKAN frontmatter. Creates, updates, or deletes markdown files in `_datasets/` based on the current ArcGIS catalog.
 
 ### Manual Usage
 
 ```bash
 cd scripts/python
-# Dry run first (no writes)
-python3 import-chester-county.py --dry-run
-
-# Creates/updates/deletes files in _datasets/
-python3 import-chester-county.py
+python3 import-chester-county.py --dry-run   # preview, no writes
+python3 import-chester-county.py             # writes _datasets/
 ```
 
 > ⚠️ **Not in CI** — run manually to import Chester County datasets
 
 ## CI Workflow — `.github/workflows/ci.yml`
 
-The current CI runs **only `check_urls.py`** on every PR.
+CI runs `check_urls.py --ci` on every pull request.

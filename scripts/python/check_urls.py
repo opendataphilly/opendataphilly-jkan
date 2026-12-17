@@ -11,6 +11,7 @@ import re
 import ssl
 import subprocess
 import sys
+import threading
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -29,11 +30,8 @@ SKIP_DIRS = {".git", "node_modules", ".bundle", "vendor"}
 
 BOT_NAME = "opendataphilly-link-check"
 SCRIPT_DIR = Path(__file__).resolve().parent
-BOT_PROTECTION_FILE = SCRIPT_DIR / "bot_protection_domains.csv"
 BOT_PROTECTION_CODES = {403, 429, 503}
-
-LOG_FILE = SCRIPT_DIR / "check_urls.log"
-
+PER_HOST = 2
 
 @dataclass
 class CheckResult:
@@ -237,36 +235,61 @@ def classify_status(status: int | None) -> str:
     return "warn"
 
 
-def load_bot_protection_domains(root: Path) -> dict[str, str]:
-    """Load previously saved domains (domain -> date added) to skip entirely.
+IGNORELIST_FILE = SCRIPT_DIR / "check_urls_ignorelist.csv"
 
-    Domains without a recorded date are dated today.
+
+def load_ignorelist() -> list[dict]:
+    """Load skip rules from check_urls_ignorelist.csv, sorted by date_added (most recent first).
+
+    Each rule dict has: pattern, skip_type, reason, needs_playwright, bypass_skip, date_added.
+    ``bypass_skip`` defaults to False (i.e., the rule skips matching URLs
+    unless explicitly set to True).
+    ``needs_playwright`` defaults to False; when True and --skip-playwright is passed,
+    this rule is kept as an active skip rule so its URL is excluded from checking.
     """
-    path = root / BOT_PROTECTION_FILE
-    today = date.today().isoformat()
-    domains: dict[str, str] = {}
-    if not path.is_file():
-        return domains
-    with path.open(newline="", encoding="utf-8") as f:
-        for row in csv.reader(f):
-            if not row or not row[0].strip():
+    rules: list[dict] = []
+    if not IGNORELIST_FILE.is_file():
+        return rules
+    with IGNORELIST_FILE.open(newline="", encoding="utf-8") as f:
+        reader = csv.DictReader(f)
+        for row in reader:
+            if not row or not (row.get("pattern") or "").strip():
                 continue
-            domain = row[0].strip()
-            if domain.lower() == "domain":
-                continue  # header row
-            added = row[1].strip() if len(row) > 1 and row[1].strip() else today
-            domains[domain] = added
-    return domains
+            bypass_raw = (row.get("bypass_skip") or "false").strip().lower()
+            bypass = bypass_raw in ("true", "1", "yes")
+            np_raw = (row.get("needs_playwright") or "false").strip().lower()
+            needs_playwright = np_raw in ("true", "1", "yes")
+            rules.append({
+                "pattern": row["pattern"].strip(),
+                "skip_type": row["skip_type"].strip(),
+                "reason": row["reason"].strip(),
+                "needs_playwright": needs_playwright,
+                "bypass_skip": bypass,
+                "date_added": row["date_added"].strip(),
+            })
+    # Sort by date_added descending (most recent first)
+    rules.sort(key=lambda r: r["date_added"], reverse=True)
+    return rules
 
-def save_bot_protection_domains(root: Path, domains: dict[str, str]) -> None:
-    """Persist bot-protection domains and their add dates across runs."""
-    path = root / BOT_PROTECTION_FILE
-    path.parent.mkdir(parents=True, exist_ok=True)
-    with path.open("w", newline="", encoding="utf-8") as f:
-        writer = csv.writer(f)
-        writer.writerow(["domain", "date_added"])
-        for domain in sorted(domains):
-            writer.writerow([domain, domains[domain]])
+
+def match_ignorelist(url: str, rules: list[dict]) -> str | None:
+    """Return the rule's reason if url matches a rule with bypass_skip=False, else None."""
+    netloc = urllib.parse.urlparse(url).netloc
+    for rule in rules:
+        if rule["bypass_skip"]:
+            continue
+        pat = rule["pattern"]
+        st = rule["skip_type"]
+        matched = False
+        if st == "domain":
+            matched = (netloc == pat)
+        elif st == "regex":
+            matched = re.match(pat, url) is not None
+        elif st == "exact":
+            matched = (url == pat)
+        if matched:
+            return rule["reason"]
+    return None
 
 
 def fetch_robots_parser(netloc: str, timeout: float):
@@ -365,18 +388,13 @@ def check_url(url: str, timeout: float, retries: int) -> CheckResult:
 
 
 def setup_logging() -> None:
-    """Configure logging once; output goes to stderr (GitHub Actions captures it)
-    and also to a persistent log file next to the repo root."""
+    """Configure logging once; output goes to stderr (GitHub Actions captures it)."""
     logging.basicConfig(
         level=logging.INFO,
         format="[%(asctime)s] [%(levelname)s] %(message)s",
         datefmt="%Y-%m-%d %H:%M:%S",
         stream=sys.stderr,
     )
-    LOG_FILE.parent.mkdir(parents=True, exist_ok=True)
-    handler = logging.FileHandler(LOG_FILE, mode="w", encoding="utf-8")
-    handler.setFormatter(logging.Formatter("[%(asctime)s] [%(levelname)s] %(message)s"))
-    logging.getLogger().addHandler(handler)
 
 
 def report_results(results: dict[str, CheckResult]) -> collections.Counter:
@@ -390,22 +408,6 @@ def bot_protection_warnings(results: dict[str, CheckResult]) -> list[tuple[str, 
     return [(u, r) for u, r in results.items() if r.category == "warn" and r.status in BOT_PROTECTION_CODES]
 
 
-def persist_bot_domains(root: Path, results: dict[str, CheckResult], blocked: set[str]) -> dict[str, str]:
-    """Save newly detected bot-protection domains (whole-repo mode only).
-
-    Domains already in the CSV keep their original date; new domains or
-    blocked domains get today's date.
-    """
-    existing = load_bot_protection_domains(root)  # dict[str, str]
-    today = date.today().isoformat()
-    for u in results:
-        if results[u].category == "warn" and results[u].status in BOT_PROTECTION_CODES:
-            netloc = urllib.parse.urlparse(u).netloc
-            existing.setdefault(netloc, today)
-    for n in blocked:
-        existing.setdefault(n, today)
-    save_bot_protection_domains(root, existing)
-    return existing
 
 
 def format_source_files(sources: dict[str, set[str]] | None, url: str) -> str:
@@ -423,7 +425,7 @@ def build_summary(results: dict[str, CheckResult], excluded: dict[str, str],
     - 'pass'  : 2xx/3xx
     - 'fail'  : 404/410 or invalid URL
     - 'warn'  : other statuses or network errors
-    - 'skipped': URLs excluded before checking (robots.txt or bot-protection list)
+    - 'skipped': URLs excluded before checking
     """
     cat_items: dict[str, list[str]] = collections.defaultdict(list)
     for u in sorted(results.keys()):
@@ -460,6 +462,8 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description="Check external URLs return 2xx/3xx.")
     ap.add_argument("--ci", action="store_true",
                     help="PR gate: only URLs in files changed vs base SHA")
+    ap.add_argument("--skip-playwright", action="store_true",
+                    help="Skip URLs that need a headless browser (e.g. metadata.phila.gov)")
     default_root = Path(__file__).resolve().parent.parent.parent
     ap.add_argument("--root", default=str(default_root),
                     help=f"repo root (default: {default_root})")
@@ -489,7 +493,34 @@ def main(argv=None) -> int:
 
     urls = list(sources.keys())
 
-    LOGGER.info("Step 2/5: Checking robots.txt policies")
+    # Step 2: apply unified ignore rules first (no network I/O).
+    LOGGER.info("Step 2/5: Apply unified ignore rules (check_urls_ignorelist.csv)")
+    ignored: dict[str, str] = {}
+    ignorelist_rules = load_ignorelist()
+    # When --skip-playwright is set, skip URLs that need a headless browser
+    if args.skip_playwright:
+        pw_rules = [r for r in ignorelist_rules if r.get("needs_playwright", False)]
+        if pw_rules:
+            pw_urls = {u for u in urls if match_ignorelist(u, pw_rules) is not None}
+            for u in pw_urls:
+                ignored[u] = "needs headless browser (skipped via --skip-playwright)"
+            urls = [u for u in urls if u not in pw_urls]
+            LOGGER.info("Skipping %d URLs that need a headless browser (--skip-playwright)", len(pw_urls))
+    filtered: list[str] = []
+    skipped_count = 0
+    for u in urls:
+        match_reason = match_ignorelist(u, ignorelist_rules)
+        if match_reason is not None:
+            ignored[u] = f"ignorelist: {match_reason}"
+            skipped_count += 1
+        else:
+            filtered.append(u)
+    if skipped_count:
+        LOGGER.info("Skipping %s URLs via check_urls_ignorelist.csv", skipped_count)
+    urls = filtered
+
+    # Step 3: robots.txt filtering (network I/O only for remaining URLs).
+    LOGGER.info("Step 3/5: Checking robots.txt policies")
     # Phase 1: robots.txt filtering (runs in both CI and whole-repo modes).
     kept, skipped, blocked = robots_filtered_urls(urls, args.timeout, args.workers)
     excluded: dict[str, str] = {}
@@ -497,25 +528,8 @@ def main(argv=None) -> int:
         excluded[u] = "robots.txt disallows"
     LOGGER.info("Robots.txt policy: %s URLs disallowed across %s fully-blocked domains", len(skipped), len(blocked))
     urls = kept
-
-    LOGGER.info("Step 3/5: Applying known bot-protection domain list")
-
-    # Phase 2: skip domains known to block bots (whole-repo mode only).
-    if not args.ci:
-        bot_domains = load_bot_protection_domains(root)
-        if bot_domains:
-            filtered: list[str] = []
-            skipped_count = 0
-            for u in urls:
-                netloc = urllib.parse.urlparse(u).netloc
-                if netloc in bot_domains:
-                    excluded[u] = "domain in bot-protection list"
-                    skipped_count += 1
-                else:
-                    filtered.append(u)
-            if skipped_count:
-                LOGGER.info("Skipping %s URLs from %s known bot-protection domains", skipped_count, len(bot_domains))
-            urls = filtered
+    # Merge ignorelist-skipped into excluded
+    excluded.update(ignored)
 
     # Phase 3: optional cap on the number of URLs to check.
     if args.max_urls:
@@ -523,10 +537,24 @@ def main(argv=None) -> int:
         LOGGER.info("Limiting to first %s URLs (--max-urls=%s)", len(urls), args.max_urls)
 
     LOGGER.info("Step 4/5: Checking %s URLs (workers=%s, timeout=%ss, retries=%s)", len(urls), args.workers, args.timeout, args.retries)
-    # Phase 4: check every URL.
+    # Phase 4: check every URL with per-host rate limiting (PER_HOST concurrent per host).
     results: dict[str, CheckResult] = {}
+
+    # Build a dict of semaphores per netloc.
+    host_sems: dict[str, threading.Semaphore] = {}
+    def rate_limited_check(url: str) -> CheckResult:
+        netloc = urllib.parse.urlparse(url).netloc
+        if netloc not in host_sems:
+            host_sems[netloc] = threading.Semaphore(PER_HOST)
+        sem = host_sems[netloc]
+        sem.acquire()
+        try:
+            return check_url(url, args.timeout, args.retries)
+        finally:
+            sem.release()
+
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as executor:
-        futures = {executor.submit(check_url, u, args.timeout, args.retries): u for u in urls}
+        futures = {executor.submit(rate_limited_check, u): u for u in urls}
         done = 0
         for future in concurrent.futures.as_completed(futures):
             url = futures[future]
@@ -539,7 +567,7 @@ def main(argv=None) -> int:
             if done % 100 == 0 or done == len(futures):
                 LOGGER.info("checked %s/%s", done, len(futures))
 
-    # Phase 5: report and (whole-repo mode only) persist bot domains.
+    # Phase 5: report and build summary.
     LOGGER.info("Step 5/5: Building summary results")
     cats = report_results(results)
 
@@ -547,15 +575,36 @@ def main(argv=None) -> int:
     summary = build_summary(results, excluded, sources)
     LOGGER.info("\n%s", summary)
 
-    if not args.ci:
-        persist_bot_domains(root, results, blocked)
-        bot_items = bot_protection_warnings(results)
-        if bot_items:
-            LOGGER.info("\nBot-protection warnings (%s URLs):", len(bot_items))
-            for u, r in sorted(bot_items):
-                LOGGER.info("[%s] %s — likely bot protection; recommend manual verification; files=%s",
-                            r.status, u, format_source_files(sources, u))
-            LOGGER.info("\nRecommendation: manually check the above URLs in a browser — these domains block automated requests.")
+    # Generate markdown + CSV reports in the scripts/python directory.
+    report_dir = SCRIPT_DIR
+    report_dir.mkdir(parents=True, exist_ok=True)
+    today = date.today().isoformat()
+    md_path = report_dir / "check-urls-report.md"
+    csv_path = report_dir / "check-urls-report.csv"
+
+    md_lines = [f"# URL Check Report — {today}", "", summary, "", "## Details"]
+    for u in sorted(results.keys()):
+        r = results[u]
+        md_lines.append(f"- **{u}** — status {r.status} ({r.category})")
+    md_lines.append("")
+    for u, reason in excluded.items():
+        md_lines.append(f"- ~~{u}~~ — skipped: {reason}")
+    md_lines.append("")
+
+    with open(md_path, "w", encoding="utf-8") as f:
+        f.write("\n".join(md_lines))
+
+    with open(csv_path, "w", newline="", encoding="utf-8") as f:
+        writer = csv.writer(f)
+        writer.writerow(["url", "category", "status", "reason", "attempts", "files"])
+        for u in sorted(results.keys()):
+            r = results[u]
+            writer.writerow([u, r.category, r.status, r.reason, r.attempts, format_source_files(sources, u)])
+        for u, reason in excluded.items():
+            writer.writerow([u, "skipped", None, reason, 0, format_source_files(sources, u)])
+
+    LOGGER.info("Reports written to %s and %s", md_path, csv_path)
+
 
     return 1 if cats.get("fail", 0) else 0
 

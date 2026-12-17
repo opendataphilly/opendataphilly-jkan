@@ -11,3 +11,5 @@ _organizations
 img
 logs/
 __pycache__/
+check-urls-report.md
+check-urls-report.csv
