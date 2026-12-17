@@ -10,6 +10,7 @@ metadata_modified = "2021-11-01"
 modified = "2021-11-01"
 notes = "Zip codes for Chester County and surrounding area.  Clipped from ESRI USA Zip Code Areas.  Zip code boundaries are from2020."
 organization = "Chester County GIS"
+schema = "philadelphia"
 slug = "chester-cty-zipcodes"
 source = "Chester County GIS"
 tags = ["Chester County", "Boundaries"]

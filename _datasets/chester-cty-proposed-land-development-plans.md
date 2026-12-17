@@ -10,6 +10,7 @@ metadata_modified = "2021-08-31"
 modified = "2021-08-31"
 notes = "Proposed land development activity submitted to the County Planning Commission for review as required by the Pennsylvania Municipalities Planning Code, Act 247."
 organization = "Chester County GIS"
+schema = "philadelphia"
 slug = "chester-cty-proposed-land-development-plans"
 source = "Chester County GIS"
 tags = ["cadastral", "parcels", "land development"]

@@ -10,6 +10,7 @@ metadata_modified = "2025-03-21"
 modified = "2025-04-10"
 notes = "Police Emergency Service Zones and Territories for Chester County, PA"
 organization = "Chester County GIS"
+schema = "philadelphia"
 slug = "chester-cty-police-emergency-service-zones"
 source = "Chester County GIS"
 tags = ["ESZ", "Police", "LE", "Law Enforcement", "Boundry", "Territory", "CCDES", "Chester County"]

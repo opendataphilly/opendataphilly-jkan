@@ -10,6 +10,7 @@ metadata_modified = "2021-12-16"
 modified = "2021-12-16"
 notes = "Chester County tax parcels"
 organization = "Chester County GIS"
+schema = "philadelphia"
 slug = "chester-cty-existing-surfaced-trails"
 source = "Chester County GIS"
 tags = ["chester county", "trails", "recreation"]

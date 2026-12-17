@@ -10,6 +10,7 @@ metadata_modified = "2019-01-09"
 modified = "2018-01-03"
 notes = "<span style='font-family: &quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size: 17px; background-color: rgb(255, 255, 255);'>The FEMA 100 Year Flood Zones layer contains flood zone values A, AE and AO.  </span>This data layer is FEMA's official National Flood Hazard Layer for Chester County.  <span style='font-family: &quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size: 17px; background-color: rgb(255, 255, 255);'>The effective date is </span><span style='color: rgb(83, 83, 83); font-family: Arial; font-size: 14.4px; background-color: rgb(255, 255, 255);'>9/29/2017</span><span style='font-family: &quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size: 17px; background-color: rgb(255, 255, 255);'>.</span>"
 organization = "Chester County GIS"
+schema = "philadelphia"
 slug = "chester-cty-fema-100-year-flood-zones"
 source = "Chester County GIS"
 tags = ["Chester County", " FEMA", " Floodplains"]

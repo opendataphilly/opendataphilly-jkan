@@ -10,6 +10,7 @@ metadata_modified = "2021-11-10"
 modified = "2026-07-16"
 notes = "US Congressional districts in Chester County for the 117th Congress 2021-2022"
 organization = "Chester County GIS"
+schema = "philadelphia"
 slug = "chester-cty-us-congressional-districts"
 source = "Chester County GIS"
 tags = ["chester county", "us congress", "districts"]

@@ -10,6 +10,7 @@ metadata_modified = "2026-12-07"
 modified = "2026-12-07"
 notes = "Each point refers to a single location address.  Parcels with multiple addresses will have multiple points.  <font face='Avenir Next W01, Avenir Next W00, Avenir Next, Avenir, Helvetica Neue, sans-serif'><span style='font-size: 16px;'>  This is an updated layer with a new schema.</span></font>"
 organization = "Chester County GIS"
+schema = "philadelphia"
 slug = "chester-cty-site-address-points"
 source = "Chester County GIS"
 tags = ["Chester County", "parcels", "addresses"]

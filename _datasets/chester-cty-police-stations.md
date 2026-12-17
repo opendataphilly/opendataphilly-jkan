@@ -10,6 +10,7 @@ metadata_modified = "2025-03-21"
 modified = "2025-03-21"
 notes = "Police Stations"
 organization = "Chester County GIS"
+schema = "philadelphia"
 slug = "chester-cty-police-stations"
 source = "Chester County GIS"
 tags = ["Chester County", "Police", "DES", "Response", "Station", "Law", "Law Enforcement"]

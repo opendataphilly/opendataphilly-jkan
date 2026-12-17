@@ -402,6 +402,7 @@ def build_frontmatter(
         "metadata_modified": epoch_ms_to_date(attrs.get("itemModified")),
         "modified": epoch_ms_to_date(attrs.get("modified")),
         "resources": build_resources(dataset_id, name),
+        "schema": "philadelphia",
         "source": "Chester County GIS",
         "tags": tags,
         "time_period": None,

@@ -10,6 +10,7 @@ metadata_modified = "2021-05-14"
 modified = "2021-05-14"
 notes = "Frontage dimensions for chesco tax parcels."
 organization = "Chester County GIS"
+schema = "philadelphia"
 slug = "chester-cty-parcelfrontagedimensions"
 source = "Chester County GIS"
 tags = ["chester county", "cadastral", "parcels", "frontage"]

@@ -10,6 +10,7 @@ metadata_modified = "2024-01-12"
 modified = "2024-01-12"
 notes = "Public Safety Answering Point (PSAP) Boundary defines the geographic extent of Chester County 911"
 organization = "Chester County GIS"
+schema = "philadelphia"
 slug = "chester-cty-psap-boundary"
 source = "Chester County GIS"
 tags = ["911", "PSAP", "Boundary", "Public Safety", "Chester County", "CCDES", "Chesco"]

@@ -10,6 +10,7 @@ metadata_modified = "2026-10-26"
 modified = "2026-10-26"
 notes = "Chester County Fire Hydrants"
 organization = "Chester County GIS"
+schema = "philadelphia"
 slug = "chester-cty-fire-hydrants"
 source = "Chester County GIS"
 tags = ["Fire", "Hydrant", "CCDES", "Chester County"]

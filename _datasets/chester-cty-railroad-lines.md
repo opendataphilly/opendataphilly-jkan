@@ -10,6 +10,7 @@ metadata_modified = "2019-01-09"
 modified = "2015-07-29"
 notes = "This data represents the railroad centerlines for Chester County.  The railroad centerlines data layer was originally based on aerial photographs taken April 7, 1993.  Updates to the layer have been made based on additional research and aerial photograph taken in spring 2000."
 organization = "Chester County GIS"
+schema = "philadelphia"
 slug = "chester-cty-railroad-lines"
 source = "Chester County GIS"
 tags = ["Chester County", "parks"]

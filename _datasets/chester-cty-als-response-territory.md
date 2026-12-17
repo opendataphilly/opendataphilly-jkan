@@ -10,6 +10,7 @@ metadata_modified = "2026-01-13"
 modified = "2026-02-19"
 notes = "Advanced Life Support (ALS) and Basic Life Support (BLS) EMS Response Territories for Chester County, PA"
 organization = "Chester County GIS"
+schema = "philadelphia"
 slug = "chester-cty-als-response-territory"
 source = "Chester County GIS"
 tags = ["ESZ", "Territory", "CCDES", "ALS", "BLS", "EMS", "Ambulance", "Medical", "Chester County", "Boundary"]

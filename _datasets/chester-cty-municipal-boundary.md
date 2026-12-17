@@ -10,6 +10,7 @@ metadata_modified = "2022-06-27"
 modified = "2022-06-27"
 notes = "Regional Municipal Boundary"
 organization = "Chester County GIS"
+schema = "philadelphia"
 slug = "chester-cty-municipal-boundary"
 source = "Chester County GIS"
 tags = ["Boundary", "Chesco", "Chester", "Chester County", "Municipal", "Regional"]

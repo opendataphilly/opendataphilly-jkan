@@ -10,6 +10,7 @@ metadata_modified = "2026-01-09"
 modified = "2026-12-04"
 notes = "Hospitals"
 organization = "Chester County GIS"
+schema = "philadelphia"
 slug = "chester-cty-hospitals"
 source = "Chester County GIS"
 tags = ["ALS", "Ambulance", "BLS", "Chesco", "Chester", "Chester County", "DES", "EMS", "Response", "Hospitals"]

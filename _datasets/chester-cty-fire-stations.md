@@ -10,6 +10,7 @@ metadata_modified = "2025-03-21"
 modified = "2025-03-21"
 notes = "Fire Stations"
 organization = "Chester County GIS"
+schema = "philadelphia"
 slug = "chester-cty-fire-stations"
 source = "Chester County GIS"
 tags = ["Chester County", "Fire", "Stations", "DES", "Response"]

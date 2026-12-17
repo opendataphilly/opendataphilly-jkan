@@ -10,6 +10,7 @@ metadata_modified = "2017-08-11"
 modified = "2017-08-07"
 notes = "This is an update of existing features originally captured in 2013 using 2010 orthoimagery.  The minimum size for building features is 200 square feet.  "
 organization = "Chester County GIS"
+schema = "philadelphia"
 slug = "chester-cty-buildingfootprints2015"
 source = "Chester County GIS"
 tags = ["Chester County", "  Impervious", "  buildings", "  footprints"]

@@ -10,6 +10,7 @@ metadata_modified = "2023-01-18"
 modified = "2023-01-18"
 notes = "PA State House districts in Chester County for the 2023-2024 session"
 organization = "Chester County GIS"
+schema = "philadelphia"
 slug = "chester-cty-state-house-districts"
 source = "Chester County GIS"
 tags = ["chester county", "house districts", "boundaries"]

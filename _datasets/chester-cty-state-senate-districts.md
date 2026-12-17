@@ -10,6 +10,7 @@ metadata_modified = "2023-01-18"
 modified = "2023-01-18"
 notes = "Pa State Senate districts in Chester County for the 2023-2024 session"
 organization = "Chester County GIS"
+schema = "philadelphia"
 slug = "chester-cty-state-senate-districts"
 source = "Chester County GIS"
 tags = ["chester county", "state senate", "districts"]

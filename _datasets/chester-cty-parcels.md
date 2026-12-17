@@ -498,6 +498,7 @@ color:#4472C4;mso-themecolor:accent1;mso-font-kerning:0pt;mso-ligatures:none'>&n
 
 </p><p>&nbsp;</p>"""
 organization = "Chester County GIS"
+schema = "philadelphia"
 slug = "chester-cty-parcels"
 source = "Chester County GIS"
 tags = ["chester county", "cadastral", "Chester County", "parcels", "DCIS"]

@@ -10,6 +10,7 @@ metadata_modified = "2026-10-21"
 modified = "2026-10-21"
 notes = "Fire Emergency Service Zones and Fire Response Territories for Chester County, PA"
 organization = "Chester County GIS"
+schema = "philadelphia"
 slug = "chester-cty-fire-esz"
 source = "Chester County GIS"
 tags = ["Fire", "ESZ", "Boundary", "Chester County", "CCDES"]

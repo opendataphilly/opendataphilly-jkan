@@ -10,6 +10,7 @@ metadata_modified = "2023-10-12"
 modified = "2026-02-27"
 notes = "Chester County townships and boroughs"
 organization = "Chester County GIS"
+schema = "philadelphia"
 slug = "chester-cty-chester-county-municipalities"
 source = "Chester County GIS"
 tags = ["Chester County", "municipalities"]

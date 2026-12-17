@@ -10,6 +10,7 @@ metadata_modified = "2026-01-09"
 modified = "2026-01-09"
 notes = "Ambulance Stations"
 organization = "Chester County GIS"
+schema = "philadelphia"
 slug = "chester-cty-ambulance-stations"
 source = "Chester County GIS"
 tags = ["Chester County", "Ambulance", "Stations", "DES", "EMS"]

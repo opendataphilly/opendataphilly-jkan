@@ -10,6 +10,7 @@ metadata_modified = "2026-02-20"
 modified = "2026-02-20"
 notes = "District court boundaries and court locations"
 organization = "Chester County GIS"
+schema = "philadelphia"
 slug = "chester-cty-district-court-locations"
 source = "Chester County GIS"
 tags = ["chester county", "courts", "district courts", "magesterial districts"]

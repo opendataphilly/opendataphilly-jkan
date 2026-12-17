@@ -10,6 +10,7 @@ metadata_modified = "2021-09-08"
 modified = "2021-09-08"
 notes = "This dataset contains impervious landbase features updated using digital orthoimagery acquired in 2015 by the Delaware Valley Regional Regional Planning Commission (DVRPC) and its partners. This is an update of existing features originally captured in 2013 using 2010 orthoimagery. "
 organization = "Chester County GIS"
+schema = "philadelphia"
 slug = "chester-cty-impervious-surface-2015"
 source = "Chester County GIS"
 tags = ["chester county", "impervious"]
