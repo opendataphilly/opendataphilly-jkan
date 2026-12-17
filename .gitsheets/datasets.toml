@@ -31,7 +31,7 @@ description = "One dataset in the OpenDataPhilly catalog. The enums for organiza
 
 [gitsheet.schema.properties.slug]
 type = "string"
-pattern = "^[a-z0-9]+(-[a-z0-9]+)*$"
+pattern = "^[a-z0-9]+([-_][a-z0-9]+)*$"
 
 [gitsheet.schema.properties.title]
 type = "string"
