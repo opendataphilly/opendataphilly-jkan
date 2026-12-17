@@ -16,7 +16,7 @@ notes: "Violations issued by the Department of Licenses and Inspections in refer
   \ use the API at Carto\u2019s SQL API site and in the Carto guide in the section\
   \ on making calls to the API.**\r\
   \n"
-metadata_modified: 2026-12-16
+metadata_modified: 2026-12-17
 modified: R/P1D
 organization: City of Philadelphia
 resources:
@@ -216,6 +216,138 @@ resources:
   format: HTML
   name: L&I Contractor Violations (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543ca7a5c4ae4cd66d3ff86/representationdetails/60a56925ef206f001ed69179/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'L&I Code Violations - 2026'
+  name: Licenses and Inspections Code Violations - L&I Code Violations - 2026 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2026/li_violations.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'L&I Code Violations - 2026'
+  name: Licenses and Inspections Code Violations - L&I Code Violations - 2026 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/li_violations.pmtiles
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'L&I Code Violations - 2025'
+  name: Licenses and Inspections Code Violations - L&I Code Violations - 2025 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2025/li_violations.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'L&I Code Violations - 2024'
+  name: Licenses and Inspections Code Violations - L&I Code Violations - 2024 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2024/li_violations.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'L&I Code Violations - 2023'
+  name: Licenses and Inspections Code Violations - L&I Code Violations - 2023 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2023/li_violations.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'L&I Code Violations - 2022'
+  name: Licenses and Inspections Code Violations - L&I Code Violations - 2022 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2022/li_violations.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'L&I Code Violations - 2021'
+  name: Licenses and Inspections Code Violations - L&I Code Violations - 2021 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2021/li_violations.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'L&I Code Violations - 2020'
+  name: Licenses and Inspections Code Violations - L&I Code Violations - 2020 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2020/li_violations.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'L&I Code Violations - 2019'
+  name: Licenses and Inspections Code Violations - L&I Code Violations - 2019 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2019/li_violations.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'L&I Code Violations - 2018'
+  name: Licenses and Inspections Code Violations - L&I Code Violations - 2018 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2018/li_violations.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'L&I Code Violations - 2017'
+  name: Licenses and Inspections Code Violations - L&I Code Violations - 2017 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2017/li_violations.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'L&I Code Violations - 2016'
+  name: Licenses and Inspections Code Violations - L&I Code Violations - 2016 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2016/li_violations.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'L&I Code Violations - 2015'
+  name: Licenses and Inspections Code Violations - L&I Code Violations - 2015 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2015/li_violations.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'L&I Code Violations - 2014'
+  name: Licenses and Inspections Code Violations - L&I Code Violations - 2014 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2014/li_violations.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'L&I Code Violations - 2013'
+  name: Licenses and Inspections Code Violations - L&I Code Violations - 2013 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2013/li_violations.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'L&I Code Violations - 2012'
+  name: Licenses and Inspections Code Violations - L&I Code Violations - 2012 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2012/li_violations.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'L&I Code Violations - 2011'
+  name: Licenses and Inspections Code Violations - L&I Code Violations - 2011 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2011/li_violations.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'L&I Code Violations - 2010'
+  name: Licenses and Inspections Code Violations - L&I Code Violations - 2010 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2010/li_violations.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'L&I Code Violations - 2009'
+  name: Licenses and Inspections Code Violations - L&I Code Violations - 2009 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2009/li_violations.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'L&I Code Violations - 2008'
+  name: Licenses and Inspections Code Violations - L&I Code Violations - 2008 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2008/li_violations.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'L&I Code Violations - 2007'
+  name: Licenses and Inspections Code Violations - L&I Code Violations - 2007 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2007/li_violations.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'L&I Code Violations - No year'
+  name: Licenses and Inspections Code Violations - L&I Code Violations - No year (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=__HIVE_DEFAULT_PARTITION__/li_violations.parquet
 schema: philadelphia
 source: ''
 tags:

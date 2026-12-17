@@ -18,7 +18,7 @@ notes: "This represents all service and information requests since December 8th,
   \ links to access this data. You can learn more about how to use the API at [Carto\u2019\
   s SQL API site](https://carto.com/developers/sql-api/)  and in the [CARTO guide\
   \ in the section on making calls to the API](https://carto.com/developers/sql-api/guides/making-calls/).**"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-17
 modified: R/P1D
 organization: City of Philadelphia
 resources:
@@ -178,6 +178,84 @@ resources:
   format: HTML
   name: 311 Requests (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543864d20583086178c4e98/representationdetails/5762e19fa237544b2ecfe722/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2026'
+  name: 311 Service and Information Requests - 2026 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/year=2026/service_requests_311.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2026'
+  name: 311 Service and Information Requests - 2026 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/service_requests_311.pmtiles
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2025'
+  name: 311 Service and Information Requests - 2025 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/year=2025/service_requests_311.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2024'
+  name: 311 Service and Information Requests - 2024 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/year=2024/service_requests_311.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2023'
+  name: 311 Service and Information Requests - 2023 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/year=2023/service_requests_311.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2022'
+  name: 311 Service and Information Requests - 2022 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/year=2022/service_requests_311.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2021'
+  name: 311 Service and Information Requests - 2021 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/year=2021/service_requests_311.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2020'
+  name: 311 Service and Information Requests - 2020 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/year=2020/service_requests_311.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2019'
+  name: 311 Service and Information Requests - 2019 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/year=2019/service_requests_311.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2018'
+  name: 311 Service and Information Requests - 2018 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/year=2018/service_requests_311.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2017'
+  name: 311 Service and Information Requests - 2017 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/year=2017/service_requests_311.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2016'
+  name: 311 Service and Information Requests - 2016 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/year=2016/service_requests_311.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2014'
+  name: 311 Service and Information Requests - 2014 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/service_requests_311/year=2014/service_requests_311.parquet
 schema: philadelphia
 source: ''
 tags: 

@@ -30,7 +30,7 @@ notes: "The Department of Records (DOR) published data for all documents recorde
   \  and in the [Carto guide in the section on making calls to the API](https://carto.com/developers/sql-api/guides/making-calls/).** \n\n 
   If you are looking for individual deed records, they are available from the \
   PhilaDOX/iCris system - see https://opendataphilly.org/datasets/philadox-property-documents/"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-17
 modified: R/P1D
 organization: City of Philadelphia
 resources:
@@ -251,6 +251,336 @@ resources:
   format: HTML
   name: Real Estate Transfers (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5a04b8d39202605970a7457d/representationdetails/5a04b8d39202605970a74581/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2026'
+  name: Real Estate Transfers - 2026 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2026/real_estate_transfers.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2026'
+  name: Real Estate Transfers - 2026 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/real_estate_transfers.pmtiles
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2025'
+  name: Real Estate Transfers - 2025 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2025/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2024'
+  name: Real Estate Transfers - 2024 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2024/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2023'
+  name: Real Estate Transfers - 2023 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2023/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2022'
+  name: Real Estate Transfers - 2022 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2022/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2021'
+  name: Real Estate Transfers - 2021 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2021/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2020'
+  name: Real Estate Transfers - 2020 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2020/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2019'
+  name: Real Estate Transfers - 2019 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2019/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2018'
+  name: Real Estate Transfers - 2018 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2018/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2017'
+  name: Real Estate Transfers - 2017 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2017/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2016'
+  name: Real Estate Transfers - 2016 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2016/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2015'
+  name: Real Estate Transfers - 2015 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2015/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2014'
+  name: Real Estate Transfers - 2014 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2014/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2013'
+  name: Real Estate Transfers - 2013 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2013/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2012'
+  name: Real Estate Transfers - 2012 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2012/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2011'
+  name: Real Estate Transfers - 2011 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2011/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2010'
+  name: Real Estate Transfers - 2010 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2010/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2009'
+  name: Real Estate Transfers - 2009 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2009/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2008'
+  name: Real Estate Transfers - 2008 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2008/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2007'
+  name: Real Estate Transfers - 2007 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2007/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2006'
+  name: Real Estate Transfers - 2006 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2006/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2005'
+  name: Real Estate Transfers - 2005 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2005/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2004'
+  name: Real Estate Transfers - 2004 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2004/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2003'
+  name: Real Estate Transfers - 2003 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2003/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2002'
+  name: Real Estate Transfers - 2002 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2002/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2001'
+  name: Real Estate Transfers - 2001 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2001/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2000'
+  name: Real Estate Transfers - 2000 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2000/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1999'
+  name: Real Estate Transfers - 1999 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1999/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1998'
+  name: Real Estate Transfers - 1998 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1998/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1997'
+  name: Real Estate Transfers - 1997 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1997/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1996'
+  name: Real Estate Transfers - 1996 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1996/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1995'
+  name: Real Estate Transfers - 1995 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1995/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1994'
+  name: Real Estate Transfers - 1994 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1994/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1993'
+  name: Real Estate Transfers - 1993 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1993/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1992'
+  name: Real Estate Transfers - 1992 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1992/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1991'
+  name: Real Estate Transfers - 1991 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1991/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1990'
+  name: Real Estate Transfers - 1990 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1990/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1989'
+  name: Real Estate Transfers - 1989 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1989/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1988'
+  name: Real Estate Transfers - 1988 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1988/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1987'
+  name: Real Estate Transfers - 1987 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1987/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1986'
+  name: Real Estate Transfers - 1986 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1986/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1985'
+  name: Real Estate Transfers - 1985 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1985/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1984'
+  name: Real Estate Transfers - 1984 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1984/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1983'
+  name: Real Estate Transfers - 1983 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1983/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1982'
+  name: Real Estate Transfers - 1982 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1982/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1981'
+  name: Real Estate Transfers - 1981 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1981/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1980'
+  name: Real Estate Transfers - 1980 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1980/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1979'
+  name: Real Estate Transfers - 1979 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1979/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1978'
+  name: Real Estate Transfers - 1978 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1978/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1977'
+  name: Real Estate Transfers - 1977 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1977/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1976'
+  name: Real Estate Transfers - 1976 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1976/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1975'
+  name: Real Estate Transfers - 1975 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1975/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1974'
+  name: Real Estate Transfers - 1974 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1974/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'No year'
+  name: Real Estate Transfers - No year (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=__HIVE_DEFAULT_PARTITION__/real_estate_transfers.parquet
 schema: philadelphia
 source: ''
 tags:

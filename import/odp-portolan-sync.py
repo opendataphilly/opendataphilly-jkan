@@ -75,16 +75,31 @@ def odp_slugs(collection):
 
 
 def collection_assets(collection_url, collection):
-    """Return [(format, absolute_url)] for the current Parquet and PMTiles files."""
-    out = []
+    """
+    Return [(format, absolute_url, part)] for the current Parquet and PMTiles files.
+    part is None, or the partition label ("2026", "No year") of a Hive-partitioned
+    collection, whose Parquet assets are keyed "<id>-<value>". Newest part first;
+    the tiles go with the newest part because Portolan tiles only the newest year.
+    """
+    cid = collection["id"]
+    fmt = "GeoParquet" if collection.get("geoparquet:geometry_type") or \
+        collection.get("table:primary_geometry") else "Parquet"
+    parquet, parts, tiles = [], [], []
     for key, asset in collection.get("assets", {}).items():
         href = urllib.parse.urljoin(collection_url, asset.get("href", ""))
-        if asset.get("type") == "application/vnd.apache.parquet" and key == collection["id"]:
-            out.append(("GeoParquet" if collection.get("geoparquet:geometry_type") or
-                        collection.get("table:primary_geometry") else "Parquet", href))
+        if asset.get("type") == "application/vnd.apache.parquet":
+            if key == cid:
+                parquet.append((fmt, href, None))
+            elif key.startswith(cid + "-"):
+                value = key[len(cid) + 1:]
+                parts.append((fmt, href, "No year" if value == "__HIVE_DEFAULT_PARTITION__" else value))
         elif asset.get("type") == "application/vnd.pmtiles":
-            out.append(("PMTiles", href))
-    return sorted(out, key=lambda a: a[0] == "PMTiles")  # Parquet first
+            tiles.append(("PMTiles", href, None))
+    parts.sort(key=lambda a: (a[2] != "No year", a[2]), reverse=True)  # newest first, "No year" last
+    if parts:
+        tiles = [(f, u, parts[0][2]) for f, u, _ in tiles]
+        return parts[:1] + tiles + parts[1:]
+    return parquet + tiles
 
 
 # --- group labels ----------------------------------------------------------
@@ -178,7 +193,7 @@ def build_block(nl, fmt, url, name, collection_url, group):
 
 def sync_text(text, title, entries, today, prune=False):
     """
-    entries: [(group_or_None, collection_url, [(fmt, url)])] for one dataset.
+    entries: [(group_or_None, collection_url, [(fmt, url[, part])])] for one dataset.
     Resources of collections not in entries are kept in place unless prune is set.
     Returns (new_text, unmatched_resource_names, stale_collection_urls).
     """
@@ -211,12 +226,12 @@ def sync_text(text, title, entries, today, prune=False):
 
     for group, collection_url, assets in entries:
         new = []
-        for fmt, url in assets:
-            name = f"{title} - {group} ({fmt})" if group else f"{title} ({fmt})"
-            new.append(build_block(nl, fmt, url, name, collection_url, group))
-        at = max((i for i, g in enumerate(groups) if group and g == group), default=len(kept) - 1) + 1
-        kept[at:at] = new
-        groups[at:at] = [group] * len(new)
+        for fmt, url, *part in assets:
+            g = " - ".join(x for x in (group, *part) if x) or None
+            name = f"{title} - {g} ({fmt})" if g else f"{title} ({fmt})"
+            at = max((i for i, x in enumerate(groups) if g and x == g), default=len(kept) - 1) + 1
+            kept[at:at] = [build_block(nl, fmt, url, name, collection_url, g)]
+            groups[at:at] = [g]
 
     for b in kept:  # every block must end with a newline before the next starts
         if not b[-1].endswith(("\n", "\r")):

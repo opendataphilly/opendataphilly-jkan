@@ -16,7 +16,7 @@ notes: "Crime incidents from the Philadelphia Police Department. Part I crimes i
   \ you can also use the API links to access this data. You can learn more about how\
   \ to use the API at Carto\u2019s SQL API site and in the Carto guide in the section\
   \ on making calls to the API.**"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-17
 modified: R/P1D
 organization: City of Philadelphia
 resources:
@@ -262,6 +262,144 @@ resources:
   format: HTML
   name: Crime Incidents (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543868920583086178c4f8e/representationdetails/570e7621c03327dc14f4b68d/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2026'
+  name: Crime Incidents - 2026 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=2026/crime_incidents.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2026'
+  name: Crime Incidents - 2026 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/crime_incidents.pmtiles
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2025'
+  name: Crime Incidents - 2025 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=2025/crime_incidents.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2024'
+  name: Crime Incidents - 2024 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=2024/crime_incidents.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2023'
+  name: Crime Incidents - 2023 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=2023/crime_incidents.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2022'
+  name: Crime Incidents - 2022 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=2022/crime_incidents.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2021'
+  name: Crime Incidents - 2021 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=2021/crime_incidents.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2020'
+  name: Crime Incidents - 2020 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=2020/crime_incidents.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2019'
+  name: Crime Incidents - 2019 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=2019/crime_incidents.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2018'
+  name: Crime Incidents - 2018 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=2018/crime_incidents.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2017'
+  name: Crime Incidents - 2017 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=2017/crime_incidents.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2016'
+  name: Crime Incidents - 2016 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=2016/crime_incidents.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2015'
+  name: Crime Incidents - 2015 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=2015/crime_incidents.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2014'
+  name: Crime Incidents - 2014 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=2014/crime_incidents.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2013'
+  name: Crime Incidents - 2013 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=2013/crime_incidents.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2012'
+  name: Crime Incidents - 2012 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=2012/crime_incidents.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2011'
+  name: Crime Incidents - 2011 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=2011/crime_incidents.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2010'
+  name: Crime Incidents - 2010 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=2010/crime_incidents.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2009'
+  name: Crime Incidents - 2009 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=2009/crime_incidents.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2008'
+  name: Crime Incidents - 2008 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=2008/crime_incidents.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2007'
+  name: Crime Incidents - 2007 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=2007/crime_incidents.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2006'
+  name: Crime Incidents - 2006 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=2006/crime_incidents.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'No year'
+  name: Crime Incidents - No year (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=__HIVE_DEFAULT_PARTITION__/crime_incidents.parquet
 schema: philadelphia
 source: ''
 tags:
