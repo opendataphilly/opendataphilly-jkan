@@ -46,7 +46,7 @@ jobs:
         with:
           script: |
             const fs = require('fs');
-            const reportPath = 'scripts/python/check-urls-report.md';
+            const reportPath = 'scripts/python/check-urls-report-ci.md';
             if (!fs.existsSync(reportPath)) {
               core.info('No URL check report found; nothing to post.');
               return;

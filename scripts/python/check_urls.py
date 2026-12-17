@@ -571,40 +571,72 @@ def main(argv=None) -> int:
     LOGGER.info("Step 5/5: Building summary results")
     cats = report_results(results)
 
-    # Build and emit the final summary (copy/pasteable into a GitHub comment).
+    # Build and emit the final summary (copy-pasteable into a GitHub comment).
     summary = build_summary(results, excluded, sources)
-    LOGGER.info("\n%s", summary)
+    LOGGER.info("\\n%s", summary)
 
-    # Generate markdown + CSV reports in the scripts/python directory.
     report_dir = SCRIPT_DIR
     report_dir.mkdir(parents=True, exist_ok=True)
     today = date.today().isoformat()
-    md_path = report_dir / "check-urls-report.md"
-    csv_path = report_dir / "check-urls-report.csv"
 
-    md_lines = [f"# URL Check Report — {today}", "", summary, "", "## Details"]
-    for u in sorted(results.keys()):
-        r = results[u]
-        md_lines.append(f"- **{u}** — status {r.status} ({r.category})")
-    md_lines.append("")
-    for u, reason in excluded.items():
-        md_lines.append(f"- ~~{u}~~ — skipped: {reason}")
-    md_lines.append("")
+    if args.ci:
+        # CI mode: write a minimal report with only failures and warnings
+        # for the PR comment. Skip CSV and the full md report entirely.
+        ci_path = report_dir / "check-urls-report-ci.md"
+        ci_lines = [f"# URL Check Report — {today}", ""]
+        fails = [(u, r) for u, r in results.items() if r.category == "fail"]
+        warns = [(u, r) for u, r in results.items() if r.category == "warn"]
 
-    with open(md_path, "w", encoding="utf-8") as f:
-        f.write("\n".join(md_lines))
+        if fails:
+            ci_lines.append(f"## ❌ Failures ({len(fails)})")
+            for u, r in sorted(fails):
+                status = f"status={r.status}" if r.status is not None else "status=None"
+                reason = f", reason='{r.reason}'" if r.reason else ""
+                ci_lines.append(f"- {u} ({status}{reason}, attempts={r.attempts})")
+            ci_lines.append("")
 
-    with open(csv_path, "w", newline="", encoding="utf-8") as f:
-        writer = csv.writer(f)
-        writer.writerow(["url", "category", "status", "reason", "attempts", "files"])
+        if warns:
+            ci_lines.append(f"## ⚠️ Warnings ({len(warns)})")
+            for u, r in sorted(warns):
+                status = f"status={r.status}" if r.status is not None else "status=None"
+                reason = f", reason='{r.reason}'" if r.reason else ""
+                ci_lines.append(f"- {u} ({status}{reason}, attempts={r.attempts})")
+            ci_lines.append("")
+
+        if not fails and not warns:
+            ci_lines.append("✅ No URL check failures or warnings.")
+
+        with open(ci_path, "w", encoding="utf-8") as f:
+            f.write("\n".join(ci_lines))
+
+        LOGGER.info("CI report written to %s", ci_path)
+    else:
+        # Local run: write the full markdown report and CSV.
+        md_path = report_dir / "check-urls-report.md"
+        csv_path = report_dir / "check-urls-report.csv"
+
+        md_lines = [f"# URL Check Report — {today}", "", summary, "", "## Details"]
         for u in sorted(results.keys()):
             r = results[u]
-            writer.writerow([u, r.category, r.status, r.reason, r.attempts, format_source_files(sources, u)])
+            md_lines.append(f"- **{u}** — status {r.status} ({r.category})")
+        md_lines.append("")
         for u, reason in excluded.items():
-            writer.writerow([u, "skipped", None, reason, 0, format_source_files(sources, u)])
+            md_lines.append(f"- ~~{u}~~ — skipped: {reason}")
+        md_lines.append("")
 
-    LOGGER.info("Reports written to %s and %s", md_path, csv_path)
+        with open(md_path, "w", encoding="utf-8") as f:
+            f.write("\n".join(md_lines))
 
+        with open(csv_path, "w", newline="", encoding="utf-8") as f:
+            writer = csv.writer(f)
+            writer.writerow(["url", "category", "status", "reason", "attempts", "files"])
+            for u in sorted(results.keys()):
+                r = results[u]
+                writer.writerow([u, r.category, r.status, r.reason, r.attempts, format_source_files(sources, u)])
+            for u, reason in excluded.items():
+                writer.writerow([u, "skipped", None, reason, 0, format_source_files(sources, u)])
+
+        LOGGER.info("Reports written to %s and %s", md_path, csv_path)
 
     return 1 if cats.get("fail", 0) else 0
 
