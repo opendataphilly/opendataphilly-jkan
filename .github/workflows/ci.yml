@@ -30,3 +30,39 @@ jobs:
           npm ci
           npm run build
           git diff --exit-code
+
+  datasets:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: "npm"
+      - run: npm ci
+
+      # Validates every _datasets/*.md record against
+      # _data/schemas/dataset.schema.json. Exit 0 when all pass; exit 67 when
+      # any fail, after one line per problem: "<dataset>: <field>: <message>".
+      - name: Check every dataset against the schema
+        run: npx gitsheets contracts test datasets --against _data/schemas/dataset.schema.json > /dev/null
+
+      # Rewrites any record not in canonical form on a throwaway branch and
+      # lists those files as warnings. Warnings do not fail the check, so an
+      # edit made in the GitHub web UI is never blocked by spacing or key order.
+      - name: Check dataset files are in canonical form
+        run: |
+          git switch --quiet --create ci-normalize
+          before=$(git rev-parse HEAD)
+          npx gitsheets normalize datasets --author-name CI --author-email ci@example.invalid --message "CI normalize" > /dev/null
+          for file in $(git diff --name-only "$before" HEAD); do
+            echo "::warning file=$file::Not in canonical form. Fix with: npx gitsheets check datasets $file --fix"
+          done
+
+      - uses: astral-sh/setup-uv@v7
+        with:
+          version: "0.11.2"
+      - name: Check the schema lists match the organizations, categories, licenses and areas
+        run: uv run scripts/python/sync_dataset_schema.py --check
