@@ -7,7 +7,7 @@ category:
 created: 2026-12-16
 license: License Not Specified
 maintainer: Civus
-maintainer_email: null
+maintainer_email: hello@civus.org
 maintainer_link: https://civus.org/
 maintainer_phone: null
 notes: Civus is a searchable, cited repository of Philadelphia's public record. It
