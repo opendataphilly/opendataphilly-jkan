@@ -37,5 +37,10 @@
         "Wisniewski",
         "wordprocessingml",
         "XSLX"
+    ],
+    // ignorePaths - generated files that copy names from the catalog itself
+    "ignorePaths": [
+        "_data/schemas/dataset.schema.json",
+        ".gitsheets/datasets.toml"
     ]
 }
