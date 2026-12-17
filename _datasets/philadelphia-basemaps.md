@@ -23,7 +23,7 @@ url = "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/City
 
 [[resources]]
 description = ""
-format = "PNG 24"
+format = "PNG"
 name = "City Basemap Labels (PNG 24)"
 url = "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityBasemap_Labels/MapServer"
 
@@ -35,7 +35,7 @@ url = "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/City
 
 [[resources]]
 description = ""
-format = "PNG 24"
+format = "PNG"
 name = "City Basemap Labels World (PNG 24)"
 url = "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityBasemap_Labels_World/MapServer"
 

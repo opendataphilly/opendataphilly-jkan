@@ -4,6 +4,7 @@ category = ["Environment", "Planning / Zoning", "Real Estate / Land Records"]
 license = "City of Philadelphia License"
 maintainer = "Office of Innovation & Technology"
 maintainer_email = "maps@phila.gov"
+metadata_modified = "2026-08-27"
 notes = "Data includes historic maps of the City of Philadelphia that are shared in [Atlas.phila.gov](https://atlas.phila.gov/), allowing users to switch between current imagery and historic maps."
 organization = "City of Philadelphia"
 schema = "philadelphia"

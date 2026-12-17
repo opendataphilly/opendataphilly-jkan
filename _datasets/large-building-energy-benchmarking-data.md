@@ -318,7 +318,7 @@ url = "https://services.arcgis.com/fLeGjb7u4uXqeF9q/ArcGIS/rest/services/Propert
 
 [[resources]]
 description = ""
-format = "HT ML"
+format = "HTML"
 name = "2020 Properties Not Reported (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543865220583086178c4eb2/representationdetails/61fc15c7996cd5001efc281f/"
 

@@ -3,6 +3,7 @@ area_of_interest = "City of Philadelphia"
 category = ["Health / Human Services", "Public Safety"]
 license = "City of Philadelphia License"
 maintainer_email = "alexander.cottone@phila.gov"
+metadata_modified = "2026-12-15"
 modified = "R/P1Y"
 notes = "Percent change of Narcan administrations in each zip code by year."
 organization = "City of Philadelphia"

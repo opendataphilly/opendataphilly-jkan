@@ -1,6 +1,6 @@
 +++
 area_of_interest = "City of Philadelphia"
-category = ["Economy", "Planning / Zoning", "Health and Human Services"]
+category = ["Economy", "Planning / Zoning", "Health / Human Services"]
 license = "City of Philadelphia License"
 maintainer_email = "ligisteam@phila.gov"
 metadata_modified = "2026-10-03"

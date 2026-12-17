@@ -21,7 +21,7 @@ title = "Commodities Contracts"
 
 [[resources]]
 description = "An app to view procurement contracts.  "
-format = "application"
+format = "APPLICATION"
 name = "Procurement contracts application"
 url = "http://cityofphiladelphia.github.io/contracts/commodities/"
 

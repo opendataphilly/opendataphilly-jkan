@@ -49,43 +49,43 @@ url = "https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/
 
 [[resources]]
 description = ""
-format = "XSLX"
+format = "XLSX"
 name = "SPR - SY 2018-2019"
 url = "https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/School_Progress_Report/SPR_SY1819_School_Metric_Scores_20200127.xlsx"
 
 [[resources]]
 description = ""
-format = "XSLX"
+format = "XLSX"
 name = "SPR - SY 2017-2018"
 url = "https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/School_Progress_Report/SPR_SY1718_School_Metric_Scores_20190129.xlsx"
 
 [[resources]]
 description = ""
-format = "XSLX"
+format = "XLSX"
 name = "SPR - SY 2016-2017"
 url = "https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/School_Progress_Report/SPR_SY1617_School_Metric_Scores_20180118.xlsx"
 
 [[resources]]
 description = ""
-format = "XSLX"
+format = "XLSX"
 name = "SPR - SY 2015-2016"
 url = "https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/School_Progress_Report/2015_2016_SCHOOL_PROGRESS_REPORT_20170203.xlsx"
 
 [[resources]]
 description = ""
-format = "XSLX"
+format = "XLSX"
 name = "SPR - SY 2014-2015"
 url = "https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/School_Progress_Report/2014_2015_SCHOOL_PROGRESS_REPORT_20160208.xlsx"
 
 [[resources]]
 description = ""
-format = "XSLX"
+format = "XLSX"
 name = "SPR - SY 2013-2014"
 url = "https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/School_Progress_Report/2013-2014_SCHOOL_PROGRESS_REPORT_20150428.xls"
 
 [[resources]]
 description = "District-Level"
-format = "XSLX"
+format = "XLSX"
 name = "SPR - SY 2013-2014"
 url = "https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/School_Progress_Report/2013-2014_DISTRICTWIDE_SPR_SUMMARY_20150428.xls"
 
@@ -97,7 +97,7 @@ url = "https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/
 
 [[resources]]
 description = ""
-format = "XSLX"
+format = "XLSX"
 name = "SPR Year-over-Year"
 url = "https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/School_Progress_Report/SPR_SY1819_Year_Over_Year_20200123.xlsx"
 

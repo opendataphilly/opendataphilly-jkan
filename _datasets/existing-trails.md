@@ -4,6 +4,7 @@ category = ["Transportation", "Environment", "Parks / Recreation"]
 license = "City of Philadelphia License"
 maintainer = "David Kanthor"
 maintainer_email = "david.kanthor@phila.gov"
+metadata_modified = "2026-12-15"
 notes = "Contains an inventory of all know road bikeable trails in Philadelphia, as compiled for the 2013 Philadelphia Trail Master Plan. This feature class was used to create maps, graphics, and inform analysis as part of the Philadelphia Trail Master Plan, adopted by the Planning Commission in July 2013. Please refer to the Philadelphia Trail Master Plan for further detail on the descriptions of the attributes described in the metadata. Inventory includes both existing trails and existing sidepaths, as defined in the metadata. Sidepaths are designated by the Streets Department with advisory approval from the Planning Commission, with the exception of side paths on Philadelphia Parks and Recreation property."
 organization = "City of Philadelphia"
 schema = "philadelphia"

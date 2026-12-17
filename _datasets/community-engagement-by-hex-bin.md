@@ -1,6 +1,6 @@
 +++
 area_of_interest = "City of Philadelphia"
-category = ["Health and Human Services"]
+category = ["Health / Human Services"]
 license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = "henry.bernberg@phila.gov"

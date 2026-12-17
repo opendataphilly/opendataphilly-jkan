@@ -1,7 +1,6 @@
 +++
 area_of_interest = "City of Philadelphia"
 category = ["Environment", "Health / Human Services"]
-created = ""
 license = "City of Philadelphia License"
 maintainer = "Philadelphia Water Department"
 metadata_modified = "2026-04-03"

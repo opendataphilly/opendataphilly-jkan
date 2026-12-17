@@ -17,7 +17,7 @@ title = "District Attorney Data Download"
 
 [[resources]]
 description = ""
-format = "CSV, JSON"
+format = "HTML"
 name = "Public Data Download"
 url = "https://data.philadao.com/download.html"
 +++

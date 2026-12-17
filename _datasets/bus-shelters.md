@@ -4,6 +4,7 @@ category = ["Public Safety", "Transportation"]
 license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
+metadata_modified = "2026-08-27"
 notes = "This is a point dataset of bus transit shelters installed and maintained by the City of Philadelphia, in partnership with Intersection Media."
 organization = "City of Philadelphia"
 schema = "philadelphia"

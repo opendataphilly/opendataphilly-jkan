@@ -39,7 +39,7 @@ url = "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/CERT_RE
 
 [[resources]]
 description = ""
-format = "hTML"
+format = "HTML"
 name = "Rental Suitability (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543865a20583086178c4ed2/representationdetails/6282b049d70d0e0022890ec2/"
 +++

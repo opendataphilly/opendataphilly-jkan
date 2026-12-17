@@ -4,6 +4,7 @@ category = ["Environment", "Transportation"]
 license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = "james.morse@phila.gov"
+metadata_modified = "2026-12-13"
 modified = "R/P1D"
 notes = "Count of 311 reports for abandoned vehicles aggregated hex bins for visualization for Philly Stat 360. Each hexbin is approximately 659 feet on each side or approximately 0.04 sq miles or 4 city blocks."
 organization = "City of Philadelphia"

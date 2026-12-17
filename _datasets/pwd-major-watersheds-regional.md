@@ -37,7 +37,7 @@ url = "https://hub.arcgis.com/api/v3/datasets/3d247c43b25a48078534065e6f7a1c96_0
 
 [[resources]]
 description = ""
-format = "geoservice"
+format = "GeoService"
 name = "Major Watersheds - Regional (API)"
 url = "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Major_Watersheds_Regional/FeatureServer/0/query?outFields=*&where=1%3D1"
 

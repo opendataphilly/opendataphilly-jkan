@@ -19,7 +19,7 @@ title = "City-Registered Local Businesses"
 
 [[resources]]
 description = ""
-format = "App"
+format = "APPLICATION"
 name = "Search local business entities app (HTML)"
 url = "https://www.phila.gov/departments/procurement-department/local-preference/local-business-entity-listing/"
 

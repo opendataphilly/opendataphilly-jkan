@@ -4,6 +4,7 @@ category = ["Boundaries", "Elections / Politics"]
 license = "City of Philadelphia License"
 maintainer = "Darshna Patel"
 maintainer_email = "Darshna.Patel@phila.gov"
+metadata_modified = "2026-08-27"
 notes = """
 Boundaries of the ward divisions (subunits of wards) in Philadelphia. The first two numbers of a four number division identifier indicates the ward in which the specific division is located.\r
 \r

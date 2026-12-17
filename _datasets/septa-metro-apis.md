@@ -6,6 +6,7 @@ license = "SEPTA License"
 maintainer = "SEPTA Planning Division"
 maintainer_email = "planning@septa.org"
 maintainer_link = "https://wwww.septa.org/open-data/"
+metadata_modified = "2026-12-15"
 modified = "R/PT1M"
 notes = """
 Trip data, stop lists, schedules, and KML geometry for SEPTA Metro routes. Rail lines (L1, B1, M1) have no onboard GPS — expect null coordinates. Trolley routes (T1-T5, G1, D1/D2) have partial GPS on surface segments.

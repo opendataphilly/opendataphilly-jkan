@@ -1,7 +1,6 @@
 +++
 area_of_interest = "Southeast Pennsylvania"
 category = ["Transportation"]
-created = ""
 license = "SEPTA License"
 maintainer = "SEPTA Planning Division"
 maintainer_email = "planning@septa.org"

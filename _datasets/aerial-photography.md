@@ -148,7 +148,7 @@ url = "https://metadata.phila.gov/#home/datasetdetails/5543864c20583086178c4e94/
 
 [[resources]]
 description = ""
-format = "TIF"
+format = "TIFF"
 name = "2018 Aerial Photography (Imagery)"
 url = "https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=2019"
 

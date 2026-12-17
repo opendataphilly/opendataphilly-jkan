@@ -4,6 +4,7 @@ category = ["Real Estate / Land Records", "Environment"]
 license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = "dylan.ponticel@phila.gov"
+metadata_modified = "2026-08-27"
 notes = "Dates and locations of when lots were cleaned (removing weeds, debris, etc.) through the City of Philadelphia's Community Life Improvement Program."
 organization = "City of Philadelphia"
 schema = "philadelphia"

@@ -3,6 +3,7 @@ area_of_interest = "City of Philadelphia"
 category = ["Health / Human Services", "Public Safety"]
 license = "City of Philadelphia License"
 maintainer_email = "dylan.ponticel@phila.gov"
+metadata_modified = "2026-12-15"
 notes = "Overdose deaths and Opioid Response Unit canvasing by ZIP code. ZIP codes with 0 overdose deaths represent a value of less than 10 but are suppressed for privacy reasons."
 organization = "City of Philadelphia"
 schema = "philadelphia"
