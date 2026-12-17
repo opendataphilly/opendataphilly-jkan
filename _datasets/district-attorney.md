@@ -1,34 +1,25 @@
----
-area_of_interest: City of Philadelphia
-category:
-- Public Safety
-created: '2024-04-12'
-license: City of Philadelphia License
-maintainer: "Philadelphia District Attorney's Office DATA Lab"
-maintainer_email: ''
-maintainer_link: null
-maintainer_phone: null
-notes: "Summary data for each of several data sources can be downloaded 
-  in CSV and JSON formats. The data sources include: arrests, bail, 
-  case length, case outcomes, charges, future years of incarceration imposed, 
-  future years of supervision imposed, summary offense arrests, 
-  summary offense case length, summary office case outcomes, and 
-  summary charges. The data can be grouped by day, month, or year and filtered 
-  based on a date range. It can also be downloaded as a city-wide dataset or 
-  grouped by police district, zipcode, or census tract. The data is updated daily."
-metadata_modified: 2026-12-13
-modified: null
-organization: City of Philadelphia
-resources:
-- description: ''
-  format: CSV, JSON
-  name: Public Data Download
-  url: https://data.philadao.com/download.html
-schema: philadelphia
-source: ''
-tags:
-- District Attorney Office
-time_period: 2011 - present
-title: District Attorney Data Download
-usage: null
----
++++
+area_of_interest = "City of Philadelphia"
+category = ["Public Safety"]
+created = "2024-04-12"
+license = "City of Philadelphia License"
+maintainer = "Philadelphia District Attorney's Office DATA Lab"
+maintainer_email = ""
+metadata_modified = "2026-12-13"
+notes = "Summary data for each of several data sources can be downloaded in CSV and JSON formats. The data sources include: arrests, bail, case length, case outcomes, charges, future years of incarceration imposed, future years of supervision imposed, summary offense arrests, summary offense case length, summary office case outcomes, and summary charges. The data can be grouped by day, month, or year and filtered based on a date range. It can also be downloaded as a city-wide dataset or grouped by police district, zipcode, or census tract. The data is updated daily."
+organization = "City of Philadelphia"
+schema = "philadelphia"
+slug = "district-attorney"
+source = ""
+tags = ["District Attorney Office"]
+time_period = "2011 - present"
+title = "District Attorney Data Download"
+
+[[resources]]
+description = ""
+format = "CSV, JSON"
+name = "Public Data Download"
+url = "https://data.philadao.com/download.html"
++++
+
+

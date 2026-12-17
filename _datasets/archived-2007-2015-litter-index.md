@@ -1,70 +1,80 @@
----
-area_of_interest: City of Philadelphia
-category:
-- Environment
-- Health / Human Services
-license: City of Philadelphia License
-maintainer: Max Steinbrenner
-maintainer_email: max.steinbrenner@phila.gov
-maintainer_link: null
-maintainer_phone: null
-notes: "The datasets below have been archived and will not receive further updates,\
-  \ but remain available for reference.  The up-to-date and more comprehensive [Litter\
-  \ Index is available here](https://www.opendataphilly.org/datasets/litter-index)\
-  \ and will be updated annually going forward. For those conducting analysis using\
-  \ Litter Index data, please be advised that the survey design between the 2007-\
-  \ 2015 data is vastly different from the 2017 data, so it would not make sense to\
-  \ compare the two. \r\n\r\nThe Litter Index is used to compare the relative cleanliness\
-  \ of different areas of the city of Philadelphia."
-metadata_modified: 2026-12-13
-modified: null
-organization: City of Philadelphia
-resources:
-- description: 'This dataset is archived and will not receive further updates. '
-  format: CSV
-  name: Litter Index 2015 (CSV)
-  url: https://hub.arcgis.com/api/v3/datasets/4bb9bed7707b4704833b293ddb13f7b1_0/downloads/data?format=csv&spatialRefId=2272&where=1%3D1
-- description: 'This dataset is archived and will not receive further updates. '
-  format: SHP
-  name: Litter Index 2015 (SHP)
-  url: https://hub.arcgis.com/api/v3/datasets/4bb9bed7707b4704833b293ddb13f7b1_0/downloads/data?format=shp&spatialRefId=2272&where=1%3D1
-- description: This dataset is archived and will not receive further updates.
-  format: GeoJSON
-  name: Litter Index 2015 (GeoJSON)
-  url: https://hub.arcgis.com/api/v3/datasets/4bb9bed7707b4704833b293ddb13f7b1_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
-- description: 'This dataset is archived and will not receive further updates. '
-  format: API
-  name: Litter Index 2015 (API)
-  url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Litter_Index/FeatureServer/0/query?outFields=*&where=1%3D1
-- description: ''
-  format: HTML
-  name: ' Litter Index 2015 (Metadata)'
-  url: https://metadata.phila.gov/#home/datasetdetails/555f812bf15fcb6c6ed44110/representationdetails/55438aaf9b989a05172d0d4b/?view_287_per_page=25&view_287_page=1
-- description: 'This dataset is archived and will not receive further updates. '
-  format: CSV
-  name: Litter Index  2007-2014 (CSV)
-  url: https://hub.arcgis.com/api/v3/datasets/127d43be1df74b678a9b1c39653396db_0/downloads/data?format=csv&spatialRefId=2272&where=1%3D1
-- description: 'This dataset is archived and will not receive further updates. '
-  format: SHP
-  name: Litter Index 2007-2014 (SHP)
-  url: https://hub.arcgis.com/api/v3/datasets/127d43be1df74b678a9b1c39653396db_0/downloads/data?format=shp&spatialRefId=2272&where=1%3D1
-- description: 'This dataset is archived and will not receive further updates. '
-  format: GeoJSON
-  name: Litter Index 2007-2014 (GeoJSON)
-  url: https://hub.arcgis.com/api/v3/datasets/127d43be1df74b678a9b1c39653396db_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
-- description: 'This dataset is archived and will not receive further updates. '
-  format: API
-  name: Litter Index 2007-2014 (API)
-  url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Litter_Index_before_2015/FeatureServer/0/query?outFields=*&where=1%3D1
-- description: ''
-  format: HTML
-  name: Litter Index 2007-2014 (Metadata)
-  url: https://metadata.phila.gov/#home/datasetdetails/555f812bf15fcb6c6ed44110/representationdetails/56b3c3925ec09c0f2dac29ff/?view_287_per_page=25&view_287_page=1
-schema: philadelphia
-source: ''
-tags:
-- Streets Department
-time_period: null
-title: 'ARCHIVED: 2007-2015 Litter Index'
-usage: null
----
++++
+area_of_interest = "City of Philadelphia"
+category = ["Environment", "Health / Human Services"]
+license = "City of Philadelphia License"
+maintainer = "Max Steinbrenner"
+maintainer_email = "max.steinbrenner@phila.gov"
+metadata_modified = "2026-12-13"
+notes = """
+The datasets below have been archived and will not receive further updates, but remain available for reference.  The up-to-date and more comprehensive [Litter Index is available here](https://www.opendataphilly.org/datasets/litter-index) and will be updated annually going forward. For those conducting analysis using Litter Index data, please be advised that the survey design between the 2007- 2015 data is vastly different from the 2017 data, so it would not make sense to compare the two. \r
+\r
+The Litter Index is used to compare the relative cleanliness of different areas of the city of Philadelphia."""
+organization = "City of Philadelphia"
+schema = "philadelphia"
+slug = "archived-2007-2015-litter-index"
+source = ""
+tags = ["Streets Department"]
+title = "ARCHIVED: 2007-2015 Litter Index"
+
+[[resources]]
+description = "This dataset is archived and will not receive further updates. "
+format = "CSV"
+name = "Litter Index 2015 (CSV)"
+url = "https://hub.arcgis.com/api/v3/datasets/4bb9bed7707b4704833b293ddb13f7b1_0/downloads/data?format=csv&spatialRefId=2272&where=1%3D1"
+
+[[resources]]
+description = "This dataset is archived and will not receive further updates. "
+format = "SHP"
+name = "Litter Index 2015 (SHP)"
+url = "https://hub.arcgis.com/api/v3/datasets/4bb9bed7707b4704833b293ddb13f7b1_0/downloads/data?format=shp&spatialRefId=2272&where=1%3D1"
+
+[[resources]]
+description = "This dataset is archived and will not receive further updates."
+format = "GeoJSON"
+name = "Litter Index 2015 (GeoJSON)"
+url = "https://hub.arcgis.com/api/v3/datasets/4bb9bed7707b4704833b293ddb13f7b1_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1"
+
+[[resources]]
+description = "This dataset is archived and will not receive further updates. "
+format = "API"
+name = "Litter Index 2015 (API)"
+url = "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Litter_Index/FeatureServer/0/query?outFields=*&where=1%3D1"
+
+[[resources]]
+description = ""
+format = "HTML"
+name = " Litter Index 2015 (Metadata)"
+url = "https://metadata.phila.gov/#home/datasetdetails/555f812bf15fcb6c6ed44110/representationdetails/55438aaf9b989a05172d0d4b/?view_287_per_page=25&view_287_page=1"
+
+[[resources]]
+description = "This dataset is archived and will not receive further updates. "
+format = "CSV"
+name = "Litter Index  2007-2014 (CSV)"
+url = "https://hub.arcgis.com/api/v3/datasets/127d43be1df74b678a9b1c39653396db_0/downloads/data?format=csv&spatialRefId=2272&where=1%3D1"
+
+[[resources]]
+description = "This dataset is archived and will not receive further updates. "
+format = "SHP"
+name = "Litter Index 2007-2014 (SHP)"
+url = "https://hub.arcgis.com/api/v3/datasets/127d43be1df74b678a9b1c39653396db_0/downloads/data?format=shp&spatialRefId=2272&where=1%3D1"
+
+[[resources]]
+description = "This dataset is archived and will not receive further updates. "
+format = "GeoJSON"
+name = "Litter Index 2007-2014 (GeoJSON)"
+url = "https://hub.arcgis.com/api/v3/datasets/127d43be1df74b678a9b1c39653396db_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1"
+
+[[resources]]
+description = "This dataset is archived and will not receive further updates. "
+format = "API"
+name = "Litter Index 2007-2014 (API)"
+url = "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Litter_Index_before_2015/FeatureServer/0/query?outFields=*&where=1%3D1"
+
+[[resources]]
+description = ""
+format = "HTML"
+name = "Litter Index 2007-2014 (Metadata)"
+url = "https://metadata.phila.gov/#home/datasetdetails/555f812bf15fcb6c6ed44110/representationdetails/56b3c3925ec09c0f2dac29ff/?view_287_per_page=25&view_287_page=1"
++++
+
+

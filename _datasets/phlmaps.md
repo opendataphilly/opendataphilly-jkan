@@ -1,43 +1,24 @@
----
-area_of_interest: City of Philadelphia
-category:
-- Arts / Culture / History
-- Boundaries
-- Budget / Finance
-- Economy
-- Education
-- Elections / Politics
-- Environment
-- Food
-- Health / Human Services
-- Parks / Recreation
-- Planning / Zoning
-- Public Safety
-- Real Estate / Land Records
-- Transportation
-created: '2018-04-30'
-license: City of Philadelphia License
-maintainer: CityGeo
-maintainer_email: maps@phila.gov
-maintainer_link: null
-maintainer_phone: null
-notes: "The City of Philadelphia's ArcGIS Online organization that hosts references\
-  \ to open data releases as feature services and AGO map applications shared with\
-  \ the public.  Maintained by the City's Office of Innovation and Technology's CityGeo\
-  \ team."
-metadata_modified: 2026-12-13
-modified: null
-organization: City of Philadelphia
-resources:
-- description: ''
-  format: HTML
-  name: PHLmaps
-  url: http://phl.maps.arcgis.com/home/index.html
-schema: philadelphia
-source: ''
-tags:
-- CityGeo
-time_period: null
-title: PHLmaps
-usage: null
----
++++
+area_of_interest = "City of Philadelphia"
+category = ["Arts / Culture / History", "Boundaries", "Budget / Finance", "Economy", "Education", "Elections / Politics", "Environment", "Food", "Health / Human Services", "Parks / Recreation", "Planning / Zoning", "Public Safety", "Real Estate / Land Records", "Transportation"]
+created = "2018-04-30"
+license = "City of Philadelphia License"
+maintainer = "CityGeo"
+maintainer_email = "maps@phila.gov"
+metadata_modified = "2026-12-13"
+notes = "The City of Philadelphia's ArcGIS Online organization that hosts references to open data releases as feature services and AGO map applications shared with the public.  Maintained by the City's Office of Innovation and Technology's CityGeo team."
+organization = "City of Philadelphia"
+schema = "philadelphia"
+slug = "phlmaps"
+source = ""
+tags = ["CityGeo"]
+title = "PHLmaps"
+
+[[resources]]
+description = ""
+format = "HTML"
+name = "PHLmaps"
+url = "http://phl.maps.arcgis.com/home/index.html"
++++
+
+

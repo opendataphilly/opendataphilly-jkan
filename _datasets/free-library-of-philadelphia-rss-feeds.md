@@ -1,52 +1,51 @@
----
-area_of_interest: City of Philadelphia
-category:
-- Education
-- Arts / Culture / History
-created: '2014-12-08'
-license: License Not Specified
-maintainer: null
-maintainer_email: info@library.phila.gov
-maintainer_link: null
-maintainer_phone: 215-686-5322
-notes: "The library maintains several RSS feeds: Author Events, Free Library Blog,\
-  \ Free Library Podcast, Book Reviews, and Digital Collections. \r\n\r\nYou can also\
-  \ build a custom RSS feed: https://libwww.freelibrary.org/rss/rssmenu.cfm "
-metadata_modified: 2026-12-13
-modified: null
-organization: Free Library of Philadelphia
-resources:
-- description: ''
-  format: RSS
-  name: Author Events RSS Feed
-  url: https://libwww.freelibrary.org/rss/eventsrss.cfm?type=2
-- description: ''
-  format: RSS
-  name: Free Library Blog RSS Feed
-  url: https://libwww.freelibrary.org/blog/rss.cfm
-- description: ''
-  format: RSS
-  name: Free Library Podcast RSS Feed
-  url: https://libwww.freelibrary.org/podcast/rss.cfm
-- description: ''
-  format: RSS
-  name: Book Reviews RSS Feed
-  url: https://libwww.freelibrary.org/rss/reviewrss.cfm
-- description: ''
-  format: RSS
-  name: Digital Collections RSS Feed
-  url: https://libwww.freelibrary.org/diglib/rss.cfm
-schema: philadelphia
-source: null
-tags: 
-- libraries
-- books
-- podcasts
-time_period: null
-title: Free Library of Philadelphia RSS Feeds
-usage: You are welcome to use Free Library of Philadelphia RSS feeds for personal
-  use in a news reader or as part of a non-commercial Web site or blog. Proper format
-  and attribution are required whenever Free Library content is posted on your Web
-  site. We also reserve the right to require you to stop distributing Free Library
-  content.
----
++++
+area_of_interest = "City of Philadelphia"
+category = ["Education", "Arts / Culture / History"]
+created = "2014-12-08"
+license = "License Not Specified"
+maintainer_email = "info@library.phila.gov"
+maintainer_phone = "215-686-5322"
+metadata_modified = "2026-12-13"
+notes = """
+The library maintains several RSS feeds: Author Events, Free Library Blog, Free Library Podcast, Book Reviews, and Digital Collections. \r
+\r
+You can also build a custom RSS feed: https://libwww.freelibrary.org/rss/rssmenu.cfm """
+organization = "Free Library of Philadelphia"
+schema = "philadelphia"
+slug = "free-library-of-philadelphia-rss-feeds"
+tags = ["libraries", "books", "podcasts"]
+title = "Free Library of Philadelphia RSS Feeds"
+usage = "You are welcome to use Free Library of Philadelphia RSS feeds for personal use in a news reader or as part of a non-commercial Web site or blog. Proper format and attribution are required whenever Free Library content is posted on your Web site. We also reserve the right to require you to stop distributing Free Library content."
+
+[[resources]]
+description = ""
+format = "RSS"
+name = "Author Events RSS Feed"
+url = "https://libwww.freelibrary.org/rss/eventsrss.cfm?type=2"
+
+[[resources]]
+description = ""
+format = "RSS"
+name = "Free Library Blog RSS Feed"
+url = "https://libwww.freelibrary.org/blog/rss.cfm"
+
+[[resources]]
+description = ""
+format = "RSS"
+name = "Free Library Podcast RSS Feed"
+url = "https://libwww.freelibrary.org/podcast/rss.cfm"
+
+[[resources]]
+description = ""
+format = "RSS"
+name = "Book Reviews RSS Feed"
+url = "https://libwww.freelibrary.org/rss/reviewrss.cfm"
+
+[[resources]]
+description = ""
+format = "RSS"
+name = "Digital Collections RSS Feed"
+url = "https://libwww.freelibrary.org/diglib/rss.cfm"
++++
+
+

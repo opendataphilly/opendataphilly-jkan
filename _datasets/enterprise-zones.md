@@ -1,39 +1,35 @@
----
-area_of_interest: City of Philadelphia
-category:
-- Economy
-- Planning / Zoning
-created: 2012-01-01
-license: City of Philadelphia License
-maintainer: ''
-maintainer_email: brian.ivey@phila.gov
-maintainer_link: null
-maintainer_phone: 215-686-8287
-notes: "Please note that the enterprise zones expired in the early 2000s, therefore\
-  \ this dataset has been archived, and will not be updated, but remains for historical\
-  \ analysis purposes.\r\n\r\nData includes commercial and industrial zones, i.e.\
-  \ areas with specific federal enterprise zone designation meant to attract and support\
-  \ businesses in blighted areas. Blighted areas are defined as meeting one of seven\
-  \ city mandated criteria, including unsafe, unsanitary and inadequate conditions;\
-  \ economically or socially undesirable land use; and faulty street and lot layout."
-metadata_modified: 2026-12-13
-modified: null
-organization: City of Philadelphia
-resources:
-- description: ''
-  format: SHP
-  name: 'Enterprise Zones '
-  url: http://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=342
-- description: ''
-  format: HTML
-  name: Enterprise Zones Text (Metadata)
-  url: http://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=PhiladelphiaEnterpriseZones201201.xml
-schema: philadelphia
-source: ''
-tags:
-- Department of Planning and Development
-- PASDA
-time_period: null
-title: Enterprise Zones
-usage: Public Use
----
++++
+area_of_interest = "City of Philadelphia"
+category = ["Economy", "Planning / Zoning"]
+created = "2012-01-01"
+license = "City of Philadelphia License"
+maintainer = ""
+maintainer_email = "brian.ivey@phila.gov"
+maintainer_phone = "215-686-8287"
+metadata_modified = "2026-12-13"
+notes = """
+Please note that the enterprise zones expired in the early 2000s, therefore this dataset has been archived, and will not be updated, but remains for historical analysis purposes.\r
+\r
+Data includes commercial and industrial zones, i.e. areas with specific federal enterprise zone designation meant to attract and support businesses in blighted areas. Blighted areas are defined as meeting one of seven city mandated criteria, including unsafe, unsanitary and inadequate conditions; economically or socially undesirable land use; and faulty street and lot layout."""
+organization = "City of Philadelphia"
+schema = "philadelphia"
+slug = "enterprise-zones"
+source = ""
+tags = ["Department of Planning and Development", "PASDA"]
+title = "Enterprise Zones"
+usage = "Public Use"
+
+[[resources]]
+description = ""
+format = "SHP"
+name = "Enterprise Zones "
+url = "http://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=342"
+
+[[resources]]
+description = ""
+format = "HTML"
+name = "Enterprise Zones Text (Metadata)"
+url = "http://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=PhiladelphiaEnterpriseZones201201.xml"
++++
+
+
