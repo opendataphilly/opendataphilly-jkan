@@ -1,0 +1,210 @@
+{
+  "$id": "https://opendataphilly.org/schemas/dataset/v1",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "slug",
+    "title",
+    "organization",
+    "category",
+    "license",
+    "notes",
+    "resources",
+    "area_of_interest",
+    "metadata_modified",
+    "schema"
+  ],
+  "properties": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "notes": {
+      "type": "string",
+      "minLength": 1
+    },
+    "organization": {
+      "enum": [
+        "Ambient Point",
+        "Apps on Phor",
+        "Athenæum of Philadelphia",
+        "Azavea",
+        "Chester County GIS",
+        "City of Philadelphia",
+        "Code for Philly",
+        "Delaware Valley Regional Planning Commission (DVRPC)",
+        "Federal Insurance and Mitigation Administration (FEMA)",
+        "Flickr",
+        "Foobooz",
+        "Free Library of Philadelphia",
+        "Get A List Of",
+        "GreatSchools.org",
+        "Heritage Conservancy",
+        "Historical Society of Pennsylvania",
+        "Monument Lab",
+        "Natural Resources Conservation Service",
+        "NOAA",
+        "OpenDataPhilly",
+        "PA Department of Environmental Protection",
+        "PA Department of Health",
+        "PA Department of Human Services",
+        "PA Department of Transportation",
+        "Pew Philadelphia Research and Policy Initiative",
+        "Philadelphia Gas Works",
+        "Philadelphia Housing Authority",
+        "Philadelphia Parking Authority",
+        "Philart.net",
+        "Philly Declaration",
+        "Port Authority Transit Corporation (PATCO)",
+        "Preservation Alliance for Greater Philadelphia",
+        "Reinvestment Fund",
+        "School District of Philadelphia",
+        "SEPTA",
+        "Skookul.com",
+        "Storm Prediction Center",
+        "U.S. Census Bureau",
+        "University of Vermont Spatial Analysis Lab",
+        "US Geological Survey",
+        "Villanova University",
+        "Volunteer",
+        "Walk Score",
+        "WeWorkInPhilly",
+        "Zillow"
+      ]
+    },
+    "category": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "Arts / Culture / History",
+          "Boundaries",
+          "Budget / Finance",
+          "Economy",
+          "Education",
+          "Elections / Politics",
+          "Environment",
+          "Food",
+          "Health / Human Services",
+          "Parks / Recreation",
+          "Planning / Zoning",
+          "Public Safety",
+          "Real Estate / Land Records",
+          "Transportation"
+        ]
+      }
+    },
+    "license": {
+      "enum": [
+        "Creative Commons CC Zero",
+        "Creative Commons 4.0",
+        "City of Philadelphia License",
+        "Open Database License (ODbL)",
+        "SEPTA License",
+        "License Not Specified",
+        "Chester County GIS Data Usage Policy"
+      ]
+    },
+    "area_of_interest": {
+      "enum": [
+        "Philadelphia",
+        "Philadelphia, Pennsylvania",
+        "City of Philadelphia",
+        "Philadelphia County",
+        "State of Pennsylvania",
+        "Delaware Valley",
+        "Chester County",
+        "Chester County, PA",
+        "Southeast Pennsylvania",
+        "Delaware River Basin"
+      ]
+    },
+    "schema": {
+      "const": "philadelphia"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "created": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "metadata_modified": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "modified": {
+      "type": "string",
+      "pattern": "^(\\d{4}-\\d{2}-\\d{2}|R/P(T?\\d+[YMWDHMS])+)$"
+    },
+    "maintainer_email": {
+      "type": "string"
+    },
+    "resources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "url",
+          "format"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https?://"
+          },
+          "format": {
+            "enum": [
+              "API",
+              "APPLICATION",
+              "CSV",
+              "ECW",
+              "GDB",
+              "GeoJSON",
+              "GeoParquet",
+              "GeoService",
+              "GTFS",
+              "GTFS-RT",
+              "HTML",
+              "IMG",
+              "JPEG",
+              "JSON",
+              "KML",
+              "KMZ",
+              "LAS",
+              "PDF",
+              "PNG",
+              "RSS",
+              "SHP",
+              "TIFF",
+              "TXT",
+              "XLSX",
+              "XML",
+              "ZIP"
+            ]
+          },
+          "description": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "title": "OpenDataPhilly dataset",
+  "description": "One dataset in the OpenDataPhilly catalog. The enums for organization, category, license and area_of_interest are generated by scripts/python/sync_dataset_schema.py; the resource format list is edited by hand in _data/schemas/dataset.schema.json."
+}
