@@ -74,4 +74,21 @@ assert "group" not in yaml.safe_load(kept.split("---")[1])["resources"][names.in
 # a dataset with no collections left in the catalog is untouched, metadata_modified included
 assert sync.sync_text(src, "Census Tracts", [], "2026-12-15") == (src, [], ["https://x/collection.json"])
 
+# Hive-partitioned collection: one GeoParquet per year, newest first, tiles with the newest year
+col = {"id": "crime", "table:primary_geometry": "geometry", "assets": {
+    "crime-tiles": {"type": "application/vnd.pmtiles", "href": "crime.pmtiles"},
+    "crime-2025": {"type": "application/vnd.apache.parquet", "href": "year=2025/crime.parquet"},
+    "crime-__HIVE_DEFAULT_PARTITION__": {"type": "application/vnd.apache.parquet", "href": "year=__HIVE_DEFAULT_PARTITION__/crime.parquet"},
+    "crime-2026": {"type": "application/vnd.apache.parquet", "href": "year=2026/crime.parquet"}}}
+assets = sync.collection_assets("https://c/crime/collection.json", col)
+assert [(f, p) for f, _, p in assets] == [("GeoParquet", "2026"), ("PMTiles", "2026"),
+                                          ("GeoParquet", "2025"), ("GeoParquet", "No year")], assets
+assert assets[0][1] == "https://c/crime/year=2026/crime.parquet"
+src2 = "---\ntitle: Crime\nmetadata_modified: 2026-01-01\nresources:\n- format: CSV\n  name: Crime (CSV)\n  url: https://e/c.csv\nschema: philadelphia\n---\n"
+res = yaml.safe_load(sync.sync_text(src2, "Crime", [(None, "https://c/crime/collection.json", assets)],
+                                    "2026-12-17")[0].split("---")[1])["resources"]
+assert [(r["name"], r.get("group")) for r in res] == [
+    ("Crime (CSV)", None), ("Crime - 2026 (GeoParquet)", "2026"), ("Crime - 2026 (PMTiles)", "2026"),
+    ("Crime - 2025 (GeoParquet)", "2025"), ("Crime - No year (GeoParquet)", "No year")], res
+
 print("self-check ok")
