@@ -14,6 +14,8 @@ Certainty attribute field (Geocoding Certainty: Rooftop="00", Street="01", Zip C
 metadata_modified: 2026-12-13
 modified: 2025-12-01
 organization: PA Department of Health
+redirect_from:
+- /datasets/pa-physical-speech-therapy-facilities/
 resources:
 - description: ''
   format: SHP

@@ -14,6 +14,8 @@ notes: "Point location features for all PPR Program site locations. This dataset
 metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
+redirect_from:
+- /datasets/parks-recreation-program-sites/
 resources:
 - description: ''
   format: CSV

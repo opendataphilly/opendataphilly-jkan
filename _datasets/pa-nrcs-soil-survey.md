@@ -19,6 +19,8 @@ notes: "A digital soil survey and generally is the most detailed level of soil
 metadata_modified: 2026-12-13
 modified: 2026-09-01
 organization: Natural Resources Conservation Service
+redirect_from:
+- /datasets/soil-survey-philadelphia-county/
 resources:
 - description: ''
   format: HTML

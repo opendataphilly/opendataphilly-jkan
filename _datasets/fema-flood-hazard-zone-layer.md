@@ -18,6 +18,8 @@ notes: 'Data developed by the Federal Emergency Management Agency (FEMA) with in
 metadata_modified: 2026-12-12
 modified: 2023-07-01
 organization: Federal Insurance and Mitigation Administration (FEMA)
+redirect_from:
+- /datasets/flood-hazard-zone-lines/
 resources:
 - description: ''
   format: HTML

@@ -16,6 +16,8 @@ notes: Data includes point-locations and names of Municipal Waste Operations, or
 metadata_modified: 2026-12-12
 modified: 2026-10-01
 organization: PA Department of Environmental Protection
+redirect_from:
+- /datasets/municipal-waste-operations/
 resources:
 - description: ''
   format: SHP

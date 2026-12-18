@@ -13,6 +13,8 @@ notes: 'The PA Intermediate Care Facilities dataset includes facilities where ca
 metadata_modified: 2026-12-13
 modified: 2026-09-01
 organization: PA Department of Health
+redirect_from:
+- /datasets/pa-intermediate-care-facilities/
 resources:
 - description: ''
   format: SHP

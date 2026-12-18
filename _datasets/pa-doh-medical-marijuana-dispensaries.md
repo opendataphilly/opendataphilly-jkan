@@ -14,6 +14,8 @@ notes: 'The PA Medical Marijuana Dispensaries dataset includes facilities where
 metadata_modified: 2026-12-13
 modified: 2025-01-01
 organization: PA Department of Health
+redirect_from:
+- /datasets/pa-medical-marijuana-dispensaries/
 resources:
 - description: ''
   format: SHP

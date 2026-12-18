@@ -16,6 +16,8 @@ notes: 'Data includes location touchdown points and corresponding dates of Torna
 metadata_modified: 2026-12-15
 modified: null
 organization: Storm Prediction Center
+redirect_from:
+- /datasets/tornadoes-1950-2004/
 resources:
 #- description: ''
 #  format: XML

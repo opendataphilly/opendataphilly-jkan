@@ -18,6 +18,8 @@ notes: 'The PA Hospitals layer contains the latitude and longitude coordinates o
 metadata_modified: 2026-12-13
 modified: 2025-11-01
 organization: PA Department of Health
+redirect_from:
+- /datasets/pa-hospitals/
 resources:
 - description: ''
   format: SHP

@@ -14,6 +14,8 @@ notes: 'The PA Psychiatric Residential Treatment Facilities dataset includes fac
 metadata_modified: 2026-12-13
 modified: 2025-12-01
 organization: PA Department of Health
+redirect_from:
+- /datasets/pa-psychiatric-residential-treatment-facilities/
 resources:
 - description: ''
   format: SHP

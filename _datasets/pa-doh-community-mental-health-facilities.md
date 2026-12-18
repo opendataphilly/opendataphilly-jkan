@@ -14,6 +14,8 @@ notes: 'The PA Community Mental Health Centers a database of facilities that pro
 metadata_modified: 2026-12-12
 modified: null
 organization: PA Department of Health
+redirect_from:
+- /datasets/pa-community-mental-health-facilities/
 resources:
 - description: ''
   format: SHP

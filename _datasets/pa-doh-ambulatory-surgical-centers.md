@@ -13,6 +13,8 @@ notes: "Data includes location points of Pennsylvania ambulatory surgical center
 metadata_modified: 2026-12-12
 modified: 2025-09-01
 organization: PA Department of Health
+redirect_from:
+- /datasets/pa-ambulatory-surgical-centers/
 resources:
 - description: ''
   format: SHP

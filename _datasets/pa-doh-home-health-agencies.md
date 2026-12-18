@@ -16,6 +16,8 @@ notes: "Locations of home health care agencies in Pennsylvania, according to the
 metadata_modified: 2026-12-13
 modified: 2025-12-01
 organization: PA Department of Health
+redirect_from:
+- /datasets/pa-home-health-agencies/
 resources:
 - description: ''
   format: SHP
