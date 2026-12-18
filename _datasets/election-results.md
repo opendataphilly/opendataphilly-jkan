@@ -9,7 +9,7 @@ maintainer_email: 'vote@phila.gov'
 maintainer_link: null
 maintainer_phone: null
 notes: "Certified election results for both primary and general elections.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-18
 modified: null
 organization: City of Philadelphia
 resources:
@@ -25,10 +25,6 @@ resources:
   format: API
   name: Election Results 2013-present (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Election_Results/FeatureServer/0/query?outFields=*&where=1%3D1
-- description: 'Update Frequency: As Needed'
-  format: GeoService
-  name: Election Results 2013-present (GeoService)
-  url: https://phl.maps.arcgis.com/home/item.html?id=fe3cb6babdb94583b16e3832070bf457
 - description: 'Update Frequency: As Needed'
   format: HTML
   name: Election Results (Metadata)
