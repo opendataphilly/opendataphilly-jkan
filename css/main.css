@@ -317,3 +317,8 @@ nav {
   outline: none;
   top: 0;
 }
+
+.resource-group summary {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
