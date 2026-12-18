@@ -5,11 +5,18 @@ import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from validate_datasets import field_problems, resource_problems, validate
+from validate_datasets import field_problems, load_catalog, resource_problems, validate
 
 
 SCRIPT = Path(__file__).with_name("validate_datasets.py").resolve()
 VALID_DATASET = "---\ntitle: Example\ncategory: [Environment]\n---\n"
+CATALOG = {
+    "organization": ["City of Philadelphia", "SEPTA"],
+    "category": ["Environment", "Health / Human Services", "Transportation"],
+    "license": ["City of Philadelphia License", "License Not Specified"],
+    "license_url": {"https://opendataphilly.org/licenses/other": "License Not Specified"},
+    "schema": ["default", "philadelphia"],
+}
 
 
 class Repository:
@@ -41,11 +48,11 @@ class Repository:
 
 
 class DatasetValidationTest(unittest.TestCase):
-    def validate_contents(self, contents):
+    def validate_contents(self, contents, catalog=None):
         with TemporaryDirectory() as directory:
             path = Path(directory) / "example.md"
             path.write_bytes(contents.encode("utf-8"))
-            return validate(path)
+            return validate(path, catalog=catalog)
 
     def test_reads_only_front_matter(self):
         text = textwrap.dedent("""\
@@ -210,6 +217,74 @@ class DatasetValidationTest(unittest.TestCase):
                     self.assertIn("text.txt: dataset files must end in .md; rename it to "
                                   "_datasets/text.md", changed.stderr)
                     self.assertIn("Checked 2 dataset file(s).", changed.stdout)
+
+    def test_references_must_name_something_in_the_catalog(self):
+        for field, value, expected in (
+            ("category", "[Transportaton]",
+             'category: "Transportaton" is not a category; did you mean "Transportation"?'),
+            ("category", "[Health and Human Services]", 'did you mean "Health / Human Services"?'),
+            ("organization", "City Of Philadelphia",
+             'organization: "City Of Philadelphia" is not an organization; did you mean "City of Philadelphia"?'),
+            ("organization", "Acme Data Co",
+             'is not an organization; use the title of a file in _organizations/'),
+            ("license", "MIT", 'license: "MIT" is not a license; use a name from _data/licenses.yml'),
+            ("license", "https://opendataphilly.org/licenses/other",
+             'is a link; write the license name "License Not Specified"'),
+            ("schema", "Philadelphia", 'schema: "Philadelphia" is not a schema; did you mean "philadelphia"?'),
+            ("schema", "philly", 'schema: "philly" is not a schema; use "default" or "philadelphia"'),
+        ):
+            with self.subTest(field=field, value=value):
+                contents = VALID_DATASET.replace("category: [Environment]", f"{field}: {value}")
+                if field != "category":
+                    contents = contents.replace("---\ntitle", "---\ncategory: [Environment]\ntitle")
+                problems = self.validate_contents(contents, CATALOG)
+                self.assertEqual(len(problems), 1, problems)
+                self.assertIn(expected, problems[0])
+        valid = "organization: SEPTA\nlicense: License Not Specified\nschema: default\ncategory:"
+        self.assertEqual(self.validate_contents(VALID_DATASET.replace("category:", valid), CATALOG), [])
+
+    def test_catalog_is_read_the_way_the_site_reads_it(self):
+        catalog = load_catalog(SCRIPT.parents[2])
+        self.assertIn("City of Philadelphia", catalog["organization"])
+        self.assertIn("Health / Human Services", catalog["category"])
+        self.assertIn("City of Philadelphia License", catalog["license"])
+        self.assertEqual(catalog["schema"], ["default", "philadelphia"])
+
+    def test_dates_must_be_dates(self):
+        for value in ("2025-01-31", "'2025-01-31'", "'2025-01-31T10:30:00Z'", "R/P1D", "R/PT15M", "''"):
+            with self.subTest(value=value):
+                contents = VALID_DATASET.replace("category:", f"modified: {value}\ncategory:")
+                self.assertEqual(self.validate_contents(contents), [])
+        for value, expected in (
+            ("last tuesday", 'modified: "last tuesday" is not a date; write it as YYYY-MM-DD'),
+            ("01/31/2025", 'modified: "01/31/2025" is not a date'),
+            ("'2025-02-30'", 'modified: "2025-02-30" is not a real date'),
+        ):
+            with self.subTest(value=value):
+                contents = VALID_DATASET.replace("category:", f"modified: {value}\ncategory:")
+                self.assertIn(expected, self.validate_contents(contents)[0])
+
+    def test_changed_dataset_keeps_unknown_references_it_already_had(self):
+        with TemporaryDirectory() as directory:
+            repo = Repository(Path(directory))
+            repo.write("_dataset_categories/health.md", "---\nname: Health / Human Services\n---\n")
+            old = VALID_DATASET.replace("[Environment]", "[Health and Human Services]")
+            repo.write("_datasets/old.md", old)
+            base = repo.commit("base")
+            self.assertIn('"Health and Human Services" is not a category', repo.check().stderr)
+
+            repo.write("_datasets/old.md", old.replace("[Health", "[Health / Human Services, Health"))
+            repo.commit("an unrelated edit")
+            changed = repo.check("--changed-since", base)
+            self.assertEqual(changed.returncode, 0, changed.stderr)
+
+            repo.write("_datasets/new.md", old)
+            repo.commit("copy the old mistake into a new dataset")
+            changed = repo.check("--changed-since", base)
+            self.assertEqual(changed.returncode, 1)
+            self.assertIn('_datasets/new.md: category: "Health and Human Services" is not a category; '
+                          'did you mean "Health / Human Services"?', changed.stderr)
+            self.assertNotIn("old.md", changed.stderr)
 
 
 if __name__ == "__main__":

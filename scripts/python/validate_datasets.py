@@ -1,10 +1,11 @@
 """Check YAML front matter used to render dataset pages and catalog feeds."""
 
+import difflib
 import os
 import re
 import subprocess
 import sys
-from dataclasses import dataclass
+from dataclasses import dataclass, field as dataclass_field
 from datetime import date
 from pathlib import Path
 
@@ -22,7 +23,12 @@ DATASETS = "_datasets"
 # Jekyll's default markdown_ext; _config.yml does not override it.
 MARKDOWN = (".md", ".markdown", ".mkdown", ".mkdn", ".mkd")
 # Every dataset sets at least one of these; no other page in the site does.
-DATASET_KEY = re.compile(r"(?:resources|organization|category)[ \t]*:", re.MULTILINE)
+DATASET_KEY = re.compile(r"(?:resources|organization|category)[ \t]*:")
+# The dates display/date.html shows: a calendar date, maybe with a time, or a repeat interval.
+DATE_TEXT = re.compile(
+    r"(\d{4}-\d{2}-\d{2})(?:[T ]\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?(?:Z|[+-]\d{2}:?\d{2})?)?"
+    r"|R/P(?:\d+[YMWD])*(?:T(?:\d+[HMS])+)?"
+)
 
 
 @dataclass(frozen=True)
@@ -30,9 +36,10 @@ class Problem:
     field: str
     value: object
     expected: str
+    text: str = dataclass_field(default=None, compare=False)
 
     def __str__(self):
-        return f"{self.field} must be {self.expected}"
+        return self.text or f"{self.field} must be {self.expected}"
 
     def signature(self):
         return self.field, value_signature(self.value), self.expected
@@ -59,6 +66,99 @@ def nonblank_string(value):
     return isinstance(value, str) and bool(value.strip())
 
 
+def date_problem(key, value):
+    if not value.strip() or value.startswith("R/P") and DATE_TEXT.fullmatch(value):
+        return None
+    match = DATE_TEXT.fullmatch(value)
+    if match:
+        try:
+            date.fromisoformat(match.group(1))
+            return None
+        except ValueError as error:
+            return Problem(key, value, "a real date", f'{key}: "{value}" is not a real date ({error})')
+    return Problem(key, value, "a date like 2025-01-31",
+                   f'{key}: "{value}" is not a date; write it as YYYY-MM-DD, for example 2025-01-31')
+
+
+def load_catalog(root=Path(".")):
+    """Read the names the site resolves dataset fields against, as the templates match them."""
+    def front_matter(path):
+        try:
+            source = front_matter_source(path.read_bytes().decode("utf-8"))
+            data = yaml.load(source, Loader=yaml.CSafeLoader)
+        except (InvalidFrontMatter, OSError, UnicodeError, yaml.YAMLError, ValueError):
+            return {}
+        return data if isinstance(data, dict) else {}
+
+    def names(folder, key):
+        if not (root / folder).is_dir():
+            return None
+        return sorted({value for path in (root / folder).iterdir() if path.is_file()
+                       for value in [front_matter(path).get(key)] if isinstance(value, str)})
+
+    catalog = {
+        # _layouts/dataset.html: site.organizations | where:"title",page.organization
+        "organization": names("_organizations", "title"),
+        # _layouts/category.html: site.datasets | where: "category", page.name
+        "category": names("_dataset_categories", "name"),
+    }
+    # _includes/display/license.html: licenses.items | find: "name", include.value
+    licenses = root / "_data" / "licenses.yml"
+    if licenses.is_file():
+        data = yaml.load(licenses.read_text(encoding="utf-8"), Loader=yaml.CSafeLoader) or {}
+        items = [item for item in data.get("items") or [] if isinstance(item.get("name"), str)]
+        catalog["license"] = [item["name"] for item in items]
+        catalog["license_url"] = {item.get("url"): item["name"] for item in items}
+    # _layouts/dataset.html: site.data.schemas[schema]
+    schemas = root / "_data" / "schemas"
+    if schemas.is_dir():
+        catalog["schema"] = sorted(path.stem for path in schemas.iterdir()
+                                   if path.suffix in (".yml", ".yaml", ".json", ".csv", ".tsv"))
+    return {kind: known for kind, known in catalog.items() if known is not None}
+
+
+NOUNS = {"organization": "an organization", "category": "a category",
+         "license": "a license", "schema": "a schema"}
+WHERE = {
+    "organization": "use the title of a file in _organizations/, or add the organization there",
+    "category": "use a name from _dataset_categories/",
+    "license": "use a name from _data/licenses.yml",
+}
+
+
+def reference_problem(key, value, catalog):
+    known = catalog[key]
+    if value in known:
+        return None
+    message = f'{key}: "{value}" is not {NOUNS[key]}'
+    if key == "license" and value in catalog.get("license_url", {}):
+        message = f'{key}: "{value}" is a link; write the license name "{catalog["license_url"][value]}"'
+    else:
+        same = [name for name in known if name.casefold() == value.casefold()]
+        close = same or difflib.get_close_matches(value, known, n=1)
+        if close:
+            message += f'; did you mean "{close[0]}"?'
+        elif key == "schema":
+            message += "; use " + " or ".join(f'"{name}"' for name in known)
+        else:
+            message += f"; {WHERE[key]}"
+    return Problem(key, value, f"a known {key}", message)
+
+
+def reference_problems(data, catalog):
+    for key in ("organization", "license", "schema"):
+        value = data.get(key)
+        if key in catalog and nonblank_string(value):
+            if problem := reference_problem(key, value, catalog):
+                yield problem
+    categories = data.get("category")
+    if "category" in catalog and isinstance(categories, list):
+        for item in categories:
+            if nonblank_string(item) and item.strip().casefold() != "uncategorized":
+                if problem := reference_problem("category", item, catalog):
+                    yield problem
+
+
 def field_problems(data):
     title = data.get("title")
     if not nonblank_string(title):
@@ -71,6 +171,8 @@ def field_problems(data):
         value = data.get(key)
         if value is not None and not isinstance(value, (str, date)):
             yield Problem(key, value, "a date or string")
+        elif isinstance(value, str) and (problem := date_problem(key, value)):
+            yield problem
     period = data.get("time_period")
     if period is not None and not isinstance(period, str) and type(period) is not int:
         yield Problem("time_period", period, "a string or year")
@@ -133,7 +235,7 @@ def duplicate_keys(node, path=""):
             yield from duplicate_keys(item, f"{path}[{index}]")
 
 
-def problems_in(contents):
+def front_matter_source(contents):
     lines = contents.split("\n")
     if not OPENING.fullmatch(lines[0].removesuffix("\r")):
         raise InvalidFrontMatter("expected opening --- on line 1")
@@ -144,7 +246,11 @@ def problems_in(contents):
         raise InvalidFrontMatter("missing closing front matter delimiter")
 
     # Keep the opening delimiter so YAML diagnostics use Markdown line numbers.
-    source = "\n".join(lines[:closing]) + "\n"
+    return "\n".join(lines[:closing]) + "\n"
+
+
+def problems_in(contents, catalog=None):
+    source = front_matter_source(contents)
     try:
         # Use libyaml, as Psych does, to read legacy front matter with tabs.
         for event in yaml.parse(source, Loader=yaml.CSafeLoader):
@@ -168,14 +274,15 @@ def problems_in(contents):
         raise InvalidFrontMatter(str(error)) from error
     if not isinstance(data, dict):
         raise InvalidFrontMatter("front matter must be a YAML mapping")
-    return [*field_problems(data), *duplicates]
+    references = reference_problems(data, catalog) if catalog else ()
+    return [*field_problems(data), *duplicates, *references]
 
 
-def validate(path, base=None):
+def validate(path, base=None, catalog=None):
     if path.is_symlink() or not path.is_file():
         return ["expected a regular dataset file"]
     try:
-        problems = problems_in(path.read_bytes().decode("utf-8"))
+        problems = problems_in(path.read_bytes().decode("utf-8"), catalog)
     except (InvalidFrontMatter, OSError, UnicodeError) as error:
         return [str(error)]
 
@@ -185,7 +292,8 @@ def validate(path, base=None):
         )
         if previous.returncode == 0:
             try:
-                existing = {problem.signature() for problem in problems_in(previous.stdout.decode("utf-8"))}
+                existing = {problem.signature()
+                            for problem in problems_in(previous.stdout.decode("utf-8"), catalog)}
             except (InvalidFrontMatter, UnicodeError):
                 # An unreadable base cannot exempt any errors in the current file.
                 existing = set()
@@ -269,10 +377,11 @@ def main(args):
             if path.is_file() and not ignored_by_jekyll(path)
         )
 
+    catalog = load_catalog()
     failed = False
     for path in paths:
         misplaced = placement_problem(path)
-        for message in [misplaced] if misplaced else validate(path, base):
+        for message in [misplaced] if misplaced else validate(path, base, catalog):
             print(f"{path}: {message}", file=sys.stderr)
             failed = True
     print(f"Checked {len(paths)} dataset file(s).")
