@@ -87,7 +87,11 @@ def nonblank_string(value):
 
 
 def date_problem(key, value):
-    if not value.strip() or value.startswith("R/P") and DATE_TEXT.fullmatch(value):
+    if not value.strip():
+        # data.json would emit "" for it, which the DCAT check rejects.
+        return Problem(key, value, "a date or null",
+                       f"{key}: is empty; write a date as YYYY-MM-DD, or null if there is none")
+    if value.startswith("R/P") and DATE_TEXT.fullmatch(value):
         return None
     match = DATE_TEXT.fullmatch(value)
     if match:

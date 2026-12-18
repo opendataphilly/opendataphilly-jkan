@@ -238,7 +238,7 @@ class DatasetValidationTest(unittest.TestCase):
         self.assertEqual(catalog["schema"], ["default", "philadelphia"])
 
     def test_dates_must_be_dates(self):
-        for value in ("2025-01-31", "'2025-01-31'", "'2025-01-31T10:30:00Z'", "R/P1D", "R/PT15M", "''"):
+        for value in ("2025-01-31", "'2025-01-31'", "'2025-01-31T10:30:00Z'", "R/P1D", "R/PT15M"):
             with self.subTest(value=value):
                 contents = VALID_DATASET.replace("modified:", f"modified: {value}")
                 self.assertEqual(self.validate_contents(contents), [])
@@ -250,6 +250,24 @@ class DatasetValidationTest(unittest.TestCase):
             with self.subTest(value=value):
                 contents = VALID_DATASET.replace("modified:", f"modified: {value}")
                 self.assertIn(expected, self.validate_contents(contents)[0])
+
+    def test_empty_dates_must_be_null(self):
+        # data.json emits an empty string as "", which the DCAT check rejects.
+        for key in ("created", "modified", "metadata_modified"):
+            for value in ("''", "' '"):
+                with self.subTest(key=key, value=value):
+                    line, contents = ((4, VALID_DATASET.replace("modified:", f"modified: {value}"))
+                                      if key == "modified" else
+                                      (3, VALID_DATASET.replace("category:", f"{key}: {value}\ncategory:")))
+                    with TemporaryDirectory() as directory:
+                        path = Path(directory) / "example.md"
+                        path.write_text(contents, encoding="utf-8")
+                        self.assertEqual([(problem.line, str(problem)) for problem in check(path)], [
+                            (line, f"{key}: is empty; write a date as YYYY-MM-DD, or null if there is none"),
+                        ])
+        # A null value or a missing key is fine; modified is null in VALID_DATASET.
+        self.assertEqual(self.validate_contents(VALID_DATASET.replace("category:", "created: null\ncategory:")), [])
+        self.assertEqual(self.validate_contents(VALID_DATASET), [])
 
     def test_old_errors_in_untouched_files_still_fail(self):
         with TemporaryDirectory() as directory:
