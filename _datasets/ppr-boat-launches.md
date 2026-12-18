@@ -3,6 +3,7 @@ area_of_interest: City of Philadelphia
 category:
 - Parks / Recreation
 - Transportation
+created: null
 license: City of Philadelphia License
 maintainer: Parks & Recreation
 maintainer_email: ''

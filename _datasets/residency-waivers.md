@@ -3,6 +3,7 @@ area_of_interest: City of Philadelphia
 category:
 - Budget / Finance
 - Economy
+created: null
 license: City of Philadelphia License
 maintainer: Jerome Lomax
 maintainer_email: jerome.lomax@phila.gov

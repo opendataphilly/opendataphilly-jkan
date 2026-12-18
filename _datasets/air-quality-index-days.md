@@ -3,6 +3,7 @@ area_of_interest: City of Philadelphia
 category:
 - Environment
 - Health / Human Services
+created: null
 license: City of Philadelphia License
 maintainer: mos@phila.gov
 maintainer_email: ''

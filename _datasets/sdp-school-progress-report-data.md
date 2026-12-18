@@ -8,7 +8,7 @@ maintainer: 'School District of Philadelphia'
 maintainer_email: null
 maintainer_link: https://www.philasd.org/research/#opendata
 maintainer_phone: null
-metadata_modified: '2026-12-13'
+metadata_modified: 2026-12-17
 modified: '2026-04-01'
 notes: "School Progress Report on Education and Equity (SPREE). Example metrics include: Student Attendance, Graduation Rates, and PSSA/Keystone results. Use the link in the sidebar to view more information about the SPREE.
 
@@ -37,31 +37,31 @@ resources:
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/SPREE/SPREE_SY2021_School_Metric_Scores.csv
 
 - description: ''
-  format: XSLX
+  format: XLSX
   name: SPR - SY 2018-2019
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/School_Progress_Report/SPR_SY1819_School_Metric_Scores_20200127.xlsx
 - description: ''
-  format: XSLX
+  format: XLSX
   name: SPR - SY 2017-2018
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/School_Progress_Report/SPR_SY1718_School_Metric_Scores_20190129.xlsx
 - description: ''
-  format: XSLX
+  format: XLSX
   name: SPR - SY 2016-2017
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/School_Progress_Report/SPR_SY1617_School_Metric_Scores_20180118.xlsx
 - description: ''
-  format: XSLX
+  format: XLSX
   name: SPR - SY 2015-2016
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/School_Progress_Report/2015_2016_SCHOOL_PROGRESS_REPORT_20170203.xlsx
 - description: ''
-  format: XSLX
+  format: XLSX
   name: SPR - SY 2014-2015
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/School_Progress_Report/2014_2015_SCHOOL_PROGRESS_REPORT_20160208.xlsx
 - description: ''
-  format: XSLX
+  format: XLSX
   name: SPR - SY 2013-2014
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/School_Progress_Report/2013-2014_SCHOOL_PROGRESS_REPORT_20150428.xls
 - description: 'District-Level'
-  format: XSLX
+  format: XLSX
   name: SPR - SY 2013-2014
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/School_Progress_Report/2013-2014_DISTRICTWIDE_SPR_SUMMARY_20150428.xls
 - description: ''
@@ -69,7 +69,7 @@ resources:
   name: SPR - SY 2012-2013
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/School_Progress_Report/2012_2013_SPR_20140428.csv
 - description: ''
-  format: XSLX
+  format: XLSX
   name: SPR Year-over-Year
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/School_Progress_Report/SPR_SY1819_Year_Over_Year_20200123.xlsx
 - description: ''

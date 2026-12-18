@@ -3,13 +3,14 @@ area_of_interest: City of Philadelphia
 category:
 - Economy
 - Real Estate / Land Records
+created: null
 license: City of Philadelphia License
 maintainer: ligisteam@phila.gov
 maintainer_email: ligisteam@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "Properties that have applied and been approved as suitable for renting. "
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-17
 modified: null
 organization: City of Philadelphia
 resources:
@@ -30,7 +31,7 @@ resources:
   name: Rental Suitability (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/CERT_RENTAL_SUTBLTY/FeatureServer/0/query?outFields=*&where=1%3D1
 - description: ''
-  format: hTML
+  format: HTML
   name: Rental Suitability (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543865a20583086178c4ed2/representationdetails/6282b049d70d0e0022890ec2/
 schema: philadelphia

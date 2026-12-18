@@ -9,7 +9,7 @@ maintainer: Chester County GIS
 maintainer_email: gis@chesco.org
 maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/
 maintainer_phone: null
-metadata_modified: '2021-08-31'
+metadata_modified: 2026-12-17
 modified: '2021-08-31'
 notes: Proposed land development activity submitted to the County Planning Commission
   for review as required by the Pennsylvania Municipalities Planning Code, Act 247.
@@ -27,6 +27,7 @@ resources:
 - format: HTML
   name: Proposed Land Development Plans (Metadata)
   url: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/935df7a97656451aadf235a2b62c8d12_2/about
+schema: philadelphia
 source: Chester County GIS
 tags:
 - cadastral

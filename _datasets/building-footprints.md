@@ -3,6 +3,7 @@ area_of_interest: City of Philadelphia
 category:
 - Planning / Zoning
 - Real Estate / Land Records
+created: null
 license: City of Philadelphia License
 maintainer: null
 maintainer_email: 'ligisteam@phila.gov'

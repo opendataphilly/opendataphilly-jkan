@@ -4,6 +4,7 @@ category:
 - Planning / Zoning
 - Real Estate / Land Records
 - Economy
+created: null
 license: City of Philadelphia License
 maintainer: null
 maintainer_email: jessica.gould@phila.gov

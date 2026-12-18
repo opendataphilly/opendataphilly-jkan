@@ -11,7 +11,7 @@ maintainer_email: 'ligisteam@phila.gov'
 maintainer_link: null
 maintainer_phone: null
 notes: "This dataset contains tabular data about dumpsters that are serviced by a licensed business. Dumpsters in this dataset can be joined to dumpster business licenses to obtain the approximate locations of dumpsters."
-metadata_modified: '2026-10-03'
+metadata_modified: 2026-12-17
 modified: R/P1D
 organization: City of Philadelphia
 resources:

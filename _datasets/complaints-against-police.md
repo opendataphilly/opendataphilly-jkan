@@ -2,6 +2,7 @@
 area_of_interest: City of Philadelphia
 category:
 - Public Safety
+created: null
 license: City of Philadelphia License
 maintainer: ''
 maintainer_email: 'michelle.argyriou@phila.gov'
@@ -20,12 +21,12 @@ notes: "As part of the Philadelphia Police Department's (PPD) accountability pro
 
   Historical records for 2009-2012 are also available at: https://opendataphilly.org/datasets/complaints-against-police/
   "
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-17
 modified: R/P1M
 organization: City of Philadelphia
 resources:
 - description: 'Updated monthly. '
-  format: APPLICATION
+  format: HTML
   name: Complaints Against Police (Web Application)
   url: https://www.phillypolice.com/accountability/complaints/
 - description: 'Updated monthly. '

@@ -3,6 +3,7 @@ area_of_interest: City of Philadelphia
 category:
 - Budget / Finance
 - Economy
+created: null
 license: City of Philadelphia License
 maintainer: null
 maintainer_email: catherine.lamb@phila.gov

@@ -3,6 +3,7 @@ area_of_interest: City of Philadelphia
 category:
 - Public Safety
 - Transportation
+created: null
 license: City of Philadelphia License
 maintainer: ''
 maintainer_email: ''
@@ -10,7 +11,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "This is a point dataset of bus transit shelters installed and maintained
   by the City of Philadelphia, in partnership with Intersection Media."
-metadata_modified: null
+metadata_modified: 2026-03-24
 modified: null
 organization: City of Philadelphia
 resources:

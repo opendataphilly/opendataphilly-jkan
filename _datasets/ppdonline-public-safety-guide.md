@@ -8,7 +8,7 @@ maintainer: null
 maintainer_email: 'hello@ppdonline.org'
 maintainer_link: null
 maintainer_phone: null
-metadata_modified: '2026-12-09'
+metadata_modified: 2026-12-17
 modified: R/P1W
 notes: "Philadelphia crime statistics data and visualization \
 application that includes: Homicides, shootings, violent and \
@@ -24,7 +24,7 @@ affiliated with the City of Philadelphia or the Philadelphia Police Department."
 organization: Volunteer
 resources:
 - description: ''
-  format: APPLICATION
+  format: HTML
   name: Philadelphia Public Safety Guide
   url: https://ppdonline.org/
 schema: philadelphia

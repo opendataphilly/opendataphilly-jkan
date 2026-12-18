@@ -9,7 +9,7 @@ maintainer: 'Robert Cheetham'
 maintainer_email: info@opendataphilly.org
 maintainer_link: null
 maintainer_phone: null
-metadata_modified: '2026-05-09'
+metadata_modified: 2026-12-17
 modified: '2024-04-24'
 notes: 'This dataset includes neighborhood boundaries for 150+ neighborhoods in Philadelphia.
   The data was gathered from a mix of publicly available maps, including from the City of Philadelphia,
@@ -29,7 +29,7 @@ resources:
   name: Philadelphia Neighborhoods GeoPackage
   url: https://github.com/opendataphilly/odp-data-storage/blob/master/philadelphia-neighborhoods/philadelphia-neighborhoods.gpkg
 - description: ''
-  format: GeoParquet
+  format: Parquet
   name: Philadelphia Neighborhoods GeoParquet
   url: https://github.com/opendataphilly/odp-data-storage/blob/master/philadelphia-neighborhoods/philadelphia-neighborhoods.parquet
 schema: philadelphia

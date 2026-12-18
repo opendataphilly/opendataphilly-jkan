@@ -4,6 +4,7 @@ category:
 - Environment
 - Planning / Zoning
 - Real Estate / Land Records
+created: null
 license: City of Philadelphia License
 maintainer: Office of Innovation & Technology
 maintainer_email: maps@phila.gov
@@ -11,7 +12,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Data includes historic maps of the City of Philadelphia that are shared in [Atlas.phila.gov](https://atlas.phila.gov/),
   allowing users to switch between current imagery and historic maps."
-metadata_modified: null
+metadata_modified: 2026-03-24
 modified: null
 organization: City of Philadelphia
 resources:

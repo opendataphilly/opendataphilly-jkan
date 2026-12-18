@@ -96,11 +96,13 @@
          {%- assign access_flag = false -%}
 
          {%- if dist_format -%}
-            {%- case dist_format | upcase -%}
+            {%- comment -%} case ignores filters, so upcase first {%- endcomment -%}
+            {%- assign dist_format_uc = dist_format | upcase -%}
+            {%- case dist_format_uc -%}
             {%- when "HTML", "APP", "APPLICATION" -%}
                {% assign media_type = "text/html" -%} 
                {% assign access_flag = true -%}
-            {%- when "HTTP", "API" -%}
+            {%- when "HTTP", "API", "GEOSERVICE" -%}
                {% assign media_type = "application/http" -%}
                {% assign access_flag = true -%}
             {%- when "CSV" -%}
@@ -141,7 +143,7 @@
                {% assign media_type = "application/zip" -%}
             {%- when "PDF" -%}
                {% assign media_type = "application/pdf" -%}
-            {%- when "XSLX" -%}
+            {%- when "XLSX", "XSLX" -%}
                {% assign media_type = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" -%}
             {%- when "DOCX" -%}
                {% assign media_type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document" -%}

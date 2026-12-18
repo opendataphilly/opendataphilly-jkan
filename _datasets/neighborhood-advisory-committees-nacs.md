@@ -3,6 +3,7 @@ area_of_interest: City of Philadelphia
 category:
 - Arts / Culture / History
 - Health / Human Services
+created: null
 license: City of Philadelphia License
 maintainer: Portia Egan
 maintainer_email: portia.egan@phila.gov

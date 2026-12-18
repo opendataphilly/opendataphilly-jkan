@@ -8,7 +8,7 @@ maintainer: Chester County GIS
 maintainer_email: gis@chesco.org
 maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/
 maintainer_phone: null
-metadata_modified: '2019-01-09'
+metadata_modified: 2026-12-17
 modified: '2023-08-23'
 notes: Regional County Boundary
 organization: Chester County GIS
@@ -25,6 +25,7 @@ resources:
 - format: HTML
   name: County Boundary (Metadata)
   url: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/ffb0339350ad4a19a10d7e8b6efd5c68_0/about
+schema: philadelphia
 source: Chester County GIS
 tags:
 - Boundary

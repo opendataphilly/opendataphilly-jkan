@@ -2,7 +2,7 @@
 area_of_interest: Southeast Pennsylvania
 category:
 - Transportation
-created: ''
+created: null
 license: SEPTA License
 maintainer: SEPTA Planning Division
 maintainer_email: planning@septa.org

@@ -3,6 +3,7 @@ area_of_interest: City of Philadelphia
 category:
 - Boundaries
 - Elections / Politics
+created: null
 license: City of Philadelphia License
 maintainer: Darshna Patel
 maintainer_email: Darshna.Patel@phila.gov

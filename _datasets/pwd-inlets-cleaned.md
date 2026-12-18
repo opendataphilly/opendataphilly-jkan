@@ -2,6 +2,7 @@
 area_of_interest: City of Philadelphia
 category:
 - Environment
+created: null
 license: City of Philadelphia License
 maintainer: Dylan Ponticel (PWD)
 maintainer_email: dylan.ponticel@phila.gov
@@ -13,7 +14,7 @@ notes: "Count of water inlets cleaned, aggregated using the H3 resolution 9 hex 
   Average area: 1,126,125 square feet (0.04 sq miles)
   Average side length: 659 feet
   Average diameter: 1317 feet. \r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-12-15
 modified: null
 organization: City of Philadelphia
 resources:
