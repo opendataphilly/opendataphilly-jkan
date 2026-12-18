@@ -32,6 +32,8 @@ notes: "Freight Data Portal for the Delaware Valley.\r\n\r\nThe Delaware Valley 
 metadata_modified: 2026-12-13
 modified: null
 organization: Delaware Valley Regional Planning Commission (DVRPC)
+redirect_from:
+- /datasets/philly-freight-finder/
 resources:
 - description: Freight mapping and data platform for the Delaware Valley
   format: HTML

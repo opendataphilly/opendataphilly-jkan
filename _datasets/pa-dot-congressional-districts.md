@@ -18,6 +18,8 @@ notes: 'Boundaries of United States Congressional legislative boundaries for Pen
 metadata_modified: 2026-12-12
 modified: 2026-07-01
 organization: PA Department of Transportation
+redirect_from:
+- /datasets/us-congressional-districts/
 resources:
 - description: ''
   format: SHP

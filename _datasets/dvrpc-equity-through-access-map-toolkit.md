@@ -22,6 +22,8 @@ notes: As part of the Equity Through Acesss project, DVRPC created the ETA Map T
 metadata_modified: 2026-12-13
 modified: null
 organization: Delaware Valley Regional Planning Commission (DVRPC)
+redirect_from:
+- /datasets/dvrpcs-equity-through-access-map-toolkit/
 resources:
 - description: ''
   format: HTML

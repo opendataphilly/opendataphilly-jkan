@@ -14,6 +14,8 @@ notes: "Locations of Pennsylvania hospices, according to the PA Department of He
 metadata_modified: 2026-12-13
 modified: 2026-09-01
 organization: PA Department of Health
+redirect_from:
+- /datasets/pa-hospices/
 resources:
 - description: ''
   format: SHP

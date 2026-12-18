@@ -13,6 +13,8 @@ notes: 'Data includes boundaries of Pennsylvania House of Representatives Legisl
 metadata_modified: 2026-12-12
 modified: 2026-07-01
 organization: PA Department of Transportation
+redirect_from:
+- /datasets/pa-state-house-of-representatives-districts/
 resources:
 - description: ''
   format: SHP
