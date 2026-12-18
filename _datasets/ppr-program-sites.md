@@ -3,6 +3,7 @@ area_of_interest: City of Philadelphia
 category:
 - Environment
 - Parks / Recreation
+created: null
 license: City of Philadelphia License
 maintainer: Chris Park
 maintainer_email: chris.park@phila.gov
@@ -14,6 +15,8 @@ notes: "Point location features for all PPR Program site locations. This dataset
 metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
+redirect_from:
+- /datasets/parks-recreation-program-sites/
 resources:
 - description: ''
   format: CSV

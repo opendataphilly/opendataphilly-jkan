@@ -13,6 +13,8 @@ notes: 'The PA Birth Centers includes the locations of birth facilities in Penns
 metadata_modified: 2026-12-12
 modified: 2026-09-01
 organization: PA Department of Health
+redirect_from:
+- /datasets/pa-birth-centers/
 resources:
 - description: ''
   format: SHP

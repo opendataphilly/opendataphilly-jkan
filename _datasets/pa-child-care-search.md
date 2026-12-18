@@ -18,6 +18,8 @@ notes: Child Care Search is a searchable database, which yields results on child
 metadata_modified: 2026-12-12
 modified: R/P1D
 organization: PA Department of Human Services
+redirect_from:
+- /datasets/child-care-search/
 resources:
 - description: ''
   format: HTML

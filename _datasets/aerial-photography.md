@@ -4,13 +4,14 @@ category:
 - Environment
 - Planning / Zoning
 - Real Estate / Land Records
+created: null
 license: City of Philadelphia License
 maintainer: Office of Innovation & Technology
 maintainer_email: brian.ivey@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "Data includes aerial photography of the City of Philadelphia."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-17
 modified: null
 organization: City of Philadelphia
 resources:
@@ -103,7 +104,7 @@ resources:
   name: 2019 Imagery Tile Index (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543864c20583086178c4e94/representationdetails/60ad5bc50bb04f002067173c/
 - description: ''
-  format: TIF
+  format: TIFF
   name: 2018 Aerial Photography (Imagery)
   url: https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=2019
 - description: ''

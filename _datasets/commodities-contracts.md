@@ -15,12 +15,12 @@ notes: "Commodities contracts are bid and awarded by the Procurement Department,
   \ a new tab, simple right click on the page, and choose 'save as.' When the save\
   \ as dialog box appears, make sure the 'save as type' is Microsoft Excel Comma Separated\
   \ Values File. You should then be able to open in excel.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-17
 modified: null
 organization: City of Philadelphia
 resources:
 - description: 'An app to view procurement contracts.  '
-  format: application
+  format: HTML
   name: Procurement contracts application
   url: http://cityofphiladelphia.github.io/contracts/commodities/
 - description: ''

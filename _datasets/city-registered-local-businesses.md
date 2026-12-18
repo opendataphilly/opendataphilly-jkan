@@ -3,6 +3,7 @@ area_of_interest: City of Philadelphia
 category:
 - Budget / Finance
 - Economy
+created: null
 license: City of Philadelphia License
 maintainer: ''
 maintainer_email: 'lbecertification@phila.gov'
@@ -12,12 +13,12 @@ notes: "The City of Philadelphia gives preference to certified local businesses 
   \ its Local Business Entity program. This dataset provides a list of currently certified\
   \ local businesses registered with the City of Philadelphia.\r\n\r\nFor more information,\
   \ visit:\r\nhttps://www.phila.gov/departments/procurement-department/local-preference/"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-17
 modified: null
 organization: City of Philadelphia
 resources:
 - description: ''
-  format: App
+  format: HTML
   name: Search local business entities app (HTML)
   url: https://www.phila.gov/departments/procurement-department/local-preference/local-business-entity-listing/
 - description: ''

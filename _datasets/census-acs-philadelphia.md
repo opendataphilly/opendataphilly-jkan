@@ -1,5 +1,5 @@
 ---
-area_of_interest: Philadelphia County
+area_of_interest: City of Philadelphia
 category:
   - Economy
   - Education
@@ -8,12 +8,13 @@ category:
   - Planning / Zoning
   - Real Estate / Land Records
   - Transportation
+created: null
 license: Creative Commons CC Zero
 maintainer: U.S. Census Bureau
 maintainer_email: census.ask@census.gov
 maintainer_link: https://www.census.gov/data/developers/about.html
 maintainer_phone: null
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-17
 modified: 2026-01-29
 notes: |
   Comprehensive access to American Community Survey (ACS) 5-Year Estimates
@@ -176,7 +177,7 @@ resources:
     name: What is the American Community Survey?
     url: https://www.census.gov/programs-surveys/acs/about.html
 schema: philadelphia
-source_url: https://www.census.gov/programs-surveys/acs
+source: https://www.census.gov/programs-surveys/acs
 tags:
   - census
   - demographics

@@ -13,6 +13,8 @@ notes: 'Data includes polygon boundaries of Pennsylvania Senate Legislative Dist
 metadata_modified: 2026-12-12
 modified: 2026-07-01
 organization: PA Department of Transportation
+redirect_from:
+- /datasets/philadelphia-pennsylvania-state-senatorial-districts/
 resources:
 - description: ''
   format: SHP

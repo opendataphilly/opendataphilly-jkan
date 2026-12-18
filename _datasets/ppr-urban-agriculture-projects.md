@@ -4,6 +4,7 @@ category:
 - Environment
 - Food
 - Parks / Recreation
+created: null
 license: City of Philadelphia License
 maintainer: Chris Park
 maintainer_email: chris.park@phila.gov
@@ -14,6 +15,8 @@ notes: "Urban agriculture projects located within Philadelphia Parks and Recreat
 metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
+redirect_from:
+- /datasets/urban-agriculture-projects/
 resources:
 - description: ''
   format: CSV

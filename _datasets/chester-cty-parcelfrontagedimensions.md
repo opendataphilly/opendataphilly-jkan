@@ -8,7 +8,7 @@ maintainer: Chester County GIS
 maintainer_email: gis@chesco.org
 maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/
 maintainer_phone: null
-metadata_modified: '2021-05-14'
+metadata_modified: 2026-12-17
 modified: '2021-05-14'
 notes: Frontage dimensions for chesco tax parcels.
 organization: Chester County GIS
@@ -25,6 +25,7 @@ resources:
 - format: HTML
   name: Parcel Frontage Dimensions (Metadata)
   url: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/00e4a029de36401187e4fc860c1a8414_0/about
+schema: philadelphia
 source: Chester County GIS
 tags:
 - chester county

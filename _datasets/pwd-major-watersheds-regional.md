@@ -4,6 +4,7 @@ category:
 - Environment
 - Planning / Zoning
 - Real Estate / Land Records
+created: null
 license: City of Philadelphia License
 maintainer: Phil Pierdomenico
 maintainer_email: raymond.pierdomenico@phila.gov
@@ -14,7 +15,7 @@ notes: "Polygon feature class representing major watersheds in Philadelphia. Dat
   \ model) using ArcHydro watershed extraction tools. Major Watersheds are dissolved\
   \ from subshed boundaries which reflect surface flow in relationship to stormwater\
   \ inlets and outfalls.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-17
 modified: null
 organization: City of Philadelphia
 resources:
@@ -31,7 +32,7 @@ resources:
   name: Major Watersheds - Regional (GeoJSON)
   url: https://hub.arcgis.com/api/v3/datasets/3d247c43b25a48078534065e6f7a1c96_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
 - description: ''
-  format: geoservice
+  format: GeoService
   name: Major Watersheds - Regional (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Major_Watersheds_Regional/FeatureServer/0/query?outFields=*&where=1%3D1
 - description: ''

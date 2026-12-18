@@ -1,7 +1,8 @@
 ---
 area_of_interest: City of Philadelphia
 category:
-- Health and Human Services
+- Health / Human Services
+created: null
 license: City of Philadelphia License
 maintainer: ''
 maintainer_email: ''
@@ -9,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Facilitated by the Mayor's Office of Community Engagement, Mini City Halls are community spaces throughout the
   City - located in each of the 10 Council Districts, where constituents can receive assistance on a range of city services."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-17
 modified: null
 organization: City of Philadelphia
 resources:

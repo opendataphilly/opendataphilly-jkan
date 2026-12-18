@@ -2,6 +2,7 @@
 area_of_interest: City of Philadelphia
 category:
 - Real Estate / Land Records
+created: null
 license: City of Philadelphia License
 maintainer: Tracy Dandridge
 maintainer_email: tracy.dandridge@phila.gov

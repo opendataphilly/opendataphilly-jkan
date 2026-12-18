@@ -3,6 +3,7 @@ area_of_interest: City of Philadelphia
 category:
 - Health / Human Services
 - Public Safety
+created: null
 license: City of Philadelphia License
 maintainer: Philly Stat 360
 maintainer_email: henry.bernberg@phila.gov
@@ -12,7 +13,7 @@ notes: "This dataset represents summarized police activity related to narcotics,
   cash seized, guns seized, and arrests. Data is aggregated by hex grid and displayed as the centroid point for each grid cell. Source
   datasets are geocoded differently, so events near the perimeter of grid cells may be counted in the neighboring cell from where it actually
   occured."
-metadata_modified: null
+metadata_modified: 2026-12-15
 modified: R/P1M
 organization: City of Philadelphia
 resources:

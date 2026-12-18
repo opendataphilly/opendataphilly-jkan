@@ -8,7 +8,7 @@ maintainer: Chester County GIS
 maintainer_email: gis@chesco.org
 maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/
 maintainer_phone: null
-metadata_modified: '2019-01-09'
+metadata_modified: 2026-12-17
 modified: '2018-01-03'
 notes: '<span style=''font-family: &quot;Avenir Next W01&quot;, &quot;Avenir Next
   W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif;
@@ -36,6 +36,7 @@ resources:
 - format: HTML
   name: FEMA 100 Year Flood Zones (Metadata)
   url: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/053eb2545cff4487b515602cb6b289cf_0/about
+schema: philadelphia
 source: Chester County GIS
 tags:
 - Chester County

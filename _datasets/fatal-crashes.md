@@ -3,6 +3,7 @@ area_of_interest: City of Philadelphia
 category: 
 - Transportation
 - Health / Human Services
+created: null
 license: City of Philadelphia License
 maintainer: Police.CO_CID@phila.gov
 maintainer_email: Police.CO_CID@phila.gov

@@ -9,7 +9,7 @@ maintainer_email: maps@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "Basemaps of the Philadelphia area, including from the Department of Records."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-17
 modified: null
 organization: City of Philadelphia
 resources:
@@ -18,7 +18,7 @@ resources:
   name: City Basemap (JPEG)
   url: https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityBasemap/MapServer
 - description: ''
-  format: PNG 24
+  format: PNG
   name: City Basemap Labels (PNG 24)
   url: https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityBasemap_Labels/MapServer
 - description: ''
@@ -26,7 +26,7 @@ resources:
   name: City Basemap World (JPEG)
   url: https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityBasemap_World/MapServer
 - description: ''
-  format: PNG 24
+  format: PNG
   name: City Basemap Labels World (PNG 24)
   url: https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityBasemap_Labels_World/MapServer
 - description: ''

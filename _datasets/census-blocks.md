@@ -8,6 +8,7 @@ category:
 - Planning / Zoning
 - Public Safety
 - Real Estate / Land Records
+created: null
 license: City of Philadelphia License
 maintainer: ''
 maintainer_email: 'darshna.patel@phila.gov'

@@ -3,6 +3,7 @@ area_of_interest: City of Philadelphia
 category:
 - Boundaries
 - Elections / Politics
+created: null
 license: City of Philadelphia License
 maintainer: Darshna Patel
 maintainer_email: Darshna.Patel@phila.gov
@@ -11,7 +12,7 @@ maintainer_phone: null
 notes: "Boundaries of the ward divisions (subunits of wards) in Philadelphia. The\
   \ first two numbers of a four number division identifier indicates the ward in which\
   \ the specific division is located.\r\n\r\n"
-metadata_modified: null
+metadata_modified: 2026-03-24
 modified: null
 organization: City of Philadelphia
 resources:

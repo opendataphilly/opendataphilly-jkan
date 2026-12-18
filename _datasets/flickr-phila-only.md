@@ -1,5 +1,5 @@
 ---
-area_of_interest: Philadelphia
+area_of_interest: City of Philadelphia
 category:
 - Arts / Culture / History
 created: '2014-12-08'
@@ -16,7 +16,7 @@ notes: 'Flick is an online, interactive photo database, where users can search f
   and an API. With free registration, users can also upload their own photos, create
   profiles, edit, comment, and participate in forum/group culture for non-commercial use.
   Commercial use requires a negotiated agreement.'
-metadata_modified: null
+metadata_modified: 2026-12-17
 modified: null
 organization: Flickr
 resources:

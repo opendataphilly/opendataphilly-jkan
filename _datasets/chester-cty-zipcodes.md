@@ -8,7 +8,7 @@ maintainer: Chester County GIS
 maintainer_email: gis@chesco.org
 maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/
 maintainer_phone: null
-metadata_modified: '2021-11-01'
+metadata_modified: 2026-12-17
 modified: '2021-11-01'
 notes: Zip codes for Chester County and surrounding area.  Clipped from ESRI USA Zip
   Code Areas.  Zip code boundaries are from2020.
@@ -26,6 +26,7 @@ resources:
 - format: HTML
   name: Zip Codes (Metadata)
   url: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/98861f4883634b28a2dbe95e41f6deaf_0/about
+schema: philadelphia
 source: Chester County GIS
 tags:
 - Chester County

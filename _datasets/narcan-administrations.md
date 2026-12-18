@@ -3,13 +3,14 @@ area_of_interest: City of Philadelphia
 category:
 - Health / Human Services
 - Public Safety
+created: null
 license: City of Philadelphia License
 maintainer: null
 maintainer_email: 'alexander.cottone@phila.gov'
 maintainer_link: null
 maintainer_phone: null
 notes: "Percent change of Narcan administrations in each zip code by year."
-metadata_modified: null
+metadata_modified: 2026-12-15
 modified: R/P1Y
 organization: City of Philadelphia
 resources:

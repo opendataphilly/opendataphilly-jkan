@@ -2,6 +2,7 @@
 area_of_interest: City of Philadelphia
 category:
 - Economy
+created: null
 license: Open Database License (ODbL)
 maintainer: null
 maintainer_email: 'hello@getalistof.com'

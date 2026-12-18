@@ -7,6 +7,7 @@ category:
 - Real Estate / Land Records
 - Planning / Zoning
 - Environment
+created: null
 license: City of Philadelphia License
 maintainer: null
 maintainer_email: henry.bernberg@phila.gov

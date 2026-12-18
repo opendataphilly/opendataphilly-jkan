@@ -3,6 +3,7 @@ area_of_interest: City of Philadelphia
 category:
 - Environment
 - Parks / Recreation
+created: null
 license: City of Philadelphia License
 maintainer: 'Chris Park'
 maintainer_email: chris.park@phila.gov
@@ -12,6 +13,8 @@ notes: "Linear representation of Philadelphia Parks and Recreation (PPR) trails.
 metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
+redirect_from:
+- /datasets/parks-and-recreation-ppr-trails/
 resources:
 - description: ''
   format: CSV

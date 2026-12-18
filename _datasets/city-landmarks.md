@@ -3,6 +3,7 @@ area_of_interest: City of Philadelphia
 category:
 - Arts / Culture / History
 - Parks / Recreation
+created: null
 license: City of Philadelphia License
 maintainer: maps@phila.gov
 maintainer_email: maps@phila.gov

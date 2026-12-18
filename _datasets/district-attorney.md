@@ -16,12 +16,12 @@ notes: "Summary data for each of several data sources can be downloaded
   summary charges. The data can be grouped by day, month, or year and filtered 
   based on a date range. It can also be downloaded as a city-wide dataset or 
   grouped by police district, zipcode, or census tract. The data is updated daily."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-17
 modified: null
 organization: City of Philadelphia
 resources:
 - description: ''
-  format: CSV, JSON
+  format: HTML
   name: Public Data Download
   url: https://data.philadao.com/download.html
 schema: philadelphia

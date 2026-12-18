@@ -2,6 +2,7 @@
 area_of_interest: City of Philadelphia
 category:
 - Economy
+created: null
 license: City of Philadelphia License
 maintainer: ''
 maintainer_email: ''

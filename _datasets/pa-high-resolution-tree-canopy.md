@@ -16,7 +16,7 @@ notes: "This dataset maps tree canopy for the state Pennsylvania at a 1m resolut
   \ Analysis Lab request attribution in any publications, reports, derivative datasets,\
   \ etc.   Please note that this dataset is independent from those areas we have mapped\
   \ for Urban Tree Canopy (UTC) assessments.  Future releases will integrate these two projects."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-17
 modified: 2015-01-01
 organization: University of Vermont Spatial Analysis Lab
 resources:
@@ -25,7 +25,7 @@ resources:
   name: PA Statewide High-resolution Tree Canopy Metadata
   url: https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=treecanopy_2006_2008_pennsylvania_albers.xml
 - description: 2.3 GB zip file of tree canopy as a 1m resolution raster data set
-  format: 'IMG'
+  format: IMG
   name: PA Tree Canopy 2006-2008, Albers Projection
   url: https://www.pasda.psu.edu/download/uvm_spatialanalysislab/PA_TreeCanopy_HiRes_2006_2008.zip
 schema: philadelphia

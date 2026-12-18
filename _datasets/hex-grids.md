@@ -2,6 +2,7 @@
 area_of_interest: City of Philadelphia
 category:
 - Boundaries
+created: null
 license: City of Philadelphia License
 maintainer: Philly Stat 360
 maintainer_email: henry.bernberg@phila.gov
@@ -10,7 +11,7 @@ maintainer_phone: null
 notes: "This is the H3 (https://h3geo.org/) hex grid covering Philadelphia. H3 indexes points and shapes into a hexagonal grid.
   It is meant to be used as a standardized grid for aggregating data at different resolutions. Grids exist for resolution
   levels 7 to 10. Any cells that overlap the city limits were included."
-metadata_modified: null
+metadata_modified: 2026-12-15
 modified: null
 organization: City of Philadelphia
 resources:

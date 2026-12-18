@@ -8,7 +8,7 @@ maintainer: Chester County GIS
 maintainer_email: gis@chesco.org
 maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/
 maintainer_phone: null
-metadata_modified: '2019-01-09'
+metadata_modified: 2026-12-17
 modified: '2015-07-29'
 notes: This data represents the railroad centerlines for Chester County.  The railroad
   centerlines data layer was originally based on aerial photographs taken April 7,
@@ -28,6 +28,7 @@ resources:
 - format: HTML
   name: Railroad Lines (Metadata)
   url: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/d43c3672eef54e0fa6fbc388ebb2a6ed_0/about
+schema: philadelphia
 source: Chester County GIS
 tags:
 - Chester County

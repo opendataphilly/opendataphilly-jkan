@@ -3,7 +3,7 @@ area_of_interest: City of Philadelphia
 category:
 - Environment
 - Health / Human Services
-created: ''
+created: null
 license: City of Philadelphia License
 maintainer: Philadelphia Water Department
 maintainer_email: null

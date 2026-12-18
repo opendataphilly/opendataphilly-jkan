@@ -4,6 +4,7 @@ category:
 - Economy
 - Food
 - Planning / Zoning
+created: null
 license: City of Philadelphia License
 maintainer: ligisteam@phila.gov
 maintainer_email: ligisteam@phila.gov
