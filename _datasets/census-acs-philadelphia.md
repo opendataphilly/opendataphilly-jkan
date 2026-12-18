@@ -177,7 +177,7 @@ resources:
     name: What is the American Community Survey?
     url: https://www.census.gov/programs-surveys/acs/about.html
 schema: philadelphia
-source_url: https://www.census.gov/programs-surveys/acs
+source: https://www.census.gov/programs-surveys/acs
 tags:
   - census
   - demographics

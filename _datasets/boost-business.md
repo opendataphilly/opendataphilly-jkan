@@ -16,6 +16,8 @@ notes: 'The City of Philadelphia is launching Boost Your Business, a fund for eq
 metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
+redirect_from:
+- /datasets/boost_business/
 resources:
 - description: ''
   format: CSV
