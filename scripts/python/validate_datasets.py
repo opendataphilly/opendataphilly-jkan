@@ -18,6 +18,11 @@ STRING_FIELDS = (
     "maintainer", "maintainer_email", "maintainer_link", "maintainer_phone",
     "source", "source_url", "usage",
 )
+DATASETS = "_datasets"
+# Jekyll's default markdown_ext; _config.yml does not override it.
+MARKDOWN = (".md", ".markdown", ".mkdown", ".mkdn", ".mkd")
+# Every dataset sets at least one of these; no other page in the site does.
+DATASET_KEY = re.compile(r"(?:resources|organization|category)[ \t]*:", re.MULTILINE)
 
 
 @dataclass(frozen=True)
@@ -188,6 +193,61 @@ def validate(path, base=None):
     return [str(problem) for problem in problems]
 
 
+def looks_like_dataset(path):
+    try:
+        lines = path.read_bytes().decode("utf-8").split("\n")
+    except (OSError, UnicodeError):
+        return False
+    if not OPENING.fullmatch(lines[0].removesuffix("\r")):
+        return False
+    for line in lines[1:]:
+        if CLOSING.fullmatch(line.removesuffix("\r")):
+            break
+        if DATASET_KEY.match(line):
+            return True
+    return False
+
+
+def ignored_by_jekyll(path):
+    return path.name.startswith((".", "_", "#")) or path.name.endswith("~")
+
+
+def placement_problem(path):
+    """Say why a file cannot be a catalog dataset where it is, or return None."""
+    if path.is_absolute() and path.is_relative_to(Path.cwd()):
+        path = path.relative_to(Path.cwd())
+    target = f"{DATASETS}/{path.stem}.md"
+    if path.parts[:1] == (DATASETS,):
+        if path.suffix.lower() in MARKDOWN:
+            return None
+        return f"dataset files must end in .md; rename it to {path.parent.as_posix()}/{path.stem}.md"
+    if path.suffix.lower() in MARKDOWN and looks_like_dataset(path):
+        return (f"this looks like a dataset, but dataset files only appear in the catalog "
+                f"from the {DATASETS}/ folder; move it to {target}")
+    return None
+
+
+def changed_files(base):
+    """Return the datasets changed since base, and the files added outside them."""
+    diff = subprocess.run(
+        ["git", "diff", "--name-status", "--no-renames", "--diff-filter=AMT", "-z", base, "HEAD"],
+        stdout=subprocess.PIPE, check=False,
+    )
+    if diff.returncode != 0:
+        return None
+    fields = [os.fsdecode(name) for name in diff.stdout.split(b"\0") if name]
+    datasets, added = [], []
+    for status, name in zip(fields[::2], fields[1::2]):
+        path = Path(name)
+        if ignored_by_jekyll(path):
+            continue
+        if path.parts[0] == DATASETS:
+            datasets.append(path)
+        elif status == "A" and path.suffix.lower() in MARKDOWN:
+            added.append(path)
+    return datasets, added
+
+
 def main(args):
     base = None
     if args and args[0] == "--changed-since":
@@ -195,21 +255,24 @@ def main(args):
             print("usage: --changed-since BASE", file=sys.stderr)
             return 1
         base = args[1]
-        diff = subprocess.run(
-            ["git", "diff", "--name-only", "--no-renames", "--diff-filter=AMT", "-z",
-             base, "HEAD", "--", ":(glob)_datasets/**/*.md"],
-            stdout=subprocess.PIPE, check=False,
-        )
-        if diff.returncode != 0:
+        changed = changed_files(base)
+        if changed is None:
             print("unable to list changed datasets", file=sys.stderr)
             return 1
-        paths = [Path(os.fsdecode(name)) for name in diff.stdout.split(b"\0") if name]
+        datasets, added = changed
+        paths = datasets + [path for path in added if placement_problem(path)]
+    elif args:
+        paths = [Path(name) for name in args]
     else:
-        paths = [Path(name) for name in args] if args else sorted(Path("_datasets").rglob("*.md"))
+        paths = sorted(
+            path for path in Path(DATASETS).rglob("*")
+            if path.is_file() and not ignored_by_jekyll(path)
+        )
 
     failed = False
     for path in paths:
-        for message in validate(path, base):
+        misplaced = placement_problem(path)
+        for message in [misplaced] if misplaced else validate(path, base):
             print(f"{path}: {message}", file=sys.stderr)
             failed = True
     print(f"Checked {len(paths)} dataset file(s).")

@@ -12,6 +12,34 @@ SCRIPT = Path(__file__).with_name("validate_datasets.py").resolve()
 VALID_DATASET = "---\ntitle: Example\ncategory: [Environment]\n---\n"
 
 
+class Repository:
+    """A throwaway git repository to run the script in."""
+
+    def __init__(self, root):
+        self.root = root
+        self.git("init", "-q")
+
+    def git(self, *args):
+        return subprocess.check_output(["git", *args], cwd=self.root, text=True).strip()
+
+    def write(self, name, contents):
+        path = self.root / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(contents, encoding="utf-8")
+
+    def commit(self, message):
+        self.git("add", "-A")
+        self.git("-c", "user.email=test@example.org", "-c", "user.name=Test",
+                 "commit", "-qm", message, "--allow-empty")
+        return self.git("rev-parse", "HEAD")
+
+    def check(self, *args, env=None):
+        return subprocess.run(
+            [sys.executable, SCRIPT, *args], cwd=self.root, capture_output=True, text=True,
+            env=env,
+        )
+
+
 class DatasetValidationTest(unittest.TestCase):
     def validate_contents(self, contents):
         with TemporaryDirectory() as directory:
@@ -141,6 +169,47 @@ class DatasetValidationTest(unittest.TestCase):
             changed = check("--changed-since", base)
             self.assertEqual(changed.returncode, 1)
             self.assertIn("line 3", changed.stderr)
+
+    def test_flags_datasets_added_outside_the_datasets_folder(self):
+        with TemporaryDirectory() as directory:
+            repo = Repository(Path(directory))
+            repo.write("about.md", "---\ntitle: About\nlayout: page\n---\n")
+            repo.write("_organizations/example.md", "---\ntitle: Example\nschema: default\n---\n")
+            base = repo.commit("base")
+            repo.write("about.md", "---\ntitle: About us\nlayout: page\n---\n")
+            repo.write("_organizations/example.md", "---\ntitle: Example Org\n---\n")
+            repo.write("docs/notes.md", "# Notes\nresources: none\n")
+            repo.commit("edit pages that are not datasets")
+            changed = repo.check("--changed-since", base)
+            self.assertEqual(changed.returncode, 0, changed.stderr)
+            self.assertEqual(changed.stdout, "Checked 0 dataset file(s).\n")
+
+            repo.write("night-street-count.md", VALID_DATASET.replace("---\n", "---\nresources: []\n", 1))
+            repo.write("_organizations/survey.markdown", VALID_DATASET)
+            repo.commit("add datasets in the wrong place")
+            changed = repo.check("--changed-since", base)
+            self.assertEqual(changed.returncode, 1)
+            self.assertIn("night-street-count.md: this looks like a dataset", changed.stderr)
+            self.assertIn("move it to _datasets/night-street-count.md", changed.stderr)
+            self.assertIn("move it to _datasets/survey.md", changed.stderr)
+            self.assertIn("Checked 2 dataset file(s).", changed.stdout)
+
+    def test_checks_every_file_in_the_datasets_folder(self):
+        with TemporaryDirectory() as directory:
+            repo = Repository(Path(directory))
+            base = repo.commit("base")
+            repo.write("_datasets/long.markdown", VALID_DATASET.replace("[Environment]", "[]"))
+            repo.write("_datasets/text.txt", VALID_DATASET)
+            repo.write("_datasets/.DS_Store", "")
+            repo.commit("add datasets with other extensions")
+            for args in (("--changed-since", base), ()):
+                with self.subTest(args=args):
+                    changed = repo.check(*args)
+                    self.assertEqual(changed.returncode, 1)
+                    self.assertIn("long.markdown: category must be", changed.stderr)
+                    self.assertIn("text.txt: dataset files must end in .md; rename it to "
+                                  "_datasets/text.md", changed.stderr)
+                    self.assertIn("Checked 2 dataset file(s).", changed.stdout)
 
 
 if __name__ == "__main__":
