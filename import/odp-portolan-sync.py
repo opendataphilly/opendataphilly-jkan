@@ -3,14 +3,14 @@ odp-portolan-sync.py
 
 Appends cloud-native resources (GeoParquet/Parquet and PMTiles) from the
 OpenDataPhilly Portolan catalog on Source Cooperative to the matching
-_datasets/<slug>.md files, and tags resources with a `group` when a dataset
-has several collections (years or layers).
+_datasets/<slug>.md files, tagged with a `group` when a dataset has several
+collections (years or layers) or a collection is split by year.
 
 - A collection maps to a dataset through its `via` link
   (https://opendataphilly.org/datasets/<slug>/).
 - Resources carrying a `portolan:` key are owned by this script and are
-  replaced on every run. Other resources are never rewritten, except that a
-  missing `group:` line is added when the resource name matches a group label.
+  replaced on every run. Other resources are never rewritten; a new resource
+  is placed after the last resource already in its group, else at the end.
 - A collection that is no longer in the catalog is kept and reported, because
   Portolan copies can be the only archive of data the source has removed.
   Remove its resources with `--prune <slug>`.
@@ -40,7 +40,6 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 ODP_DATASET_RE = re.compile(r"opendataphilly\.org/datasets/([^/?#]+)")
 YEAR_RE = re.compile(r"_((?:18|19|20)\d{2})$")
 TOP_LEVEL_KEY_RE = re.compile(r"^[A-Za-z_]+:")
-SYNONYMS = {"area": "polygon"}  # Portolan says "areas", City resources say "Polygons"
 DESCRIPTIONS = {
     "GeoParquet": "Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative",
     "Parquet": "Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative",
@@ -124,27 +123,6 @@ def derive_label(dataset_title, collection_id, collection_title):
     return label[:1].upper() + label[1:]
 
 
-def tokens(text):
-    words = re.findall(r"[a-z0-9]+", text.lower().replace("-", " "))
-    out = set()
-    for w in words:
-        w = w[:-1] if len(w) > 3 and w.endswith("s") else w
-        out.add(SYNONYMS.get(w, w))
-    return out
-
-
-def match_group(resource_name, labels):
-    """Return the single label whose words all appear in the resource name, else None."""
-    name_tokens = tokens(resource_name)
-    hits = [l for l in labels if tokens(l) <= name_tokens]
-    if len(hits) > 1:  # prefer the most specific label if it is strictly longest
-        hits.sort(key=lambda l: len(tokens(l)), reverse=True)
-        if len(tokens(hits[0])) == len(tokens(hits[1])):
-            return None
-        hits = hits[:1]
-    return hits[0] if hits else None
-
-
 # --- front matter text editing ---------------------------------------------
 
 def yaml_str(s):
@@ -195,7 +173,7 @@ def sync_text(text, title, entries, today, prune=False):
     """
     entries: [(group_or_None, collection_url, [(fmt, url[, part])])] for one dataset.
     Resources of collections not in entries are kept in place unless prune is set.
-    Returns (new_text, unmatched_resource_names, stale_collection_urls).
+    Returns (new_text, stale_collection_urls).
     """
     nl = "\r\n" if "\r\n" in text else "\n"
     lines = text.splitlines(keepends=True)
@@ -209,20 +187,7 @@ def sync_text(text, title, entries, today, prune=False):
     stale = list(dict.fromkeys(
         u for u in (parse_block(b).get("portolan") for b in blocks) if u and u not in current))
     kept = [b for b in blocks if parse_block(b).get("portolan") in (None, *([] if prune else stale))]
-    labels = [g for g, _, _ in entries if g]
-    unmatched = []
-    groups = []
-    for b in kept:
-        data = parse_block(b)
-        g = data.get("group")
-        if g is None and labels and not data.get("portolan"):
-            g = match_group(str(data.get("name", "")), labels)
-            if g:
-                i = next((i for i, l in enumerate(b) if l.startswith("  name:")), 1)
-                b.insert(i, f"  group: {yaml_str(g)}{nl}")
-            else:
-                unmatched.append(str(data.get("name", "")).strip())
-        groups.append(None if g is None else str(g))
+    groups = [None if g is None else str(g) for g in (parse_block(b).get("group") for b in kept)]
 
     for group, collection_url, assets in entries:
         new = []
@@ -240,7 +205,7 @@ def sync_text(text, title, entries, today, prune=False):
     new_text = "".join(lines[:start] + body + lines[end:])
     if new_text != text:
         new_text = re.sub(r"(?m)^metadata_modified: .*$", f"metadata_modified: {today}", new_text, count=1)
-    return new_text, unmatched, stale
+    return new_text, stale
 
 
 # --- main ------------------------------------------------------------------
@@ -286,7 +251,7 @@ def main():
         entries = [(derive_label(title, cid, ctitle) if len(cols) > 1 else None, url, assets)
                    for cid, ctitle, url, assets in cols]
         prune = slug in args.prune
-        new_text, unmatched, stale = sync_text(text, title, entries, today, prune)
+        new_text, stale = sync_text(text, title, entries, today, prune)
         status = "unchanged"
         if new_text != text:
             changed += 1
@@ -299,8 +264,6 @@ def main():
             print(f"    {'PRUNED' if prune else 'KEPT, no longer in catalog'}: {url}")
         if stale and not prune:
             print(f"    to remove these, rerun with --prune {slug}")
-        for name in unmatched:
-            print(f"    no group for resource: {name}")
     print(f"{len(by_slug)} datasets, {sum(len(c) for c in by_slug.values())} collections, {changed} files {'to change' if args.dry_run else 'changed'}")
     for slug in sorted(set(args.prune) - set(by_slug)):
         print(f"--prune {slug}: no such dataset with Portolan resources")
