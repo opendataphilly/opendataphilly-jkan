@@ -12,7 +12,7 @@ maintainer_phone: null
 notes: "Federal Emergency Management Administration (FEMA) data clipped to Philadelphia. Please note, FEMA is moving away from solely using '100-year' and '500-year'
   flood terminology by emphasizing the more accurate and technical phrase '1-percent annual chance flood' for a 100-year flood and '0.2-percent annual chance flood'
   for a 500-year flood, focusing on the probability of occurrence rather than the time frame implied by the 'year' designation."
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-18
 modified: null
 organization: City of Philadelphia
 resources:
@@ -137,7 +137,7 @@ resources:
   name: 2007 FEMA 500 Year Flood Plain (GeoJSON)
   url: https://hub.arcgis.com/api/v3/datasets/79b6bd1910b646d8bb2d78dbc92424cf_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
 - description: 'Update Frequency: As released by FEMA'
-  format: GeoService
+  format: API
   group: '2007 500-Year'
   name: 2007 FEMA 500 Year Flood Plain (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/FEMA_500_Flood_Plain_2007/FeatureServer/0/query?outFields=*&where=1%3D1
