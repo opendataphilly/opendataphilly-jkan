@@ -154,6 +154,13 @@ Rule 5: anything else → DataDownload
       {%- endif %}
     }
   },
+  "creator": {
+    "@type": "Organization",
+    "name": {{ publisher_name | jsonify }}
+    {%- if _org_website and _org_website != "" %},
+    "url": {{ _org_website | jsonify }}
+    {%- endif %}
+  },
   "includedInDataCatalog": {
     "@type": "DataCatalog",
     "name": "OpenDataPhilly",
