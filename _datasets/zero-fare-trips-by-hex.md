@@ -16,7 +16,7 @@ notes: "A table displaying the trips taken by Zero Fare participants by r7 hex b
   Average side length: 659 feet
   Average diameter: 1317 feet"
 metadata_modified: 2026-12-13
-modified: ''
+modified: null
 organization: City of Philadelphia
 resources:
 - description: ''
