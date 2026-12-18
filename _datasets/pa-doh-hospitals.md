@@ -2,7 +2,7 @@
 area_of_interest: State of Pennsylvania
 category:
 - Health / Human Services
-created: '2014-12-08'
+created: 2014-12-08
 license: License Not Specified
 maintainer: 'PA Department of Health Bureau of Informatics and Information Technology'
 maintainer_email: RA-DHICONTACTUS@pa.gov
@@ -15,12 +15,16 @@ notes: 'The PA Hospitals layer contains the latitude and longitude coordinates o
   attribute field (Geocoding Certainty: Rooftop="00", Street="01", Zip Centroid="04",
   Not geocoded="99").'
   
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-15
 modified: 2025-11-01
 organization: PA Department of Health
 redirect_from:
 - /datasets/pa-hospitals/
 resources:
+- description: ''
+  format: HTML
+  name: PA Hospitals Metadata
+  url: https://pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=DOH_Hospitals202511.xml
 - description: ''
   format: SHP
   name: PA Hospitals 2025 (Shapefile)
@@ -30,9 +34,9 @@ resources:
   name: PA Hospitals 2025 (GeoJSON)
   url: https://www.pasda.psu.edu/json/DOH_Hospitals202511.geojson
 - description: ''
-  format: HTML
-  name: PA Hospitals Metadata
-  url: https://pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=DOH_Hospitals202511.xml
+  format: CSV
+  name: PA Hospitals 2025 (CSV)
+  url: https://www.pasda.psu.edu/spreadsheet/DOH_Hospitals202511.csv
 schema: philadelphia
 source: null
 tags: 

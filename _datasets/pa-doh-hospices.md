@@ -2,7 +2,7 @@
 area_of_interest: State of Pennsylvania
 category:
 - Health / Human Services
-created: '2014-12-08'
+created: 2014-12-08
 license: License Not Specified
 maintainer: Bureau of Informatics and Information Technology
 maintainer_email: RA-DHICONTACTUS@pa.gov
@@ -11,12 +11,16 @@ maintainer_phone: 717-782-2448
 notes: "Locations of Pennsylvania hospices, according to the PA Department of Health's
   quality assurance database. A hospice is a home providing care for the sick or terminally ill."
 
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-15
 modified: 2026-09-01
 organization: PA Department of Health
 redirect_from:
 - /datasets/pa-hospices/
 resources:
+- description: ''
+  format: HTML
+  name: PA Hospices Metadata
+  url: https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=DOH_Hospices202609.xml
 - description: ''
   format: SHP
   name: PA Hospices Shapefile
@@ -26,9 +30,9 @@ resources:
   name: PA Hospices GeoJSON
   url: https://www.pasda.psu.edu/json/DOH_Hospices202609.geojson
 - description: ''
-  format: HTML
-  name: PA Hospices Metadata
-  url: https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=DOH_Hospices202609.xml
+  format: CSV
+  name: PA Hospices CSV
+  url: https://www.pasda.psu.edu/spreadsheet/DOH_Hospices202609.csv
 schema: philadelphia
 source: null
 tags: 

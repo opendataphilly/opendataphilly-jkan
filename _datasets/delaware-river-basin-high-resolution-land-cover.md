@@ -3,7 +3,7 @@ area_of_interest: Delaware River Basin
 category: 
 - Environment
 - Planning / Zoning
-created: '2019-06-22'
+created: 2019-06-22
 license: License Not Specified
 maintainer: ''
 maintainer_email: ''
@@ -22,27 +22,31 @@ notes: "High-resolution land cover dataset for the Delaware River Basin develope
   \ Canopy over Roads\r\n\r\nUVM Spatial Analysis Lab request attribution in any publications,\
   \ reports, derivative datasets, etc."
 metadata_modified: 2026-12-17
-modified: null
+modified: 2014-01-14
 organization: University of Vermont Spatial Analysis Lab
 resources:
+- description: ''
+  format: HTML
+  name: Delaware River Basin High-Resolution Land Cover Metadata
+  url: https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=landcover_2013_delawareriverbasin.xml
 - description: One raster dataset for each county that intersects with Delaware River
     Basin. Raster data in Albers Conical Equal Area projection.
   format: TIFF
-  name: Delaware River Basin High-Resolution Land Cover - Clipped to Counties
+  name: Delaware River Basin High-Resolution Land Cover - Clipped to Counties 2013
   url: https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=3167
-- description: Raster data in Albers Conical Equal Area projection
-  format: TIFF
-  name: Delaware River Basin High-Resolution Land Cover
-  url: https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=3208
+- description: 6 GB zip file of land cover as a 1m resolution raster data set, in Albers Conical Equal Area projection
+  format: IMG
+  name: Delaware River Basin High-Resolution Land Cover 2013
+  url: https://www.pasda.psu.edu/download/uvm_spatialanalysislab/Revision2/landcover_2013_delawareriverbasin.zip
 schema: philadelphia
 source: https://www.uvm.edu/rsenr/sal/
 tags: 
 - land cover
 - Delaware River
 - tree canopy
-- vegetatin
+- vegetation
 - impervious surface
 time_period: null
 title: Delaware River Basin High-Resolution Land Cover
-usage: null
+usage: Public Use
 ---
