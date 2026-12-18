@@ -8,7 +8,7 @@ maintainer: ''
 maintainer_email: opendata@philasd.org
 maintainer_link: https://www.philasd.org/research/#opendata
 maintainer_phone: null
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-18
 modified: 2026-05-08
 notes: "- Alternative Education Progress Report (AEPR): includes program results from the Alternative Education Progress Report. Example metrics include: Credit Accumulation, Annual Graduation, Attendance \r\
 - District Graduates by Act 158 Pathway: Beginning with the graduating class of 2022-2023, students in Pennsylvania are required to demonstrate postsecondary preparedness in order to graduate from high school. Students can graduate via one of five pathways, or by meeting goals and objectives (for special education students only), or through a waiver (in limited circumstances). \r\
@@ -196,16 +196,16 @@ resources:
   name: Out-of-school Suspensions - School-Level by Year - Previously Published Archives
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Suspensions/Archive_Suspensions.zip
 
-#- description: ''
-#  format: CSV
-#  group: 'Serious Incidents'
-#  name: Serious Incident Counts by Type - SY 2020-2021 through 2024-2025
-#  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Serious_Incidents/Serious_Incident_Counts_School_20260202.csv
+- description: ''
+  format: CSV
+  group: 'Serious Incidents'
+  name: Serious Incident Counts by Type - SY 2020-2021 through 2024-2025
+  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Serious_Incidents/Serious_Incident_Counts_School_20260202.csv
 - description: ''
   format: CSV
   group: 'Serious Incidents'
   name: Serious Incident Report Details - SY 2020-2021 through 2025-2026
-  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Serious_Incidents/Serious_Incident_Details_School_20260508.csv
+  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Serious_Incidents/Serious_Incident_Details_School_20260929.csv
 - description: ''
   format: ZIP
   group: 'Serious Incidents'
