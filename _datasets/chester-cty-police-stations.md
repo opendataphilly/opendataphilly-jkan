@@ -9,7 +9,7 @@ maintainer: Chester County GIS
 maintainer_email: gis@chesco.org
 maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/
 maintainer_phone: null
-metadata_modified: '2025-03-21'
+metadata_modified: 2026-12-17
 modified: '2025-03-21'
 notes: Police Stations
 organization: Chester County GIS
@@ -26,6 +26,7 @@ resources:
 - format: HTML
   name: Police Stations (Metadata)
   url: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/b8c621b0d8b645a7be41695188d826d6_0/about
+schema: philadelphia
 source: Chester County GIS
 tags:
 - Chester County

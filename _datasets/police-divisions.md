@@ -2,13 +2,14 @@
 area_of_interest: City of Philadelphia
 category:
 - Public Safety
+created: null
 license: City of Philadelphia License
 maintainer: publicsafetygis@phila.gov
 maintainer_email: publicsafetygis@phila.gov
 maintainer_link: null
 maintainer_phone: 215-686-8287
 notes: "Police division boundaries.  Divisions are aggregations of police districts."
-metadata_modified: null
+metadata_modified: 2026-12-15
 modified: null
 organization: City of Philadelphia
 resources:

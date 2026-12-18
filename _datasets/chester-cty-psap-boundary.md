@@ -9,7 +9,7 @@ maintainer: Chester County GIS
 maintainer_email: gis@chesco.org
 maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/
 maintainer_phone: null
-metadata_modified: '2024-01-12'
+metadata_modified: 2026-12-17
 modified: '2024-01-12'
 notes: Public Safety Answering Point (PSAP) Boundary defines the geographic extent
   of Chester County 911
@@ -27,6 +27,7 @@ resources:
 - format: HTML
   name: PSAP Boundary (Metadata)
   url: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/f6c2dd7c667e43388def5df805574abf_2/about
+schema: philadelphia
 source: Chester County GIS
 tags:
 - '911'

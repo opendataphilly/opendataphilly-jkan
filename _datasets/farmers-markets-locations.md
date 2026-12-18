@@ -2,6 +2,7 @@
 area_of_interest: City of Philadelphia
 category:
 - Food
+created: null
 license: City of Philadelphia License
 maintainer: null
 maintainer_email: epi@phila.gov

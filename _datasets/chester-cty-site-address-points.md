@@ -9,7 +9,7 @@ maintainer: Chester County GIS
 maintainer_email: gis@chesco.org
 maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/
 maintainer_phone: null
-metadata_modified: '2026-12-07'
+metadata_modified: 2026-12-17
 modified: '2026-12-07'
 notes: 'Each point refers to a single location address.  Parcels with multiple addresses
   will have multiple points.  <font face=''Avenir Next W01, Avenir Next W00, Avenir
@@ -29,6 +29,7 @@ resources:
 - format: HTML
   name: Site Address Points (Metadata)
   url: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/37aa8563d1fb415db286f06198b0140d_0/about
+schema: philadelphia
 source: Chester County GIS
 tags:
 - Chester County

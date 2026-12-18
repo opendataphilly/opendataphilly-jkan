@@ -3,6 +3,7 @@ area_of_interest: City of Philadelphia
 category: 
 - Economy
 - Real Estate / Land Records
+created: null
 license: City of Philadelphia License
 maintainer: ligisteam@phila.gov
 maintainer_email: LIGISTEAM@phila.gov

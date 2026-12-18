@@ -10,7 +10,7 @@ maintainer: Chester County GIS
 maintainer_email: gis@chesco.org
 maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/
 maintainer_phone: null
-metadata_modified: '2019-01-24'
+metadata_modified: 2026-12-17
 modified: '2019-01-24'
 notes: '<br/><b>Metadata:</b> Review and/or download a <a href=''http://www.chesco.org/DocumentCenter/View/27015''
   target=''_blank''>3-page metadata document </a>(.pdf format) from the CCWRA web
@@ -53,6 +53,7 @@ resources:
 - format: HTML
   name: 2010 Urbanized Areas Around Chester County PA (Metadata)
   url: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/0e728b7df59c40d9a8160ee8cb9cbd1c_0/about
+schema: philadelphia
 source: Chester County GIS
 tags:
 - Urbanized Area

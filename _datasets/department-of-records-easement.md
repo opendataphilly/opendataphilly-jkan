@@ -4,6 +4,7 @@ category:
 - Planning / Zoning
 - Real Estate / Land Records
 - Transportation
+created: null
 license: City of Philadelphia License
 maintainer: ''
 maintainer_email: 'tracy.dandridge@phila.gov'

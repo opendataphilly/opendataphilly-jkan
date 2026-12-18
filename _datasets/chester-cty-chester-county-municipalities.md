@@ -8,7 +8,7 @@ maintainer: Chester County GIS
 maintainer_email: gis@chesco.org
 maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/
 maintainer_phone: null
-metadata_modified: '2023-10-12'
+metadata_modified: 2026-12-17
 modified: '2026-02-27'
 notes: Chester County townships and boroughs
 organization: Chester County GIS
@@ -25,6 +25,7 @@ resources:
 - format: HTML
   name: Chester County Municipalities (Metadata)
   url: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/be0c841def474edc8b0ed4a1a688ad4f_0/about
+schema: philadelphia
 source: Chester County GIS
 tags:
 - Chester County

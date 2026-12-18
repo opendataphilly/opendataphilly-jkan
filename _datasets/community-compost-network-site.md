@@ -3,6 +3,7 @@ area_of_interest: City of Philadelphia
 category:
 - Environment
 - Food
+created: null
 license: City of Philadelphia License
 maintainer: Chris Park
 maintainer_email: chris.park@phila.gov

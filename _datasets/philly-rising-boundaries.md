@@ -3,6 +3,7 @@ area_of_interest: City of Philadelphia
 category:
 - Boundaries
 - Health / Human Services
+created: null
 license: City of Philadelphia License
 maintainer: Brian Ivey
 maintainer_email: 'jaclyn.boone@phila.gov'
@@ -11,7 +12,7 @@ maintainer_phone: null
 notes: "The boundaries of the four designated pilot areas included in the Philly Rising\
   \ program. Philly Rising focuses on areas with chronic quality of life concerns\
   \ and works with residents and community groups to address neighborhood issues."
-metadata_modified: null
+metadata_modified: 2026-12-15
 modified: null
 organization: City of Philadelphia
 resources:

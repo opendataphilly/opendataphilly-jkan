@@ -2,6 +2,7 @@
 area_of_interest: City of Philadelphia
 category:
 - Health / Human Services
+created: null
 license: City of Philadelphia License
 maintainer: Philadelphia Department of Public Health
 maintainer_email: epi@phila.gov

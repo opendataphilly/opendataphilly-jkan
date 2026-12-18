@@ -4,6 +4,7 @@ category:
 - Economy
 - Planning / Zoning
 - Real Estate / Land Records
+created: null
 license: City of Philadelphia License
 maintainer: Darshna Patel
 maintainer_email: darshna.patel@phila.gov

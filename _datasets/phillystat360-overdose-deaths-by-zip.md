@@ -3,13 +3,14 @@ area_of_interest: City of Philadelphia
 category:
 - Health / Human Services
 - Public Safety
+created: null
 license: City of Philadelphia License
 maintainer: null
 maintainer_email: dylan.ponticel@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "Overdose deaths and Opioid Response Unit canvasing by ZIP code. ZIP codes with 0 overdose deaths represent a value of less than 10 but are suppressed for privacy reasons."
-metadata_modified: null
+metadata_modified: 2026-12-15
 modified: null
 organization: City of Philadelphia
 resources:

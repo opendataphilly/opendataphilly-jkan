@@ -3,6 +3,7 @@ area_of_interest: City of Philadelphia
 category: 
 - Planning / Zoning
 - Real Estate / Land Records
+created: null
 license: City of Philadelphia License
 maintainer: ligisteam@phila.gov
 maintainer_email: ligisteam@phila.gov
@@ -10,7 +11,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "This dataset shows combined outstanding fee and fine totals for cases where an investigation has been completed and a balance is
   due. Records from this table can be joined to cases on jobid for more case details, including location."
-metadata_modified: null
+metadata_modified: 2026-07-29
 modified: R/P1D
 organization: City of Philadelphia
 resources:

@@ -9,7 +9,7 @@ maintainer: Chester County GIS
 maintainer_email: gis@chesco.org
 maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/
 maintainer_phone: null
-metadata_modified: '2026-12-07'
+metadata_modified: 2026-12-17
 modified: '2026-12-07'
 notes: '<p style=''text-align:justify''><b><span style=''font-size:13.0pt;
 
@@ -707,6 +707,7 @@ resources:
 - format: HTML
   name: Parcels (Metadata)
   url: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/743f6f125f1e41589c0c9841d65a0ade_0/about
+schema: philadelphia
 source: Chester County GIS
 tags:
 - chester county

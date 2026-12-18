@@ -9,7 +9,7 @@ maintainer: Chester County GIS
 maintainer_email: gis@chesco.org
 maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/
 maintainer_phone: null
-metadata_modified: '2026-01-09'
+metadata_modified: 2026-12-17
 modified: '2026-12-04'
 notes: Hospitals
 organization: Chester County GIS
@@ -26,6 +26,7 @@ resources:
 - format: HTML
   name: Hospitals (Metadata)
   url: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/beb86449cb744a72a4985cb9fe85ceed_0/about
+schema: philadelphia
 source: Chester County GIS
 tags:
 - ALS

@@ -83,6 +83,22 @@ resource_fields:
       - kmz
       - shp
       - xml
+      - ecw
+      - gdb
+      - geoservice
+      - gtfs
+      - gtfs-rt
+      - img
+      - jpeg
+      - las
+      - parquet
+      - pdf
+      - png
+      - rss
+      - tiff
+      - txt
+      - xlsx
+      - zip
 
 organization_fields:
   - field_name: title

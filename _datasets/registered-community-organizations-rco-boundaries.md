@@ -2,6 +2,7 @@
 area_of_interest: City of Philadelphia
 category:
 - Planning / Zoning
+created: null
 license: City of Philadelphia License
 maintainer: Pauline Loughlin
 maintainer_email: pauline.loughlin@phila.gov

@@ -3,6 +3,7 @@ area_of_interest: City of Philadelphia
 category:
 - Economy
 - Health / Human Services
+created: null
 license: City of Philadelphia License
 maintainer: null
 maintainer_email: Deise.Rodrigues@Phila.gov
