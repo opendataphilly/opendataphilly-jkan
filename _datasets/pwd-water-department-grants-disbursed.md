@@ -21,6 +21,8 @@ notes: "Collection Process:  This data set reflects the recipients, award amount
 metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
+redirect_from:
+- /datasets/water-department-grants-disbursed/
 resources:
 - description: ''
   format: CSV

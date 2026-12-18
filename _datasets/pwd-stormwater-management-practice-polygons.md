@@ -15,6 +15,8 @@ notes: "This layer represents Green Stormwater Infrastructure Stormwater Managem
 metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
+redirect_from:
+- /datasets/stormwater-management-practice-polygons/
 resources:
 - description: ''
   format: CSV

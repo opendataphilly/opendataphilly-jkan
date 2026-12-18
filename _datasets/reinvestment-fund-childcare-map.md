@@ -26,6 +26,8 @@ notes: "Childcare Map helps Philadelphians make decisions about childcare.\r\n\r
 metadata_modified: 2026-12-13
 modified: null
 organization: Reinvestment Fund
+redirect_from:
+- /datasets/childcare-map/
 resources:
 - description: ''
   format: HTML

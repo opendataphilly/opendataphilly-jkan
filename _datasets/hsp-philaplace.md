@@ -19,6 +19,8 @@ notes: PhilaPlace is an online interactive database of both contemporary and his
 metadata_modified: 2026-12-13
 modified: null
 organization: Historical Society of Pennsylvania
+redirect_from:
+- /datasets/philaplace/
 resources:
 - description: ''
   format: HTML

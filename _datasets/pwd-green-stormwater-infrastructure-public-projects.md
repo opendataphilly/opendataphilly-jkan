@@ -13,6 +13,8 @@ notes: "Point and line geometric features representing planned and completed Gre
 metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
+redirect_from:
+- /datasets/green-stormwater-infrastructure-public-projects/
 resources:
 - description: ''
   format: CSV

@@ -15,6 +15,8 @@ notes: "This point layer contains all the stormwater outfalls. The Purpose of th
 metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
+redirect_from:
+- /datasets/stormwater-outfalls/
 resources:
 - description: ''
   format: CSV

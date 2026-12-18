@@ -14,6 +14,8 @@ notes: "Performance on the Pennsylvania System of School Assessment (PSSA) for a
 
 Data is disaggregated by category (e.g., Gender) and group (e.g., Female). Information is suppressed (and a letter s appears) if the number of students in the group (the denominator) is fewer than 20. If only one group within a category has fewer than 20 students, the data for the next-smallest group within the category is also suppressed. Data does not include charter schools."
 organization: School District of Philadelphia
+redirect_from:
+- /datasets/pssa-keystone-performance/
 resources:
 - description: ''
   format: ZIP
