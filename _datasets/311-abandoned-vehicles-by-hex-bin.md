@@ -14,6 +14,8 @@ Each hexbin is approximately 659 feet on each side or approximately 0.04 sq mile
 metadata_modified: 2026-12-13
 modified: R/P1D
 organization: City of Philadelphia
+redirect_from:
+- /datasets/311-abandoned-vehicles/
 resources:
 - description: ''
   format: CSV

@@ -16,6 +16,8 @@ notes: PWD Parcels with fields added that help categorize parcels by Green Storm
 metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
+redirect_from:
+- /datasets/green-stormwater-infrastructure-gsi-planning-parcels/
 resources:
 - description: ''
   format: CSV

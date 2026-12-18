@@ -18,6 +18,8 @@ notes: "Hydrographic features included in Philadelphia Hydrology Map. This map w
 metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
+redirect_from:
+- /datasets/watercourses-designated-for-protection/
 resources:
 - description: ''
   format: CSV

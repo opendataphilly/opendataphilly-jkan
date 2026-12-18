@@ -13,6 +13,8 @@ notes: "Rain Check is a Philadelphia Water Department program that helps residen
 metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
+redirect_from:
+- /datasets/rain-check-installation-sites/
 resources:
 - description: ''
   format: CSV

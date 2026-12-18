@@ -15,6 +15,8 @@ notes: "Private Green Stormwater Infrastructure Project data in a tabular relati
 metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
+redirect_from:
+- /datasets/green-stormwater-infrastructure-private-projects/
 resources:
 - description: ''
   format: CSV

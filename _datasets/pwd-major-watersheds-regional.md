@@ -18,6 +18,8 @@ notes: "Polygon feature class representing major watersheds in Philadelphia. Dat
 metadata_modified: 2026-12-17
 modified: null
 organization: City of Philadelphia
+redirect_from:
+- /datasets/major-watersheds-regional/
 resources:
 - description: ''
   format: CSV
