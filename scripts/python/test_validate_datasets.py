@@ -156,19 +156,32 @@ class DatasetValidationTest(unittest.TestCase):
             self.assertNotIn("node_modules", changed.stderr)
             self.assertIn("Checked 3 dataset file(s).", changed.stdout)
 
-    def test_checks_every_file_in_the_datasets_folder(self):
+    def test_datasets_folder_holds_only_md_files_directly(self):
         with TemporaryDirectory() as directory:
             repo = Repository(Path(directory))
-            repo.write("_datasets/long.markdown", VALID_DATASET.replace("[Environment]", "[]"))
+            repo.write("_datasets/good.md", VALID_DATASET)
+            repo.write("_datasets/long.markdown", VALID_DATASET)
+            repo.write("_datasets/parks/trees.md", VALID_DATASET)
             repo.write("_datasets/text.txt", VALID_DATASET)
             repo.write("_datasets/.DS_Store", "")
-            repo.commit("add datasets with other extensions")
+            repo.write("_datasets/ignored.tmp", "")
+            repo.write(".gitignore", "*.tmp\n")
+            repo.commit("add files to the datasets folder")
             changed = repo.check()
             self.assertEqual(changed.returncode, 1)
-            self.assertIn("long.markdown, line 3: category must be", changed.stderr)
-            self.assertIn("text.txt: dataset files must end in .md; rename it to "
-                          "_datasets/text.md", changed.stderr)
-            self.assertIn("Checked 2 dataset file(s).", changed.stdout)
+            self.assertEqual(changed.stderr.splitlines()[:4], [
+                "_datasets/.DS_Store: only dataset files belong in _datasets/, and the site skips "
+                "files named like this one; remove it from the pull request",
+                "_datasets/long.markdown: dataset files go directly in _datasets/ and end in .md; "
+                "move it to _datasets/long.md",
+                "_datasets/parks/trees.md: dataset files go directly in _datasets/ and end in .md; "
+                "move it to _datasets/trees.md",
+                "_datasets/text.txt: only dataset files ending in .md belong in _datasets/; remove "
+                "this file, or if it is a dataset, rename it to _datasets/text.md",
+            ])
+            self.assertNotIn("good.md", changed.stderr)
+            self.assertNotIn("ignored.tmp", changed.stderr)
+            self.assertIn("Checked 5 dataset file(s).", changed.stdout)
 
     def test_references_must_name_something_in_the_catalog(self):
         # cspell:ignore Transportaton

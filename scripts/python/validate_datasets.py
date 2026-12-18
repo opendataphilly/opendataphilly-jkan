@@ -374,9 +374,15 @@ def placement_problem(path):
         path = path.relative_to(Path.cwd())
     target = f"{DATASETS}/{path.stem}.md"
     if path.parts[:1] == (DATASETS,):
-        if path.suffix.lower() in MARKDOWN:
+        if ignored_by_jekyll(path):
+            return (f"only dataset files belong in {DATASETS}/, and the site skips files named like this "
+                    f"one; remove it from the pull request")
+        if len(path.parts) == 2 and path.suffix == ".md":
             return None
-        return f"dataset files must end in .md; rename it to {path.parent.as_posix()}/{path.stem}.md"
+        if path.suffix.lower() in MARKDOWN:
+            return f"dataset files go directly in {DATASETS}/ and end in .md; move it to {target}"
+        return (f"only dataset files ending in .md belong in {DATASETS}/; remove this file, "
+                f"or if it is a dataset, rename it to {target}")
     if path.suffix.lower() in MARKDOWN and looks_like_dataset(path):
         return (f"this looks like a dataset, but dataset files only appear in the catalog "
                 f"from the {DATASETS}/ folder; move it to {target}")
@@ -385,18 +391,17 @@ def placement_problem(path):
 
 def catalog_paths():
     """Return every file in _datasets/, then any dataset-shaped Markdown file outside it."""
-    datasets = sorted(path for path in Path(DATASETS).rglob("*")
-                      if path.is_file() and not ignored_by_jekyll(path))
-    # Ask git for the files, so node_modules/, _site/ and other ignored folders are skipped.
+    # Ask git for the files, so node_modules/, _site/ and other ignored files are skipped.
     listed = subprocess.run(["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard"],
                             stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, check=False)
     if listed.returncode != 0:
         print(f"not a git checkout; checking {DATASETS}/ only", file=sys.stderr)
-    names = listed.stdout.split(b"\0") if listed.returncode == 0 else []
-    others = sorted({Path(os.fsdecode(name)) for name in names if name})
-    return datasets + [path for path in others
-                       if path.parts[0] != DATASETS and not ignored_by_jekyll(path)
-                       and path.is_file() and placement_problem(path)]
+        return sorted(path for path in Path(DATASETS).rglob("*") if path.is_file())
+    files = sorted({Path(os.fsdecode(name)) for name in listed.stdout.split(b"\0") if name})
+    files = [path for path in files if path.is_file() or path.is_symlink()]
+    return ([path for path in files if path.parts[0] == DATASETS]
+            + [path for path in files if path.parts[0] != DATASETS and not ignored_by_jekyll(path)
+               and placement_problem(path)])
 
 
 def main(args):
