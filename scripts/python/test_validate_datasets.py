@@ -1,4 +1,5 @@
 import os
+import re
 import subprocess
 import sys
 import textwrap
@@ -6,11 +7,26 @@ import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from validate_datasets import check, field_problems, load_catalog, resource_problems, validate
+from validate_datasets import REQUIRED, check, field_problems, load_catalog, resource_problems, validate
 
 
 SCRIPT = Path(__file__).with_name("validate_datasets.py").resolve()
-VALID_DATASET = "---\ntitle: Example\ncategory: [Environment]\n---\n"
+VALID_DATASET = textwrap.dedent("""\
+    ---
+    title: Example
+    category: [Environment]
+    modified:
+    organization:
+    license:
+    notes:
+    resources: []
+    tags: []
+    area_of_interest:
+    maintainer:
+    maintainer_email:
+    maintainer_link:
+    ---
+    """)
 CATALOG = {
     "organization": ["City of Philadelphia", "SEPTA"],
     "category": ["Environment", "Health / Human Services", "Transportation"],
@@ -56,32 +72,34 @@ class DatasetValidationTest(unittest.TestCase):
             return validate(path, catalog=catalog)
 
     def test_reads_only_front_matter(self):
-        text = textwrap.dedent("""\
-            ---
-            title: Example
-            category: [Environment]
-            tags: []
-            modified: 2025-01-02
-            metadata_modified: 2025-01-02T10:30:00Z
-            maintainer: null
-            resources:
-              - name: Survey
-                url: https://example.org
-                format: GeoJSON
-            ...
-            Body: [this is not YAML
-            """)
+        text = VALID_DATASET.replace("modified:", "modified: 2025-01-02T10:30:00Z")
+        # Close with "...", then leave blank and whitespace-only lines.
+        text = text.replace("\n---\n", "\n...\n \t\n\n")
         self.assertEqual(self.validate_contents(text.replace("\n", "\r\n")), [])
+        with TemporaryDirectory() as directory:
+            path = Path(directory) / "example.md"
+            path.write_text(text + "Body: [this is not YAML\n", encoding="utf-8")
+            problems = [(problem.line, str(problem)) for problem in check(path)]
+        self.assertEqual(problems, [
+            (17, "dataset pages take all their content from the front matter fields above, so text "
+            "after the closing --- is never shown; move it into the notes field, or delete it"),
+        ])
+
+    def test_every_dataset_has_the_same_fields(self):
+        contents = re.sub(r"(?m)^(license|maintainer_link):.*\n", "", VALID_DATASET)
+        self.assertEqual(self.validate_contents(contents), [
+            'license is missing; every dataset has this field, so add a "license:" line',
+            'maintainer_link is missing; every dataset has this field, so add a "maintainer_link:" line',
+        ])
+        # A missing title or category gets one message, not a second about its value.
+        self.assertEqual(self.validate_contents("---\nnotes: Example\n---\n"), [
+            f'{key} is missing; every dataset has this field, so add a "{key}:" line'
+            for key in REQUIRED if key != "notes"
+        ])
 
     def test_repeated_fields_cannot_silently_replace_resources(self):
-        text = textwrap.dedent("""\
-            ---
-            title: Example
-            category: [Environment]
-            resources: []
-            resources: [{name: First, name: Last, url: "https://example.org"}]
-            ---
-            """)
+        text = VALID_DATASET.replace(
+            "resources: []", 'resources: []\nresources: [{name: First, name: Last, url: "https://example.org"}]')
         self.assertEqual(self.validate_contents(text), [
             "resources must be specified only once",
             "resources[0].name must be specified only once",
@@ -200,14 +218,15 @@ class DatasetValidationTest(unittest.TestCase):
             ("schema", "philly", 'schema: "philly" is not a schema; use "default" or "philadelphia"'),
         ):
             with self.subTest(field=field, value=value):
-                contents = VALID_DATASET.replace("category: [Environment]", f"{field}: {value}")
-                if field != "category":
-                    contents = contents.replace("---\ntitle", "---\ncategory: [Environment]\ntitle")
+                line = f"{field}: {value}"
+                contents = (re.sub(rf"(?m)^{field}:.*$", line, VALID_DATASET) if f"\n{field}:" in VALID_DATASET
+                            else VALID_DATASET.replace("category:", f"{line}\ncategory:"))
                 problems = self.validate_contents(contents, CATALOG)
                 self.assertEqual(len(problems), 1, problems)
                 self.assertIn(expected, problems[0])
-        valid = "organization: SEPTA\nlicense: License Not Specified\nschema: default\ncategory:"
-        self.assertEqual(self.validate_contents(VALID_DATASET.replace("category:", valid), CATALOG), [])
+        valid = "organization: SEPTA\nlicense: License Not Specified\nschema: default\n"
+        contents = VALID_DATASET.replace("organization:\nlicense:\n", valid)
+        self.assertEqual(self.validate_contents(contents, CATALOG), [])
 
     def test_catalog_is_read_the_way_the_site_reads_it(self):
         catalog = load_catalog(SCRIPT.parents[2])
@@ -219,7 +238,7 @@ class DatasetValidationTest(unittest.TestCase):
     def test_dates_must_be_dates(self):
         for value in ("2025-01-31", "'2025-01-31'", "'2025-01-31T10:30:00Z'", "R/P1D", "R/PT15M", "''"):
             with self.subTest(value=value):
-                contents = VALID_DATASET.replace("category:", f"modified: {value}\ncategory:")
+                contents = VALID_DATASET.replace("modified:", f"modified: {value}")
                 self.assertEqual(self.validate_contents(contents), [])
         for value, expected in (
             ("last tuesday", 'modified: "last tuesday" is not a date; write it as YYYY-MM-DD'),
@@ -227,7 +246,7 @@ class DatasetValidationTest(unittest.TestCase):
             ("'2025-02-30'", 'modified: "2025-02-30" is not a real date'),
         ):
             with self.subTest(value=value):
-                contents = VALID_DATASET.replace("category:", f"modified: {value}\ncategory:")
+                contents = VALID_DATASET.replace("modified:", f"modified: {value}")
                 self.assertIn(expected, self.validate_contents(contents)[0])
 
     def test_old_errors_in_untouched_files_still_fail(self):
@@ -251,7 +270,7 @@ class DatasetValidationTest(unittest.TestCase):
             repo = Repository(Path(directory))
             repo.write("_dataset_categories/environment.md", "---\nname: Environment\n---\n")
             repo.write("_organizations/septa.md", "---\ntitle: SEPTA\n---\n")
-            repo.write("_datasets/trains.md", VALID_DATASET.replace("category:", "organization: SEPTA\ncategory:"))
+            repo.write("_datasets/trains.md", VALID_DATASET.replace("organization:", "organization: SEPTA"))
             repo.commit("base")
             before = repo.check()
             self.assertEqual(before.returncode, 0, before.stderr)
@@ -262,31 +281,26 @@ class DatasetValidationTest(unittest.TestCase):
             repo.commit("rename a category and delete an organization")
             checked = repo.check()
             self.assertEqual(checked.returncode, 1)
-            self.assertIn('_datasets/trains.md, line 3: organization: "SEPTA" is not an organization',
+            self.assertIn('_datasets/trains.md, line 5: organization: "SEPTA" is not an organization',
                           checked.stderr)
-            self.assertIn('_datasets/trains.md, line 4: category: "Environment" is not a category; '
+            self.assertIn('_datasets/trains.md, line 3: category: "Environment" is not a category; '
                           'did you mean "Environment and Climate"?', checked.stderr)
 
     def test_errors_name_the_field_and_line(self):
-        text = textwrap.dedent("""\
-            ---
-            title: Example
-            category: [Environment]
+        text = VALID_DATASET.replace("resources: []", textwrap.dedent("""\
             resources:
               - name: Survey
                 url: https://example.org
-              - name: Map
-            ---
-            """)
+              - name: Map"""))
         with TemporaryDirectory() as directory:
             path = Path(directory) / "example.md"
             path.write_text(text, encoding="utf-8")
             self.assertEqual([(problem.line, str(problem)) for problem in check(path)], [
-                (7, "resources[1].url must be a nonempty string"),
+                (11, "resources[1].url must be a nonempty string"),
             ])
-        contents = VALID_DATASET.replace("category:", "modified: 2025-13-01\ncategory:")
+        contents = VALID_DATASET.replace("modified:", "modified: 2025-13-01")
         self.assertEqual(self.validate_contents(contents), [
-            'line 3: modified: "2025-13-01" is not a real date (month must be in 1..12)',
+            'line 4: modified: "2025-13-01" is not a real date (month must be in 1..12)',
         ])
 
     def test_yaml_errors_are_explained_plainly(self):
@@ -307,7 +321,7 @@ class DatasetValidationTest(unittest.TestCase):
     def test_github_actions_shows_errors_on_the_changed_line(self):
         with TemporaryDirectory() as directory:
             repo = Repository(Path(directory))
-            contents = VALID_DATASET.replace("category:", "modified: last week\ncategory:")
+            contents = VALID_DATASET.replace("modified:", "modified: last week")
             repo.write("_datasets/new, data.md", contents)
             repo.commit("add a dataset")
             plain = repo.check()
@@ -316,8 +330,8 @@ class DatasetValidationTest(unittest.TestCase):
             changed = repo.check(env=env)
             self.assertEqual(changed.returncode, 1)
             message = 'modified: "last week" is not a date; write it as YYYY-MM-DD, for example 2025-01-31'
-            self.assertIn(f"_datasets/new, data.md, line 3: {message}", changed.stderr)
-            self.assertIn(f"::error file=_datasets/new%2C data.md,line=3::{message}\n", changed.stdout)
+            self.assertIn(f"_datasets/new, data.md, line 4: {message}", changed.stderr)
+            self.assertIn(f"::error file=_datasets/new%2C data.md,line=4::{message}\n", changed.stdout)
             self.assertIn("python3 scripts/python/validate_datasets.py", changed.stderr)
 
 

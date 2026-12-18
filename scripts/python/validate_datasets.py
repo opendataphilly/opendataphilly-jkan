@@ -23,6 +23,11 @@ STRING_FIELDS = (
     "source", "source_url", "usage",
 )
 DATASETS = "_datasets"
+# Every dataset in the catalog has these keys, even when a value is left empty.
+REQUIRED = (
+    "title", "organization", "category", "license", "notes", "resources", "tags", "modified",
+    "area_of_interest", "maintainer", "maintainer_email", "maintainer_link",
+)
 # Jekyll's default markdown_ext; _config.yml does not override it.
 MARKDOWN = (".md", ".markdown", ".mkdown", ".mkdn", ".mkd")
 # Every dataset sets at least one of these; no other page in the site does.
@@ -99,7 +104,7 @@ def load_catalog(root=Path(".")):
     """Read the names the site resolves dataset fields against, as the templates match them."""
     def front_matter(path):
         try:
-            source = front_matter_source(path.read_bytes().decode("utf-8"))
+            source, _ = split_front_matter(path.read_bytes().decode("utf-8"))
             data = yaml.load(source, Loader=yaml.CSafeLoader)
         except (InvalidFrontMatter, OSError, UnicodeError, yaml.YAMLError, ValueError):
             return {}
@@ -250,7 +255,8 @@ def duplicate_keys(node, path=""):
             yield from duplicate_keys(item, f"{path}[{index}]")
 
 
-def front_matter_source(contents):
+def split_front_matter(contents):
+    """Return the front matter as YAML, and the lines after its closing delimiter."""
     lines = contents.split("\n")
     if not OPENING.fullmatch(lines[0].removesuffix("\r")):
         raise InvalidFrontMatter("the opening --- of the front matter must be the first line", 1)
@@ -261,7 +267,7 @@ def front_matter_source(contents):
         raise InvalidFrontMatter("the front matter has no closing --- line")
 
     # Keep the opening delimiter so YAML diagnostics use Markdown line numbers.
-    return "\n".join(lines[:closing]) + "\n"
+    return "\n".join(lines[:closing]) + "\n", lines[closing + 1:]
 
 
 def field_nodes(node, path=""):
@@ -280,7 +286,7 @@ def field_nodes(node, path=""):
 
 
 def problems_in(contents, catalog=None):
-    source = front_matter_source(contents)
+    source, after = split_front_matter(contents)
     try:
         # Use libyaml, as Psych does, to read legacy front matter with tabs.
         for event in yaml.parse(source, Loader=yaml.CSafeLoader):
@@ -316,9 +322,22 @@ def problems_in(contents, catalog=None):
         raise InvalidFrontMatter(str(error)) from error
     if not isinstance(data, dict):
         raise InvalidFrontMatter("front matter must be a YAML mapping")
+    missing = [Problem(key, None, "present",
+                       f'{key} is missing; every dataset has this field, so add a "{key}:" line')
+               for key in REQUIRED if key not in data]
+    # A missing title or category is reported once, as missing.
+    fields = [problem for problem in field_problems(data)
+              if problem.field in data or problem.field not in REQUIRED]
     references = reference_problems(data, catalog) if catalog else ()
-    return [replace(problem, line=line_of(lines, problem.at or problem.field))
-            for problem in (*field_problems(data), *duplicates, *references)]
+    problems = [replace(problem, line=line_of(lines, problem.at or problem.field))
+                for problem in (*missing, *fields, *duplicates, *references)]
+    body = next((index for index, line in enumerate(after) if line.strip()), None)
+    if body is not None:
+        problems.append(Problem("body", None, "empty", (
+            "dataset pages take all their content from the front matter fields above, so text after "
+            "the closing --- is never shown; move it into the notes field, or delete it"),
+            line=source.count("\n") + 2 + body))
+    return problems
 
 
 def line_of(lines, field):
