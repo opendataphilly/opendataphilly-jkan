@@ -86,8 +86,6 @@ resource_fields:
       - pmtiles
       - shp
       - xml
-  - field_name: group
-    label: Group
   - field_name: portolan
     label: Portolan Collection
 

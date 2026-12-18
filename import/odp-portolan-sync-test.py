@@ -19,21 +19,15 @@ assert sync.derive_label("Historic Streams", "historic_streams_arc", "Historic S
 assert sync.derive_label("Vacant Property Indicators", "vacant_indicators_land",
                          "Vacant Property Indicators — Land") == "Land"
 
-# matching City resource names to labels
-labels = ["Regional Rail Stations", "Regional Rail Lines", "High-Speed Stations", "Trolley Lines"]
-assert sync.match_group("Regional Rail Station GIS 2023 data CSV", labels) == "Regional Rail Stations"
-assert sync.match_group("High Speed Stations GIS 2023 data Shapefile", labels) == "High-Speed Stations"
-assert sync.match_group("Bus Stop Summary - Spring 2024 (CSV)", labels) is None
-assert sync.match_group("City Landmarks Polygons (SHP)", ["Points", "Areas", "Aliases"]) == "Areas"
-assert sync.match_group("Census Tracts- 2010 (CSV)", ["2010", "2000", "1990"]) == "2010"
-
-# text edit: groups City resources, inserts after its group, keeps comments; --prune drops collections gone from the catalog
+# text edit: inserts after the last resource of its group, never edits City resources, keeps comments;
+# --prune drops collections gone from the catalog
 src = """---
 title: Census Tracts
 metadata_modified: 2026-01-01
 resources:
 - description: ''
   format: CSV
+  group: '2010'
   name: Census Tracts - 2010 (CSV)
   url: https://example.com/2010.csv
 #- description: hidden
@@ -46,6 +40,7 @@ resources:
 
 - description: ''
   format: CSV
+  group: '2000'
   name: Census Tracts - 2000 (CSV)
   url: https://example.com/2000.csv
 schema: philadelphia
@@ -54,25 +49,24 @@ schema: philadelphia
 entries = [("2010", "https://c/2010/collection.json", [("GeoParquet", "https://c/2010.parquet")]),
            ("2000", "https://c/2000/collection.json", [("GeoParquet", "https://c/2000.parquet"),
                                                        ("PMTiles", "https://c/2000.pmtiles")])]
-out, unmatched, stale = sync.sync_text(src, "Census Tracts", entries, "2026-12-15", prune=True)
+out, stale = sync.sync_text(src, "Census Tracts", entries, "2026-12-15", prune=True)
 assert stale == ["https://x/collection.json"]
 res = yaml.safe_load(out.split("---")[1])["resources"]
 assert [r["name"] for r in res] == [
     "Census Tracts - 2010 (CSV)", "Census Tracts - 2010 (GeoParquet)",
     "Census Tracts - 2000 (CSV)", "Census Tracts - 2000 (GeoParquet)", "Census Tracts - 2000 (PMTiles)"], res
 assert [r["group"] for r in res] == ["2010", "2010", "2000", "2000", "2000"]
-assert "#- description: hidden" in out and "\n\n- description: ''" in out and unmatched == []
+assert "#- description: hidden" in out and "\n\n- description: ''" in out
 assert "metadata_modified: 2026-12-15" in out
 # idempotent: a second run changes nothing
 assert sync.sync_text(out, "Census Tracts", entries, "2027-01-01")[0] == out
 
 # without --prune, a collection gone from the catalog is kept (it may be the only archive) and reported
-kept, _, stale = sync.sync_text(src, "Census Tracts", entries, "2026-12-15")
+kept, stale = sync.sync_text(src, "Census Tracts", entries, "2026-12-15")
 names = [r["name"] for r in yaml.safe_load(kept.split("---")[1])["resources"]]
 assert "stale" in names and len(names) == 6 and stale == ["https://x/collection.json"], names
-assert "group" not in yaml.safe_load(kept.split("---")[1])["resources"][names.index("stale")]  # not regrouped
 # a dataset with no collections left in the catalog is untouched, metadata_modified included
-assert sync.sync_text(src, "Census Tracts", [], "2026-12-15") == (src, [], ["https://x/collection.json"])
+assert sync.sync_text(src, "Census Tracts", [], "2026-12-15") == (src, ["https://x/collection.json"])
 
 # Hive-partitioned collection: one GeoParquet per year, newest first, tiles with the newest year
 col = {"id": "crime", "table:primary_geometry": "geometry", "assets": {

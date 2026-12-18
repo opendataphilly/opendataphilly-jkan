@@ -394,12 +394,6 @@ resources:
   name: Crime Incidents - 2006 (GeoParquet)
   portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/collection.json
   url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=2006/crime_incidents.parquet
-- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
-  format: GeoParquet
-  group: 'No year'
-  name: Crime Incidents - No year (GeoParquet)
-  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/collection.json
-  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crime_incidents/year=__HIVE_DEFAULT_PARTITION__/crime_incidents.parquet
 schema: philadelphia
 source: ''
 tags:

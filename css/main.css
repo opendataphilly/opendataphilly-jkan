@@ -345,8 +345,3 @@ nav {
 .dataset-preview-table caption {
   caption-side: top;
 }
-
-.resource-group summary {
-  font-weight: 600;
-  margin-bottom: 0.5rem;
-}
