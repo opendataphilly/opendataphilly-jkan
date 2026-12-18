@@ -7,10 +7,12 @@ import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
+from check_pr_scope import out_of_scope
 from validate_datasets import REQUIRED, check, field_problems, load_catalog, resource_problems, validate
 
 
 SCRIPT = Path(__file__).with_name("validate_datasets.py").resolve()
+SCOPE_SCRIPT = Path(__file__).with_name("check_pr_scope.py").resolve()
 VALID_DATASET = textwrap.dedent("""\
     ---
     title: Example
@@ -57,9 +59,9 @@ class Repository:
                  "commit", "-qm", message, "--allow-empty")
         return self.git("rev-parse", "HEAD")
 
-    def check(self, *args, env=None):
+    def check(self, *args, env=None, script=SCRIPT):
         return subprocess.run(
-            [sys.executable, SCRIPT, *args], cwd=self.root, capture_output=True, text=True,
+            [sys.executable, script, *args], cwd=self.root, capture_output=True, text=True,
             env=env,
         )
 
@@ -333,6 +335,59 @@ class DatasetValidationTest(unittest.TestCase):
             self.assertIn(f"_datasets/new, data.md, line 4: {message}", changed.stderr)
             self.assertIn(f"::error file=_datasets/new%2C data.md,line=4::{message}\n", changed.stdout)
             self.assertIn("python3 scripts/python/validate_datasets.py", changed.stderr)
+
+
+class PullRequestScopeTest(unittest.TestCase):
+    def test_dataset_changes_stay_apart_from_other_changes(self):
+        for paths, expected in (
+            (["_datasets/a.md"], []),
+            (["_datasets/a.md", "_organizations/b.md", "img/organizations/b.png"], []),
+            (["_datasets/a.md", "_config.yml", "scripts/python/x.py"], ["_config.yml", "scripts/python/x.py"]),
+            (["_datasets/a.md", "img/logo.png", "_organizations_old/b.md"],
+             ["_organizations_old/b.md", "img/logo.png"]),
+            (["scripts/python/x.py", ".github/workflows/ci.yml"], []),
+            ([], []),
+        ):
+            with self.subTest(paths=paths):
+                self.assertEqual(out_of_scope(paths), expected)
+
+    def test_checks_the_merge_commit_github_makes(self):
+        with TemporaryDirectory() as directory:
+            repo = Repository(Path(directory))
+            repo.write("_datasets/old.md", VALID_DATASET)
+            repo.write("scripts/build.md", "# Build\n")
+            repo.write(".github/workflows/ci.yml", "on: push\n")
+            repo.commit("base")
+            repo.git("checkout", "-qb", "pull-request")
+            (repo.root / "_datasets/old.md").unlink()
+            # Git sees a rename; only its new side is in a folder dataset pull requests may change.
+            (repo.root / "scripts/build.md").unlink()
+            repo.write("_organizations/build.md", "# Build\n")
+            repo.write(".github/workflows/ci.yml", "on: pull_request\n")
+            repo.commit("delete a dataset, move a script, change a workflow")
+            repo.git("checkout", "-q", "-")
+            repo.write("README.md", "changed on the base branch since\n")
+            repo.commit("a later change to the base branch")
+            repo.git("-c", "user.email=test@example.org", "-c", "user.name=Test",
+                     "merge", "-q", "--no-ff", "-m", "merge", "pull-request")
+            env = {**os.environ, "GITHUB_ACTIONS": "true"}
+            checked = repo.check("HEAD^1", "HEAD", env=env, script=SCOPE_SCRIPT)
+            self.assertEqual(checked.returncode, 1)
+            self.assertEqual(checked.stdout.splitlines(), [
+                "::error file=.github/workflows/ci.yml::this pull request changes datasets, so it may only "
+                "change files in _datasets/, _organizations/ and img/organizations/; move this change to "
+                "its own pull request",
+                "::error file=scripts/build.md::this pull request changes datasets, so it may only "
+                "change files in _datasets/, _organizations/ and img/organizations/; move this change to "
+                "its own pull request",
+                "Checked 4 changed file(s).",
+            ])
+            self.assertIn("open another pull request for the files named above", checked.stderr)
+            self.assertNotIn("README.md", checked.stderr)
+            self.assertEqual(repo.check("HEAD^1", "HEAD^1", script=SCOPE_SCRIPT).returncode, 0)
+            missing = repo.check("HEAD~5", "HEAD", script=SCOPE_SCRIPT)
+            self.assertEqual(missing.returncode, 1)
+            self.assertIn("could not list the changed files", missing.stderr)
 
 
 if __name__ == "__main__":

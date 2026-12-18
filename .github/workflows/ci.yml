@@ -46,3 +46,16 @@ jobs:
         run: python -m unittest discover -s scripts/python -p test_validate_datasets.py
       - name: Validate dataset front matter
         run: python scripts/python/validate_datasets.py
+
+  dataset-pr-scope:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # The merge commit GitHub makes for the pull request, and its parents.
+          fetch-depth: 2
+      - name: Keep dataset changes apart from other changes
+        run: python3 scripts/python/check_pr_scope.py HEAD^1 HEAD
