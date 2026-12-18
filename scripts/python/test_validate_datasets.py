@@ -1,3 +1,4 @@
+import os
 import subprocess
 import sys
 import textwrap
@@ -5,7 +6,7 @@ import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from validate_datasets import field_problems, load_catalog, resource_problems, validate
+from validate_datasets import check, field_problems, load_catalog, resource_problems, validate
 
 
 SCRIPT = Path(__file__).with_name("validate_datasets.py").resolve()
@@ -213,12 +214,13 @@ class DatasetValidationTest(unittest.TestCase):
                 with self.subTest(args=args):
                     changed = repo.check(*args)
                     self.assertEqual(changed.returncode, 1)
-                    self.assertIn("long.markdown: category must be", changed.stderr)
+                    self.assertIn("long.markdown, line 3: category must be", changed.stderr)
                     self.assertIn("text.txt: dataset files must end in .md; rename it to "
                                   "_datasets/text.md", changed.stderr)
                     self.assertIn("Checked 2 dataset file(s).", changed.stdout)
 
     def test_references_must_name_something_in_the_catalog(self):
+        # cspell:ignore Transportaton
         for field, value, expected in (
             ("category", "[Transportaton]",
              'category: "Transportaton" is not a category; did you mean "Transportation"?'),
@@ -282,9 +284,63 @@ class DatasetValidationTest(unittest.TestCase):
             repo.commit("copy the old mistake into a new dataset")
             changed = repo.check("--changed-since", base)
             self.assertEqual(changed.returncode, 1)
-            self.assertIn('_datasets/new.md: category: "Health and Human Services" is not a category; '
-                          'did you mean "Health / Human Services"?', changed.stderr)
+            self.assertIn('_datasets/new.md, line 3: category: "Health and Human Services" is not a '
+                          'category; did you mean "Health / Human Services"?', changed.stderr)
             self.assertNotIn("old.md", changed.stderr)
+
+    def test_errors_name_the_field_and_line(self):
+        text = textwrap.dedent("""\
+            ---
+            title: Example
+            category: [Environment]
+            resources:
+              - name: Survey
+                url: https://example.org
+              - name: Map
+            ---
+            """)
+        with TemporaryDirectory() as directory:
+            path = Path(directory) / "example.md"
+            path.write_text(text, encoding="utf-8")
+            self.assertEqual([(problem.line, str(problem)) for problem in check(path)], [
+                (7, "resources[1].url must be a nonempty string"),
+            ])
+        contents = VALID_DATASET.replace("category:", "modified: 2025-13-01\ncategory:")
+        self.assertEqual(self.validate_contents(contents), [
+            'line 3: modified: "2025-13-01" is not a real date (month must be in 1..12)',
+        ])
+
+    def test_yaml_errors_are_explained_plainly(self):
+        for contents, expected in (
+            ('---\ntitle: "Example\ncategory: [Environment]\n---\n',
+             "line 2: the front matter is not valid YAML: a quoted value starts on this line"),
+            ("---\ntitle: Parks: and Trails\ncategory: [Environment]\n---\n",
+             'line 2: the front matter is not valid YAML: a value contains ": "'),
+            ("---\ntitle: Example\ncategory: [Environment\n---\n",
+             "line 3: the front matter is not valid YAML: a list in [ ]"),
+        ):
+            with self.subTest(expected=expected):
+                problems = self.validate_contents(contents)
+                self.assertEqual(len(problems), 1)
+                self.assertTrue(problems[0].startswith(expected), problems[0])
+                self.assertNotIn("<unicode string>", problems[0])
+
+    def test_github_actions_shows_errors_on_the_changed_line(self):
+        with TemporaryDirectory() as directory:
+            repo = Repository(Path(directory))
+            base = repo.commit("base")
+            contents = VALID_DATASET.replace("category:", "modified: last week\ncategory:")
+            repo.write("_datasets/new, data.md", contents)
+            repo.commit("add a dataset")
+            plain = repo.check("--changed-since", base)
+            self.assertNotIn("::error", plain.stdout)
+            env = {**os.environ, "GITHUB_ACTIONS": "true"}
+            changed = repo.check("--changed-since", base, env=env)
+            self.assertEqual(changed.returncode, 1)
+            message = 'modified: "last week" is not a date; write it as YYYY-MM-DD, for example 2025-01-31'
+            self.assertIn(f"_datasets/new, data.md, line 3: {message}", changed.stderr)
+            self.assertIn(f"::error file=_datasets/new%2C data.md,line=3::{message}\n", changed.stdout)
+            self.assertIn("python3 scripts/python/validate_datasets.py", changed.stderr)
 
 
 if __name__ == "__main__":

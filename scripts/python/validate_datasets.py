@@ -5,7 +5,7 @@ import os
 import re
 import subprocess
 import sys
-from dataclasses import dataclass, field as dataclass_field
+from dataclasses import dataclass, field as dataclass_field, replace
 from datetime import date
 from pathlib import Path
 
@@ -37,6 +37,9 @@ class Problem:
     value: object
     expected: str
     text: str = dataclass_field(default=None, compare=False)
+    # Where to look up the line number, when it is not the field itself.
+    at: str = dataclass_field(default=None, compare=False)
+    line: int = dataclass_field(default=None, compare=False)
 
     def __str__(self):
         return self.text or f"{self.field} must be {self.expected}"
@@ -46,7 +49,32 @@ class Problem:
 
 
 class InvalidFrontMatter(ValueError):
-    pass
+    def __init__(self, message, line=None):
+        super().__init__(f"line {line}: {message}" if line else message)
+        self.message = message
+        self.line = line
+
+
+def yaml_error(error):
+    """Explain a YAML syntax error in plain words, at the line to look at."""
+    mark = getattr(error, "problem_mark", None)
+    line = mark.line + 1 if mark else None
+    context = getattr(error, "context", None) or ""
+    problem = getattr(error, "problem", None) or str(error)
+    if "quoted scalar" in context and error.context_mark:
+        line = error.context_mark.line + 1
+        explanation = "a quoted value starts on this line but its closing quote is missing"
+    elif "mapping values are not allowed" in problem:
+        explanation = 'a value contains ": "; put the whole value in quotes'
+    elif "cannot start any token" in problem:
+        explanation = ("a value starts with a character YAML does not allow there (like a tab, @ or `); "
+                       "indent with spaces and put the value in quotes")
+    elif "flow" in context and error.context_mark:
+        line = error.context_mark.line + 1
+        explanation = "a list in [ ] or a mapping in { } that starts on this line is not closed properly"
+    else:
+        explanation = f"{problem}; check the quotes, colons and indentation"
+    return InvalidFrontMatter(f"the front matter is not valid YAML: {explanation}", line)
 
 
 def value_signature(value):
@@ -126,7 +154,7 @@ WHERE = {
 }
 
 
-def reference_problem(key, value, catalog):
+def reference_problem(key, value, catalog, at=None):
     known = catalog[key]
     if value in known:
         return None
@@ -142,7 +170,7 @@ def reference_problem(key, value, catalog):
             message += "; use " + " or ".join(f'"{name}"' for name in known)
         else:
             message += f"; {WHERE[key]}"
-    return Problem(key, value, f"a known {key}", message)
+    return Problem(key, value, f"a known {key}", message, at)
 
 
 def reference_problems(data, catalog):
@@ -153,9 +181,9 @@ def reference_problems(data, catalog):
                 yield problem
     categories = data.get("category")
     if "category" in catalog and isinstance(categories, list):
-        for item in categories:
+        for index, item in enumerate(categories):
             if nonblank_string(item) and item.strip().casefold() != "uncategorized":
-                if problem := reference_problem("category", item, catalog):
+                if problem := reference_problem("category", item, catalog, f"category[{index}]"):
                     yield problem
 
 
@@ -238,15 +266,30 @@ def duplicate_keys(node, path=""):
 def front_matter_source(contents):
     lines = contents.split("\n")
     if not OPENING.fullmatch(lines[0].removesuffix("\r")):
-        raise InvalidFrontMatter("expected opening --- on line 1")
+        raise InvalidFrontMatter("the opening --- of the front matter must be the first line", 1)
     for closing, line in enumerate(lines[1:], start=1):
         if CLOSING.fullmatch(line.removesuffix("\r")):
             break
     else:
-        raise InvalidFrontMatter("missing closing front matter delimiter")
+        raise InvalidFrontMatter("the front matter has no closing --- line")
 
     # Keep the opening delimiter so YAML diagnostics use Markdown line numbers.
     return "\n".join(lines[:closing]) + "\n"
+
+
+def field_nodes(node, path=""):
+    """Yield (field, line, node) for every key and list item."""
+    if isinstance(node, yaml.MappingNode):
+        for key, value in node.value:
+            if isinstance(key, yaml.ScalarNode):
+                field = f"{path}.{key.value}" if path else key.value
+                yield field, key.start_mark.line + 1, value
+                yield from field_nodes(value, field)
+    elif isinstance(node, yaml.SequenceNode):
+        for index, item in enumerate(node.value):
+            field = f"{path}[{index}]"
+            yield field, item.start_mark.line + 1, item
+            yield from field_nodes(item, field)
 
 
 def problems_in(contents, catalog=None):
@@ -256,7 +299,7 @@ def problems_in(contents, catalog=None):
         for event in yaml.parse(source, Loader=yaml.CSafeLoader):
             if isinstance(event, yaml.AliasEvent):
                 raise InvalidFrontMatter(
-                    f"YAML aliases are not supported in front matter (line {event.start_mark.line + 1})"
+                    "YAML aliases (*name) are not supported in front matter", event.start_mark.line + 1
                 )
         loader = yaml.CSafeLoader(source)
         try:
@@ -265,26 +308,58 @@ def problems_in(contents, catalog=None):
                 raise InvalidFrontMatter("front matter must be a YAML mapping")
             # PyYAML's construction can change mapping nodes when applying merges.
             duplicates = list(duplicate_keys(node))
+            lines = {}
+            for field, line, value in field_nodes(node):
+                lines[field] = line
+                if isinstance(value, yaml.ScalarNode) and value.tag == "tag:yaml.org,2002:timestamp":
+                    try:
+                        loader.construct_yaml_timestamp(value)
+                    except ValueError as error:
+                        raise InvalidFrontMatter(
+                            f'{field}: "{value.value}" is not a real date ({error})', line
+                        ) from error
             data = loader.construct_document(node)
         finally:
             loader.dispose()
     except InvalidFrontMatter:
         raise
-    except (yaml.YAMLError, ValueError, OverflowError) as error:
+    except yaml.YAMLError as error:
+        raise yaml_error(error) from error
+    except (ValueError, OverflowError) as error:
         raise InvalidFrontMatter(str(error)) from error
     if not isinstance(data, dict):
         raise InvalidFrontMatter("front matter must be a YAML mapping")
     references = reference_problems(data, catalog) if catalog else ()
-    return [*field_problems(data), *duplicates, *references]
+    return [replace(problem, line=line_of(lines, problem.at or problem.field))
+            for problem in (*field_problems(data), *duplicates, *references)]
+
+
+def line_of(lines, field):
+    # A missing field is reported at the item that should contain it.
+    while field not in lines:
+        parent = re.sub(r"(?:\.[^.[]*|\[\d+\])$", "", field)
+        if parent == field:
+            return None
+        field = parent
+    return lines[field]
 
 
 def validate(path, base=None, catalog=None):
+    return [str(problem) for problem in check(path, base, catalog)]
+
+
+def check(path, base=None, catalog=None):
+    """Return the file's problems; each has a message and, when known, a line."""
     if path.is_symlink() or not path.is_file():
-        return ["expected a regular dataset file"]
+        return [InvalidFrontMatter("expected a regular dataset file")]
     try:
         problems = problems_in(path.read_bytes().decode("utf-8"), catalog)
-    except (InvalidFrontMatter, OSError, UnicodeError) as error:
-        return [str(error)]
+    except InvalidFrontMatter as error:
+        return [error]
+    except UnicodeError:
+        return [InvalidFrontMatter("the file is not saved as UTF-8 text")]
+    except OSError as error:
+        return [InvalidFrontMatter(str(error))]
 
     if base and problems:
         previous = subprocess.run(
@@ -298,7 +373,7 @@ def validate(path, base=None, catalog=None):
                 # An unreadable base cannot exempt any errors in the current file.
                 existing = set()
             problems = [problem for problem in problems if problem.signature() not in existing]
-    return [str(problem) for problem in problems]
+    return problems
 
 
 def looks_like_dataset(path):
@@ -378,14 +453,31 @@ def main(args):
         )
 
     catalog = load_catalog()
+    annotate = os.environ.get("GITHUB_ACTIONS") == "true"
     failed = False
     for path in paths:
         misplaced = placement_problem(path)
-        for message in [misplaced] if misplaced else validate(path, base, catalog):
-            print(f"{path}: {message}", file=sys.stderr)
+        problems = [InvalidFrontMatter(misplaced)] if misplaced else check(path, base, catalog)
+        for problem in sorted(problems, key=lambda problem: problem.line or 0):
+            line = problem.line
+            message = problem.message if isinstance(problem, InvalidFrontMatter) else str(problem)
+            print(f"{path}, line {line}: {message}" if line else f"{path}: {message}", file=sys.stderr)
+            if annotate:
+                location = f"file={escape(path.as_posix(), True)}" + (f",line={line}" if line else "")
+                print(f"::error {location}::{escape(message)}")
             failed = True
     print(f"Checked {len(paths)} dataset file(s).")
+    if failed:
+        print("Fix the lines named above and push again. To check on your computer first, run\n"
+              "pip install PyYAML, then python3 scripts/python/validate_datasets.py _datasets/<your-file>.md",
+              file=sys.stderr)
     return int(failed)
+
+
+def escape(text, attribute=False):
+    """Escape text for a GitHub Actions workflow command."""
+    text = text.replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
+    return text.replace(":", "%3A").replace(",", "%2C") if attribute else text
 
 
 if __name__ == "__main__":
