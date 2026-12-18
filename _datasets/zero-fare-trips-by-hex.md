@@ -2,7 +2,7 @@
 area_of_interest: City of Philadelphia
 category:
 - Economy
-- Transporatation
+- Transportation
 created: null
 license: City of Philadelphia License
 maintainer: 'Philly Stat 360'
