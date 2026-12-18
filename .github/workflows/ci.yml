@@ -37,8 +37,6 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -46,7 +44,5 @@ jobs:
         run: python -m pip install PyYAML==6.0.3
       - name: Test dataset validation
         run: python -m unittest discover -s scripts/python -p test_validate_datasets.py
-      - name: Validate changed dataset front matter
-        env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha }}
-        run: python scripts/python/validate_datasets.py --changed-since "$BASE_SHA"
+      - name: Validate dataset front matter
+        run: python scripts/python/validate_datasets.py

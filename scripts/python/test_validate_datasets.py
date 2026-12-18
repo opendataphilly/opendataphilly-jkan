@@ -129,95 +129,46 @@ class DatasetValidationTest(unittest.TestCase):
         contents = VALID_DATASET.replace("category:", "time_period: true\ncategory:")
         self.assertEqual(self.validate_contents(contents), ["time_period must be a string or year"])
 
-    def test_changed_dataset_only_inherits_existing_problems(self):
-        with TemporaryDirectory() as directory:
-            root = Path(directory)
-            datasets = root / "_datasets"
-            datasets.mkdir()
-            path = datasets / "edited dataset.md"
-            original = VALID_DATASET.replace("category:", "tags: [1]\ncategory:")
-            path.write_text(original, encoding="utf-8")
-            deleted = datasets / "deleted.md"
-            deleted.write_text("no front matter", encoding="utf-8")
-            (datasets / "unchanged.md").write_text("no front matter", encoding="utf-8")
-
-            def git(*args):
-                return subprocess.check_output(["git", *args], cwd=root, text=True).strip()
-
-            def commit(message):
-                git("add", "-A")
-                git("-c", "user.email=test@example.org", "-c", "user.name=Test",
-                    "commit", "-qm", message)
-
-            def check(*args):
-                return subprocess.run(
-                    [sys.executable, SCRIPT, *args], cwd=root, capture_output=True, text=True,
-                )
-
-            git("init", "-q")
-            commit("base")
-            base = git("rev-parse", "HEAD")
-            deleted.unlink()
-            path.write_text(original.replace("Example", "Corrected"), encoding="utf-8")
-            commit("edit title and delete old record")
-
-            changed = check("--changed-since", base)
-            self.assertEqual(changed.returncode, 0, changed.stderr)
-            self.assertEqual(changed.stdout, "Checked 1 dataset file(s).\n")
-            self.assertIn("tags[0] must be a string", check("_datasets/edited dataset.md").stderr)
-
-            path.write_text(original.replace("tags: [1]", "tags: [true]"), encoding="utf-8")
-            commit("introduce a different invalid value")
-            changed = check("--changed-since", base)
-            self.assertEqual(changed.returncode, 1)
-            self.assertIn("tags[0] must be a string", changed.stderr)
-
-            path.write_text(original.replace("tags: [1]", "tags: ["), encoding="utf-8")
-            commit("introduce malformed YAML")
-            changed = check("--changed-since", base)
-            self.assertEqual(changed.returncode, 1)
-            self.assertIn("line 3", changed.stderr)
-
     def test_flags_datasets_added_outside_the_datasets_folder(self):
         with TemporaryDirectory() as directory:
             repo = Repository(Path(directory))
             repo.write("about.md", "---\ntitle: About\nlayout: page\n---\n")
             repo.write("_organizations/example.md", "---\ntitle: Example\nschema: default\n---\n")
-            base = repo.commit("base")
-            repo.write("about.md", "---\ntitle: About us\nlayout: page\n---\n")
-            repo.write("_organizations/example.md", "---\ntitle: Example Org\n---\n")
             repo.write("docs/notes.md", "# Notes\nresources: none\n")
-            repo.commit("edit pages that are not datasets")
-            changed = repo.check("--changed-since", base)
+            repo.commit("pages that are not datasets")
+            changed = repo.check()
             self.assertEqual(changed.returncode, 0, changed.stderr)
             self.assertEqual(changed.stdout, "Checked 0 dataset file(s).\n")
 
             repo.write("night-street-count.md", VALID_DATASET.replace("---\n", "---\nresources: []\n", 1))
             repo.write("_organizations/survey.markdown", VALID_DATASET)
+            repo.write("drafts/untracked.md", VALID_DATASET)
+            repo.write("node_modules/pkg/readme.md", VALID_DATASET)
+            repo.write(".gitignore", "node_modules/\n")
             repo.commit("add datasets in the wrong place")
-            changed = repo.check("--changed-since", base)
+            repo.write("drafts/untracked.md", VALID_DATASET)
+            changed = repo.check()
             self.assertEqual(changed.returncode, 1)
             self.assertIn("night-street-count.md: this looks like a dataset", changed.stderr)
             self.assertIn("move it to _datasets/night-street-count.md", changed.stderr)
             self.assertIn("move it to _datasets/survey.md", changed.stderr)
-            self.assertIn("Checked 2 dataset file(s).", changed.stdout)
+            self.assertIn("move it to _datasets/untracked.md", changed.stderr)
+            self.assertNotIn("node_modules", changed.stderr)
+            self.assertIn("Checked 3 dataset file(s).", changed.stdout)
 
     def test_checks_every_file_in_the_datasets_folder(self):
         with TemporaryDirectory() as directory:
             repo = Repository(Path(directory))
-            base = repo.commit("base")
             repo.write("_datasets/long.markdown", VALID_DATASET.replace("[Environment]", "[]"))
             repo.write("_datasets/text.txt", VALID_DATASET)
             repo.write("_datasets/.DS_Store", "")
             repo.commit("add datasets with other extensions")
-            for args in (("--changed-since", base), ()):
-                with self.subTest(args=args):
-                    changed = repo.check(*args)
-                    self.assertEqual(changed.returncode, 1)
-                    self.assertIn("long.markdown, line 3: category must be", changed.stderr)
-                    self.assertIn("text.txt: dataset files must end in .md; rename it to "
-                                  "_datasets/text.md", changed.stderr)
-                    self.assertIn("Checked 2 dataset file(s).", changed.stdout)
+            changed = repo.check()
+            self.assertEqual(changed.returncode, 1)
+            self.assertIn("long.markdown, line 3: category must be", changed.stderr)
+            self.assertIn("text.txt: dataset files must end in .md; rename it to "
+                          "_datasets/text.md", changed.stderr)
+            self.assertIn("Checked 2 dataset file(s).", changed.stdout)
 
     def test_references_must_name_something_in_the_catalog(self):
         # cspell:ignore Transportaton
@@ -266,27 +217,42 @@ class DatasetValidationTest(unittest.TestCase):
                 contents = VALID_DATASET.replace("category:", f"modified: {value}\ncategory:")
                 self.assertIn(expected, self.validate_contents(contents)[0])
 
-    def test_changed_dataset_keeps_unknown_references_it_already_had(self):
+    def test_old_errors_in_untouched_files_still_fail(self):
         with TemporaryDirectory() as directory:
             repo = Repository(Path(directory))
             repo.write("_dataset_categories/health.md", "---\nname: Health / Human Services\n---\n")
-            old = VALID_DATASET.replace("[Environment]", "[Health and Human Services]")
-            repo.write("_datasets/old.md", old)
-            base = repo.commit("base")
-            self.assertIn('"Health and Human Services" is not a category', repo.check().stderr)
-
-            repo.write("_datasets/old.md", old.replace("[Health", "[Health / Human Services, Health"))
+            repo.write("_datasets/old.md", VALID_DATASET.replace("[Environment]", "[Health and Human Services]"))
+            other = VALID_DATASET.replace("[Environment]", "[Health / Human Services]")
+            repo.write("_datasets/other.md", other)
+            repo.commit("base")
+            repo.write("_datasets/other.md", other.replace("Example", "Edited"))
             repo.commit("an unrelated edit")
-            changed = repo.check("--changed-since", base)
-            self.assertEqual(changed.returncode, 0, changed.stderr)
+            checked = repo.check()
+            self.assertEqual(checked.returncode, 1)
+            self.assertIn('_datasets/old.md, line 3: category: "Health and Human Services" is not a '
+                          'category; did you mean "Health / Human Services"?', checked.stderr)
+            self.assertNotIn("other.md", checked.stderr)
 
-            repo.write("_datasets/new.md", old)
-            repo.commit("copy the old mistake into a new dataset")
-            changed = repo.check("--changed-since", base)
-            self.assertEqual(changed.returncode, 1)
-            self.assertIn('_datasets/new.md, line 3: category: "Health and Human Services" is not a '
-                          'category; did you mean "Health / Human Services"?', changed.stderr)
-            self.assertNotIn("old.md", changed.stderr)
+    def test_renaming_or_deleting_a_catalog_entry_flags_datasets_that_use_it(self):
+        with TemporaryDirectory() as directory:
+            repo = Repository(Path(directory))
+            repo.write("_dataset_categories/environment.md", "---\nname: Environment\n---\n")
+            repo.write("_organizations/septa.md", "---\ntitle: SEPTA\n---\n")
+            repo.write("_datasets/trains.md", VALID_DATASET.replace("category:", "organization: SEPTA\ncategory:"))
+            repo.commit("base")
+            before = repo.check()
+            self.assertEqual(before.returncode, 0, before.stderr)
+
+            repo.write("_dataset_categories/environment.md", "---\nname: Environment and Climate\n---\n")
+            (repo.root / "_organizations/septa.md").unlink()
+            repo.write("_organizations/other.md", "---\ntitle: Other\n---\n")
+            repo.commit("rename a category and delete an organization")
+            checked = repo.check()
+            self.assertEqual(checked.returncode, 1)
+            self.assertIn('_datasets/trains.md, line 3: organization: "SEPTA" is not an organization',
+                          checked.stderr)
+            self.assertIn('_datasets/trains.md, line 4: category: "Environment" is not a category; '
+                          'did you mean "Environment and Climate"?', checked.stderr)
 
     def test_errors_name_the_field_and_line(self):
         text = textwrap.dedent("""\
@@ -328,14 +294,13 @@ class DatasetValidationTest(unittest.TestCase):
     def test_github_actions_shows_errors_on_the_changed_line(self):
         with TemporaryDirectory() as directory:
             repo = Repository(Path(directory))
-            base = repo.commit("base")
             contents = VALID_DATASET.replace("category:", "modified: last week\ncategory:")
             repo.write("_datasets/new, data.md", contents)
             repo.commit("add a dataset")
-            plain = repo.check("--changed-since", base)
+            plain = repo.check()
             self.assertNotIn("::error", plain.stdout)
             env = {**os.environ, "GITHUB_ACTIONS": "true"}
-            changed = repo.check("--changed-since", base, env=env)
+            changed = repo.check(env=env)
             self.assertEqual(changed.returncode, 1)
             message = 'modified: "last week" is not a date; write it as YYYY-MM-DD, for example 2025-01-31'
             self.assertIn(f"_datasets/new, data.md, line 3: {message}", changed.stderr)

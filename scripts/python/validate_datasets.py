@@ -1,4 +1,7 @@
-"""Check YAML front matter used to render dataset pages and catalog feeds."""
+"""Check YAML front matter used to render dataset pages and catalog feeds.
+
+With no arguments, check the whole catalog; with file paths, check just those files.
+"""
 
 import difflib
 import os
@@ -44,9 +47,6 @@ class Problem:
     def __str__(self):
         return self.text or f"{self.field} must be {self.expected}"
 
-    def signature(self):
-        return self.field, value_signature(self.value), self.expected
-
 
 class InvalidFrontMatter(ValueError):
     def __init__(self, message, line=None):
@@ -75,19 +75,6 @@ def yaml_error(error):
     else:
         explanation = f"{problem}; check the quotes, colons and indentation"
     return InvalidFrontMatter(f"the front matter is not valid YAML: {explanation}", line)
-
-
-def value_signature(value):
-    # Python considers True, 1 and 1.0 equal. A change between YAML types
-    # must not inherit an error from the base file, even inside a list or map.
-    if isinstance(value, dict):
-        value = frozenset((value_signature(k), value_signature(v)) for k, v in value.items())
-        return dict, value
-    if isinstance(value, (list, tuple)):
-        return type(value), tuple(value_signature(item) for item in value)
-    if isinstance(value, set):
-        return set, frozenset(value_signature(item) for item in value)
-    return type(value), value
 
 
 def nonblank_string(value):
@@ -344,36 +331,22 @@ def line_of(lines, field):
     return lines[field]
 
 
-def validate(path, base=None, catalog=None):
-    return [str(problem) for problem in check(path, base, catalog)]
+def validate(path, catalog=None):
+    return [str(problem) for problem in check(path, catalog)]
 
 
-def check(path, base=None, catalog=None):
+def check(path, catalog=None):
     """Return the file's problems; each has a message and, when known, a line."""
     if path.is_symlink() or not path.is_file():
         return [InvalidFrontMatter("expected a regular dataset file")]
     try:
-        problems = problems_in(path.read_bytes().decode("utf-8"), catalog)
+        return problems_in(path.read_bytes().decode("utf-8"), catalog)
     except InvalidFrontMatter as error:
         return [error]
     except UnicodeError:
         return [InvalidFrontMatter("the file is not saved as UTF-8 text")]
     except OSError as error:
         return [InvalidFrontMatter(str(error))]
-
-    if base and problems:
-        previous = subprocess.run(
-            ["git", "show", f"{base}:{path.as_posix()}"], capture_output=True, check=False,
-        )
-        if previous.returncode == 0:
-            try:
-                existing = {problem.signature()
-                            for problem in problems_in(previous.stdout.decode("utf-8"), catalog)}
-            except (InvalidFrontMatter, UnicodeError):
-                # An unreadable base cannot exempt any errors in the current file.
-                existing = set()
-            problems = [problem for problem in problems if problem.signature() not in existing]
-    return problems
 
 
 def looks_like_dataset(path):
@@ -410,54 +383,30 @@ def placement_problem(path):
     return None
 
 
-def changed_files(base):
-    """Return the datasets changed since base, and the files added outside them."""
-    diff = subprocess.run(
-        ["git", "diff", "--name-status", "--no-renames", "--diff-filter=AMT", "-z", base, "HEAD"],
-        stdout=subprocess.PIPE, check=False,
-    )
-    if diff.returncode != 0:
-        return None
-    fields = [os.fsdecode(name) for name in diff.stdout.split(b"\0") if name]
-    datasets, added = [], []
-    for status, name in zip(fields[::2], fields[1::2]):
-        path = Path(name)
-        if ignored_by_jekyll(path):
-            continue
-        if path.parts[0] == DATASETS:
-            datasets.append(path)
-        elif status == "A" and path.suffix.lower() in MARKDOWN:
-            added.append(path)
-    return datasets, added
+def catalog_paths():
+    """Return every file in _datasets/, then any dataset-shaped Markdown file outside it."""
+    datasets = sorted(path for path in Path(DATASETS).rglob("*")
+                      if path.is_file() and not ignored_by_jekyll(path))
+    # Ask git for the files, so node_modules/, _site/ and other ignored folders are skipped.
+    listed = subprocess.run(["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard"],
+                            stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, check=False)
+    if listed.returncode != 0:
+        print(f"not a git checkout; checking {DATASETS}/ only", file=sys.stderr)
+    names = listed.stdout.split(b"\0") if listed.returncode == 0 else []
+    others = sorted({Path(os.fsdecode(name)) for name in names if name})
+    return datasets + [path for path in others
+                       if path.parts[0] != DATASETS and not ignored_by_jekyll(path)
+                       and path.is_file() and placement_problem(path)]
 
 
 def main(args):
-    base = None
-    if args and args[0] == "--changed-since":
-        if len(args) != 2:
-            print("usage: --changed-since BASE", file=sys.stderr)
-            return 1
-        base = args[1]
-        changed = changed_files(base)
-        if changed is None:
-            print("unable to list changed datasets", file=sys.stderr)
-            return 1
-        datasets, added = changed
-        paths = datasets + [path for path in added if placement_problem(path)]
-    elif args:
-        paths = [Path(name) for name in args]
-    else:
-        paths = sorted(
-            path for path in Path(DATASETS).rglob("*")
-            if path.is_file() and not ignored_by_jekyll(path)
-        )
-
+    paths = [Path(name) for name in args] if args else catalog_paths()
     catalog = load_catalog()
     annotate = os.environ.get("GITHUB_ACTIONS") == "true"
     failed = False
     for path in paths:
         misplaced = placement_problem(path)
-        problems = [InvalidFrontMatter(misplaced)] if misplaced else check(path, base, catalog)
+        problems = [InvalidFrontMatter(misplaced)] if misplaced else check(path, catalog)
         for problem in sorted(problems, key=lambda problem: problem.line or 0):
             line = problem.line
             message = problem.message if isinstance(problem, InvalidFrontMatter) else str(problem)
@@ -469,7 +418,7 @@ def main(args):
     print(f"Checked {len(paths)} dataset file(s).")
     if failed:
         print("Fix the lines named above and push again. To check on your computer first, run\n"
-              "pip install PyYAML, then python3 scripts/python/validate_datasets.py _datasets/<your-file>.md",
+              "pip install PyYAML, then python3 scripts/python/validate_datasets.py from the repository folder.",
               file=sys.stderr)
     return int(failed)
 
