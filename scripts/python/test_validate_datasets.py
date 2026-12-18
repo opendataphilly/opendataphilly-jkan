@@ -344,7 +344,7 @@ class DatasetValidationTest(unittest.TestCase):
             contents = VALID_DATASET.replace("modified:", "modified: last week")
             repo.write("_datasets/new, data.md", contents)
             repo.commit("add a dataset")
-            plain = repo.check()
+            plain = repo.check(env={**os.environ, "GITHUB_ACTIONS": "false"})
             self.assertNotIn("::error", plain.stdout)
             env = {**os.environ, "GITHUB_ACTIONS": "true"}
             changed = repo.check(env=env)
