@@ -2,7 +2,7 @@
 area_of_interest: City of Philadelphia
 category:
 - Public Safety
-- Health and Human Services
+- Health / Human Services
 license: City of Philadelphia License
 maintainer: ''
 maintainer_email: rafael.serrano@phila.gov

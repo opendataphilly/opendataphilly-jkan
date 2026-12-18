@@ -3,7 +3,7 @@ area_of_interest: City of Philadelphia
 category:
 - Economy
 - Planning / Zoning
-- Health and Human Services
+- Health / Human Services
 created: null
 license: City of Philadelphia License
 maintainer: null
