@@ -30,7 +30,7 @@ resources:
   url: https://www.pasda.psu.edu/json/PaSenatorial2026_10.geojson
 schema: philadelphia
 source: null
-tags: 
+tags:
 - state senate
 time_period: null
 title: PA State Senate Districts

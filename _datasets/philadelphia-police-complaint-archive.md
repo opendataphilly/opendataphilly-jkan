@@ -1,6 +1,6 @@
 ---
 area_of_interest: City of Philadelphia
-category: 
+category:
 - Public Safety
 created: '2018-03-25'
 license: License Not Specified

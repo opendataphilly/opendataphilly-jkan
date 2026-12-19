@@ -37,7 +37,7 @@ resources:
   url: https://www.pasda.psu.edu/spreadsheet/MunicipalWasteOperations2025_07.csv
 schema: philadelphia
 source: null
-tags: 
+tags:
 - landfills
 - composting
 - recycling

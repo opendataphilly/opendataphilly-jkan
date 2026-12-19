@@ -1,6 +1,6 @@
 ---
 area_of_interest: City of Philadelphia
-category: 
+category:
 - Parks / Recreation
 - Environment
 created: '2016-12-01'

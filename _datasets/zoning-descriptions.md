@@ -8,7 +8,7 @@ license: City of Philadelphia License
 maintainer: Darshna Patel
 maintainer_email: darshna.patel@phila.gov
 maintainer_link: null
-maintainer_phone: 
+maintainer_phone:
 notes: 'This is a table listing all of the [Zoning Base District](https://opendataphilly.org/datasets/zoning-base-districts/) Zoning Codes
   and the description of each. The table can be joined via the New_Code field in this table and the Long_Code field in the
   Zoning_BaseDistricts feature class.'

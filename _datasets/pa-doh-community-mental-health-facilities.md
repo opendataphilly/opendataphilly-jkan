@@ -8,7 +8,7 @@ maintainer: 'PA Department of Health Bureau of Informatics and Information Techn
 maintainer_email: RA-DHICONTACTUS@pa.gov
 maintainer_link: null
 maintainer_phone: 717-782-2448
-notes: 'The PA Community Mental Health Centers a database of facilities that provide prevention, treatment, and rehabilitation mental health service, sometimes organized as a practical alternative to the largely custodial care given in mental hospitals. When possible, efforts were made to confirm the rooftop location of each community mental health center. The accuracy of geocoding is available in Geocoding Certainty attribute field 
+notes: 'The PA Community Mental Health Centers a database of facilities that provide prevention, treatment, and rehabilitation mental health service, sometimes organized as a practical alternative to the largely custodial care given in mental hospitals. When possible, efforts were made to confirm the rooftop location of each community mental health center. The accuracy of geocoding is available in Geocoding Certainty attribute field
 (Geocoding Certainty: Rooftop="00", Street="01", Zip Centroid="04", Not geocoded="99").'
 
 metadata_modified: 2026-12-15
@@ -35,7 +35,7 @@ resources:
   url: https://www.pasda.psu.edu/spreadsheet/DOH_CommunityMentalHealthCenters202509.csv
 schema: philadelphia
 source: null
-tags: 
+tags:
 - mental health
 time_period: null
 title: PA Community Mental Health Centers

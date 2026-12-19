@@ -8,7 +8,7 @@ maintainer: ''
 maintainer_email: 'michael.matela@phila.gov'
 maintainer_link: null
 maintainer_phone: null
-notes: "The Office of Clean & Green Initiatives perform two 13-week Citywide Intergovernmental Cleaning events a year. 
+notes: "The Office of Clean & Green Initiatives perform two 13-week Citywide Intergovernmental Cleaning events a year.
   The event includes 13 (or more) City agencies, Departments and partners working together to clean the City of Quality
   of Life issues."
 metadata_modified: 2026-12-13

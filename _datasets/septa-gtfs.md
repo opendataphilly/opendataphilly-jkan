@@ -1,6 +1,6 @@
 ---
 area_of_interest: Southeast Pennsylvania
-category: 
+category:
 - Transportation
 created: '2015-05-08'
 license: SEPTA License
@@ -30,7 +30,7 @@ resources:
   name: RSS feed of GTFS data releases
   url: https://github.com/septadev/GTFS/releases.atom
 schema: philadelphia
-source: 
+source:
 tags:
 - transportation
 time_period: Current

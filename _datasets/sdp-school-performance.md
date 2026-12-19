@@ -1,6 +1,6 @@
 ---
 area_of_interest: 'City of Philadelphia'
-category: 
+category:
 - Education
 created: 2018-05-17
 license: License Not Specified
@@ -210,7 +210,7 @@ resources:
   format: ZIP
   group: 'Serious Incidents'
   name: Serious Incidents - Archive - Previously published incident counts
-  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Serious_Incidents/Archive_Serious_Incident_Counts.zip 
+  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Serious_Incidents/Archive_Serious_Incident_Counts.zip
 - description: ''
   format: ZIP
   group: 'Serious Incidents'

@@ -12,7 +12,7 @@ notes: "Locations of home health care agencies in Pennsylvania, according to the
   Department of Health's Quality Assurance Database. Home Health care agencies specialize
   in providing skilled nursing services, home health aides, and other therapeutic
   services, such as physical therapy, in patients' homes."
-  
+
 metadata_modified: 2026-12-15
 modified: 2025-12-01
 organization: PA Department of Health
@@ -37,7 +37,7 @@ resources:
   url: https://www.pasda.psu.edu/spreadsheet/DOH_HomeHealthAgencies202512.csv
 schema: philadelphia
 source: null
-tags: 
+tags:
 - home health care
 time_period: null
 title: PA Home Health Agencies

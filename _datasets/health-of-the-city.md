@@ -31,7 +31,7 @@ resources:
   format: API
   name: Health of the City (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/health_of_the_city/FeatureServer/0/query?outFields=*&where=1%3D1
-- description: '' 
+- description: ''
   format: HTML
   name: Technical Notes (Documentation)
   url: https://philadelphiapublichealth.shinyapps.io/health-of-the-city/#technical-notes

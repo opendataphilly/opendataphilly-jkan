@@ -11,7 +11,7 @@ maintainer_link: null
 maintainer_phone: null
 metadata_modified: 2026-12-17
 modified: null
-notes: "This dataset represents anti-violence and overdose prevention grants administered by the Office of Public Safety. 
+notes: "This dataset represents anti-violence and overdose prevention grants administered by the Office of Public Safety.
     Data includes the program location and ZIP codes served."
 organization: City of Philadelphia
 redirect_from:

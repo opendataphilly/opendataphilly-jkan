@@ -1,6 +1,6 @@
 ---
 area_of_interest: City of Philadelphia
-category: 
+category:
 - Education
 created: '2018-05-18'
 license: License Not Specified
@@ -18,59 +18,59 @@ notes: "- Employee Information: all active employees, including name, pay rate, 
 - Full-Time Employees (FTEs) \r\ "
 organization: School District of Philadelphia
 resources:
-- description: 
+- description:
   format: ZIP
   name: Employee Information SY 2026-2027
   url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/Employee_Data/Employee_Data_2026-2027.zip
-- description: 
+- description:
   format: ZIP
   name: Employee Information SY 2025-2026
   url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/Employee_Data/Employee_Data_2025-2026.zip
-- description: 
+- description:
   format: ZIP
   name: Employee Information SY 2024-2025
   url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/Employee_Data/Employee_Data_2024-2025.zip
-- description: 
+- description:
   format: ZIP
   name: Employee Information SY 2023-2024
   url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/Employee_Data/Employee_Data_2023-2024.zip
-- description: 
+- description:
   format: ZIP
   name: Employee Information SY 2022-2023
   url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/Employee_Data/Employee_Data_2022_2023.zip
-- description: 
+- description:
   format: ZIP
   name: Employee Information SY 2021-2022
   url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/Employee_Data/Employee_Data_2021_2022.zip
-- description: 
+- description:
   format: ZIP
   name: Employee Information SY 2020-2021
   url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/Employee_Data/Employee_Data_2020_2021.zip
-- description: 
+- description:
   format: ZIP
   name: Employee Information SY 2019-2020
   url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/Employee_Data/Employee_Data_2019_2020.zip
-- description: 
+- description:
   format: ZIP
   name: Employee Information SY 2018-2019
   url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/Employee_Data/Employee_Data_2018_2019.zip
-- description: 
+- description:
   format: ZIP
   name: Employee Information SY 2017-2018
   url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/Employee_Data/Employee_Data_2017_2018.zip
-- description: 
+- description:
   format: ZIP
   name: Employee Information SY 2016-2017
   url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/Employee_Data/Employee_Data_2016_2017.zip
-- description: 
+- description:
   format: ZIP
   name: Employee Information SY 2015-2016
   url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/Employee_Data/Employee_Data_2015_2016.zip
-- description: 
+- description:
   format: ZIP
   name: Employee Information SY 2014-2015
   url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/Employee_Data/Employee_Data_2014_2015.zip
-- description: 
+- description:
   format: ZIP
   name: Employee Information All Available Years (through Oct 2026)
   url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/Employee_Data/Employee_Data_All_Years_20261019.zip
@@ -96,26 +96,26 @@ resources:
   name: Teacher Attendance - Archive ADA - SY 2012-2023 through SY 2015-2016
   url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/Teacher_Attendance/Archive_Teacher_ADA_2012-13_2015-16.zip
 
-- description: 
+- description:
   format: CSV
   name: Teacher Demographics SY 2016-2016 through SY 2025-2026
   url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/Teacher_Demographics/Teacher_Demographics_District_All_Years_20260112.csv
 
-- description: 
+- description:
   format: CSV
   name: School Leader Demographics SY 2016-2016 through SY 2025-2026
   url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/School_Leader_Demographics/School_Leader_Demographics_District_All_Years_20260112.csv
 
-- description: 
+- description:
   format: CSV
   name: Staff Vacancies SY 2024-2025
   url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/Teacher_Vacancies/Staff_Vacancy_Counts_2024-2025.zip
-- description: 
+- description:
   format: CSV
   name: Staff Vacancies SY 2023-2024
   url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/Teacher_Vacancies/Staff_Vacancy_Counts_2023-2024_20250527.xlsx
 
-- description: 
+- description:
   format: CSV
   name: Full-time Employees (FTE) - 2014-2015 (Discontinued)
   url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/FTE/fte_information.csv

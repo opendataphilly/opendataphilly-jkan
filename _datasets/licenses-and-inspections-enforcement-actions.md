@@ -1,6 +1,6 @@
 ---
 area_of_interest: City of Philadelphia
-category: 
+category:
 - Economy
 - Real Estate / Land Records
 created: null
@@ -9,9 +9,9 @@ maintainer: null
 maintainer_email: ligisteam@phila.gov
 maintainer_link: null
 maintainer_phone: null
-notes: "An enforcement action is L&I’s legally authorized intervention to stop unsafe or unlawful activity, require corrective action, 
-  and ensure compliance with city codes through notices, orders, fines, or operational restrictions. This datasets represents enforcement 
-  actions of the types listed in the metadata related to L&I cases where an investigation has been completed. Enforcement actions can be joined 
+notes: "An enforcement action is L&I’s legally authorized intervention to stop unsafe or unlawful activity, require corrective action,
+  and ensure compliance with city codes through notices, orders, fines, or operational restrictions. This datasets represents enforcement
+  actions of the types listed in the metadata related to L&I cases where an investigation has been completed. Enforcement actions can be joined
   by parentjobid to cases (jobid). Case data contains more detail, including location."
 metadata_modified: 2026-12-17
 modified: R/P1D

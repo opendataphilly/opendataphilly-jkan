@@ -1,6 +1,6 @@
 ---
 area_of_interest: Delaware Valley
-category: 
+category:
 - Transportation
 created: '2015-11-01'
 license: License Not Specified

@@ -23,7 +23,7 @@ resources:
   url: https://www.philadelphiabuildings.org/pab/
 schema: philadelphia
 source: ''
-tags: 
+tags:
 - architects
 - architecture
 - buildings

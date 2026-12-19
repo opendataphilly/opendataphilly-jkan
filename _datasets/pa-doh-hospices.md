@@ -35,7 +35,7 @@ resources:
   url: https://www.pasda.psu.edu/spreadsheet/DOH_Hospices202609.csv
 schema: philadelphia
 source: null
-tags: 
+tags:
 - hospice
 time_period: null
 title: PA Hospices

@@ -27,7 +27,7 @@ resources:
   url: https://www.pasda.psu.edu/json/PA_AtGradeIntersections2026_10.geojson
 schema: philadelphia
 source: null
-tags: 
+tags:
 - intersections
 time_period: null
 title: PA At-Grade Intersections

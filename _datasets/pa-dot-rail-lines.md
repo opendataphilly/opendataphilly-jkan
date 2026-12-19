@@ -27,7 +27,7 @@ resources:
   url: https://www.pasda.psu.edu/json/PaRailLines2026_10.geojson
 schema: philadelphia
 source: null
-tags: 
+tags:
 - railroad
 - rail
 time_period: null

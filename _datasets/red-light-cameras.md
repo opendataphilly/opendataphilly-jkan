@@ -28,7 +28,7 @@ resources:
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#red_light_camera_locations
 schema: philadelphia
 source: ''
-tags: 
+tags:
 - Philadelphia Parking Authority
 - traffic safety
 time_period: null

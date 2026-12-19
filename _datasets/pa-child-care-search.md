@@ -27,7 +27,7 @@ resources:
   url: https://www.compass.dhs.pa.gov/providersearch/#/childcareprovidersearch
 schema: philadelphia
 source: ''
-tags: 
+tags:
 - child care
 - early learning
 time_period: null

@@ -15,19 +15,19 @@ metadata_modified: 2026-03-24
 modified: null
 organization: City of Philadelphia
 resources:
-- description: 
+- description:
   format: CSV
   name: Bus Shelters (CSV)
   url: https://hub.arcgis.com/api/v3/datasets/c2dfc18b429049e5aa4e9afdbebd3c3f_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
-- description: 
+- description:
   format: SHP
   name: Bus Shelters (SHP)
   url: https://hub.arcgis.com/api/v3/datasets/c2dfc18b429049e5aa4e9afdbebd3c3f_0/downloads/data?format=shp&spatialRefId=3857&where=1%3D1
-- description: 
+- description:
   format: GeoJSON
   name: Bus Shelters (GeoJSON)
   url: https://hub.arcgis.com/api/v3/datasets/c2dfc18b429049e5aa4e9afdbebd3c3f_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
-- description: 
+- description:
   format: API
   name: Bus Shelters (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/bus_transit_shelters/FeatureServer/0/query?outFields=*&where=1%3D1

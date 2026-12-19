@@ -30,15 +30,15 @@ resources:
 - description: ''
   format: GeoJSON
   name: Boost Your Business Program (GeoJSON)
-  url: https://hub.arcgis.com/api/v3/datasets/334387363a5e4ccc8d5e7f5e556192fc_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1  
+  url: https://hub.arcgis.com/api/v3/datasets/334387363a5e4ccc8d5e7f5e556192fc_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
 - description: ''
   format: API
   name: Boost Your Business Program (API)
-  url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/boost_your_business/FeatureServer/0/query?outFields=*&where=1%3D1 
+  url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/boost_your_business/FeatureServer/0/query?outFields=*&where=1%3D1
 - description:
   format: HTML
   name: Boost Your Business Program (Metadata)
-  url: https://metadata.phila.gov/#home/datasetdetails/66319847f87cd90028649038/representationdetails/66319847f87cd90028649060/  
+  url: https://metadata.phila.gov/#home/datasetdetails/66319847f87cd90028649038/representationdetails/66319847f87cd90028649060/
 schema: philadelphia
 source: ''
 tags:

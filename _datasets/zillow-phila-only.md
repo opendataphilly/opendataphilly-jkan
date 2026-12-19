@@ -28,7 +28,7 @@ resources:
   url: https://www.zillowgroup.com/developers/
 schema: philadelphia
 source: null
-tags: 
+tags:
 - Zillow
 - rent
 - home sales

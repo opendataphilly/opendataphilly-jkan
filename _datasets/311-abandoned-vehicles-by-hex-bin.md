@@ -39,7 +39,7 @@ resources:
   url: https://metadata.phila.gov/index.html#home/datasetdetails/5543864d20583086178c4e98/representationdetails/675a0c727cd90802cb96d6dc/
 schema: philadelphia
 source: ''
-tags: 
+tags:
 - abandoned vehicles
 - vehicles
 - information requests

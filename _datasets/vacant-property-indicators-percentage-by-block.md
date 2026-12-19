@@ -5,7 +5,7 @@ category:
 - Real Estate / Land Records
 created: null
 license: City of Philadelphia License
-maintainer: maps@phila.gov 
+maintainer: maps@phila.gov
 maintainer_email: ''
 maintainer_link: null
 maintainer_phone: null

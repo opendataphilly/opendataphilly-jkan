@@ -10,9 +10,9 @@ maintainer_link: null
 maintainer_phone:  '(215) 685-7580'
 metadata_modified: 2026-12-13
 modified: R/PT1H
-notes: 'Breathe Philly provides accurate, hourly air quality measurements close to 
-where you live in the city. It is an initiative of the Philadelphia Air Management Services, 
-a division of the Philadelphia Department of Public Health and is based on City air quality sensors 
+notes: 'Breathe Philly provides accurate, hourly air quality measurements close to
+where you live in the city. It is an initiative of the Philadelphia Air Management Services,
+a division of the Philadelphia Department of Public Health and is based on City air quality sensors
 and data from the US EPA.'
 organization: City of Philadelphia
 resources:
@@ -27,7 +27,7 @@ resources:
 
 schema: philadelphia
 source: none
-tags: 
+tags:
 - air quality
 - Department of Public Health
 time_period: null

@@ -34,7 +34,7 @@ resources:
   url: https://www.pasda.psu.edu/spreadsheet/DOH_Ambulatory_Surgery_Centers202509.csv
 schema: philadelphia
 source: ''
-tags: 
+tags:
 - surgical centers
 time_period: null
 title: PA Ambulatory Surgical Centers

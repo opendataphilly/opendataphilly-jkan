@@ -8,8 +8,8 @@ maintainer: null
 maintainer_email: dylan.ponticel@phila.gov
 maintainer_link: null
 maintainer_phone: null
-notes: "The H.O.M.E. Initiative introduces a bold, historic, and unprecedented vision to build, preserve, and restore 30,000 units of housing 
-  in Philadelphia and invest $2 billion in Philadelphia's neighborhoods to deliver access to housing for all Philadelphians. This dataset 
+notes: "The H.O.M.E. Initiative introduces a bold, historic, and unprecedented vision to build, preserve, and restore 30,000 units of housing
+  in Philadelphia and invest $2 billion in Philadelphia's neighborhoods to deliver access to housing for all Philadelphians. This dataset
   includes the total units by program by zip code."
 metadata_modified: 2026-12-17
 modified: null

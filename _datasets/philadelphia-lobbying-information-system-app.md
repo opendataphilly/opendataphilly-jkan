@@ -29,7 +29,7 @@ resources:
 - description: ''
   format: HTML
   name: Lobbyist Activity (Metadata)
-  url: https://metadata.phila.gov/index.html#home/datasetdetails/6427317e31ff2f0028344858/representationdetails/5571b1b7e4fb1d91393c2145/  
+  url: https://metadata.phila.gov/index.html#home/datasetdetails/6427317e31ff2f0028344858/representationdetails/5571b1b7e4fb1d91393c2145/
 - description: ''
   format: HTML
   name: Lobbyist Registration (Metadata)

@@ -57,7 +57,7 @@ resources:
 
 schema: philadelphia
 source: null
-tags: 
+tags:
 - topography
 - elevation
 time_period: 1901-2000

@@ -42,7 +42,7 @@ resources:
   url: https://www.flickr.com/places/United+States/Pennsylvania/Philadelphia
 schema: philadelphia
 source: null
-tags: 
+tags:
 - photographs
 - photography
 time_period: null

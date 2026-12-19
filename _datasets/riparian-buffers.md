@@ -47,7 +47,7 @@ resources:
   url: https://www.pasda.psu.edu/spreadsheet/RiparianBuffers_PASE.csv
 schema: philadelphia
 source: null
-tags: 
+tags:
 - riparian buffers
 - rivers
 - streams

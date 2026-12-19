@@ -24,7 +24,7 @@ resources:
   url: https://preservationalliance.com/wp-content/uploads/2023/01/African-American-Historic-Sites.pdf
 schema: philadelphia
 source: ''
-tags: 
+tags:
 - historic preservation
 - architecture
 - architects

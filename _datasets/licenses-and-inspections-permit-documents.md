@@ -1,6 +1,6 @@
 ---
 area_of_interest: City of Philadelphia
-category: 
+category:
 - Economy
 - Planning / Zoning
 - Real Estate / Land Records
@@ -10,10 +10,10 @@ maintainer: LIGISTEAM@phila.gov
 maintainer_email: LIGISTEAM@phila.gov
 maintainer_link: null
 maintainer_phone: null
-notes: "This dataset contains information about eCLIPSE permit documents of the three following types: certificates of 
-  occupancy, variances, and denials. The document link field takes users to the documents themselves. Variances are only 
-  available when related to completed permits that were initially denied by the Board of Building Standards (BBS) or 
-  Plumbing Advisory Board (PAB). Similarly, denial documents are only available for BBS or PAB denials related to completed 
+notes: "This dataset contains information about eCLIPSE permit documents of the three following types: certificates of
+  occupancy, variances, and denials. The document link field takes users to the documents themselves. Variances are only
+  available when related to completed permits that were initially denied by the Board of Building Standards (BBS) or
+  Plumbing Advisory Board (PAB). Similarly, denial documents are only available for BBS or PAB denials related to completed
   permits."
 metadata_modified: 2026-12-12
 modified: R/P1D

@@ -32,7 +32,7 @@ resources:
 
 schema: philadelphia
 source: null
-tags: 
+tags:
 - SEPTA
 - public transit
 - finances

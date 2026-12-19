@@ -1,6 +1,6 @@
 ---
 area_of_interest: 'City of Philadelphia'
-category: 
+category:
 - Education
 created: '2018-05-16'
 license: License Not Specified
@@ -80,7 +80,7 @@ resources:
 
 schema: philadelphia
 source: 'School District of Philadelphia'
-tags: 
+tags:
 - School District of Philadelphia
 - school catchment areas
 time_period: null

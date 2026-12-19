@@ -1,6 +1,6 @@
 ---
 area_of_interest: 'City of Philadelphia'
-category: 
+category:
 - Education
 created: '2018-05-16'
 license: License Not Specified
@@ -41,38 +41,38 @@ resources:
   format: CSV
   name: School Lists - SY 2023-2024
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_List/2023-2024%20Master%20School%20List%20(20231003).csv
-- description: 
+- description:
   format: CSV
   name: School Lists - SY 2022-2023
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_List/2022-2023%20Master%20School%20List%20(20230110).csv
-- description: 
+- description:
   format: CSV
   name: School Lists - SY 2021-2022
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_List/2021-2022%20Master%20School%20List%20(20211105).csv
-- description: 
+- description:
   format: CSV
   name: School Lists - SY 2020-2021
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_List/2020-2021%20Master%20School%20List%20(20201201).csv
-- description: 
+- description:
   format: CSV
   name: School Lists - SY 2019-2020
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_List/2019-2020%20Master%20School%20List%20(20201123).csv
-- description: 
+- description:
   format: CSV
   name: School Lists - SY 2018-2019
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_List/2018-2019%20Master%20School%20List%20(20190510).csv
-- description: 
+- description:
   format: XLSX
   name: School Lists - SY 2017-2018
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_List/2017-2018%20Master%20School%20List%20(20180611).xlsx
-- description: 
+- description:
   format: XLSX
   name: School Lists - SY 2001-2002 through SY 2016-2017
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_List/Longitudinal%20School%20List%20(20171128).xlsx
 
 schema: philadelphia
 source: 'School District of Philadelphia'
-tags: 
+tags:
 - School District of Philadelphia
 - schools
 time_period: null

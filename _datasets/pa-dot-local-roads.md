@@ -27,7 +27,7 @@ resources:
   url: https://www.pasda.psu.edu/json/PaLocalRoads2026_10.geojson
 schema: philadelphia
 source: null
-tags: 
+tags:
 - streets
 - roads
 time_period: null

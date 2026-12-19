@@ -18,15 +18,15 @@ resources:
   format: CSV
   name: COVID Hospitalizations by Week 03/2020 - 12/2024 (CSV)
   url: https://hub.arcgis.com/api/v3/datasets/1d9ad02a336b446cb1fa29af055cc32f_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
-- description: 
+- description:
   format: API
   name: COVID Hospitalizations by Week 03/2020 - 12/2024 (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/covid_hospitalizations_by_week/FeatureServer/0/query?outFields=*&where=1%3D1
-- description: 
+- description:
   format: HTML
   name: COVID Hospitalizations by Week 03/2020 - 12/2024 (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5efb5dc2bec0b10015172d9b/representationdetails/64593ee12225ed00283f2c2b/
-- description: 
+- description:
   format: CSV
   name: 2020 - 2024 COVID Hospitalizations by ZIP (CSV)
   url: https://phl.carto.com/api/v2/sql?filename=covid_hospitalizations_by_zip&format=csv&skipfields=cartodb_id,the_geom,the_geom_webmercator&q=SELECT

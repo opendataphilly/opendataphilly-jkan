@@ -10,7 +10,7 @@ maintainer: ''
 maintainer_email: ''
 maintainer_link: null
 maintainer_phone: null
-notes: "School crossing guard location data is used by Engineers and Public Safety to ensure the safety of children 
+notes: "School crossing guard location data is used by Engineers and Public Safety to ensure the safety of children
   and other pedestrians when they cross streets around school zones."
 metadata_modified: 2026-12-13
 modified: null
@@ -43,6 +43,6 @@ tags:
 - Schools
 - Department of Streets
 time_period: null
-title: School Crossing Guards Locations 
+title: School Crossing Guards Locations
 usage: null
 ---

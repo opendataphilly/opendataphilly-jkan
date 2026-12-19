@@ -8,9 +8,9 @@ maintainer: 'PA Department of Transportation Bureau of Planning and Research'
 maintainer_email: pkielty@pa.gov
 maintainer_link: null
 maintainer_phone: 717-772-3305
-notes: 'State-owned and maintained public roads within Pennsylvania as extracted from 
-the PENNDOT Roadway Management System (RMS). Includes fields describing pavement type, 
-traffic volumes and other information. The Administrative version is used for reporting 
+notes: 'State-owned and maintained public roads within Pennsylvania as extracted from
+the PENNDOT Roadway Management System (RMS). Includes fields describing pavement type,
+traffic volumes and other information. The Administrative version is used for reporting
 purposeslike the federal aid system and federal functional classification.'
 metadata_modified: 2026-12-15
 modified: 2026-10-01
@@ -42,7 +42,7 @@ resources:
   url: https://www.pasda.psu.edu/json/PaAdministrativeState_Roads2026_10.geojson
 schema: philadelphia
 source: null
-tags: 
+tags:
 - streets
 - roads
 time_period: null

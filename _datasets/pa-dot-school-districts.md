@@ -28,7 +28,7 @@ resources:
   url: https://www.pasda.psu.edu/json/PaSchoolDistricts2026_10.geojson
 schema: philadelphia
 source: null
-tags: 
+tags:
 - schools
 - school districts
 time_period: null

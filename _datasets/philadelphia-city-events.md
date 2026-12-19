@@ -23,7 +23,7 @@ resources:
 
 schema: philadelphia
 source: none
-tags: 
+tags:
 - government services
 - hearings
 - events

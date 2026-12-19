@@ -1,6 +1,6 @@
 ---
 area_of_interest: Delaware Valley
-category: 
+category:
 - Parks / Recreation
 - Health / Human Services
 - Transportation

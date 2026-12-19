@@ -8,10 +8,10 @@ maintainer: SEPTA Planning Division
 maintainer_email: planning@septa.org
 maintainer_link: https://wwww.septa.org/open-data/
 maintainer_phone: null
-notes: 'Provides access to SEPTA travel alerts via an API. All travel alerts can be 
+notes: 'Provides access to SEPTA travel alerts via an API. All travel alerts can be
   viewed at https://www3.septa.org/api/Alerts/.<br>
   <br>
-  To retrieve travel alerts for a specific route or line, add the parameter: route/line name 
+  To retrieve travel alerts for a specific route or line, add the parameter: route/line name
   to the URL.<br>
   <br>Example: https://www3.septa.org/api/Alerts/index.php?routes=bus_route_33
   <br>
@@ -31,7 +31,7 @@ resources:
   url: https://www3.septa.org/api/Alerts/get_alert_data.php
 schema: philadelphia
 source: null
-tags: 
+tags:
 - SEPTA
 - public transit
 - alerts
