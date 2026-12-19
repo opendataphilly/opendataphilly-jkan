@@ -6,8 +6,8 @@ const PMTILES = `${CDN}/pmtiles@4.5.0/+esm`
 const HYPARQUET = `${CDN}/hyparquet@1.35.1/+esm`
 const COMPRESSORS = `${CDN}/hyparquet-compressors@1.1.5/+esm` // Portolan files use ZSTD
 const TABLE_ROWS = 100
-// Protomaps basemap served by Portolan Tiles. Other styles: protomaps-light, protomaps-white, protomaps-dark
-const BASEMAP_STYLE = 'https://tiles.portolan-sdi.org/basemaps/styles/protomaps-grayscale.json'
+// Positron basemap served by Portolan Tiles. Others: https://tiles.portolan-sdi.org/basemaps/
+const BASEMAP_STYLE = 'https://tiles.portolan-sdi.org/basemaps/styles/portolan-positron.json'
 
 const load = (url) => import(/* webpackIgnore: true */ url)
 const memo = (fn, cache = new Map()) => (key) => {
