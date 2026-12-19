@@ -18,7 +18,7 @@ accurate assessment of the impervious area on the parcel, and that there is owne
 associated with the parcel. Over the past 5 years, PWD has made corrections based off deeds
 on file with DOR, BRT information, and other City records. PWD also matched up each DOR parcel
 to a corresponding BRT record that contained the owner information for that parcel."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-18
 modified: null
 organization: City of Philadelphia
 resources:
@@ -35,7 +35,7 @@ resources:
   name: PWD Parcels (GeoJSON)
   url: https://hub.arcgis.com/api/v3/datasets/84baed491de44f539889f2af178ad85c_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
 - description: ''
-  format: GeoService
+  format: API
   name: PWD Parcels (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/PWD_PARCELS/FeatureServer/0/query?outFields=*&where=1%3D1
 - description: ''
