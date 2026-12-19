@@ -23,118 +23,337 @@ notes: "The Department of Licenses & Inspections reviews construction plans and 
   \ the API links to access this data. You can learn more about how to use the API\
   \ at Carto\u2019s SQL API site and in the Carto guide in the section on making calls\
   \ to the API.**"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-17
 modified: R/P1D
 organization: City of Philadelphia
 resources:
 - description: ''
   format: HTML
+  name: L&I Building and Zoning Permits (Metadata)
+  url: https://metadata.phila.gov/#home/datasetdetails/5543868920583086178c4f8f/representationdetails/5e9a01ac801624001585ca11/
+- description: ''
+  format: HTML
   name: L&I Building & Zoning Permits (Visualization)
   url: https://data.phila.gov/visualizations/li-building-permits/
-- description: ''
-  format: CSV
-  name: L&I Building & Zoning Permits - 2025 to 2027 (CSV)
-  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=csv&skipfields=cartodb_id&q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+permits+WHERE+permitissuedate >= '2025-01-01' AND permitissuedate < '2028-01-01'
-- description: ''
-  format: CSV
-  name: L&I Building & Zoning Permits - 2022 to 2024 (CSV)
-  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=csv&skipfields=cartodb_id&q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+permits+WHERE+permitissuedate >= '2022-01-01' AND permitissuedate < '2025-01-01'
-- description: ''
-  format: CSV
-  name: L&I Building & Zoning Permits - 2019 to 2021 (CSV)
-  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=csv&skipfields=cartodb_id&q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+permits+WHERE+permitissuedate >= '2019-01-01' AND permitissuedate < '2022-01-01'
-- description: ''
-  format: CSV
-  name: L&I Building & Zoning Permits - 2016 to 2018 (CSV)
-  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=csv&skipfields=cartodb_id&q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+permits+WHERE+permitissuedate >= '2016-01-01' AND permitissuedate < '2019-01-01'
-- description: ''
-  format: CSV
-  name: L&I Building & Zoning Permits - 2013 to 2015 (CSV)
-  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=csv&skipfields=cartodb_id&q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+permits+WHERE+permitissuedate >= '2013-01-01' AND permitissuedate < '2016-01-01'
-- description: ''
-  format: CSV
-  name: L&I Building & Zoning Permits - 2010 to 2012 (CSV)
-  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=csv&skipfields=cartodb_id&q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+permits+WHERE+permitissuedate >= '2010-01-01' AND permitissuedate < '2013-01-01'
-- description: ''
-  format: CSV
-  name: L&I Building & Zoning Permits - 2007 to 2009 (CSV)
-  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=csv&skipfields=cartodb_id&q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+permits+WHERE+permitissuedate >= '2007-01-01' AND permitissuedate < '2010-01-01'
-- description: ''
-  format: SHP
-  name: L&I Building & Zoning Permits - 2025 to 2027 (SHP)
-  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=shp&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2025-01-01' AND permitissuedate < '2028-01-01'
-- description: ''
-  format: SHP
-  name: L&I Building & Zoning Permits - 2022 to 2024 (SHP)
-  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=shp&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2022-01-01' AND permitissuedate < '2025-01-01'
-- description: ''
-  format: SHP
-  name: L&I Building & Zoning Permits - 2019 to 2021 (SHP)
-  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=shp&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2019-01-01' AND permitissuedate < '2022-01-01'
-- description: ''
-  format: SHP
-  name: L&I Building & Zoning Permits - 2016 to 2018 (SHP)
-  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=shp&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2016-01-01' AND permitissuedate < '2019-01-01'
-- description: ''
-  format: SHP
-  name: L&I Building & Zoning Permits - 2013 to 2015 (SHP)
-  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=shp&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2013-01-01' AND permitissuedate < '2016-01-01'
-- description: ''
-  format: SHP
-  name: L&I Building & Zoning Permits - 2010 to 2012 (SHP)
-  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=shp&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2010-01-01' AND permitissuedate < '2013-01-01'
-- description: ''
-  format: SHP
-  name: L&I Building & Zoning Permits - 2007 to 2009 (SHP)
-  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=shp&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2007-01-01' AND permitissuedate < '2010-01-01'
-- description: ''
-  format: GeoJSON
-  name: L&I Building & Zoning Permits - 2025 to 2027 (GeoJSON)
-  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2025-01-01' AND permitissuedate < '2028-01-01'
-- description: ''
-  format: GeoJSON
-  name: L&I Building & Zoning Permits - 2022 to 2024 (GeoJSON)
-  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2022-01-01' AND permitissuedate < '2025-01-01'
-- description: ''
-  format: GeoJSON
-  name: L&I Building & Zoning Permits - 2019 to 2021 (GeoJSON)
-  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2019-01-01' AND permitissuedate < '2022-01-01'
-- description: ''
-  format: GeoJSON
-  name: L&I Building & Zoning Permits - 2016 to 2018 (GeoJSON)
-  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2016-01-01' AND permitissuedate < '2019-01-01'
-- description: ''
-  format: GeoJSON
-  name: L&I Building & Zoning Permits - 2013 to 2015 (GeoJSON)
-  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2013-01-01' AND permitissuedate < '2016-01-01'
-- description: ''
-  format: GeoJSON
-  name: L&I Building & Zoning Permits - 2010 to 2012 (GeoJSON)
-  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2010-01-01' AND permitissuedate < '2013-01-01'
-- description: ''
-  format: GeoJSON
-  name: L&I Building & Zoning Permits - 2007 to 2009 (GeoJSON)
-  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2007-01-01' AND permitissuedate < '2010-01-01'
 - description: ''
   format: API
   name: L&I Building & Zoning Permits - 2007 to present (API)
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#permits
 - description: ''
-  format: HTML
-  name: L&I Building and Zoning Permits (Metadata)
-  url: https://metadata.phila.gov/#home/datasetdetails/5543868920583086178c4f8f/representationdetails/5e9a01ac801624001585ca11/
+  format: CSV
+  group: 'Permits 2026'
+  name: L&I Building & Zoning Permits - 2026 (CSV)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=csv&skipfields=cartodb_id&q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+permits+WHERE+permitissuedate >= '2026-01-01' AND permitissuedate < '2027-01-01'
+- description: ''
+  format: SHP
+  group: 'Permits 2026'
+  name: L&I Building & Zoning Permits - 2026 (SHP)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=shp&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2026-01-01' AND permitissuedate < '2027-01-01'
+- description: ''
+  format: GeoJSON
+  group: 'Permits 2026'
+  name: L&I Building & Zoning Permits - 2026 (GeoJSON)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2026-01-01' AND permitissuedate < '2027-01-01'
 - description: ''
   format: CSV
+  group: 'Permits 2025'
+  name: L&I Building & Zoning Permits - 2025 (CSV)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=csv&skipfields=cartodb_id&q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+permits+WHERE+permitissuedate >= '2025-01-01' AND permitissuedate < '2026-01-01'
+- description: ''
+  format: SHP
+  group: 'Permits 2025'
+  name: L&I Building & Zoning Permits - 2025 (SHP)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=shp&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2025-01-01' AND permitissuedate < '2026-01-01'
+- description: ''
+  format: GeoJSON
+  group: 'Permits 2025'
+  name: L&I Building & Zoning Permits - 2025 (GeoJSON)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2025-01-01' AND permitissuedate < '2026-01-01'
+- description: ''
+  format: CSV
+  group: 'Permits 2024'
+  name: L&I Building & Zoning Permits - 2024 (CSV)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=csv&skipfields=cartodb_id&q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+permits+WHERE+permitissuedate >= '2024-01-01' AND permitissuedate < '2025-01-01'
+- description: ''
+  format: SHP
+  group: 'Permits 2024'
+  name: L&I Building & Zoning Permits - 2024 (SHP)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=shp&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2024-01-01' AND permitissuedate < '2025-01-01'
+- description: ''
+  format: GeoJSON
+  group: 'Permits 2024'
+  name: L&I Building & Zoning Permits - 2024 (GeoJSON)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2024-01-01' AND permitissuedate < '2025-01-01'
+- description: ''
+  format: CSV
+  group: 'Permits 2023'
+  name: L&I Building & Zoning Permits - 2023 (CSV)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=csv&skipfields=cartodb_id&q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+permits+WHERE+permitissuedate >= '2023-01-01' AND permitissuedate < '2024-01-01'
+- description: ''
+  format: SHP
+  group: 'Permits 2023'
+  name: L&I Building & Zoning Permits - 2023 (SHP)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=shp&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2023-01-01' AND permitissuedate < '2024-01-01'
+- description: ''
+  format: GeoJSON
+  group: 'Permits 2023'
+  name: L&I Building & Zoning Permits - 2023 (GeoJSON)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2023-01-01' AND permitissuedate < '2024-01-01'
+- description: ''
+  format: CSV
+  group: 'Permits 2022'
+  name: L&I Building & Zoning Permits - 2022 (CSV)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=csv&skipfields=cartodb_id&q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+permits+WHERE+permitissuedate >= '2022-01-01' AND permitissuedate < '2023-01-01'
+- description: ''
+  format: SHP
+  group: 'Permits 2022'
+  name: L&I Building & Zoning Permits - 2022 (SHP)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=shp&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2022-01-01' AND permitissuedate < '2023-01-01'
+- description: ''
+  format: GeoJSON
+  group: 'Permits 2022'
+  name: L&I Building & Zoning Permits - 2022 (GeoJSON)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2022-01-01' AND permitissuedate < '2023-01-01'
+- description: ''
+  format: CSV
+  group: 'Permits 2021'
+  name: L&I Building & Zoning Permits - 2021 (CSV)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=csv&skipfields=cartodb_id&q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+permits+WHERE+permitissuedate >= '2021-01-01' AND permitissuedate < '2022-01-01'
+- description: ''
+  format: SHP
+  group: 'Permits 2021'
+  name: L&I Building & Zoning Permits - 2021 (SHP)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=shp&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2021-01-01' AND permitissuedate < '2022-01-01'
+- description: ''
+  format: GeoJSON
+  group: 'Permits 2021'
+  name: L&I Building & Zoning Permits - 2021 (GeoJSON)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2021-01-01' AND permitissuedate < '2022-01-01'
+- description: ''
+  format: CSV
+  group: 'Permits 2020'
+  name: L&I Building & Zoning Permits - 2020 (CSV)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=csv&skipfields=cartodb_id&q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+permits+WHERE+permitissuedate >= '2020-01-01' AND permitissuedate < '2021-01-01'
+- description: ''
+  format: SHP
+  group: 'Permits 2020'
+  name: L&I Building & Zoning Permits - 2020 (SHP)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=shp&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2020-01-01' AND permitissuedate < '2021-01-01'
+- description: ''
+  format: GeoJSON
+  group: 'Permits 2020'
+  name: L&I Building & Zoning Permits - 2020 (GeoJSON)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2020-01-01' AND permitissuedate < '2021-01-01'
+- description: ''
+  format: CSV
+  group: 'Permits 2019'
+  name: L&I Building & Zoning Permits - 2019 (CSV)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=csv&skipfields=cartodb_id&q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+permits+WHERE+permitissuedate >= '2019-01-01' AND permitissuedate < '2020-01-01'
+- description: ''
+  format: SHP
+  group: 'Permits 2019'
+  name: L&I Building & Zoning Permits - 2019 (SHP)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=shp&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2019-01-01' AND permitissuedate < '2020-01-01'
+- description: ''
+  format: GeoJSON
+  group: 'Permits 2019'
+  name: L&I Building & Zoning Permits - 2019 (GeoJSON)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2019-01-01' AND permitissuedate < '2020-01-01'
+- description: ''
+  format: CSV
+  group: 'Permits 2018'
+  name: L&I Building & Zoning Permits - 2018 (CSV)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=csv&skipfields=cartodb_id&q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+permits+WHERE+permitissuedate >= '2018-01-01' AND permitissuedate < '2019-01-01'
+- description: ''
+  format: SHP
+  group: 'Permits 2018'
+  name: L&I Building & Zoning Permits - 2018 (SHP)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=shp&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2018-01-01' AND permitissuedate < '2019-01-01'
+- description: ''
+  format: GeoJSON
+  group: 'Permits 2018'
+  name: L&I Building & Zoning Permits - 2018 (GeoJSON)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2018-01-01' AND permitissuedate < '2019-01-01'
+- description: ''
+  format: CSV
+  group: 'Permits 2017'
+  name: L&I Building & Zoning Permits - 2017 (CSV)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=csv&skipfields=cartodb_id&q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+permits+WHERE+permitissuedate >= '2017-01-01' AND permitissuedate < '2018-01-01'
+- description: ''
+  format: SHP
+  group: 'Permits 2017'
+  name: L&I Building & Zoning Permits - 2017 (SHP)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=shp&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2017-01-01' AND permitissuedate < '2018-01-01'
+- description: ''
+  format: GeoJSON
+  group: 'Permits 2017'
+  name: L&I Building & Zoning Permits - 2017 (GeoJSON)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2017-01-01' AND permitissuedate < '2018-01-01'
+- description: ''
+  format: CSV
+  group: 'Permits 2016'
+  name: L&I Building & Zoning Permits - 2016 (CSV)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=csv&skipfields=cartodb_id&q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+permits+WHERE+permitissuedate >= '2016-01-01' AND permitissuedate < '2017-01-01'
+- description: ''
+  format: SHP
+  group: 'Permits 2016'
+  name: L&I Building & Zoning Permits - 2016 (SHP)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=shp&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2016-01-01' AND permitissuedate < '2017-01-01'
+- description: ''
+  format: GeoJSON
+  group: 'Permits 2016'
+  name: L&I Building & Zoning Permits - 2016 (GeoJSON)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2016-01-01' AND permitissuedate < '2017-01-01'
+- description: ''
+  format: CSV
+  group: 'Permits 2015'
+  name: L&I Building & Zoning Permits - 2015 (CSV)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=csv&skipfields=cartodb_id&q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+permits+WHERE+permitissuedate >= '2015-01-01' AND permitissuedate < '2016-01-01'
+- description: ''
+  format: SHP
+  group: 'Permits 2015'
+  name: L&I Building & Zoning Permits - 2015 (SHP)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=shp&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2015-01-01' AND permitissuedate < '2016-01-01'
+- description: ''
+  format: GeoJSON
+  group: 'Permits 2015'
+  name: L&I Building & Zoning Permits - 2015 (GeoJSON)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2015-01-01' AND permitissuedate < '2016-01-01'
+- description: ''
+  format: CSV
+  group: 'Permits 2014'
+  name: L&I Building & Zoning Permits - 2014 (CSV)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=csv&skipfields=cartodb_id&q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+permits+WHERE+permitissuedate >= '2014-01-01' AND permitissuedate < '2015-01-01'
+- description: ''
+  format: SHP
+  group: 'Permits 2014'
+  name: L&I Building & Zoning Permits - 2014 (SHP)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=shp&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2014-01-01' AND permitissuedate < '2015-01-01'
+- description: ''
+  format: GeoJSON
+  group: 'Permits 2014'
+  name: L&I Building & Zoning Permits - 2014 (GeoJSON)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2014-01-01' AND permitissuedate < '2015-01-01'
+- description: ''
+  format: CSV
+  group: 'Permits 2013'
+  name: L&I Building & Zoning Permits - 2013 (CSV)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=csv&skipfields=cartodb_id&q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+permits+WHERE+permitissuedate >= '2013-01-01' AND permitissuedate < '2014-01-01'
+- description: ''
+  format: SHP
+  group: 'Permits 2013'
+  name: L&I Building & Zoning Permits - 2013 (SHP)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=shp&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2013-01-01' AND permitissuedate < '2014-01-01'
+- description: ''
+  format: GeoJSON
+  group: 'Permits 2013'
+  name: L&I Building & Zoning Permits - 2013 (GeoJSON)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2013-01-01' AND permitissuedate < '2014-01-01'
+- description: ''
+  format: CSV
+  group: 'Permits 2012'
+  name: L&I Building & Zoning Permits - 2012 (CSV)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=csv&skipfields=cartodb_id&q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+permits+WHERE+permitissuedate >= '2012-01-01' AND permitissuedate < '2013-01-01'
+- description: ''
+  format: SHP
+  group: 'Permits 2012'
+  name: L&I Building & Zoning Permits - 2012 (SHP)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=shp&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2012-01-01' AND permitissuedate < '2013-01-01'
+- description: ''
+  format: GeoJSON
+  group: 'Permits 2012'
+  name: L&I Building & Zoning Permits - 2012 (GeoJSON)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2012-01-01' AND permitissuedate < '2013-01-01'
+- description: ''
+  format: CSV
+  group: 'Permits 2011'
+  name: L&I Building & Zoning Permits - 2011 (CSV)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=csv&skipfields=cartodb_id&q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+permits+WHERE+permitissuedate >= '2011-01-01' AND permitissuedate < '2012-01-01'
+- description: ''
+  format: SHP
+  group: 'Permits 2011'
+  name: L&I Building & Zoning Permits - 2011 (SHP)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=shp&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2011-01-01' AND permitissuedate < '2012-01-01'
+- description: ''
+  format: GeoJSON
+  group: 'Permits 2011'
+  name: L&I Building & Zoning Permits - 2011 (GeoJSON)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2011-01-01' AND permitissuedate < '2012-01-01'
+- description: ''
+  format: CSV
+  group: 'Permits 2010'
+  name: L&I Building & Zoning Permits - 2010 (CSV)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=csv&skipfields=cartodb_id&q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+permits+WHERE+permitissuedate >= '2010-01-01' AND permitissuedate < '2011-01-01'
+- description: ''
+  format: SHP
+  group: 'Permits 2010'
+  name: L&I Building & Zoning Permits - 2010 (SHP)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=shp&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2010-01-01' AND permitissuedate < '2011-01-01'
+- description: ''
+  format: GeoJSON
+  group: 'Permits 2010'
+  name: L&I Building & Zoning Permits - 2010 (GeoJSON)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2010-01-01' AND permitissuedate < '2011-01-01'
+- description: ''
+  format: CSV
+  group: 'Permits 2009'
+  name: L&I Building & Zoning Permits - 2009 (CSV)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=csv&skipfields=cartodb_id&q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+permits+WHERE+permitissuedate >= '2009-01-01' AND permitissuedate < '2010-01-01'
+- description: ''
+  format: SHP
+  group: 'Permits 2009'
+  name: L&I Building & Zoning Permits - 2009 (SHP)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=shp&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2009-01-01' AND permitissuedate < '2010-01-01'
+- description: ''
+  format: GeoJSON
+  group: 'Permits 2009'
+  name: L&I Building & Zoning Permits - 2009 (GeoJSON)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2009-01-01' AND permitissuedate < '2010-01-01'
+- description: ''
+  format: CSV
+  group: 'Permits 2008'
+  name: L&I Building & Zoning Permits - 2008 (CSV)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=csv&skipfields=cartodb_id&q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+permits+WHERE+permitissuedate >= '2008-01-01' AND permitissuedate < '2009-01-01'
+- description: ''
+  format: SHP
+  group: 'Permits 2008'
+  name: L&I Building & Zoning Permits - 2008 (SHP)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=shp&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2008-01-01' AND permitissuedate < '2009-01-01'
+- description: ''
+  format: GeoJSON
+  group: 'Permits 2008'
+  name: L&I Building & Zoning Permits - 2008 (GeoJSON)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2008-01-01' AND permitissuedate < '2009-01-01'
+- description: ''
+  format: CSV
+  group: 'Permits 2007'
+  name: L&I Building & Zoning Permits - 2007 (CSV)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=csv&skipfields=cartodb_id&q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+permits+WHERE+permitissuedate >= '2007-01-01' AND permitissuedate < '2008-01-01'
+- description: ''
+  format: SHP
+  group: 'Permits 2007'
+  name: L&I Building & Zoning Permits - 2007 (SHP)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=shp&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2007-01-01' AND permitissuedate < '2008-01-01'
+- description: ''
+  format: GeoJSON
+  group: 'Permits 2007'
+  name: L&I Building & Zoning Permits - 2007 (GeoJSON)
+  url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2007-01-01' AND permitissuedate < '2008-01-01'
+- description: ''
+  format: HTML
+  group: 'Permit Contractors'
+  name: Permit Contractors (Metadata)
+  url: https://metadata.phila.gov/#home/datasetdetails/5543868920583086178c4f8f/representationdetails/6375590d435286002131ea52/
+- description: ''
+  format: CSV
+  group: 'Permit Contractors'
   name: Permit Contractors (CSV)
   url: https://hub.arcgis.com/api/v3/datasets/f623fd49ff62452ba08f9dd34e402697_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
 - description: ''
   format: API
+  group: 'Permit Contractors'
   name: Permit Contractors (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/PERMIT_CONTRACTORS/FeatureServer/0/query?outFields=*&where=1%3D1
-- description: ''
-  format: HTML
-  name: Permit Contractors (Metadata)
-  url: https://metadata.phila.gov/#home/datasetdetails/5543868920583086178c4f8f/representationdetails/6375590d435286002131ea52/
 schema: philadelphia
 source: ''
 tags:

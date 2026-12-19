@@ -19,50 +19,59 @@ metadata_modified: 2026-12-17
 modified: null
 organization: City of Philadelphia
 resources:
+- description: ''
+  format: HTML
+  name: Commodities Contract (Metadata)
+  url: https://metadata.phila.gov/#home/datasetdetails/5543865320583086178c4eb5/
 - description: 'An app to view procurement contracts.  '
   format: HTML
   name: Procurement contracts application
   url: http://cityofphiladelphia.github.io/contracts/commodities/
 - description: ''
   format: CSV
+  group: 'FY2016'
   name: FY 2016 Q1
   url: https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/commodities/data/FY2016Q1.csv
 - description: ''
   format: CSV
+  group: 'FY2015'
   name: FY 2015 Q4
   url: https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/commodities/data/FY2015Q4.csv
 - description: ''
   format: CSV
+  group: 'FY2015'
   name: FY 2015 Q3
   url: https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/commodities/data/FY2015Q3.csv
 - description: ''
   format: CSV
+  group: 'FY2015'
   name: FY 2015 Q2
   url: https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/commodities/data/FY2015Q2.csv
 - description: ''
   format: CSV
+  group: 'FY2015'
   name: FY 2015 Q1
   url: https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/commodities/data/FY2015Q1.csv
 - description: ''
   format: CSV
+  group: 'FY2014'
   name: FY 2014 Q4
   url: https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/commodities/data/FY2014Q4.csv
 - description: ''
   format: CSV
+  group: 'FY2014'
   name: FY 2014 Q3
   url: https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/commodities/data/FY2014Q3.csv
 - description: ''
   format: CSV
+  group: 'FY2014'
   name: FY 2014 Q2
   url: https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/commodities/data/FY2014Q2.csv
 - description: ''
   format: CSV
+  group: 'FY2014'
   name: FY 2014 Q1
   url: https://raw.githubusercontent.com/CityOfPhiladelphia/contracts/gh-pages/commodities/data/FY2014Q1.csv
-- description: ''
-  format: HTML
-  name: Commodities Contract (Metadata)
-  url: https://metadata.phila.gov/#home/datasetdetails/5543865320583086178c4eb5/
 schema: philadelphia
 source: ''
 tags:
