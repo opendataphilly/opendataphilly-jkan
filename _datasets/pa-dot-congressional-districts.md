@@ -3,7 +3,7 @@ area_of_interest: State of Pennsylvania
 category:
 - Elections / Politics
 - Boundaries
-created: '2024-03-01'
+created: 2024-03-01
 license: License Not Specified
 maintainer: PA Department of Transportation Bureau of Planning and Research
 maintainer_email: pkielty@pa.gov
@@ -15,24 +15,24 @@ notes: 'Boundaries of United States Congressional legislative boundaries for Pen
   Commissions, Elections and Legislation Pennsylvania Dept. of State.
   The current layers are attributed with the current legislator name, party affiliation and home county.'
   
-metadata_modified: 2026-12-12
-modified: 2026-07-01
+metadata_modified: 2026-12-15
+modified: 2026-10-01
 organization: PA Department of Transportation
 redirect_from:
 - /datasets/us-congressional-districts/
 resources:
 - description: ''
+  format: HTML
+  name: PA U.S. Congressional Districts 2024 Metadata
+  url: https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=PaCongressional2026_10.xml
+- description: ''
   format: SHP
   name: PA U.S. Congressional Districts 2026 (Shapefile)
-  url: https://www.pasda.psu.edu/download/padot/boundary_layers/PaCongressional2026_07.zip
+  url: https://www.pasda.psu.edu/download/padot/boundary_layers/PaCongressional2026_10.zip
 - description: ''
   format: GeoJSON
   name: PA U.S. Congressional Districts 2026 (GeoJSON)
-  url: https://www.pasda.psu.edu/json/PaCongressional2026_07.geojson
-- description: ''
-  format: HTML
-  name: PA U.S. Congressional Districts 2024 Metadata
-  url: https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=PaCongressional2026_07.xml
+  url: https://www.pasda.psu.edu/json/PaCongressional2026_10.geojson
 schema: philadelphia
 source: null
 tags: 

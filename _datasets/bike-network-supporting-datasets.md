@@ -3,7 +3,7 @@ area_of_interest: City of Philadelphia
 category:
 - Parks / Recreation
 - Transportation
-created: '2014-12-08'
+created: 2014-12-08
 license: City of Philadelphia License
 maintainer: Streets Department
 maintainer_email: null
@@ -15,10 +15,14 @@ notes: "This dataset combines data from various City of Philadelphia departments
    paths. Each dataset has its own parameters, dates, and sources, and individuals
    are encouraged to view the metadata associated with this data. 
    <i>This dataset is experimental and remains a work in progress. Please use with caution.</i>"
-metadata_modified: 2026-12-13
-modified: null
+metadata_modified: 2026-12-15
+modified: 2012-09-01
 organization: City of Philadelphia
 resources:
+- description: ''
+  format: HTML
+  name: Bike Network - Supporting Datasets Metadata
+  url: https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=PhiladelphiaBikeNetwork_SupportingDatasets.xml
 - description: ''
   format: SHP
   name: 'Bike Network - Supporting Datasets Shapefile'
@@ -27,16 +31,12 @@ resources:
   format: API
   name: 'Bike Network - Supporting Datasets REST API'
   url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/PhiladelphiaBikeNetwork_SupportingDatasets/MapServer
-- description: ''
-  format: HTML
-  name: Bike Network - Supporting Datasets Metadata
-  url: https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=PhiladelphiaBikeNetwork_SupportingDatasets.xml
 schema: philadelphia
 source: ''
 tags:
 - PASDA
 - Streets Department
-time_period: September 2012
+time_period: null
 title: Bike Network - Supporting Datasets
 usage: Public Use
 ---
