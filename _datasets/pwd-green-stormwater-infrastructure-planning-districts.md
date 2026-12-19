@@ -13,6 +13,8 @@ notes: "District planning areas for Green City, Clean Waters stormwater manageme
 metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
+redirect_from:
+- /datasets/green-stormwater-infrastructure-planning-districts/
 resources:
 - description: ''
   format: CSV

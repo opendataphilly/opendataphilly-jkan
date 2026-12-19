@@ -14,6 +14,8 @@ notes: "The purpose of this data is to describe the Rain Gauges both locationall
 metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
+redirect_from:
+- /datasets/rain-gauges/
 resources:
 - description: ''
   format: CSV

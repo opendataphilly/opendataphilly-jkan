@@ -13,6 +13,8 @@ notes: "This point layer contains all the wastewater and stormwater inlets in Ph
 metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
+redirect_from:
+- /datasets/water-inlets/
 resources:
 - description: ''
   format: HTML

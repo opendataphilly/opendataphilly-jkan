@@ -14,6 +14,8 @@ modified: null
 notes: "An interactive map enabling property owners to look up the water service line material (lead,
   galvanized, non-lead, or incomplete records) information on each material, and additional resources."
 organization: City of Philadelphia
+redirect_from:
+- /datasets/pwd-service-lines-app/
 resources:
 - description: ''
   format: HTML

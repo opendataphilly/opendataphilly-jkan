@@ -12,6 +12,8 @@ modified: null
 maintainer_phone: null
 notes: Enter an address to find the nearest schools
 organization: School District of Philadelphia
+redirect_from:
+- /datasets/school-finder/
 resources:
 - description: ''
   format: HTML

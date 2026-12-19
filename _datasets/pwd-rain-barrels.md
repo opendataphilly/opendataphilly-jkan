@@ -13,6 +13,8 @@ notes: "Rain Barrels installed under PWD's Rain Barrel Workshop and Installation
 metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
+redirect_from:
+- /datasets/rain-barrels/
 resources:
 - description: ''
   format: CSV

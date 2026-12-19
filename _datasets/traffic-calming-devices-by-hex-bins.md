@@ -13,6 +13,8 @@ metadata_modified: 2026-12-13
 modified: null
 notes: "Count of traffic calming devices aggregated into hex bins for visualization for Philly Stat 360."
 organization: City of Philadelphia
+redirect_from:
+- /datasets/Traffic-Calming-Devices-by-Hexbins/
 resources:
 - description: ''
   format: CSV

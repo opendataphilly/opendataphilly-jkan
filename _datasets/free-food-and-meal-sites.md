@@ -14,6 +14,8 @@ notes: "The City of Philadelphia Office of Children and Families (OCF) partners 
 metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
+redirect_from:
+- /datasets/free-food-sites/
 resources:
 - description: 'An online app to find free food and meal sites near the address you enter.'
   format: HTML

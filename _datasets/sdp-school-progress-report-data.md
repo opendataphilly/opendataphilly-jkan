@@ -14,6 +14,8 @@ notes: "School Progress Report on Education and Equity (SPREE). Example metrics 
 
 SPR files (discontinued) structured as one row per school-report from the School Progress Report. Example Metrics include: PSSA Math Prof/Adv, Retention, Out of School Suspension, Graduate, Attendance."
 organization: School District of Philadelphia
+redirect_from:
+- /datasets/spd-school-progress-report-data/
 resources:
 - description: ''
   format: CSV

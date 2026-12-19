@@ -19,6 +19,8 @@ notes: "The streets involved in the PPR Playstreets\
 metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
+redirect_from:
+- /datasets/playstreets-locations/
 resources:
 - description: ''
   format: HTML
