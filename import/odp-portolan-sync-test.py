@@ -85,4 +85,12 @@ assert [(r["name"], r.get("group")) for r in res] == [
     ("Crime (CSV)", None), ("Crime - 2026 (GeoParquet)", "2026"), ("Crime - 2026 (PMTiles)", "2026"),
     ("Crime - 2025 (GeoParquet)", "2025"), ("Crime - No year (GeoParquet)", "No year")], res
 
+# indented list items ("  - ...") keep their indent, and a re-run is a no-op
+src3 = "---\ntitle: Help\nmetadata_modified: 2026-01-01\nresources:\n  - format: CSV\n    name: Help (CSV)\n    url: https://e/h.csv\nschema: philadelphia\n---\n"
+one = [(None, "https://c/help/collection.json", [("GeoParquet", "https://c/help/h.parquet")])]
+out3 = sync.sync_text(src3, "Help", one, "2026-12-19")[0]
+res = yaml.safe_load(out3.split("---")[1])["resources"]
+assert [r["name"] for r in res] == ["Help (CSV)", "Help (GeoParquet)"], res
+assert sync.sync_text(out3, "Help", one, "2027-01-01")[0] == out3
+
 print("self-check ok")

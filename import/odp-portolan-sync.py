@@ -136,11 +136,11 @@ def split_resources(lines):
     return start, end
 
 
-def split_blocks(body):
+def split_blocks(body, indent=""):
     """Split resource lines into (lead_lines, [block_lines])."""
     lead, blocks = [], []
     for line in body:
-        if line.startswith("- "):
+        if line.startswith(indent + "- "):
             blocks.append([line])
         elif blocks:
             blocks[-1].append(line)
@@ -160,13 +160,13 @@ def parse_block(block):
         return {}
 
 
-def build_block(nl, fmt, url, name, collection_url, group):
+def build_block(nl, fmt, url, name, collection_url, group, indent=""):
     lines = [f"- description: {DESCRIPTIONS[fmt]}", f"  format: {fmt}"]
     if group:
         lines.append(f"  group: {yaml_str(group)}")
     safe_name = yaml_str(name) if re.search(r":\s|^[\W]|#", name) else name
     lines += [f"  name: {safe_name}", f"  portolan: {collection_url}", f"  url: {url}"]
-    return [l + nl for l in lines]
+    return [indent + l + nl for l in lines]
 
 
 def sync_text(text, title, entries, today, prune=False):
@@ -178,7 +178,9 @@ def sync_text(text, title, entries, today, prune=False):
     nl = "\r\n" if "\r\n" in text else "\n"
     lines = text.splitlines(keepends=True)
     start, end = split_resources(lines)
-    lead, blocks = split_blocks(lines[start:end])
+    # some files indent their list items ("  - name: ..."); match whatever the file uses
+    indent = next((m.group(1) for m in map(re.compile(r"^( *)- ").match, lines[start:end]) if m), "")
+    lead, blocks = split_blocks(lines[start:end], indent)
     tail_blank = []
     while blocks and blocks[-1] and not blocks[-1][-1].strip():  # keep trailing blank lines last
         tail_blank.insert(0, blocks[-1].pop())
@@ -195,7 +197,7 @@ def sync_text(text, title, entries, today, prune=False):
             g = " - ".join(x for x in (group, *part) if x) or None
             name = f"{title} - {g} ({fmt})" if g else f"{title} ({fmt})"
             at = max((i for i, x in enumerate(groups) if g and x == g), default=len(kept) - 1) + 1
-            kept[at:at] = [build_block(nl, fmt, url, name, collection_url, g)]
+            kept[at:at] = [build_block(nl, fmt, url, name, collection_url, g, indent)]
             groups[at:at] = [g]
 
     for b in kept:  # every block must end with a newline before the next starts
