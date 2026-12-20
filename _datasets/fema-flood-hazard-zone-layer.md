@@ -47,7 +47,7 @@ resources:
   url: https://www.pasda.psu.edu/download/fema/FEMA_NFHL_420757_Philadelphia_20230930.zip
 - description: ''
   format: API
-  name: Flood Hazard Zone Layer - Bucks County 2023 (API)
+  name: Flood Hazard Zone Layer - Pennsylvania (API)
   url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/FEMA_NationalFloodHazardLayer_PA/MapServer
 schema: philadelphia
 source: ''
