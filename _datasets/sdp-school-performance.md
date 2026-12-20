@@ -3,12 +3,12 @@ area_of_interest: 'City of Philadelphia'
 category:
 - Education
 created: 2018-05-17
-license: License Not Specified
+license: School District of Philadelphia Data Terms of Use
 maintainer: ''
-maintainer_email: opendata@philasd.org
+maintainer_email: sdpdatarequest@philasd.org
 maintainer_link: https://www.philasd.org/research/#opendata
 maintainer_phone: null
-metadata_modified: 2026-12-18
+metadata_modified: 2026-12-20
 modified: 2026-05-08
 notes: "- Alternative Education Progress Report (AEPR): includes program results from the Alternative Education Progress Report. Example metrics include: Credit Accumulation, Annual Graduation, Attendance \r\
 - District Graduates by Act 158 Pathway: Beginning with the graduating class of 2022-2023, students in Pennsylvania are required to demonstrate postsecondary preparedness in order to graduate from high school. Students can graduate via one of five pathways, or by meeting goals and objectives (for special education students only), or through a waiver (in limited circumstances). \r\

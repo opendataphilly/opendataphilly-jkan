@@ -3,12 +3,12 @@ area_of_interest: 'City of Philadelphia'
 category:
 - Education
 created: '2018-06-08'
-license: License Not Specified
+license: School District of Philadelphia Data Terms of Use
 maintainer: School District of Philadelphia
-maintainer_email: ''
+maintainer_email: sdpdatarequest@philasd.org
 maintainer_link: https://www.philasd.org/research/#opendata
 maintainer_phone: null
-metadata_modified: '2026-05-03'
+metadata_modified: 2026-12-20
 modified: '2026-02-01'
 notes: "Performance on the Pennsylvania System of School Assessment (PSSA) for all district schools by grade. Performance is provided as counts and percentage for Below Basic, Basic Proficient, Advanced, and Proficient/Advanced scores. The following subgroups are also provided: English Language Learner (ELL), Special Education (IEP) status, Gender, Ethnicity, and Economically disadvantaged. \r\r\
 

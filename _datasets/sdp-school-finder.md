@@ -3,11 +3,11 @@ area_of_interest: 'City of Philadelphia'
 category:
 - Education
 created: '2014-12-08'
-license: License Not Specified
+license: School District of Philadelphia Data Terms of Use
 maintainer: School District of Philadelphia
-maintainer_email: webmaster@philasd.org
+maintainer_email: sdpdatarequest@philasd.org
 maintainer_link: null
-metadata_modified: '2026-05-03'
+metadata_modified: 2026-12-20
 modified: null
 maintainer_phone: null
 notes: Enter an address to find the nearest schools

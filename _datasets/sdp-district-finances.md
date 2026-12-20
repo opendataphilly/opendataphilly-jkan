@@ -3,12 +3,12 @@ area_of_interest: City of Philadelphia
 category:
 - Education
 created: '2026-05-03'
-license: License Not Specified
+license: School District of Philadelphia Data Terms of Use
 maintainer: ''
-maintainer_email: opendata@philasd.org
+maintainer_email: sdpdatarequest@philasd.org
 maintainer_link: https://www.philasd.org/research/#opendata
 maintainer_phone: null
-metadata_modified: '2026-12-13'
+metadata_modified: 2026-12-20
 modified: '2026-10-01'
 notes: School district budget and expenditures. Expenditures includes vendor identifier and name, Activity Name, Amount of Expenditures Spent, etc. The data set covers the Fiscal Year calendar, starting from July 1st and ending on June 30th. New data is posted each January for the previous year.
 organization: School District of Philadelphia

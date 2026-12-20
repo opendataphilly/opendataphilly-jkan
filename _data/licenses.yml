@@ -11,6 +11,8 @@ items:
     url: https://wwww.septa.org/license-agreement/
   - name: MIT License
     url: https://opensource.org/license/mit
+  - name: School District of Philadelphia Data Terms of Use
+    url: https://cdn.philasd.org/offices/performance/Open_Data/School-District-Data-Sets-Terms-of-Use.pdf
   - name: License Not Specified
     url: https://opendataphilly.org/licenses/other
   - name: Chester County GIS Data Usage Policy

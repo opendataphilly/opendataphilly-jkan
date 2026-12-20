@@ -3,12 +3,12 @@ area_of_interest: 'City of Philadelphia'
 category:
 - Education
 created: '2026-05-03'
-license: License Not Specified
+license: School District of Philadelphia Data Terms of Use
 maintainer: ''
-maintainer_email: opendata@philasd.org
+maintainer_email: sdpdatarequest@philasd.org
 maintainer_link: https://www.philasd.org/research/#opendata
 maintainer_phone: null
-metadata_modified: '2026-05-03'
+metadata_modified: 2026-12-20
 modified: '2025-01-01'
 notes: "Data from the Youth Risk Behavior Study (YRBS) administered in Philadelphia and includes anonymous responses from a random sample of students in grades 9-12. The YRBS is based on a CDC and a survey codebook is necessary to interpret the results."
 organization: School District of Philadelphia

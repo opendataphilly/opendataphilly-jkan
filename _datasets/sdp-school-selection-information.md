@@ -3,12 +3,12 @@ area_of_interest: 'City of Philadelphia'
 category:
 - Education
 created: '2026-05-03'
-license: License Not Specified
+license: School District of Philadelphia Data Terms of Use
 maintainer: ''
-maintainer_email: opendata@philasd.org
+maintainer_email: sdpdatarequest@philasd.org
 maintainer_link: https://www.philasd.org/research/#opendata
 maintainer_phone: null
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-20
 modified: '2025-12-01'
 notes: "The Application Details files contain, for each sending and receiving school pair, the number of student applications, number of program offers, and number of student acceptances for all criteria-based and citywide admission schools in the School District of Philadelphia. The Applicant Demographics files include district and school level applicant data by applicant demographics."
 organization: School District of Philadelphia

@@ -3,12 +3,12 @@ area_of_interest: 'City of Philadelphia'
 category:
 - Education
 created: '2018-05-16'
-license: License Not Specified
+license: School District of Philadelphia Data Terms of Use
 maintainer: ''
-maintainer_email: opendata@philasd.org
+maintainer_email: sdpdatarequest@philasd.org
 maintainer_link: https://www.philasd.org/research/#opendata
 maintainer_phone: null
-metadata_modified: '2026-05-03'
+metadata_modified: 2026-12-20
 modified: '2025-04-01'
 notes: "Pre-K Schools in the Philadelphia School System. Includes School Code, School Name, Address, Phone Number, etc. Note: this data does not include Charter Schools."
 organization: School District of Philadelphia
