@@ -111,7 +111,7 @@ resources:
   - description: >
       Example API query for multiple economic variables: median household
       income, poverty rate, employment status, and median home value
-      (B19013_001E, B17001_001E, B17001_002E, B23025_003E, B25077_001E) 
+      (B19013_001E, B17001_001E, B17001_002E, B23025_003E, B25077_001E)
       by census tract. Replace YOUR_KEY with a Census API key.
     format: API
     name: Example - Economic Indicators by Tract
@@ -149,7 +149,7 @@ resources:
   - description: >
       Example API query for educational attainment: population 25+ by
       educational level including less than high school, high school
-      graduate, some college, bachelor's degree, graduate degree 
+      graduate, some college, bachelor's degree, graduate degree
       (B15003_001E, B15003_017E, B15003_018E, B15003_022E, B15003_023E). Replace YOUR_KEY with a Census API key.
     format: API
     name: Example - Education Attainment by Tract (2020-2024)
@@ -158,7 +158,7 @@ resources:
       Comprehensive Census API documentation including query syntax,
       geography options, variable naming conventions, and usage examples.
       Includes information on obtaining the free API key that all data
-      requests require. 
+      requests require.
     format: HTML
     name: Census API User Guide
     url: https://www.census.gov/data/developers/data-sets/acs-5year.html
