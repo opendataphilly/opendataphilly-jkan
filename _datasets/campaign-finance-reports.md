@@ -17,7 +17,7 @@ notes: "Campaign finance reports from 2019 to the present: The tables below show
   \ to understand how we compiled the data and dashboard. \r\n\r\nIf you want to use\
   \ the raw, unfiltered data, please visit the [searchable database](https://apps.phila.gov/search/all).\
   \ Filers can submit reports on via the [campaign finance filing system](https://apps.phila.gov/auth)."
-metadata_modified: 2026-12-19
+metadata_modified: 2026-12-20
 modified: R/P1M
 organization: City of Philadelphia
 resources:
@@ -36,9 +36,9 @@ resources:
   name: CF All Transactions - 2026 (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_transactions+WHERE+report_year=2026&filename=campfin_transactions&format=csv&skipfields=cartodb_id
 - description: ''
-  format: GeoJSON
+  format: JSON
   group: 'All Transactions'
-  name: CF All Transactions - 2026 (GeoJSON)
+  name: CF All Transactions - 2026 (JSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_transactions+WHERE+report_year=2026&filename=campfin_transactions&format=geojson&skipfields=cartodb_id
 - description: ''
   format: CSV
@@ -46,9 +46,9 @@ resources:
   name: CF All Transactions - 2025 (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_transactions+WHERE+report_year=2025&filename=campfin_transactions&format=csv&skipfields=cartodb_id
 - description: ''
-  format: GeoJSON
+  format: JSON
   group: 'All Transactions'
-  name: CF All Transactions - 2025 (GeoJSON)
+  name: CF All Transactions - 2025 (JSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_transactions+WHERE+report_year=2025&filename=campfin_transactions&format=geojson&skipfields=cartodb_id
 - description: ''
   format: CSV
@@ -56,9 +56,9 @@ resources:
   name: CF All Transactions - 2024 (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_transactions+WHERE+report_year=2024&filename=campfin_transactions&format=csv&skipfields=cartodb_id
 - description: ''
-  format: GeoJSON
+  format: JSON
   group: 'All Transactions'
-  name: CF All Transactions - 2024 (GeoJSON)
+  name: CF All Transactions - 2024 (JSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_transactions+WHERE+report_year=2024&filename=campfin_transactions&format=geojson&skipfields=cartodb_id
 - description: ''
   format: CSV
@@ -66,9 +66,9 @@ resources:
   name: CF All Transactions - 2023 (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_transactions+WHERE+report_year=2023&filename=campfin_transactions&format=csv&skipfields=cartodb_id
 - description: ''
-  format: GeoJSON
+  format: JSON
   group: 'All Transactions'
-  name: CF All Transactions - 2023 (GeoJSON)
+  name: CF All Transactions - 2023 (JSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_transactions+WHERE+report_year=2023&filename=campfin_transactions&format=geojson&skipfields=cartodb_id
 - description: ''
   format: CSV
@@ -76,9 +76,9 @@ resources:
   name: CF All Transactions - 2022 (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_transactions+WHERE+report_year=2022&filename=campfin_transactions&format=csv&skipfields=cartodb_id
 - description: ''
-  format: GeoJSON
+  format: JSON
   group: 'All Transactions'
-  name: CF All Transactions - 2022 (GeoJSON)
+  name: CF All Transactions - 2022 (JSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_transactions+WHERE+report_year=2022&filename=campfin_transactions&format=geojson&skipfields=cartodb_id
 - description: ''
   format: CSV
@@ -86,9 +86,9 @@ resources:
   name: CF All Transactions - 2021 (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_transactions+WHERE+report_year=2021&filename=campfin_transactions&format=csv&skipfields=cartodb_id
 - description: ''
-  format: GeoJSON
+  format: JSON
   group: 'All Transactions'
-  name: CF All Transactions - 2021 (GeoJSON)
+  name: CF All Transactions - 2021 (JSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_transactions+WHERE+report_year=2021&filename=campfin_transactions&format=geojson&skipfields=cartodb_id
 - description: ''
   format: CSV
@@ -96,9 +96,9 @@ resources:
   name: CF All Transactions - 2020 (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_transactions+WHERE+report_year=2020&filename=campfin_transactions&format=csv&skipfields=cartodb_id
 - description: ''
-  format: GeoJSON
+  format: JSON
   group: 'All Transactions'
-  name: CF All Transactions - 2020 (GeoJSON)
+  name: CF All Transactions - 2020 (JSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_transactions+WHERE+report_year=2020&filename=campfin_transactions&format=geojson&skipfields=cartodb_id
 - description: ''
   format: CSV
@@ -106,9 +106,9 @@ resources:
   name: CF All Transactions - 2019 (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_transactions+WHERE+report_year=2019&filename=campfin_transactions&format=csv&skipfields=cartodb_id
 - description: ''
-  format: GeoJSON
+  format: JSON
   group: 'All Transactions'
-  name: CF All Transactions - 2019 (GeoJSON)
+  name: CF All Transactions - 2019 (JSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_transactions+WHERE+report_year=2019&filename=campfin_transactions&format=geojson&skipfields=cartodb_id
 - description: ''
   format: API
@@ -126,9 +126,9 @@ resources:
   name: CF Contributions - 2026 (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_contributions+WHERE+report_year=2026&filename=campfin_contributions&format=csv&skipfields=cartodb_id
 - description: ''
-  format: GeoJSON
+  format: JSON
   group: 'Contributions'
-  name: CF Contributions - 2026 (GeoJSON)
+  name: CF Contributions - 2026 (JSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_contributions+WHERE+report_year=2026&filename=campfin_contributions&format=geojson&skipfields=cartodb_id
 - description: ''
   format: CSV
@@ -136,9 +136,9 @@ resources:
   name: CF Contributions - 2025 (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_contributions+WHERE+report_year=2025&filename=campfin_contributions&format=csv&skipfields=cartodb_id
 - description: ''
-  format: GeoJSON
+  format: JSON
   group: 'Contributions'
-  name: CF Contributions - 2025 (GeoJSON)
+  name: CF Contributions - 2025 (JSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_contributions+WHERE+report_year=2025&filename=campfin_contributions&format=geojson&skipfields=cartodb_id
 - description: ''
   format: CSV
@@ -146,9 +146,9 @@ resources:
   name: CF Contributions - 2024 (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_contributions+WHERE+report_year=2024&filename=campfin_contributions&format=csv&skipfields=cartodb_id
 - description: ''
-  format: GeoJSON
+  format: JSON
   group: 'Contributions'
-  name: CF Contributions - 2024 (GeoJSON)
+  name: CF Contributions - 2024 (JSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_contributions+WHERE+report_year=2024&filename=campfin_contributions&format=geojson&skipfields=cartodb_id
 - description: ''
   format: CSV
@@ -156,9 +156,9 @@ resources:
   name: CF Contributions - 2023 (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_contributions+WHERE+report_year=2023&filename=campfin_contributions&format=csv&skipfields=cartodb_id
 - description: ''
-  format: GeoJSON
+  format: JSON
   group: 'Contributions'
-  name: CF Contributions - 2023 (GeoJSON)
+  name: CF Contributions - 2023 (JSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_contributions+WHERE+report_year=2023&filename=campfin_contributions&format=geojson&skipfields=cartodb_id
 - description: ''
   format: CSV
@@ -166,9 +166,9 @@ resources:
   name: CF Contributions - 2022 (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_contributions+WHERE+report_year=2022&filename=campfin_contributions&format=csv&skipfields=cartodb_id
 - description: ''
-  format: GeoJSON
+  format: JSON
   group: 'Contributions'
-  name: CF Contributions - 2022 (GeoJSON)
+  name: CF Contributions - 2022 (JSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_contributions+WHERE+report_year=2022&filename=campfin_contributions&format=geojson&skipfields=cartodb_id
 - description: ''
   format: CSV
@@ -176,9 +176,9 @@ resources:
   name: CF Contributions - 2021 (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_contributions+WHERE+report_year=2021&filename=campfin_contributions&format=csv&skipfields=cartodb_id
 - description: ''
-  format: GeoJSON
+  format: JSON
   group: 'Contributions'
-  name: CF Contributions - 2021 (GeoJSON)
+  name: CF Contributions - 2021 (JSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_contributions+WHERE+report_year=2021&filename=campfin_contributions&format=geojson&skipfields=cartodb_id
 - description: ''
   format: CSV
@@ -186,9 +186,9 @@ resources:
   name: CF Contributions - 2020 (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_contributions+WHERE+report_year=2020&filename=campfin_contributions&format=csv&skipfields=cartodb_id
 - description: ''
-  format: GeoJSON
+  format: JSON
   group: 'Contributions'
-  name: CF Contributions - 2020 (GeoJSON)
+  name: CF Contributions - 2020 (JSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_contributions+WHERE+report_year=2020&filename=campfin_contributions&format=geojson&skipfields=cartodb_id
 - description: ''
   format: CSV
@@ -196,9 +196,9 @@ resources:
   name: CF Contributions - 2019 (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_contributions+WHERE+report_year=2019&filename=campfin_contributions&format=csv&skipfields=cartodb_id
 - description: ''
-  format: GeoJSON
+  format: JSON
   group: 'Contributions'
-  name: CF Contributions - 2019 (GeoJSON)
+  name: CF Contributions - 2019 (JSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_contributions+WHERE+report_year=2019&filename=campfin_contributions&format=geojson&skipfields=cartodb_id
 - description: ''
   format: API
@@ -216,9 +216,9 @@ resources:
   name: CF Expenditures - 2026 (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_expenditures+WHERE+report_year=2026&filename=campfin_expenditures&format=csv&skipfields=cartodb_id
 - description: ''
-  format: GeoJSON
+  format: JSON
   group: 'Expenditures'
-  name: CF Expenditures - 2026 (GeoJSON)
+  name: CF Expenditures - 2026 (JSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_expenditures+WHERE+report_year=2026&filename=campfin_expenditures&format=geojson&skipfields=cartodb_id
 - description: ''
   format: CSV
@@ -226,9 +226,9 @@ resources:
   name: CF Expenditures - 2025 (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_expenditures+WHERE+report_year=2025&filename=campfin_expenditures&format=csv&skipfields=cartodb_id
 - description: ''
-  format: GeoJSON
+  format: JSON
   group: 'Expenditures'
-  name: CF Expenditures - 2025 (GeoJSON)
+  name: CF Expenditures - 2025 (JSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_expenditures+WHERE+report_year=2025&filename=campfin_expenditures&format=geojson&skipfields=cartodb_id
 - description: ''
   format: CSV
@@ -236,9 +236,9 @@ resources:
   name: CF Expenditures - 2024 (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_expenditures+WHERE+report_year=2024&filename=campfin_expenditures&format=csv&skipfields=cartodb_id
 - description: ''
-  format: GeoJSON
+  format: JSON
   group: 'Expenditures'
-  name: CF Expenditures - 2024 (GeoJSON)
+  name: CF Expenditures - 2024 (JSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_expenditures+WHERE+report_year=2024&filename=campfin_expenditures&format=geojson&skipfields=cartodb_id
 - description: ''
   format: CSV
@@ -246,9 +246,9 @@ resources:
   name: CF Expenditures - 2023 (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_expenditures+WHERE+report_year=2023&filename=campfin_expenditures&format=csv&skipfields=cartodb_id
 - description: ''
-  format: GeoJSON
+  format: JSON
   group: 'Expenditures'
-  name: CF Expenditures - 2023 (GeoJSON)
+  name: CF Expenditures - 2023 (JSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_expenditures+WHERE+report_year=2023&filename=campfin_expenditures&format=geojson&skipfields=cartodb_id
 - description: ''
   format: CSV
@@ -256,9 +256,9 @@ resources:
   name: CF Expenditures - 2022 (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_expenditures+WHERE+report_year=2022&filename=campfin_expenditures&format=csv&skipfields=cartodb_id
 - description: ''
-  format: GeoJSON
+  format: JSON
   group: 'Expenditures'
-  name: CF Expenditures - 2022 (GeoJSON)
+  name: CF Expenditures - 2022 (JSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_expenditures+WHERE+report_year=2022&filename=campfin_expenditures&format=geojson&skipfields=cartodb_id
 - description: ''
   format: CSV
@@ -266,9 +266,9 @@ resources:
   name: CF Expenditures - 2021 (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_expenditures+WHERE+report_year=2021&filename=campfin_expenditures&format=csv&skipfields=cartodb_id
 - description: ''
-  format: GeoJSON
+  format: JSON
   group: 'Expenditures'
-  name: CF Expenditures - 2021 (GeoJSON)
+  name: CF Expenditures - 2021 (JSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_expenditures+WHERE+report_year=2021&filename=campfin_expenditures&format=geojson&skipfields=cartodb_id
 - description: ''
   format: CSV
@@ -276,9 +276,9 @@ resources:
   name: CF Expenditures - 2020 (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_expenditures+WHERE+report_year=2020&filename=campfin_expenditures&format=csv&skipfields=cartodb_id
 - description: ''
-  format: GeoJSON
+  format: JSON
   group: 'Expenditures'
-  name: CF Expenditures - 2020 (GeoJSON)
+  name: CF Expenditures - 2020 (JSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_expenditures+WHERE+report_year=2020&filename=campfin_expenditures&format=geojson&skipfields=cartodb_id
 - description: ''
   format: CSV
@@ -286,9 +286,9 @@ resources:
   name: CF Expenditures - 2019 (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_expenditures+WHERE+report_year=2019&filename=campfin_expenditures&format=csv&skipfields=cartodb_id
 - description: ''
-  format: GeoJSON
+  format: JSON
   group: 'Expenditures'
-  name: CF Expenditures - 2019 (GeoJSON)
+  name: CF Expenditures - 2019 (JSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_expenditures+WHERE+report_year=2019&filename=campfin_expenditures&format=geojson&skipfields=cartodb_id
 - description: ''
   format: API
@@ -306,9 +306,9 @@ resources:
   name: CF Unpaid debts - 2019 to present (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_unpaid_debts&filename=campfin_unpaid_debts&format=csv&skipfields=cartodb_id
 - description: ''
-  format: GeoJSON
+  format: JSON
   group: 'Unpaid Debts'
-  name: CF Unpaid debts - 2019 to present (GeoJSON)
+  name: CF Unpaid debts - 2019 to present (JSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_unpaid_debts&filename=campfin_unpaid_debts&format=geojson&skipfields=cartodb_id
 - description: ''
   format: API
@@ -326,9 +326,9 @@ resources:
   name: CF Balances - 2019 to present (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_balances&filename=campfin_balances&format=csv&skipfields=cartodb_id
 - description: ''
-  format: GeoJSON
+  format: JSON
   group: 'Balances'
-  name: CF Balances - 2019 to present (GeoJSON)
+  name: CF Balances - 2019 to present (JSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_balances&filename=campfin_balances&format=geojson&skipfields=cartodb_id
 - description: ''
   format: API
@@ -346,9 +346,9 @@ resources:
   name: CF Summary - 2019 to present (CSV)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_summary&filename=campfin_summary&format=csv&skipfields=cartodb_id
 - description: ''
-  format: GeoJSON
+  format: JSON
   group: 'Summary'
-  name: CF Summary - 2019 to present (GeoJSON)
+  name: CF Summary - 2019 to present (JSON)
   url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+campfin_summary&filename=campfin_summary&format=geojson&skipfields=cartodb_id
 - description: ''
   format: API
