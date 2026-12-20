@@ -20,22 +20,22 @@ resources:
 - description: ''
   format: HTML
   name: PA Psychiatric Residential Treatment Facilities Metadata
-  url: https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=DOH_PsychiatricResidentialTreatFacilities202512.xml
+  url: https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=DOH_PsychiatricResidentialTreatFacilities202612.xml
 - description: ''
   format: SHP
-  name: PA Psychiatric Residential Treatment Facilities 2025 (Shapefile)
-  url: https://www.pasda.psu.edu/download/padoh/DOH_PsychiatricResidentialTreatFacilities202512.zip
+  name: PA Psychiatric Residential Treatment Facilities 2026 (Shapefile)
+  url: https://www.pasda.psu.edu/download/padoh/DOH_PsychiatricResidentialTreatFacilities202612.zip
 - description: ''
   format: GeoJSON
-  name: PA Psychiatric Residential Treatment Facilities 2025 (GeoJSON)
-  url: https://www.pasda.psu.edu/json/DOH_PsychiatricResidentialTreatFacilities202512.geojson
+  name: PA Psychiatric Residential Treatment Facilities 2026 (GeoJSON)
+  url: https://www.pasda.psu.edu/json/DOH_PsychiatricResidentialTreatFacilities202612.geojson
 - description: ''
   format: CSV
-  name: PA Psychiatric Residential Treatment Facilities 2025 (CSV)
-  url: https://www.pasda.psu.edu/spreadsheet/DOH_PsychiatricResidentialTreatFacilities202512.csv
+  name: PA Psychiatric Residential Treatment Facilities 2026 (CSV)
+  url: https://www.pasda.psu.edu/spreadsheet/DOH_PsychiatricResidentialTreatFacilities202612.csv
 - description: ''
   format: API
-  name: PA Psychiatric Residential Treatment Facilities 2025 (API)
+  name: PA Psychiatric Residential Treatment Facilities 2026 (API)
   url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/DepHealth/MapServer
 schema: philadelphia
 source: null

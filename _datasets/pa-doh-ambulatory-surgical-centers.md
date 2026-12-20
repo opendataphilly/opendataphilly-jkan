@@ -19,22 +19,22 @@ resources:
 - description: ''
   format: HTML
   name: PA Ambulatory Surgical Centers Metadata
-  url: http://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=DOH_Ambulatory_Surgery_Centers202509.xml
+  url: http://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=DOH_Ambulatory_Surgery_Centers202612.xml
 - description: ''
   format: SHP
-  name: PA Ambulatory Service Centers 2025 (Shapefile)
-  url: https://www.pasda.psu.edu/download/padoh/DOH_Ambulatory_Surgery_Centers202509.zip
+  name: PA Ambulatory Service Centers 2026 (Shapefile)
+  url: https://www.pasda.psu.edu/download/padoh/DOH_Ambulatory_Surgery_Centers202612.zip
 - description: ''
   format: GeoJSON
-  name: PA Ambulatory Service Centers 2025 (GeoJSON)
-  url: https://www.pasda.psu.edu/json/DOH_Ambulatory_Surgery_Centers202509.geojson
+  name: PA Ambulatory Service Centers 2026 (GeoJSON)
+  url: https://www.pasda.psu.edu/json/DOH_Ambulatory_Surgery_Centers202612.geojson
 - description: ''
   format: CSV
-  name: PA Ambulatory Service Centers 2025 (CSV)
-  url: https://www.pasda.psu.edu/spreadsheet/DOH_Ambulatory_Surgery_Centers202509.csv
+  name: PA Ambulatory Service Centers 2026 (CSV)
+  url: https://www.pasda.psu.edu/spreadsheet/DOH_Ambulatory_Surgery_Centers202612.csv
 - description: ''
   format: API
-  name: PA Ambulatory Service Centers 2025 (API)
+  name: PA Ambulatory Service Centers 2026 (API)
   url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/DepHealth/MapServer
 schema: philadelphia
 source: ''
