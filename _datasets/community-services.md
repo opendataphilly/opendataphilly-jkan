@@ -4,14 +4,14 @@ category:
 - Health / Human Services
 - Food
 created: '2016-05-16'
-license: License Not Specified
+license: MIT License
 maintainer: Brad Steinberg
 maintainer_email: steinbergbrad@gmail.com
 maintainer_link: null
 maintainer_phone: null
 notes: A list of humanitarian resources within Philadelphia. Includes homeless shelters,
   health clinics, food pantries, soup kitchens, women and children shelters, etc.
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-20
 modified: null
 organization: Code for Philly
 resources:
@@ -20,7 +20,7 @@ resources:
     etc.
   format: CSV
   name: Community Services Dataset
-  url: https://github.com/CodeForPhilly/RAPper/blob/master/resources.csv
+  url: https://raw.githubusercontent.com/CodeForPhilly/RAPper/refs/heads/master/resources.csv
 schema: philadelphia
 source: ''
 tags:

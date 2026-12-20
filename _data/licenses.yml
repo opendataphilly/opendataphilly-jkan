@@ -9,6 +9,8 @@ items:
     url: https://opendatacommons.org/licenses/odbl/
   - name: SEPTA License
     url: https://wwww.septa.org/license-agreement/
+  - name: MIT License
+    url: https://opensource.org/license/mit
   - name: License Not Specified
     url: https://opendataphilly.org/licenses/other
   - name: Chester County GIS Data Usage Policy
