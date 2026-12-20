@@ -18,9 +18,13 @@ notes: "Campaign finance reports from 2019 to the present: The tables below show
   \ the raw, unfiltered data, please visit the [searchable database](https://apps.phila.gov/search/all).\
   \ Filers can submit reports on via the [campaign finance filing system](https://apps.phila.gov/auth)."
 metadata_modified: 2026-12-19
-modified: null
+modified: R/P1M
 organization: City of Philadelphia
 resources:
+- description: ''
+  format: HTML
+  name: Campaign Finance Dashboard
+  url: https://www.phila.gov/cf-dashboard
 - description: ''
   format: HTML
   group: 'All Transactions'
