@@ -93,4 +93,47 @@ res = yaml.safe_load(out3.split("---")[1])["resources"]
 assert [r["name"] for r in res] == ["Help (CSV)", "Help (GeoParquet)"], res
 assert sync.sync_text(out3, "Help", one, "2027-01-01")[0] == out3
 
+# derived labels land in the hand-named groups already in the file
+mg = sync.match_group
+assert mg("2007", ["Permits 2008", "Permits 2007", "Permit Contractors"]) == "Permits 2007"
+assert mg("L&I Code Violations - 2007", ["Violations 2007", "Contractor Violations"]) == "Violations 2007"
+assert mg("L&I Unsafe Buildings", ["Violations 2007", "Unsafe Buildings", "Imminently Dangerous Buildings"]) == "Unsafe Buildings"
+assert mg("Finance: All transactions - 2024", ["All Transactions", "Contributions", "2005-2012 Records"]) == "All Transactions"
+assert mg("Finance: Summary of each filer", ["Balances", "Summary"]) == "Summary"
+assert mg("1985", ["2000", "1999 and before"]) == "1999 and before"
+assert mg("1933", ["2007", "before 2007"]) == "before 2007"
+assert mg("2026", ["2019 to present", "2018"]) == "2019 to present"
+assert mg("2014", ["2015", "2007-2014"]) == "2007-2014"
+assert mg("2023", ["2020-2024", "2019-2023", "2018-2022"]) == "2019-2023"  # overlapping ranges
+assert mg("Blocks", ["Block Scores 2017-2025", "Neighborhood Scores 2017-2025"]) == "Block Scores 2017-2025"
+assert mg("2011", ["2011 Leaf-Off", "2011 Leaf-On"]) is None  # ambiguous
+assert mg("100-year", ["2015 100-Year", "2007 100-Year"]) is None  # ambiguous
+assert mg("No year", ["Permits 2007", "Permit Contractors"]) is None
+assert mg("2006", ["2008", "2007"]) is None
+src4 = "---\ntitle: P\nmetadata_modified: 2026-01-01\nresources:\n- format: CSV\n  group: 'Permits 2007'\n  name: P 2007 (CSV)\n  url: https://e/7.csv\n- format: CSV\n  group: Permit Contractors\n  name: Contractors (CSV)\n  url: https://e/c.csv\nschema: philadelphia\n---\n"
+miss = []
+out4 = sync.sync_text(src4, "P", [("2007", "https://c/7/collection.json", [("Parquet", "https://c/7.parquet")]),
+                                  ("No year", "https://c/n/collection.json", [("Parquet", "https://c/n.parquet")])],
+                      "2026-12-20", unmatched=miss)[0]
+res = yaml.safe_load(out4.split("---")[1])["resources"]
+assert [(r["name"], str(r.get("group"))) for r in res] == [
+    ("P 2007 (CSV)", "Permits 2007"), ("P - 2007 (Parquet)", "Permits 2007"),
+    ("Contractors (CSV)", "Permit Contractors"), ("P - No year (Parquet)", "No year")], res
+assert miss == ["No year"], miss
+
+# a year in the id keeps the title's extra words, and siblings settle ambiguous labels
+assert sync.derive_label("FEMA Flood Plain", "fema_100_flood_plain_2007", "FEMA Flood Plain (100-year, 2007)") == "100-year, 2007"
+assert sync.derive_label("Census Tracts", "census_tracts_2010", "Census Tracts 2010") == "2010"
+fema = ["2023", "2015 100-Year", "2015 500-Year", "2007 100-Year", "2007 500-Year"]
+src5 = "---\ntitle: F\nmetadata_modified: 2026-01-01\nresources:\n" + "".join(
+    f"- format: CSV\n  group: '{g}'\n  name: F {g} (CSV)\n  url: https://e/{i}.csv\n" for i, g in enumerate(fema)) + "schema: philadelphia\n---\n"
+ents = [(g, f"https://c/{i}/collection.json", [("Parquet", f"https://c/{i}.parquet")])
+        for i, g in enumerate(["2023", "100-year", "500-year", "100-year, 2007", "500-year, 2007"])]
+miss = []
+res = yaml.safe_load(sync.sync_text(src5, "F", ents, "2026-12-20", unmatched=miss)[0].split("---")[1])["resources"]
+assert [str(r["group"]) for r in res if r["format"] == "Parquet"] == fema and not miss, (res, miss)
+
+assert sync.derive_label("PPR Program Districts", "ppr_program_districts_2023", "Parks and Recreation Program Districts (2023)") == "2023"
+assert mg("2019 to 2023", ["2020-2024", "2019-2023", "2018-2022"]) == "2019-2023"
+
 print("self-check ok")

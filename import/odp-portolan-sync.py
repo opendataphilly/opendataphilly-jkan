@@ -104,10 +104,21 @@ def collection_assets(collection_url, collection):
 # --- group labels ----------------------------------------------------------
 
 def derive_label(dataset_title, collection_id, collection_title):
-    """Year from the id, else the collection title minus what it shares with the dataset title."""
+    """
+    The collection title minus what it shares with the dataset title. When the id carries a
+    year, just that year, unless the title adds words to it ("100-year, 2007").
+    """
+    label = title_label(dataset_title, collection_title)
     m = YEAR_RE.search(collection_id)
-    if m:
-        return m.group(1)
+    if not m:
+        return label
+    extra = re.findall(r"[A-Za-z]+", label.replace(m.group(1), ""))
+    # shortcut: "a few words" stands in for "adds to the year rather than repeating the dataset name";
+    # revisit if a collection title with a long qualifier gets cut back to its year
+    return label if m.group(1) in label and 0 < len(extra) <= 3 else m.group(1)
+
+
+def title_label(dataset_title, collection_title):
     label = collection_title.strip()
     if label.lower().startswith(dataset_title.lower()):
         label = label[len(dataset_title):]
@@ -121,6 +132,68 @@ def derive_label(dataset_title, collection_id, collection_title):
     label = re.sub(r"^\((.*)\)$", r"\1", label).strip()
     label = re.sub(r"^by\s+", "", label, flags=re.I)
     return label[:1].upper() + label[1:]
+
+
+# Words that say nothing about which group a label belongs to
+GROUP_STOPWORDS = {"l", "i", "finance", "of", "each", "the", "a", "an"}
+
+
+def group_key(label):
+    """(year test, words) for a group label. The test is None when the label names no year."""
+    text = label.lower()
+    if m := re.search(r"\b(\d{4})\s*(?:-|to)\s*(\d{4})\b", text):
+        lo, hi = int(m.group(1)), int(m.group(2))
+        test, text = (lambda y: lo <= y <= hi), text.replace(m.group(0), " ")
+    elif m := re.search(r"\bbefore\s+(\d{4})\b", text):
+        y0 = int(m.group(1))
+        test, text = (lambda y: y < y0), text.replace(m.group(0), " ")
+    elif m := re.search(r"\b(\d{4})\s+and\s+before\b", text):
+        y0 = int(m.group(1))
+        test, text = (lambda y: y <= y0), text.replace(m.group(0), " ")
+    elif m := re.search(r"\b(\d{4})\s+to\s+present\b", text):
+        y0 = int(m.group(1))
+        test, text = (lambda y: y >= y0), text.replace(m.group(0), " ")
+    elif years := {int(y) for y in re.findall(r"\b(1[89]\d\d|20\d\d)\b", text)}:
+        test, text = years.__contains__, re.sub(r"\b(1[89]\d\d|20\d\d)\b", " ", text)
+    else:
+        test = None
+    words = {w[:-1] if len(w) > 3 and w.endswith("s") else w for w in re.findall(r"[a-z0-9]+", text)}
+    return test, words - GROUP_STOPWORDS
+
+
+def match_group(label, existing):
+    found = match_candidates(label, existing)
+    return found[0] if len(found) == 1 else None
+
+
+def match_candidates(label, existing):
+    """
+    The existing (hand-named) groups a derived Portolan label could belong in; one means a match.
+    "2007" -> "Permits 2007", "L&I Code Violations - 2007" -> "Violations 2007",
+    "1985" -> "1999 and before", "Finance: Contributions - 2024" -> "Contributions".
+    Ambiguous labels ("2011" with "2011 Leaf-On" and "2011 Leaf-Off") get several.
+    """
+    if label in existing:
+        return [label]
+    span = lambda t: re.sub(r"(\d{4})\s*(?:-|to)\s*(\d{4})", r"\1-\2", t).lower().strip()
+    if same := [g for g in existing if span(g) == span(label)]:  # "2019 to 2023" -> "2019-2023"
+        return same
+    m = re.search(r"\b(1[89]\d\d|20\d\d)\b", label)
+    year = int(m.group(1)) if m else None
+    lwords = group_key(label)[1]
+    dated, undated = [], []
+    for g in existing:
+        test, gwords = group_key(g)
+        if not (gwords <= lwords or lwords <= gwords):
+            continue
+        if test is None:
+            if lwords:  # a bare year must not land in a topic group such as "Permit Contractors"
+                undated.append(g)
+        elif year is None or test(year):
+            dated.append(g)
+    if year is not None and len(dated) > 1:  # overlapping ranges: prefer the one ending that year
+        dated = [g for g in dated if re.search(rf"-\s*{year}\b", g)] or dated
+    return dated if year is not None and dated else dated + undated
 
 
 # --- front matter text editing ---------------------------------------------
@@ -169,10 +242,12 @@ def build_block(nl, fmt, url, name, collection_url, group, indent=""):
     return [indent + l + nl for l in lines]
 
 
-def sync_text(text, title, entries, today, prune=False):
+def sync_text(text, title, entries, today, prune=False, unmatched=None):
     """
     entries: [(group_or_None, collection_url, [(fmt, url[, part])])] for one dataset.
     Resources of collections not in entries are kept in place unless prune is set.
+    A derived group label is replaced by the matching hand-named group already in the file
+    (see match_group); labels with no match keep their own group and are appended to unmatched.
     Returns (new_text, stale_collection_urls).
     """
     nl = "\r\n" if "\r\n" in text else "\n"
@@ -190,12 +265,26 @@ def sync_text(text, title, entries, today, prune=False):
         u for u in (parse_block(b).get("portolan") for b in blocks) if u and u not in current))
     kept = [b for b in blocks if parse_block(b).get("portolan") in (None, *([] if prune else stale))]
     groups = [None if g is None else str(g) for g in (parse_block(b).get("group") for b in kept)]
+    existing = list(dict.fromkeys(g for g in groups if g))
+    labels = {" - ".join(x for x in (group, *part) if x)
+              for group, _, assets in entries for _, _, *part in assets} - {""}
+    candidates = {g: match_candidates(g, existing) for g in labels} if existing else {}
+    # "100-year" fits "2015 100-Year" and "2007 100-Year"; a sibling "100-year, 2007" settles it
+    claimed = {c[0] for c in candidates.values() if len(c) == 1}
+    resolved = {}
+    for g, c in candidates.items():
+        rest = c if len(c) == 1 else [x for x in c if x not in claimed]
+        resolved[g] = rest[0] if len(rest) == 1 else None
 
     for group, collection_url, assets in entries:
         new = []
         for fmt, url, *part in assets:
             g = " - ".join(x for x in (group, *part) if x) or None
             name = f"{title} - {g} ({fmt})" if g else f"{title} ({fmt})"
+            if g in resolved:
+                if resolved[g] is None and unmatched is not None and g not in unmatched:
+                    unmatched.append(g)
+                g = resolved[g] or g
             at = max((i for i, x in enumerate(groups) if g and x == g), default=len(kept) - 1) + 1
             kept[at:at] = [build_block(nl, fmt, url, name, collection_url, g, indent)]
             groups[at:at] = [g]
@@ -253,7 +342,8 @@ def main():
         entries = [(derive_label(title, cid, ctitle) if len(cols) > 1 else None, url, assets)
                    for cid, ctitle, url, assets in cols]
         prune = slug in args.prune
-        new_text, stale = sync_text(text, title, entries, today, prune)
+        unmatched = []
+        new_text, stale = sync_text(text, title, entries, today, prune, unmatched)
         status = "unchanged"
         if new_text != text:
             changed += 1
@@ -262,6 +352,8 @@ def main():
                 path.write_text(new_text, encoding="utf-8", newline="")
         groups = ", ".join(g for g, _, _ in entries if g)
         print(f"{status}: {slug} ({len(cols)} collection{'s' if len(cols) != 1 else ''}{': ' + groups if groups else ''})")
+        if unmatched:
+            print(f"    own group, no matching ODP group: {', '.join(unmatched)}")
         for url in stale:
             print(f"    {'PRUNED' if prune else 'KEPT, no longer in catalog'}: {url}")
         if stale and not prune:
