@@ -36,7 +36,7 @@ resources:
   url: https://www.philageohistory.org/rdic-images/new-maps-feed.cfm
 schema: philadelphia
 source: ''
-tags: 
+tags:
 - aerial photographs
 - maps
 - atlases

@@ -11,7 +11,7 @@ maintainer_phone: null
 notes: Philadelphia Public Art @philart.net includes photographs, descriptive information,
   and location information for artwork in Philadelphia. The artwork can be browsed
   by title, artist, year, people, landmark, architecture, size, content, tours, and
-  exhibits. A search function is also available. An read-only, RESTful JSON API provides 
+  exhibits. A search function is also available. An read-only, RESTful JSON API provides
   access to art and collections. The site is not affiliated with
   any non-profit, public, or governmental arts organization.
 metadata_modified: 2026-12-13
@@ -36,7 +36,7 @@ resources:
   url: https://www.philart.net/api.json
 schema: philadelphia
 source: null
-tags: 
+tags:
 - public art
 - statues
 - monuments

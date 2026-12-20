@@ -7,7 +7,7 @@ created: '2014-12-08'
 license: License Not Specified
 maintainer: null
 maintainer_email: tips@foobooz.com
-maintainer_link: 
+maintainer_link:
 maintainer_phone: 215-564-7700
 notes: An RSS feed of reviews and features about Philadelphia restaurants/bars and
   Philadelphia-related food culture developments.
@@ -21,7 +21,7 @@ resources:
   url: https://feeds2.feedburner.com/Foobooz
 schema: philadelphia
 source: null
-tags: 
+tags:
 - restaurants
 - bars
 time_period: null

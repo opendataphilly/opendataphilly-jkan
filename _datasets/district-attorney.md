@@ -8,13 +8,13 @@ maintainer: "Philadelphia District Attorney's Office DATA Lab"
 maintainer_email: ''
 maintainer_link: null
 maintainer_phone: null
-notes: "Summary data for each of several data sources can be downloaded 
-  in CSV and JSON formats. The data sources include: arrests, bail, 
-  case length, case outcomes, charges, future years of incarceration imposed, 
-  future years of supervision imposed, summary offense arrests, 
-  summary offense case length, summary office case outcomes, and 
-  summary charges. The data can be grouped by day, month, or year and filtered 
-  based on a date range. It can also be downloaded as a city-wide dataset or 
+notes: "Summary data for each of several data sources can be downloaded
+  in CSV and JSON formats. The data sources include: arrests, bail,
+  case length, case outcomes, charges, future years of incarceration imposed,
+  future years of supervision imposed, summary offense arrests,
+  summary offense case length, summary office case outcomes, and
+  summary charges. The data can be grouped by day, month, or year and filtered
+  based on a date range. It can also be downloaded as a city-wide dataset or
   grouped by police district, zipcode, or census tract. The data is updated daily."
 metadata_modified: 2026-12-17
 modified: null

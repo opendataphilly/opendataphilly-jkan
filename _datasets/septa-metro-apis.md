@@ -15,7 +15,7 @@ notes: 'Trip data, stop lists, schedules, and KML geometry for SEPTA Metro route
   Stop and Route IDs can be found at: https://opendataphilly.org/datasets/septa-routes-stops-locations/
 
   Example: https://www3.septa.org/api/v2/trips/?route_id=L1
-  
+
   Trip IDs can be found from the GTFS-RT (see https://opendataphilly.org/datasets/septa-gtfs-alerts-updates/)
   '
 modified: R/PT1M

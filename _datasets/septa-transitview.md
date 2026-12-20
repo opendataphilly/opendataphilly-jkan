@@ -8,11 +8,11 @@ maintainer: SEPTA Planning Division
 maintainer_email: planning@septa.org
 maintainer_link: https://wwww.septa.org/open-data/
 maintainer_phone: null
-notes: 'TransitView provides real-time information about SEPTA buses and trolleys. 
+notes: 'TransitView provides real-time information about SEPTA buses and trolleys.
   TransitViewAll returns all current bus and trolley locations. TrnasitView accepts
   a route number and retuns locations for all vehicles on that route.
-  
-  Example: https://www3.septa.org/api/TransitView/index.php?route=33 returns all vehicles on bus route 33' 
+
+  Example: https://www3.septa.org/api/TransitView/index.php?route=33 returns all vehicles on bus route 33'
 metadata_modified: 2026-12-13
 modified: R/PT1M
 organization: SEPTA
@@ -27,7 +27,7 @@ resources:
   url: https://www3.septa.org/api/TransitView/index.php
 schema: philadelphia
 source: SEPTA
-tags: 
+tags:
 - SEPTA
 - public transit
 time_period: Current

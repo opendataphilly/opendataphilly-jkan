@@ -6,7 +6,7 @@ category:
 created: null
 license: City of Philadelphia License
 maintainer: null
-maintainer_email: null 
+maintainer_email: null
 maintainer_link: null
 maintainer_phone: null
 notes: 'Philadelphia Taking Care of Business (PHL TCB) Clean Corridors Program funds community-based
@@ -30,7 +30,7 @@ resources:
 - description: ''
   format: GeoJSON
   name: TCB Clean Corridors Program (GeoJSON)
-  url: https://hub.arcgis.com/api/v3/datasets/8bceace250414953a3c69a47bff6febc_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1  
+  url: https://hub.arcgis.com/api/v3/datasets/8bceace250414953a3c69a47bff6febc_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
 - description: ''
   format: API
   name: TCB Clean Corridors Program (API)

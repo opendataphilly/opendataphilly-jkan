@@ -5,7 +5,7 @@ category:
 created: '2024-04-12'
 license: City of Philadelphia License
 maintainer: "Streets Department"
-maintainer_email: 
+maintainer_email:
 maintainer_link: null
 maintainer_phone: 215-686-5560
 notes: "This interactive mapping application displays current/future street closures, trash/recycling days, street sweeping plans,

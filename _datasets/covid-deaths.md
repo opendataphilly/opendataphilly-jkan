@@ -27,15 +27,15 @@ resources:
   format: CSV
   name: COVID Deaths by Week 03/2020 - 12/2024 (CSV)
   url: https://hub.arcgis.com/api/v3/datasets/239350d1b4894f0c979e5cede159628b_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
-- description: 
+- description:
   format: API
   name: COVID Deaths by Week 03/2020 - 12/2024 (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/covid_deaths_by_week/FeatureServer/0/query?outFields=*&where=1%3D1
-- description: 
+- description:
   format: HTML
   name: COVID Deaths by Week 03/2020 - 12/2024 (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5eb30f62d4c4600016078aad/representationdetails/64592eca487f170028f8ed68/
-- description: 
+- description:
   format: CSV
   name: 2020 - 2024 COVID Deaths by ZIP (CSV)
   url: https://phl.carto.com/api/v2/sql?filename=covid_deaths_by_zip&format=csv&skipfields=cartodb_id,the_geom,the_geom_webmercator&q=SELECT

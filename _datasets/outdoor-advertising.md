@@ -1,6 +1,6 @@
 ---
 area_of_interest: City of Philadelphia
-category: 
+category:
 - Planning / Zoning
 - Environment
 created: null

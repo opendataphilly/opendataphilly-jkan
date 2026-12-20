@@ -26,7 +26,7 @@ resources:
   url: https://autoparkexpress.j-pass.com/
 schema: philadelphia
 source: null
-tags: 
+tags:
 - Philadelphia Parking Authority
 - parking
 time_period: null

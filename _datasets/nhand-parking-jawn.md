@@ -21,7 +21,7 @@ resources:
 
 schema: philadelphia
 source: none
-tags: 
+tags:
 - parking
 time_period: 2012 - 2017
 title: Parking Jawn

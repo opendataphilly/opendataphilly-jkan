@@ -1,6 +1,6 @@
 ---
 area_of_interest: City of Philadelphia
-category: 
+category:
 - Education
 created: '2017-06-05'
 license: City of Philadelphia License

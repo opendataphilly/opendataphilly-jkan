@@ -5,7 +5,7 @@ category:
 - Parks / Recreation
 created: '2014-12-31'
 license: License Not Specified
-maintainer: Delaware Valley Regional Planning Commission (DVRPC) 
+maintainer: Delaware Valley Regional Planning Commission (DVRPC)
 maintainer_email: ''
 maintainer_link: null
 maintainer_phone: null
@@ -20,7 +20,7 @@ resources:
   url: https://www.dvrpc.org/webmaps/thecircuit/
 schema: philadelphia
 source: ''
-tags: 
+tags:
 - trails
 - pedestrians
 - bicycles

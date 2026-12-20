@@ -34,7 +34,7 @@ resources:
   url: https://www.pasda.psu.edu/spreadsheet/DOH_BirthCenters202609.csv
 schema: philadelphia
 source: null
-tags: 
+tags:
 - birth centers
 - childbirth
 time_period: null

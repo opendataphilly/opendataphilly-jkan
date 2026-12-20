@@ -1,6 +1,6 @@
 ---
 area_of_interest: 'City of Philadelphia'
-category: 
+category:
 - Education
 created: '2026-05-03'
 license: License Not Specified
@@ -90,7 +90,7 @@ resources:
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_Selection/SDP_School_Selection_Application_Details_2017-2018_S.csv
 schema: philadelphia
 source: 'School District of Philadelphia'
-tags: 
+tags:
 - School District of Philadelphia
 - school selection
 - students

@@ -8,7 +8,7 @@ maintainer: SEPTA Planning Division
 maintainer_email: planning@septa.org
 maintainer_link: https://wwww.septa.org/open-data/
 maintainer_phone: null
-notes: 'Trip planner for finding SEPTA routes and times between an origin and destination.' 
+notes: 'Trip planner for finding SEPTA routes and times between an origin and destination.'
 metadata_modified: 2026-12-13
 modified: R/P3M
 organization: SEPTA
@@ -19,7 +19,7 @@ resources:
   url: https://plan.septa.org/
 schema: philadelphia
 source: ''
-tags: 
+tags:
 - SEPTA
 - public transit
 time_period: null

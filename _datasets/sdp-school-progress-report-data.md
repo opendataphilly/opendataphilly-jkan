@@ -1,6 +1,6 @@
 ---
 area_of_interest: 'City of Philadelphia'
-category: 
+category:
 - Education
 created: '2018-06-08'
 license: License Not Specified
@@ -81,7 +81,7 @@ resources:
 
 schema: philadelphia
 source: 'School District of Philadelphia'
-tags: 
+tags:
 - schools
 time_period: null
 title: School District School Progress Report Data

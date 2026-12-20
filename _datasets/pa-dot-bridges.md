@@ -27,7 +27,7 @@ resources:
   url: https://www.pasda.psu.edu/json/PaBridges2026_10.geojson
 schema: philadelphia
 source: null
-tags: 
+tags:
 - bridges
 time_period: null
 title: PA Bridges

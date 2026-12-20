@@ -1,6 +1,6 @@
 ---
 area_of_interest: Delaware River Basin
-category: 
+category:
 - Environment
 - Planning / Zoning
 created: 2019-06-22
@@ -40,7 +40,7 @@ resources:
   url: https://www.pasda.psu.edu/download/uvm_spatialanalysislab/Revision2/landcover_2013_delawareriverbasin.zip
 schema: philadelphia
 source: https://www.uvm.edu/rsenr/sal/
-tags: 
+tags:
 - land cover
 - Delaware River
 - tree canopy

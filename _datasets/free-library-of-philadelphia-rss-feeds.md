@@ -38,7 +38,7 @@ resources:
   url: https://libwww.freelibrary.org/diglib/rss.cfm
 schema: philadelphia
 source: null
-tags: 
+tags:
 - libraries
 - books
 - podcasts

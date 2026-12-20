@@ -8,8 +8,8 @@ created: null
 license: City of Philadelphia License
 maintainer: David Kanthor
 maintainer_email: david.kanthor@phila.gov
-maintainer_link: 
-maintainer_phone: 
+maintainer_link:
+maintainer_phone:
 notes: 'Contains an inventory of all know road bikeable trails in Philadelphia, as compiled for the 2013 Philadelphia Trail Master Plan.
 This feature class was used to create maps, graphics, and inform analysis as part of the Philadelphia Trail Master Plan, adopted by the
 Planning Commission in July 2013. Please refer to the Philadelphia Trail Master Plan for further detail on the descriptions of the attributes

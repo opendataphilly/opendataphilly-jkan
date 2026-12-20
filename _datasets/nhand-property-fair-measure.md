@@ -43,7 +43,7 @@ resources:
 
 schema: philadelphia
 source: none
-tags: 
+tags:
 - real estate
 - property assessment
 time_period: 2027

@@ -34,7 +34,7 @@ resources:
   url: https://github.com/opendataphilly/odp-data-storage/blob/master/philadelphia-neighborhoods/philadelphia-neighborhoods.parquet
 schema: philadelphia
 source: 'Robert Cheetham'
-tags: 
+tags:
  - neighborhoods
 time_period: 1997 - 2024
 title: Philadelphia Neighborhoods

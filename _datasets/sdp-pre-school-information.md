@@ -1,6 +1,6 @@
 ---
 area_of_interest: 'City of Philadelphia'
-category: 
+category:
 - Education
 created: '2018-05-16'
 license: License Not Specified
@@ -39,20 +39,20 @@ resources:
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Pre_K/PREK_INFORMATION_2018-2019.csv
 - description: ''
   format: XLSX
-  name: Pre-Schools - SY 2017-2018  
+  name: Pre-Schools - SY 2017-2018
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Pre_K/PREK_INFORMATION_2017_2018.xlsx
 - description: ''
   format: CSV
-  name: Pre-Schools - SY 2013-2014  
+  name: Pre-Schools - SY 2013-2014
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Pre_K/PREK_INFORMATION_2013_2014.csv
 - description: ''
   format: ZIP
-  name: Pre-Schools - All Available Years 
+  name: Pre-Schools - All Available Years
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Pre_K/Pre_K_Information_All_Years.zip
 
 schema: philadelphia
 source: 'School District of Philadelphia'
-tags: 
+tags:
 - School District of Philadelphia
 - pre-school
 - Pre-K

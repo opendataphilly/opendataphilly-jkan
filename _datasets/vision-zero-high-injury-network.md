@@ -18,7 +18,7 @@ metadata_modified: 2026-12-17
 modified: null
 organization: City of Philadelphia
 resources:
-- description: Vision Zero dashboard on reducing traffic deaths. 
+- description: Vision Zero dashboard on reducing traffic deaths.
   format: HTML
   name: Reducing Traffic Deaths (Visualization)
   url: https://storymaps.arcgis.com/stories/814b1b2ace6f46f7b7e470504ac08b5e

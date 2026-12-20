@@ -207,7 +207,7 @@ resources:
     < '2015-01-01'
 schema: philadelphia
 source: ''
-tags: 
+tags:
 - maintenance
 - repairs
 - information requests

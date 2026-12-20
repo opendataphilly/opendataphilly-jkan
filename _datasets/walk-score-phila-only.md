@@ -34,7 +34,7 @@ resources:
   url: https://www.walkscore.com/professional/api.php
 schema: philadelphia
 source: https://www.walkscore.com/about.shtml
-tags: 
+tags:
 - walkability
 - pedestrian
 - neighborhoods

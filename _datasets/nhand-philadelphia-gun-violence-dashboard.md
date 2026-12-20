@@ -25,7 +25,7 @@ resources:
 
 schema: philadelphia
 source: none
-tags: 
+tags:
 - shootings
 - homicides
 - court records

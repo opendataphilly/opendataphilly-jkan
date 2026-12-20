@@ -55,7 +55,7 @@ resources:
   format: GeoJSON
   group: '2026'
   name: 2026 Vehicle & Pedestrian Inv. (GeoJSON)
-  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2026.geojson.gz 
+  url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2026.geojson.gz
 - description: ''
   format: CSV
   group: '2025'

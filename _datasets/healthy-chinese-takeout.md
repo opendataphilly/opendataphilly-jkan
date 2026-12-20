@@ -1,6 +1,6 @@
 ---
 area_of_interest: City of Philadelphia
-category: 
+category:
 - Health / Human Services
 - Food
 created: null
@@ -9,7 +9,7 @@ maintainer: ''
 maintainer_email: ''
 maintainer_link: null
 maintainer_phone: null
-notes: "This is archived and no longer an ongoing PDPH program. Data available as a point in time snapshot in 2015. 
+notes: "This is archived and no longer an ongoing PDPH program. Data available as a point in time snapshot in 2015.
 Healthy Chinese Takeout participants as of 2/5/15.The Philadelphia Healthy Chinese Take-out Initiative worked to prevent and control high blood pressure\
   \ in Philadelphia residents by 1) reducing the sodium content in Chinese take-out\
   \ dishes by 10-15% and 2) decreasing access to tobacco products. The initiative\

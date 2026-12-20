@@ -6,14 +6,14 @@ category:
 created: null
 license: City of Philadelphia License
 maintainer: null
-maintainer_email: null 
+maintainer_email: null
 maintainer_link: null
 maintainer_phone: null
 notes: 'This data set provides geographic boundaries and basic information for Philadelphia’s 15 Business Improvement Districts (BID)
 as well the University City District and Sports Complex District. More information available [here](https://www.phila.gov/departments/department-of-commerce/for-community-organizations/community-organization-support/)
 
-This data set may be helpful to property owners, property purchasers or title companies seeking to know if a property exists within a BID. 
-Note that this dataset may include errors or outdated information. Therefore, it is strongly recommended that interested parties contact BID 
+This data set may be helpful to property owners, property purchasers or title companies seeking to know if a property exists within a BID.
+Note that this dataset may include errors or outdated information. Therefore, it is strongly recommended that interested parties contact BID
 organizations directly with inquiries.'
 metadata_modified: 2026-12-13
 modified: null
@@ -30,7 +30,7 @@ resources:
 - description: ''
   format: GeoJSON
   name: BID Districts (GeoJSON)
-  url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/business_improvement_districts/FeatureServer/0/query?outFields=*&where=1%3D1&f=geojson  
+  url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/business_improvement_districts/FeatureServer/0/query?outFields=*&where=1%3D1&f=geojson
 - description: ''
   format: API
   name: BID Districts (API)

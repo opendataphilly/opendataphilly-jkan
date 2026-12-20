@@ -19,7 +19,7 @@ resources:
   url:  https://doi.org/10.7910/DVN/CVL7Z2
 schema: philadelphia
 source: none
-tags: 
+tags:
 - Census
 - Police Districts
 - Police Service Areas

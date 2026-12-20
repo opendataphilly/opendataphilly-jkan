@@ -39,7 +39,7 @@ resources:
   url: https://www.pasda.psu.edu/json/PA_TransportationImprovementProjects_Point2026_10.geojson
 schema: philadelphia
 source: null
-tags: 
+tags:
 - infrastructure
 time_period: null
 title: PA Transportation Improvement Projects

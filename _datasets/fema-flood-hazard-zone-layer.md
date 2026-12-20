@@ -47,7 +47,7 @@ resources:
   url: https://www.pasda.psu.edu/download/fema/FEMA_NFHL_420757_Philadelphia_20230930.zip
 schema: philadelphia
 source: ''
-tags: 
+tags:
 - FEMA
 - flooding
 - elevation

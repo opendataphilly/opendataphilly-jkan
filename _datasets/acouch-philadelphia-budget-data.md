@@ -5,9 +5,9 @@ category:
 created: '2026-06-04'
 license: License Not Specified
 maintainer: 'Aaron Couch'
-maintainer_email: 
+maintainer_email:
 maintainer_link: https://github.com/acouch
-maintainer_phone: 
+maintainer_phone:
 metadata_modified: 2026-12-17
 modified: '2026-05-13'
 notes: 'The budget data has beene extracted from PDF files of the budget in briefs from the City of Philadelphia as well as parsing scripts to convert them to
@@ -223,7 +223,7 @@ resources:
 
 schema: philadelphia
 source: none
-tags: 
+tags:
 - budget
 - finances
 time_period: 2016-Present

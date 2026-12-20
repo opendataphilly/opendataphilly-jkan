@@ -13,7 +13,7 @@ notes: "This dataset combines data from various City of Philadelphia departments
    order to create a set of supporting documentation for bike network routing. Datasets
    include Bike Network, Connector Streets, Regional Routes, and Trails and Side
    paths. Each dataset has its own parameters, dates, and sources, and individuals
-   are encouraged to view the metadata associated with this data. 
+   are encouraged to view the metadata associated with this data.
    <i>This dataset is experimental and remains a work in progress. Please use with caution.</i>"
 metadata_modified: 2026-12-15
 modified: 2012-09-01

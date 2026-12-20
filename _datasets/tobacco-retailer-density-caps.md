@@ -1,6 +1,6 @@
 ---
 area_of_interest: City of Philadelphia
-category: 
+category:
 - Health / Human Services
 - Planning / Zoning
 created: null

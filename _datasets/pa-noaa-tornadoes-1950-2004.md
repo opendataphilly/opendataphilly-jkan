@@ -37,7 +37,7 @@ resources:
   url: https://www.pasda.psu.edu/spreadsheet/Tornados_PA.csv
 schema: philadelphia
 source: null
-tags: 
+tags:
 - tornadoes
 - emergency management
 - weather

@@ -28,7 +28,7 @@ resources:
   url: https://metadata.phila.gov/#home/datasetdetails/5665ccf344712bf204624362/
 schema: philadelphia
 source: ''
-tags: 
+tags:
 - City Council
 time_period: null
 title: Bullet Voting 2015

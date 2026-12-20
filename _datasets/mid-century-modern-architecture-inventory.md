@@ -28,7 +28,7 @@ resources:
   url: https://preservationalliance.com/wp-content/uploads/2023/01/Mid-Century-Modern.pdf
 schema: philadelphia
 source: ''
-tags: 
+tags:
 - architecture
 - architects
 - buildings

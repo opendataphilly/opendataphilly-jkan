@@ -19,7 +19,7 @@ resources:
   url: https://www3.septa.org/api/elevator/index.php
 schema: philadelphia
 source: null
-tags: 
+tags:
 - SEPTA
 - public transit
 - elevators

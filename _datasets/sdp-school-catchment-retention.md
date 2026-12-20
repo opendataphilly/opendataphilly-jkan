@@ -1,6 +1,6 @@
 ---
 area_of_interest: 'City of Philadelphia'
-category: 
+category:
 - Education
 created: '2018-05-16'
 license: License Not Specified
@@ -165,7 +165,7 @@ resources:
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_Catchment_Counts/Catchment_Retention_Counts_by_Catchment_2016-2017.csv
 schema: philadelphia
 source: 'School District of Philadelphia'
-tags: 
+tags:
 - School District of Philadelphia
 - schools
 time_period: null

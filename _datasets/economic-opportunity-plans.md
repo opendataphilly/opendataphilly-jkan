@@ -1,6 +1,6 @@
 ---
 area_of_interest: City of Philadelphia
-category: 
+category:
 - Economy
 created: '2015-05-19'
 license: City of Philadelphia License

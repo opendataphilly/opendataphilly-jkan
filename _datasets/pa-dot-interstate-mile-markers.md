@@ -27,7 +27,7 @@ resources:
   url: https://www.pasda.psu.edu/json/PaInterstateMileMarkers2026_10.geojson
 schema: philadelphia
 source: null
-tags: 
+tags:
 - interstates
 - mile markers
 time_period: null

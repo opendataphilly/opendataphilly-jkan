@@ -30,7 +30,7 @@ resources:
   url: https://www.pasda.psu.edu/download/uvm_spatialanalysislab/PA_TreeCanopy_HiRes_2006_2008.zip
 schema: philadelphia
 source: http://letters-sal.blogspot.com/2015/09/pennslyvania-statewide-high-resolution.html
-tags: 
+tags:
 - trees
 - tree canopy
 - land cover

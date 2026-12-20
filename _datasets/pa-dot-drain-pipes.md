@@ -28,7 +28,7 @@ resources:
   url: https://www.pasda.psu.edu/json/PA_DrainPipes2026_10.geojson
 schema: philadelphia
 source: null
-tags: 
+tags:
 - pipes
 - drainage
 time_period: null

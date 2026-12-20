@@ -68,7 +68,7 @@ resources:
   format: HTML
   group: '2024'
   name: 2024 Philadelphia Street Tree Inventory (Metadata)
-  url: https://metadata.phila.gov/index.html#home/datasetdetails/57a0e1d5aa8882104134830e/representationdetails/6712a84369bfb502b397a31f/  
+  url: https://metadata.phila.gov/index.html#home/datasetdetails/57a0e1d5aa8882104134830e/representationdetails/6712a84369bfb502b397a31f/
 - description: ''
   format: CSV
   group: '2024'

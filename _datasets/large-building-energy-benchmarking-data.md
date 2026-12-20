@@ -18,7 +18,7 @@ modified: null
 organization: City of Philadelphia
 resources:
 - description: Mapping and visualization application developed by the Office
-    of Sustainability. 
+    of Sustainability.
   format: HTML
   name: PHL Building Energy Programs Visualization and Mapping Application
   url: https://experience.arcgis.com/experience/52c8a3b10e8c465eab723f04dbcb2a4d/page/Buildings/
@@ -31,7 +31,7 @@ resources:
   format: HTML
   group: '2024'
   name: 2024 Properties Not Reported (Metadata)
-  url: https://metadata.phila.gov/#home/datasetdetails/5543865220583086178c4eb2/representationdetails/69c58575f603ea173c884b89/  
+  url: https://metadata.phila.gov/#home/datasetdetails/5543865220583086178c4eb2/representationdetails/69c58575f603ea173c884b89/
 - description: ''
   format: CSV
   group: '2024'

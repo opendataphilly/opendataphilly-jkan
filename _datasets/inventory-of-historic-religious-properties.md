@@ -37,7 +37,7 @@ resources:
   url: https://preservationalliance.com/wp-content/uploads/2023/01/Historic-Religious-Properties.pdf
 schema: philadelphia
 source: ''
-tags: 
+tags:
 - historic preservation
 - architecture
 - architects

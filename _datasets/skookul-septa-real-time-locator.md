@@ -23,7 +23,7 @@ resources:
   url: https://skookul.com/transportation/
 schema: philadelphia
 source: ''
-tags: 
+tags:
 - public transit
 - SEPTA
 time_period: null

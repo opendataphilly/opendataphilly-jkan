@@ -19,11 +19,11 @@ resources:
   format: HTML
   name: Tax Balances by ZIP Code (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/57d9643afab162fe2708224e/representationdetails/667c447631487300282929f6/
-- description: 
+- description:
   format: CSV
   name: Tax Balances by ZIP Code (CSV)
   url: https://hub.arcgis.com/api/v3/datasets/51289ac3a7d94cccbce0dc09993f5e9f_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
-- description: 
+- description:
   format: API
   name: Tax Balances by ZIP Code (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/real_estate_tax_balances_zip_code/FeatureServer/0/query?outFields=*&where=1%3D1
@@ -31,11 +31,11 @@ resources:
   format: HTML
   name: Tax Balances by Council District (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/57d9643afab162fe2708224e/representationdetails/667c43c3f72e5400289959e5/
-- description: 
+- description:
   format: CSV
   name: Tax Balances by Council District (CSV)
   url: https://hub.arcgis.com/api/v3/datasets/43cec2d1eb59476eb0c263e90ddfc805_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
-- description: 
+- description:
   format: API
   name: Tax Balances by Council District (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/real_estate_tax_balances_council_district/FeatureServer/0/query?outFields=*&where=1%3D1
@@ -43,11 +43,11 @@ resources:
   format: HTML
   name: Tax Balances by Census Tract (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/57d9643afab162fe2708224e/representationdetails/667c09ba7bb2a8002891f1e2/
-- description: 
+- description:
   format: CSV
   name: Tax Balances by Census Tract (CSV)
   url: https://hub.arcgis.com/api/v3/datasets/153100f3c4f347fcabc680e9d62fbad4_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
-- description: 
+- description:
   format: API
   name: Tax Balances by Census Tract (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/real_estate_tax_balances_census_tract/FeatureServer/0/query?outFields=*&where=1%3D1

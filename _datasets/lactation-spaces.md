@@ -21,15 +21,15 @@ resources:
   format: CSV
   name: City-Owned Public Lactation Spaces (CSV)
   url: https://hub.arcgis.com/api/v3/datasets/ace14aa1c88f430fa2cd47a0ecc5403d_1/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
-- description: 
+- description:
   format: SHP
   name: City-Owned Public Lactation Spaces (SHP)
   url: https://hub.arcgis.com/api/v3/datasets/ace14aa1c88f430fa2cd47a0ecc5403d_1/downloads/data?format=shp&spatialRefId=3857&where=1%3D1
-- description: 
+- description:
   format: GeoJSON
   name: City-Owned Public Lactation Spaces (GeoJSON)
   url: https://hub.arcgis.com/api/v3/datasets/ace14aa1c88f430fa2cd47a0ecc5403d_1/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
-- description: 
+- description:
   format: API
   name: City-Owned Public Lactation Spaces (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/city_lactation_spaces_public/FeatureServer/1/query?outFields=*&where=1%3D1

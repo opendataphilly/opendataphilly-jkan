@@ -21,7 +21,7 @@ resources:
   group: '2023'
   name: 2023 FEMA Flood Plain (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/55773916220d94f32b210704/representationdetails/6581c735cf51d4002704547d/
-- description: '' 
+- description: ''
   format: CSV
   group: '2023'
   name: 2023 FEMA Flood Plain (CSV)
@@ -36,7 +36,7 @@ resources:
   group: '2023'
   name: 2023 FEMA Flood Plain (GeoJSON)
   url: https://hub.arcgis.com/api/v3/datasets/16fe94b76e49481dae55702b2a8d671a_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
-- description: '' 
+- description: ''
   format: API
   group: '2023'
   name: 2023 FEMA Flood Plain (API)

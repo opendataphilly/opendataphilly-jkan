@@ -21,7 +21,7 @@ resources:
   url: https://www.weather.gov/wrh/Climate?wfo=phi
 schema: philadelphia
 source: null
-tags: 
+tags:
 - weather
 - climate
 time_period: null

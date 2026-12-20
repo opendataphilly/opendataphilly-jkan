@@ -1,6 +1,6 @@
 ---
 area_of_interest: City of Philadelphia
-category: 
+category:
 - Planning / Zoning
 - Real Estate / Land Records
 created: '2016-11-14'

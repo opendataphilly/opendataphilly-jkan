@@ -8,11 +8,11 @@ maintainer: U.S. Department of Agriculture, Natural Resources Conservation Servi
 maintainer_email: SoilsHotline@usda.gov
 maintainer_link: https://www.nrcs.usda.gov/
 maintainer_phone: 800-672-5559
-notes: "A digital soil survey and generally is the most detailed level of soil 
+notes: "A digital soil survey and generally is the most detailed level of soil
   geographic data developed by the National Cooperative Soil Survey.
-  The dataset consists of geo-referenced digital maps and attribute data, and it includes 
-  an optional special soil features map layer for features too small to delineate at the 
-  mapping scale but large and contrasting enough to significantly influence land 
+  The dataset consists of geo-referenced digital maps and attribute data, and it includes
+  an optional special soil features map layer for features too small to delineate at the
+  mapping scale but large and contrasting enough to significantly influence land
   use and management. The soil map units are linked to attributes in the National Soil Information System
   relational database, which gives the proportionate extent of the component soils and their properties."
 
@@ -68,7 +68,7 @@ resources:
   url: https://www.pasda.psu.edu/json/PA_Soils2026.geojson
 schema: philadelphia
 source: null
-tags: 
+tags:
 - soil survey
 - soils
 - USDA

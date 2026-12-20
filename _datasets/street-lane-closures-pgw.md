@@ -25,7 +25,7 @@ resources:
   url: https://opendata.pgworks.com/EUN/
 schema: philadelphia
 source: null
-tags: 
+tags:
 - PGW
 - streets
 time_period: 12/10/2009 - Present

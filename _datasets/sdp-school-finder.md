@@ -21,7 +21,7 @@ resources:
   url: https://philasd.explore.avela.org/
 schema: philadelphia
 source: null
-tags: 
+tags:
 - School District of Philadelphia
 - schools
 time_period: null
