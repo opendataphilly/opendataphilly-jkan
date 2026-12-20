@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: 717-782-2448
 notes: "Data includes location points of Pennsylvania ambulatory surgical centers, facilities for surgeries to be performed on a person who is admitted to and discharged from the location on the same day."
 
-metadata_modified: 2026-12-15
+metadata_modified: 2026-12-20
 modified: 2025-09-01
 organization: PA Department of Health
 redirect_from:
@@ -32,6 +32,10 @@ resources:
   format: CSV
   name: PA Ambulatory Service Centers 2025 (CSV)
   url: https://www.pasda.psu.edu/spreadsheet/DOH_Ambulatory_Surgery_Centers202509.csv
+- description: ''
+  format: API
+  name: PA Ambulatory Service Centers 2025 (API)
+  url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/DepHealth/MapServer
 schema: philadelphia
 source: ''
 tags:

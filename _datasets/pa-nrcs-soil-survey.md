@@ -16,7 +16,7 @@ notes: "A digital soil survey and generally is the most detailed level of soil
   use and management. The soil map units are linked to attributes in the National Soil Information System
   relational database, which gives the proportionate extent of the component soils and their properties."
 
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-20
 modified: 2026-09-01
 organization: Natural Resources Conservation Service
 redirect_from:
@@ -66,6 +66,10 @@ resources:
   format: GeoJSON
   name: State-wide Soils 2026 (GeoJSON)
   url: https://www.pasda.psu.edu/json/PA_Soils2026.geojson
+- description: ''
+  format: API
+  name: State-wide Soils 2026 (API)
+  url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/Soils_PA/MapServer
 schema: philadelphia
 source: null
 tags:

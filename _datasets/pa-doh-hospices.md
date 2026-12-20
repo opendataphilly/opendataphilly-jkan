@@ -11,7 +11,7 @@ maintainer_phone: 717-782-2448
 notes: "Locations of Pennsylvania hospices, according to the PA Department of Health's
   quality assurance database. A hospice is a home providing care for the sick or terminally ill."
 
-metadata_modified: 2026-12-15
+metadata_modified: 2026-12-20
 modified: 2026-09-01
 organization: PA Department of Health
 redirect_from:
@@ -33,6 +33,10 @@ resources:
   format: CSV
   name: PA Hospices CSV
   url: https://www.pasda.psu.edu/spreadsheet/DOH_Hospices202609.csv
+- description: ''
+  format: API
+  name: PA Hospices (API)
+  url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/DepHealth/MapServer
 schema: philadelphia
 source: null
 tags:

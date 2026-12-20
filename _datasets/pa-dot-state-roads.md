@@ -12,7 +12,7 @@ notes: 'State-owned and maintained public roads within Pennsylvania as extracted
 the PENNDOT Roadway Management System (RMS). Includes fields describing pavement type,
 traffic volumes and other information. The Administrative version is used for reporting
 purposeslike the federal aid system and federal functional classification.'
-metadata_modified: 2026-12-15
+metadata_modified: 2026-12-20
 modified: 2026-10-01
 organization: PA Department of Transportation
 resources:
@@ -40,6 +40,10 @@ resources:
   format: GeoJSON
   name: PA State Roads Administrative 2026 (GeoJSON)
   url: https://www.pasda.psu.edu/json/PaAdministrativeState_Roads2026_10.geojson
+- description: ''
+  format: API
+  name: PA State Roads (API)
+  url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/PennDOT/MapServer
 schema: philadelphia
 source: null
 tags:

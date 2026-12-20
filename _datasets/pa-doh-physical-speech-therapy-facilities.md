@@ -11,7 +11,7 @@ maintainer_phone: 717-782-2448
 notes: 'The PA Physical Speech Therapy Facilities dataset includes facilities where the assessment and treatment for communication problems and speech disorders are performed. When possible, efforts were made to confirm the rooftop location of each physical speech therapists. The accuracy of geocoding is available in Geocoding
 Certainty attribute field (Geocoding Certainty: Rooftop="00", Street="01", Zip Centroid="04", Not geocoded="99"). '
 
-metadata_modified: 2026-12-15
+metadata_modified: 2026-12-20
 modified: 2025-12-01
 organization: PA Department of Health
 redirect_from:
@@ -33,6 +33,10 @@ resources:
   format: CSV
   name: PA Physical Speech Therapy Facilities 2025 (CSV)
   url: https://www.pasda.psu.edu/spreadsheet/DOH_PhysicalSpeechTherapyFacilities202512.csv
+- description: ''
+  format: API
+  name: PA Physical Speech Therapy Facilities 2025 (API)
+  url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/DepHealth/MapServer
 schema: philadelphia
 source: null
 tags:

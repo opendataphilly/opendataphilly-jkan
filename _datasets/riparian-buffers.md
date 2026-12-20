@@ -17,7 +17,7 @@ notes: 'Areas of stream bank sections (including main stem, tributaries and smal
   Pennsylvania Stream ReLeaf programs. For the followup work in 2012, only three counties
   were completed with Heritage Conservancy performing the work in
   Philadelphia and Bucks counties, and Montgomery County mapped by the county.'
-metadata_modified: 2026-12-15
+metadata_modified: 2026-12-20
 modified: null
 organization: Heritage Conservancy
 resources:
@@ -45,6 +45,10 @@ resources:
   format: CSV
   name: 2000 Riparian Forest Buffers SE Pennsylvania CSV
   url: https://www.pasda.psu.edu/spreadsheet/RiparianBuffers_PASE.csv
+- description: ''
+  format: API
+  name: Riparian Forest Buffers (API)
+  url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/HeritageConservancy/MapServer
 schema: philadelphia
 source: null
 tags:
