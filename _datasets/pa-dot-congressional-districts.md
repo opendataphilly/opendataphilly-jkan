@@ -15,7 +15,7 @@ notes: 'Boundaries of United States Congressional legislative boundaries for Pen
   Commissions, Elections and Legislation Pennsylvania Dept. of State.
   The current layers are attributed with the current legislator name, party affiliation and home county.'
 
-metadata_modified: 2026-12-15
+metadata_modified: 2026-12-20
 modified: 2026-10-01
 organization: PA Department of Transportation
 redirect_from:
@@ -33,6 +33,10 @@ resources:
   format: GeoJSON
   name: PA U.S. Congressional Districts 2026 (GeoJSON)
   url: https://www.pasda.psu.edu/json/PaCongressional2026_10.geojson
+- description: ''
+  format: API
+  name: PA U.S. Congressional Districts 2026 (API)
+  url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/PennDOT/MapServer
 schema: philadelphia
 source: null
 tags:

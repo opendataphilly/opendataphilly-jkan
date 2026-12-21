@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: 717-782-2448
 notes: 'The PA Intermediate Care Facilities dataset includes facilities where care is provided to acute care patients who are medically stable but too unstable to be treated in alternative healthcare settings such as home, ambulatory, or traditional skilled long term care. When possible, efforts were made to confirm the rooftop location of each intermediate care facility. The accuracy of geocoding is available in Geocoding Certainty attribute field (Geocoding Certainty: Rooftop="00", Street="01", Zip Centroid="04", Not geocoded="99").'
 
-metadata_modified: 2026-12-15
+metadata_modified: 2026-12-20
 modified: 2026-09-01
 organization: PA Department of Health
 redirect_from:
@@ -32,6 +32,10 @@ resources:
   format: CSV
   name: PA Intermediate Care Facilities 2026 (CSV)
   url: https://www.pasda.psu.edu/spreadsheet/DOH_IntermediateCareFacilities202609.csv
+- description: ''
+  format: API
+  name: PA Intermediate Care Facilities 2026 (API)
+  url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/DepHealth/MapServer
 schema: philadelphia
 source: null
 tags:

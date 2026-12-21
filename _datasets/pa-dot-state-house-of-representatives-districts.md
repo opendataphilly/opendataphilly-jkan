@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: 717-772-3305
 notes: 'Data includes boundaries of Pennsylvania House of Representatives Legislative
   Districts, along with name and party affiliation of each district''s legislator.'
-metadata_modified: 2026-12-15
+metadata_modified: 2026-12-20
 modified: 2026-10-01
 organization: PA Department of Transportation
 redirect_from:
@@ -28,6 +28,10 @@ resources:
   format: GeoJSON
   name: PA State House of Representatives Districts 2026 (GeoJSON)
   url: https://www.pasda.psu.edu/json/PaHouse2026_10.geojson
+- description: ''
+  format: API
+  name: PA State House of Representatives Districts 2026 (API)
+  url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/PennDOT/MapServer
 schema: philadelphia
 source: null
 tags:

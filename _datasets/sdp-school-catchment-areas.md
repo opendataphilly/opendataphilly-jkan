@@ -3,12 +3,12 @@ area_of_interest: 'City of Philadelphia'
 category:
 - Education
 created: '2018-05-16'
-license: License Not Specified
+license: School District of Philadelphia Data Terms of Use
 maintainer: ''
-maintainer_email: opendata@philasd.org
+maintainer_email: sdpdatarequest@philasd.org
 maintainer_link: https://www.philasd.org/research/#opendata
 maintainer_phone: null
-metadata_modified: '2026-12-13'
+metadata_modified: 2026-12-20
 modified: '2026-10-01'
 notes: "Shapefiles that include the catchment areas for Elementary, Middle, and High Schools. The shapefiles require a Geographic Information System (GIS) software to properly display the school catchment areas."
 organization: School District of Philadelphia

@@ -11,8 +11,8 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Federal Emergency Management Administration (FEMA) data clipped to Philadelphia. Please note, FEMA is moving away from solely using '100-year' and '500-year'
   flood terminology by emphasizing the more accurate and technical phrase '1-percent annual chance flood' for a 100-year flood and '0.2-percent annual chance flood'
-  for a 500-year flood, focusing on the probability of occurrence rather than the time frame implied by the 'year' designation."
-metadata_modified: 2026-12-18
+  for a 500-year flood, focusing on the probability of occurrence rather than the time frame implied by the 'year' designation.\r\n\r\nUpdate Frequency: As released by FEMA"
+metadata_modified: 2026-12-19
 modified: null
 organization: City of Philadelphia
 resources:
@@ -31,7 +31,7 @@ resources:
   group: '2023'
   name: 2023 FEMA Flood Plain (SHP)
   url: https://hub.arcgis.com/api/v3/datasets/16fe94b76e49481dae55702b2a8d671a_0/downloads/data?format=shp&spatialRefId=3857&where=1%3D1
-- description: 'Update Frequency: As released by FEMA'
+- description: ''
   format: GeoJSON
   group: '2023'
   name: 2023 FEMA Flood Plain (GeoJSON)
@@ -46,22 +46,22 @@ resources:
   group: '2015 100-Year'
   name: 2015 FEMA 100 Year Flood Plain (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/55773916220d94f32b210704/representationdetails/56ccbad74d934cea1ef05c20/
-- description: 'Update Frequency: As released by FEMA'
+- description: ''
   format: CSV
   group: '2015 100-Year'
   name: 2015 FEMA 100 Year Flood Plain (CSV)
   url: https://hub.arcgis.com/api/v3/datasets/1d6d353ab50b4884b586c05ee2a661db_0/downloads/data?format=csv&spatialRefId=2272&where=1%3D1
-- description: 'Update Frequency: As released by FEMA'
+- description: ''
   format: SHP
   group: '2015 100-Year'
   name: 2015 FEMA 100 Year Flood Plain (SHP)
   url: https://hub.arcgis.com/api/v3/datasets/1d6d353ab50b4884b586c05ee2a661db_0/downloads/data?format=shp&spatialRefId=2272&where=1%3D1
-- description: 'Update Frequency: As released by FEMA'
+- description: ''
   format: GeoJSON
   group: '2015 100-Year'
   name: 2015 FEMA 100 Year Flood Plain (GeoJSON)
   url: https://hub.arcgis.com/api/v3/datasets/1d6d353ab50b4884b586c05ee2a661db_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
-- description: 'Update Frequency: As released by FEMA'
+- description: ''
   format: API
   group: '2015 100-Year'
   name: 2015 FEMA 100 Year Flood Plain (API)
@@ -71,22 +71,22 @@ resources:
   group: '2015 500-Year'
   name: 2015 FEMA 500 Year Flood Plain (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/55773916220d94f32b210704/representationdetails/56ccbb1df041bd4d03549350/
-- description: 'Update Frequency: As released by FEMA'
+- description: ''
   format: CSV
   group: '2015 500-Year'
   name: 2015 FEMA 500 Year Flood Plain (CSV)
   url: https://hub.arcgis.com/api/v3/datasets/1e6f6315225544c88549478d25cc5181_0/downloads/data?format=csv&spatialRefId=2272&where=1%3D1
-- description: 'Update Frequency: As released by FEMA'
+- description: ''
   format: SHP
   group: '2015 500-Year'
   name: 2015 FEMA 500 Year Flood Plain (SHP)
   url: https://hub.arcgis.com/api/v3/datasets/1e6f6315225544c88549478d25cc5181_0/downloads/data?format=shp&spatialRefId=2272&where=1%3D1
-- description: 'Update Frequency: As released by FEMA'
+- description: ''
   format: GeoJSON
   group: '2015 500-Year'
   name: 2015 FEMA 500 Year Flood Plain (GeoJSON)
   url: https://hub.arcgis.com/api/v3/datasets/1e6f6315225544c88549478d25cc5181_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
-- description: 'Update Frequency: As released by FEMA'
+- description: ''
   format: API
   group: '2015 500-Year'
   name: 2015 FEMA 500 Year Flood Plain (API)
@@ -96,22 +96,22 @@ resources:
   group: '2007 100-Year'
   name: 2007 FEMA 100 Year Flood Plain (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/55773916220d94f32b210704/representationdetails/557739c0889ff8f178b91969/
-- description: 'Update Frequency: As released by FEMA'
+- description: ''
   format: CSV
   group: '2007 100-Year'
   name: 2007 FEMA 100 Year Flood Plain (CSV)
   url: https://hub.arcgis.com/api/v3/datasets/02729e8f94954f71b95b40288f1aca3f_0/downloads/data?format=csv&spatialRefId=2272&where=1%3D1
-- description: 'Update Frequency: As released by FEMA'
+- description: ''
   format: SHP
   group: '2007 100-Year'
   name: 2007 FEMA 100 Year Flood Plain (SHP)
   url: https://hub.arcgis.com/api/v3/datasets/02729e8f94954f71b95b40288f1aca3f_0/downloads/data?format=shp&spatialRefId=2272&where=1%3D1
-- description: 'Update Frequency: As released by FEMA'
+- description: ''
   format: GeoJSON
   group: '2007 100-Year'
   name: 2007 FEMA 100 Year Flood Plain (GeoJSON)
   url: https://hub.arcgis.com/api/v3/datasets/02729e8f94954f71b95b40288f1aca3f_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
-- description: 'Update Frequency: As released by FEMA'
+- description: ''
   format: API
   group: '2007 100-Year'
   name: 2007 FEMA 100 Year Flood Plain (API)
@@ -121,22 +121,22 @@ resources:
   group: '2007 500-Year'
   name: 2007 FEMA 500 Year Flood Plain (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/55773916220d94f32b210704/representationdetails/55773096aa479af0697b1286/
-- description: 'Update Frequency: As released by FEMA'
+- description: ''
   format: CSV
   group: '2007 500-Year'
   name: 2007 FEMA 500 Year Flood Plain (CSV)
   url: https://hub.arcgis.com/api/v3/datasets/79b6bd1910b646d8bb2d78dbc92424cf_0/downloads/data?format=csv&spatialRefId=2272&where=1%3D1
-- description: 'Update Frequency: As released by FEMA'
+- description: ''
   format: SHP
   group: '2007 500-Year'
   name: 2007 FEMA 500 Year Flood Plain (SHP)
   url: https://hub.arcgis.com/api/v3/datasets/79b6bd1910b646d8bb2d78dbc92424cf_0/downloads/data?format=shp&spatialRefId=2272&where=1%3D1
-- description: 'Update Frequency: As released by FEMA'
+- description: ''
   format: GeoJSON
   group: '2007 500-Year'
   name: 2007 FEMA 500 Year Flood Plain (GeoJSON)
   url: https://hub.arcgis.com/api/v3/datasets/79b6bd1910b646d8bb2d78dbc92424cf_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
-- description: 'Update Frequency: As released by FEMA'
+- description: ''
   format: API
   group: '2007 500-Year'
   name: 2007 FEMA 500 Year Flood Plain (API)

@@ -3,12 +3,12 @@ area_of_interest: 'City of Philadelphia'
 category:
 - Education
 created: '2026-05-03'
-license: License Not Specified
+license: School District of Philadelphia Data Terms of Use
 maintainer: ''
-maintainer_email: opendata@philasd.org
+maintainer_email: sdpdatarequest@philasd.org
 maintainer_link: https://www.philasd.org/research/#opendata
 maintainer_phone: null
-metadata_modified: '2026-12-13'
+metadata_modified: 2026-12-20
 modified: '2025-10-01'
 notes: "Contains Student, Parent/Guardian, Teacher, Principal, and Support Staff results and response rates from the Philly School Experience Survey. Note that data for each respondent group or level of aggregation (i.e. school, network, sector) is available only when a minimum response rate threshold is met."
 organization: School District of Philadelphia

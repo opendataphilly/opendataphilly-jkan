@@ -14,7 +14,7 @@ notes: "Point locations and names of Residual Waste Operations, a PA Department 
   \ or wastewater treatment facility. Sub-facility types include generators, impoundments,\
   \ incinerators, land application, landfills, processing facilities and transfer\
   \ stations. Updated quarterly."
-metadata_modified: 2026-12-15
+metadata_modified: 2026-12-20
 modified: 2026-10-01
 organization: PA Department of Environmental Protection
 resources:
@@ -34,6 +34,10 @@ resources:
   format: CSV
   name: PA Residual Waste Operations 2025 (CSV)
   url: https://www.pasda.psu.edu/spreadsheet/ResidualWasteOperations2025_07.csv
+- description: ''
+  format: API
+  name: PA Residual Waste Operations 2026 (API)
+  url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/DEP/MapServer
 schema: philadelphia
 source: https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=286
 tags:

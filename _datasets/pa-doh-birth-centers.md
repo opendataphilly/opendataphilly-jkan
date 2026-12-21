@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: 717-782-2448
 notes: 'The PA Birth Centers includes the locations of birth facilities in Pennsylvania. A birth center is a medical facility, specializing in childbirth, that is less restrictive and more homelike than a hospital. When possible, efforts were made to confirm the rooftop location of each birth facility. The accuracy of geocoding is available in Geocoding Certainty attribute field (Geocoding Certainty: Rooftop="00", Street="01", Zip Centroid="04", Not geocoded="99").'
 
-metadata_modified: 2026-12-15
+metadata_modified: 2026-12-20
 modified: 2026-09-01
 organization: PA Department of Health
 redirect_from:
@@ -32,6 +32,10 @@ resources:
   format: CSV
   name: PA Birth Centers 2026 (CSV)
   url: https://www.pasda.psu.edu/spreadsheet/DOH_BirthCenters202609.csv
+- description: ''
+  format: API
+  name: PA Birth Centers 2026 (API)
+  url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/DepHealth/MapServer
 schema: philadelphia
 source: null
 tags:

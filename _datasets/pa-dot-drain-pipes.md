@@ -10,7 +10,7 @@ maintainer_email: pkielty@pa.gov
 maintainer_link: null
 maintainer_phone: 717-772-3305
 notes: 'Locations and attributes of drainage pipe structures that intersect with a state route'
-metadata_modified: 2026-12-15
+metadata_modified: 2026-12-20
 modified: 2026-10-01
 organization: PA Department of Transportation
 resources:
@@ -26,6 +26,10 @@ resources:
   format: GeoJSON
   name: PA Drain Pipes 2026 (GeoJSON)
   url: https://www.pasda.psu.edu/json/PA_DrainPipes2026_10.geojson
+- description: ''
+  format: API
+  name: PA Drain Pipes 2026 (API)
+  url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/PennDOT/MapServer
 schema: philadelphia
 source: null
 tags:

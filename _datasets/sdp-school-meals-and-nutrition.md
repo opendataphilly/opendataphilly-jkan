@@ -3,12 +3,12 @@ area_of_interest: 'City of Philadelphia'
 category:
 - Education
 created: '2026-05-03'
-license: License Not Specified
+license: School District of Philadelphia Data Terms of Use
 maintainer: ''
-maintainer_email: opendata@philasd.org
+maintainer_email: sdpdatarequest@philasd.org
 maintainer_link: https://www.philasd.org/research/#opendata
 maintainer_phone: null
-metadata_modified: '2026-05-03'
+metadata_modified: 2026-12-20
 modified: '2026-02-01'
 notes: "School-level information about average yearly rates of student participation in school meals programs, including: school year, ULCS code, site ID, school name, student enrollment, average daily attendance rate, number of reachable students, average number of breakfasts and lunches served per day, and calculated breakfast and lunch participation rates.
 

@@ -3,12 +3,12 @@ area_of_interest: 'City of Philadelphia'
 category:
 - Education
 created: '2018-05-16'
-license: License Not Specified
+license: School District of Philadelphia Data Terms of Use
 maintainer: 'School District of Philadelphia'
-maintainer_email: opendata@philasd.org
+maintainer_email: sdpdatarequest@philasd.org
 maintainer_link: https://www.philasd.org/research/#opendata
 maintainer_phone: null
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-20
 modified: '2025-11-01'
 notes: "School- and District-level enrollment numbers as of Oct 1st. School data is sorted by school and grade. Student subgroups include All Students, Gender, Ethnicity, and EL, IEP, and CEP status. Student Ethnicity breakouts do not include students with unknown ethnicity; student Gender breakouts do not include non-binary students or students with unknown gender information. Note: School years prior to 2019-2020 do not include Charter Schools"
 organization: School District of Philadelphia

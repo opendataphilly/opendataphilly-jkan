@@ -13,7 +13,7 @@ notes: Data includes point-locations and names of Municipal Waste Operations, or
   Waste Management Municipal Waste Program. Related subtypes included are composting
   facilities, abandoned landfills, active landfills, and transfer stations.  Originally
   released in 2006.  Updated quarterly.
-metadata_modified: 2026-12-15
+metadata_modified: 2026-12-20
 modified: 2026-10-01
 organization: PA Department of Environmental Protection
 redirect_from:
@@ -35,6 +35,10 @@ resources:
   format: CSV
   name: Municipal Waste Operations 2025 (CSV)
   url: https://www.pasda.psu.edu/spreadsheet/MunicipalWasteOperations2025_07.csv
+- description: ''
+  format: API
+  name: Municipal Waste Operations 2026 (API)
+  url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/DEP/MapServer
 schema: philadelphia
 source: null
 tags:

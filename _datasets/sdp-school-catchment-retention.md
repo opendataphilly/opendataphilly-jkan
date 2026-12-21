@@ -3,12 +3,12 @@ area_of_interest: 'City of Philadelphia'
 category:
 - Education
 created: '2018-05-16'
-license: License Not Specified
+license: School District of Philadelphia Data Terms of Use
 maintainer: ''
-maintainer_email: opendata@philasd.org
+maintainer_email: sdpdatarequest@philasd.org
 maintainer_link: https://www.philasd.org/research/#opendata
 maintainer_phone: null
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-20
 modified: '2025-10-01'
 notes: "Catchment retention data for district, charter, and alternative schools. The Catchment Retention Details report provides enrollment and catchment related details for each school for students enrolled on October 1 of that year. Data reflects students’ last recorded address in the District’s student information system at the time of the enrollment snapshot. Catchment retention counts are grouped by school or by catchment area for students enrolled on October 1 of that year."
 organization: School District of Philadelphia

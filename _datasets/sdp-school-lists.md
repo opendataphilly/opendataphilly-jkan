@@ -3,12 +3,12 @@ area_of_interest: 'City of Philadelphia'
 category:
 - Education
 created: '2018-05-16'
-license: License Not Specified
+license: School District of Philadelphia Data Terms of Use
 maintainer: null
-maintainer_email: opendata@philasd.org
+maintainer_email: sdpdatarequest@philasd.org
 maintainer_link: https://www.philasd.org/research/#opendata
 maintainer_phone: null
-metadata_modified: '2026-12-13'
+metadata_modified: 2026-12-20
 modified: '2026-10-01'
 notes: "The Master file of all District, Charter, and Alternative Schools in operation in the School District. Examples of information within the file include: School code, Publication name, School level, Governance, Career and Technical Education (CTE) Status, etc. There is also a Longitudinal file of all District and Charter Schools from 2001-2002 to 2016-2017."
 organization: School District of Philadelphia

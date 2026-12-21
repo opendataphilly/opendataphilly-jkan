@@ -1,0 +1,3 @@
+# Bundler in frozen mode (Dockerfile) treats CRLF line endings as a changed lockfile
+Gemfile text eol=lf
+Gemfile.lock text eol=lf

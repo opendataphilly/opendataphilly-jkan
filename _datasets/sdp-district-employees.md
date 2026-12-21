@@ -3,12 +3,12 @@ area_of_interest: City of Philadelphia
 category:
 - Education
 created: '2018-05-18'
-license: License Not Specified
+license: School District of Philadelphia Data Terms of Use
 maintainer: ''
-maintainer_email: opendata@philasd.org
+maintainer_email: sdpdatarequest@philasd.org
 maintainer_link: https://www.philasd.org/research/#opendata
 maintainer_phone: null
-metadata_modified: '2026-12-13'
+metadata_modified: 2026-12-20
 modified: '2026-10-01'
 notes: "- Employee Information: all active employees, including name, pay rate, title, and location - does not include charter schools \r\
 - Teacher Attendance: includes three metrics: Average Daily Attendance (ADA), 90% or more attendance (90%+), and 95% or more attendance (95%+) - does not include charter schools \r\

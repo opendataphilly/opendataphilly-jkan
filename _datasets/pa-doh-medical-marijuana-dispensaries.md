@@ -11,7 +11,7 @@ maintainer_phone: 717-782-2448
 notes: 'The PA Medical Marijuana Dispensaries dataset includes facilities where
   medical marijuana is dispensed. When possible, efforts were made to confirm the rooftop location of each medical marijuana dispensary. The accuracy of geocoding is available in Geocoding Certainty attribute field (Geocoding Certainty: Rooftop="00", Street="01", Zip Centroid="04", Not geocoded="99").'
 
-metadata_modified: 2026-12-15
+metadata_modified: 2026-12-20
 modified: 2025-01-01
 organization: PA Department of Health
 redirect_from:
@@ -33,6 +33,10 @@ resources:
   format: CSV
   name: PA Medical Marijuana Dispensaries (CSV)
   url: https://www.pasda.psu.edu/spreadsheet/DOH_MedicalMarijuanaDispensaries202501.csv
+- description: ''
+  format: API
+  name: PA Medical Marijuana Dispensaries (API)
+  url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/DepHealth/MapServer
 schema: philadelphia
 source: null
 tags:
