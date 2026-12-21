@@ -4,7 +4,7 @@ category:
 - Real Estate / Land Records
 - Planning / Zoning
 created: 2026-12-16
-license: License Not Specified
+license: Creative Commons CC BY 4.0
 maintainer: Build Philly Now
 maintainer_email: jon@buildphillynow.org
 maintainer_link: https://buildphillynow.org/
@@ -16,7 +16,7 @@ notes: Projects and properties that the Philadelphia Land Bank has been asked to
   new meeting records arrive, usually monthly. The projects file has one row per project
   and the properties file one row per OPA account number. See the metadata page for
   how each step is recorded.
-metadata_modified: 2026-12-16
+metadata_modified: 2026-12-21
 modified: null
 organization: Build Philly Now
 resources:

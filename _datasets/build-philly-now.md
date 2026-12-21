@@ -4,7 +4,7 @@ category:
 - Planning / Zoning
 - Real Estate / Land Records
 created: 2026-12-16
-license: License Not Specified
+license: Creative Commons CC BY 4.0
 maintainer: Build Philly Now
 maintainer_email: jon@buildphillynow.org
 maintainer_link: https://buildphillynow.org/
@@ -16,7 +16,7 @@ notes: Build Philly Now is a map and set of trackers for housing and development
   Community Organization (RCO), neighborhood and ward, and compares building and development
   statistics across areas. A paid version is available, but many of the tools are free
   and do not require a login.
-metadata_modified: 2026-12-16
+metadata_modified: 2026-12-21
 modified: null
 organization: Build Philly Now
 resources:

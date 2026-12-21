@@ -4,12 +4,12 @@ category:
 - Planning / Zoning
 - Real Estate / Land Records
 created: '2014-12-08'
-license: Creative Commons 4.0
+license: Creative Commons CC BY 4.0
 maintainer: 'Robert Cheetham'
 maintainer_email: info@opendataphilly.org
 maintainer_link: null
 maintainer_phone: null
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-21
 modified: '2024-04-24'
 notes: 'This dataset includes neighborhood boundaries for 150+ neighborhoods in Philadelphia.
   The data was gathered from a mix of publicly available maps, including from the City of Philadelphia,

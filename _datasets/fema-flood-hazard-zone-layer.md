@@ -15,7 +15,7 @@ notes: 'Data developed by the Federal Emergency Management Agency (FEMA) with in
   digital maps and attribute data.  Risk classifications used in the data are: 1%
   annual-chance flood event; 0.2% annual-chance flood event; and areas of minimal
   flood risk. '
-metadata_modified: 2026-12-20
+metadata_modified: 2026-12-21
 modified: 2023-07-01
 organization: Federal Insurance and Mitigation Administration (FEMA)
 redirect_from:
@@ -45,6 +45,10 @@ resources:
   format: SHP
   name: Flood Hazard Zone Layer - Philadelphia County 2023 (Shapefile)
   url: https://www.pasda.psu.edu/download/fema/FEMA_NFHL_420757_Philadelphia_20230930.zip
+- description: Statewide file, about 3.9 GB
+  format: GeoJSON
+  name: Flood Hazard Zone Layer - Pennsylvania 2024 (GeoJSON)
+  url: https://www.pasda.psu.edu/json/NFHL_Pennsylvania2024_10.geojson
 - description: ''
   format: API
   name: Flood Hazard Zone Layer - Pennsylvania (API)
