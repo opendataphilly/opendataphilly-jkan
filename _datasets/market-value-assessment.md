@@ -13,30 +13,60 @@ notes: "The Reinvestment Fund’s (TRF) Market Value Analysis (MVAs) is a tool r
   with local experts. With an MVA, public officials and private actors can more precisely target intervention strategies in stressed
   markets and support sustainable growth in stronger markets. [Visit TRF's MVA analysis](https://www.reinvestment.com/research/market-value-analysis/)
   page for more information."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-21
 modified: null
 organization: City of Philadelphia
 resources:
 - description: ''
+  format: HTML
+  group: '2026'
+  name: About this dataset - 2026 MVA (Metadata)
+  url: https://metadata.phila.gov/#home/datasetdetails/5818ba4510bbee7149c4f156/representationdetails/6a50007aec61e74359251325/
+- description: ''
   format: CSV
+  group: '2026'
+  name: 2026 MVA (CSV)
+  url: https://hub.arcgis.com/api/v3/datasets/b1fb9242941a4bb898f82ef98e8f3b5a_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
+- description: ''
+  format: SHP
+  group: '2026'
+  name: 2026 MVA (SHP)
+  url: https://hub.arcgis.com/api/v3/datasets/b1fb9242941a4bb898f82ef98e8f3b5a_0/downloads/data?format=shp&spatialRefId=3857&where=1%3D1
+- description: ''
+  format: GeoJSON
+  group: '2026'
+  name: 2026 MVA (GeoJSON)
+  url: https://hub.arcgis.com/api/v3/datasets/b1fb9242941a4bb898f82ef98e8f3b5a_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
+- description: ''
+  format: API
+  group: '2026'
+  name: 2026 MVA (API)
+  url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/mva_2026/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: ''
+  format: HTML
+  group: '2023'
+  name: 2023 MVA (Metadata)
+  url: https://metadata.phila.gov/index.html#home/datasetdetails/5818ba4510bbee7149c4f156/representationdetails/66e1bbd6d512b802c4f26074/?view_287_per_page=50&view_287_page=1
+- description: ''
+  format: CSV
+  group: '2023'
   name: 2023 MVA (CSV)
   url: https://hub.arcgis.com/api/v3/datasets/5a281d63b3df4be2b1e5ad6bf34c2717_0/downloads/data?format=csv&spatialRefId=3857&where=1%3D1
 - description: ''
   format: SHP
+  group: '2023'
   name: 2023 MVA (SHP)
   url: https://hub.arcgis.com/api/v3/datasets/5a281d63b3df4be2b1e5ad6bf34c2717_0/downloads/data?format=shp&spatialRefId=3857&where=1%3D1
 - description: ''
   format: GeoJSON
+  group: '2023'
   name: 2023 MVA (GeoJSON)
   url: https://hub.arcgis.com/api/v3/datasets/5a281d63b3df4be2b1e5ad6bf34c2717_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
 - description: ''
   format: API
+  group: '2023'
   name: 2023 MVA (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/mva_2023/FeatureServer/0/query?outFields=*&where=1%3D1
-- description: ''
-  format: HTML
-  name:  2023 MVA (Metadata)
-  url: https://metadata.phila.gov/index.html#home/datasetdetails/5818ba4510bbee7149c4f156/representationdetails/66e1bbd6d512b802c4f26074/?view_287_per_page=50&view_287_page=1
 schema: philadelphia
 source: ''
 tags:
