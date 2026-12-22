@@ -19,6 +19,10 @@ metadata_modified: 2026-12-22
 modified: R/P1D
 organization: Philly Civic Data Commons
 resources:
+- description: What each column means.
+  format: HTML
+  name: Data Dictionary (Metadata)
+  url: https://github.com/meyeringn/philly-civic-data/blob/main/DATA_DICTIONARY.md
 - description: One row per outage. Times are in UTC.
   format: CSV
   name: SEPTA Elevator Outage History (CSV)
@@ -27,13 +31,9 @@ resources:
   format: CSV
   name: Logging Check-ins (CSV)
   url: https://raw.githubusercontent.com/meyeringn/philly-civic-data/main/data/septa-elevator/coverage.csv
-- description: What each column means.
-  format: HTML
-  name: Data Dictionary
-  url: https://github.com/meyeringn/philly-civic-data/blob/main/DATA_DICTIONARY.md
 - description: The same history as a web page, in English and Spanish.
   format: HTML
-  name: Elevator Watch
+  name: Elevator Watch (Application)
   url: https://meyeringn.github.io/uplift-transit/elevator-watch/
 schema: philadelphia
 source: https://www3.septa.org/api/elevator/index.php
