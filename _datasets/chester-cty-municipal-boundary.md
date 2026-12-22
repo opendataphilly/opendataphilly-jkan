@@ -8,23 +8,26 @@ maintainer: Chester County GIS
 maintainer_email: gis@chesco.org
 maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/
 maintainer_phone: null
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: '2022-06-27'
 notes: Regional Municipal Boundary
 organization: Chester County GIS
 resources:
-- format: CSV
-  name: Municipal Boundary (CSV)
-  url: https://hub.arcgis.com/api/v3/datasets/47617fcb74a14a6c8844a920fe81491c_0/downloads/data?format=csv&spatialRefId=4326&where=1%3D1
-- format: GeoJSON
-  name: Municipal Boundary (GeoJSON)
-  url: https://hub.arcgis.com/api/v3/datasets/47617fcb74a14a6c8844a920fe81491c_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
-- format: SHP
-  name: Municipal Boundary (SHP)
-  url: https://hub.arcgis.com/api/v3/datasets/47617fcb74a14a6c8844a920fe81491c_0/downloads/data?format=shp&spatialRefId=4326&where=1%3D1
 - format: HTML
   name: Municipal Boundary (Metadata)
   url: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/47617fcb74a14a6c8844a920fe81491c_0/about
+- format: CSV
+  name: Municipal Boundary (CSV)
+  url: https://hub.arcgis.com/api/download/v1/items/47617fcb74a14a6c8844a920fe81491c/csv?redirect=true&layers=0
+- format: GeoJSON
+  name: Municipal Boundary (GeoJSON)
+  url: https://hub.arcgis.com/api/download/v1/items/47617fcb74a14a6c8844a920fe81491c/geojson?redirect=true&layers=0
+- format: SHP
+  name: Municipal Boundary (SHP)
+  url: https://hub.arcgis.com/api/download/v1/items/47617fcb74a14a6c8844a920fe81491c/shapefile?redirect=true&layers=0
+- format: API
+  name: Municipal Boundary (API)
+  url: https://services.arcgis.com/G4S1dGvn7PIgYd6Y/arcgis/rest/services/Municipal_Boundary/FeatureServer/0
 schema: philadelphia
 source: Chester County GIS
 tags:

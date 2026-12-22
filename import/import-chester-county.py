@@ -12,13 +12,15 @@ Prerequisites:
     pip install requests python-frontmatter python-slugify
 """
 
+import html
 import os
 import re
 import sys
 import time
 import logging
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
+from urllib.parse import urlencode
 
 import requests
 import frontmatter
@@ -38,22 +40,21 @@ LOG_BASE_NAME = "odp-chester-sync"
 # Base file name prefix for Chester County datasets saved in OpenDataPhilly
 MD_BASE_NAME = "chester-cty-"
 
-# ArcGIS Hub API base URL for dataset metadata
-ARCGIS_API_BASE_URL = "https://hub.arcgis.com/api/v3/datasets/"
+# Hub v3 was retired in 2026 (issue #813). The site's own OGC Search API lists only
+# the items in its open data catalog: https://hub.arcgis.com/api/search/definition/
+ARCGIS_SEARCH_URL = (
+    "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/api/search/v1/collections/dataset/items"
+)
+# Hub Download API v1: https://hub.arcgis.com/api/download/v1/definition/
+ARCGIS_DOWNLOAD_URL = "https://hub.arcgis.com/api/download/v1/items/"
+# ArcGIS item endpoint, used for the item's groups (mapped to categories)
+ARCGIS_ITEM_URL = "https://www.arcgis.com/sharing/rest/content/items/"
 
 # ArcGIS Hub portal base URL (used for dataset "about" pages)
 ARCGIS_HUB_BASE_URL = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/"
 
 ARCGIS_ORG_ID = "G4S1dGvn7PIgYd6Y"
 ARCGIS_SOURCE_PREFIX = "ChescoMaps"
-ARCGIS_FILTER_PARAMETERS = (
-    "filter[openData]=true"
-    "&filter[source]=prefixAll(ChescoMaps)"
-    "&filter[hubType]=prefixAll(Feature)"
-    "&page[size]=99"
-)
-# Filter parameters documented at:
-# https://gist.github.com/jgravois/1b7ec5080e992a59f65cf7a2190e4365#get-apiv3datasets
 
 # Resource URL domains that indicate an ArcGIS-hosted dataset
 ARCGIS_SOURCE_DOMAINS = [
@@ -125,10 +126,6 @@ EXCLUDED_SLUGS: list[str] = []
 # Prefix prepended to the title of datasets whose title does not already
 # contain the word "Chester" (case-insensitive). Set to None to disable.
 TITLE_PREFIX = "Chester County"
-
-# Spatial reference ID used in ArcGIS download URLs.
-# 4326 = WGS 84 (standard lat/lon); 2272 = Pennsylvania State Plane South (feet)
-SPATIAL_REF_ID = "4326"
 
 # When True, only the first 10 datasets are processed (for testing)
 TEST_MODE = False
@@ -230,50 +227,88 @@ def get_existing_odp_files(repo_path: str, md_base_name: str) -> dict[str, Path]
 # Step 2b: Fetch Chester County datasets from ArcGIS Hub
 # ---------------------------------------------------------------------------
 
-def fetch_arcgis_datasets(logger: logging.Logger) -> dict[str, dict]:
+def fetch_json(url: str, logger: logging.Logger) -> dict:
+    """Fetch JSON, treating an ArcGIS {"error": ...} body (sent with HTTP 200) as a failure."""
+    body = fetch_with_retry(url, logger).json()
+    if isinstance(body, dict) and "error" in body:
+        raise requests.RequestException(f"ArcGIS error {body['error']}: {url}")
+    return body
+
+
+def service_layers(service_url: str, logger: logging.Logger) -> list[dict]:
     """
-    Paginate through the ArcGIS Hub API and return a dict mapping
-    dataset id -> attributes for all open Chester County datasets.
-    Aborts (raises SystemExit) if the listing endpoint is unreachable.
+    Return the layer JSON for each layer an item covers. A FeatureServer item covers
+    all of its layers; an item whose URL ends in /<layer id> covers just that layer.
+    """
+    url = service_url.rstrip("/")
+    if re.search(r"/\d+$", url):
+        return [fetch_json(f"{url}?f=json", logger)]
+    service = fetch_json(f"{url}?f=json", logger)
+    return [fetch_json(f"{url}/{layer['id']}?f=json", logger) for layer in service.get("layers", [])]
+
+
+def layer_url(service_url: str, layer_id: int) -> str:
+    """The GeoService URL of one layer; an item URL ending in /<n> already is one."""
+    url = service_url.rstrip("/")
+    return url if re.search(r"/\d+$", url) else f"{url}/{layer_id}"
+
+
+def item_group_ids(item_id: str, logger: logging.Logger) -> list[str]:
+    """Return the IDs of the public groups an item is shared with."""
+    groups = fetch_json(f"{ARCGIS_ITEM_URL}{item_id}/groups?f=json", logger)
+    return [g["id"] for key in ("admin", "member", "other") for g in groups.get(key, [])]
+
+
+def fetch_arcgis_datasets(logger: logging.Logger) -> tuple[dict[str, dict], bool]:
+    """
+    List the feature services in Chester County's Hub catalog and expand each into
+    its layers. Returns (dataset id "<item>_<layer>" -> attributes, complete), where
+    complete is False if any item could not be read.
+    Aborts (raises SystemExit) if the search endpoint is unreachable.
     """
     datasets: dict[str, dict] = {}
-    url = f"{ARCGIS_API_BASE_URL}?{ARCGIS_FILTER_PARAMETERS}"
-    page_num = 0
-
+    complete = True
+    url = ARCGIS_SEARCH_URL + "?" + urlencode({"filter": "type='Feature Service'", "limit": 100})
+    items = []
     while url:
-        page_num += 1
         try:
-            resp = fetch_with_retry(url, logger)
-        except (requests.RequestException, requests.HTTPError) as exc:
-            logger.error(f"ArcGIS listing endpoint failed: {exc}. Aborting run.")
+            body = fetch_json(url, logger)
+        except requests.RequestException as exc:
+            logger.error(f"ArcGIS search endpoint failed: {exc}. Aborting run.")
             sys.exit(1)
+        items += body.get("features", [])
+        logger.info(f"Fetched {len(items)} of {body.get('numberMatched')} catalog items")
+        url = next((link["href"] for link in body.get("links", []) if link.get("rel") == "next"), None)
 
-        body = resp.json()
-        records = body.get("data", [])
-        page_count = len(records)
-
-        for record in records:
-            attrs = record.get("attributes", {})
-            if not attrs.get("openData", False):
-                continue
-            dataset_id = record.get("id")
-            # Service-level records (no "_<layer>" suffix) duplicate their layer records
-            # and have no single-layer download, so keep only the layers.
-            if dataset_id and not re.search(r"_\d+$", dataset_id):
-                logger.info(f"SKIP service-level record {dataset_id} ({attrs.get('name')})")
-                continue
-            if dataset_id:
-                datasets[dataset_id] = attrs
-
-        total = body.get("meta", {}).get("totalCount", 0)
-        logger.info(
-            f"Fetched page {page_num} of ArcGIS Hub results ({page_count} records); total: {total}"
-        )
-
-        next_url = body.get("links", {}).get("next")
-        url = next_url if next_url else None
-
-    return datasets
+    for item in items:
+        props = item["properties"]
+        if not (props.get("source") or "").startswith(ARCGIS_SOURCE_PREFIX):
+            logger.info(f"SKIP {props.get('title')}: source is not {ARCGIS_SOURCE_PREFIX}")
+            continue
+        try:
+            layers = service_layers(props["url"], logger)
+            group_ids = item_group_ids(item["id"], logger)
+        except (requests.RequestException, ValueError, KeyError) as exc:
+            logger.error(f"Could not read {props.get('title')} ({item['id']}): {exc}")
+            complete = False
+            continue
+        for layer in layers:
+            datasets[f"{item['id']}_{layer['id']}"] = {
+                # Same naming as Hub v3, which our filenames come from: the item title
+                # for a one-layer item, the layer name when an item has several.
+                "name": props["title"] if len(layers) == 1 else layer["name"],
+                "layer_url": layer_url(props["url"], layer["id"]),
+                "snippet": props.get("snippet"),
+                "description": props.get("description"),
+                "tags": props.get("tags"),
+                "categories": props.get("categories"),
+                "groupIds": group_ids,
+                "created": props.get("created"),
+                "itemModified": props.get("modified"),
+                # Data edit date; None when the service doesn't report one
+                "modified": (layer.get("editingInfo") or {}).get("lastEditDate"),
+            }
+    return datasets, complete
 
 
 # ---------------------------------------------------------------------------
@@ -285,6 +320,22 @@ def clean_description(text: str | None) -> str | None:
     if not text:
         return text
     return re.sub(r"</?div[^>]*>", "<br/>", text, flags=re.IGNORECASE)
+
+
+def item_notes(attrs: dict) -> str | None:
+    """
+    The item's summary (snippet) makes the dataset description. Full descriptions can
+    run to pages of metadata, which the Metadata resource already links to, so use
+    the description only when there is no summary.
+    """
+    snippet = (attrs.get("snippet") or "").strip()
+    description = attrs.get("description")
+    plain = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", description or ""))).strip()
+    # Older summaries were cut off at 250 characters mid-sentence; the description has the full text
+    cut_off = snippet and not re.search(r"[.!?)]$", snippet) and plain.startswith(re.sub(r"\s+", " ", snippet))
+    if snippet and not cut_off:
+        return snippet
+    return clean_description(description) or snippet or None
 
 
 def map_categories(
@@ -326,13 +377,17 @@ def map_categories(
     return odp_categories
 
 
-def build_resources(dataset_id: str, dataset_name: str) -> list[dict]:
-    """Build the four standard resource entries for a dataset."""
-    base_download = (
-        f"{ARCGIS_API_BASE_URL}{dataset_id}/downloads/data"
-        f"?format={{fmt}}&spatialRefId={SPATIAL_REF_ID}&where=1%3D1"
-    )
+def build_resources(dataset_id: str, dataset_name: str, layer_url: str) -> list[dict]:
+    """Build the standard resource entries for a dataset: Metadata first, then files, then API."""
+    item_id, layer_id = dataset_id.rsplit("_", 1)
+    # No spatialRefId: Hub serves only the projections it has prepared (issue #813)
+    base_download = f"{ARCGIS_DOWNLOAD_URL}{item_id}/{{fmt}}?redirect=true&layers={layer_id}"
     return [
+        {
+            "name": f"{dataset_name} (Metadata)",
+            "url": f"{ARCGIS_HUB_BASE_URL}{dataset_id}/about",
+            "format": "HTML",
+        },
         {
             "name": f"{dataset_name} (CSV)",
             "url": base_download.format(fmt="csv"),
@@ -345,19 +400,21 @@ def build_resources(dataset_id: str, dataset_name: str) -> list[dict]:
         },
         {
             "name": f"{dataset_name} (SHP)",
-            "url": base_download.format(fmt="shp"),
+            "url": base_download.format(fmt="shapefile"),
             "format": "SHP",
         },
         {
-            "name": f"{dataset_name} (Metadata)",
-            "url": f"{ARCGIS_HUB_BASE_URL}{dataset_id}/about",
-            "format": "HTML",
+            # The layer's GeoService URL, as shown on the Hub page under "View API resources"
+            "name": f"{dataset_name} (API)",
+            "url": layer_url,
+            "format": "API",
         },
     ]
 
 
 def display_name(name: str) -> str:
     """Split run-together names like "ZipCodes" or "BuildingFootprints2015" into words."""
+    name = name.replace("_", " ")
     if " " in name:
         return name
     name = re.sub(r"(?<=[a-z])(?=[A-Z0-9])|(?<=[0-9])(?=[A-Za-z])|(?<=[A-Z])(?=[A-Z][a-z])", " ", name)
@@ -389,8 +446,7 @@ def build_frontmatter(
     return {
         "title": title,
         "organization": "Chester County GIS",
-        # Many layers have no description, only a one-line snippet
-        "notes": clean_description(attrs.get("description") or attrs.get("snippet")),
+        "notes": item_notes(attrs),
         "area_of_interest": "Chester County, PA",
         "created": epoch_ms_to_date(attrs.get("created")),
         "category": odp_categories,
@@ -399,9 +455,10 @@ def build_frontmatter(
         "maintainer_email": "gis@chesco.org",
         "maintainer_link": "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/",
         "maintainer_phone": None,
-        "metadata_modified": epoch_ms_to_date(attrs.get("itemModified")),
-        "modified": epoch_ms_to_date(attrs.get("modified")),
-        "resources": build_resources(dataset_id, name),
+        # The date this ODP record changed; main() keeps the old date when nothing else did
+        "metadata_modified": date.today(),
+        "modified": epoch_ms_to_date(attrs.get("modified") or attrs.get("itemModified")),
+        "resources": build_resources(dataset_id, name, attrs["layer_url"]),
         "schema": "philadelphia",
         "source": "Chester County GIS",
         "tags": tags,
@@ -487,7 +544,9 @@ def main() -> None:
     # ------------------------------------------------------------------
     # Step 2b: Fetch ArcGIS Hub datasets
     # ------------------------------------------------------------------
-    arcgis_datasets = fetch_arcgis_datasets(logger)
+    arcgis_datasets, complete = fetch_arcgis_datasets(logger)
+    if not complete:
+        logger.warning("Some catalog items could not be read; no files will be deleted this run.")
 
     # ------------------------------------------------------------------
     # Step 2c: Apply TEST_MODE truncation
@@ -551,7 +610,9 @@ def main() -> None:
                 logger.error(f"Could not read {filename}: {exc}")
                 continue
 
-            changed_fields = diff_frontmatter(existing_fm, new_fm)
+            if attrs.get("modified") is None and existing_fm.get("modified"):
+                new_fm["modified"] = existing_fm["modified"]  # no edit date from the service
+            changed_fields = [f for f in diff_frontmatter(existing_fm, new_fm) if f != "metadata_modified"]
             if changed_fields:
                 fields_str = ", ".join(changed_fields)
                 if DRY_RUN:
@@ -573,7 +634,7 @@ def main() -> None:
     # Step 4: Loop 2 — Delete removed datasets
     # ------------------------------------------------------------------
     for stem, path in existing_odp_files.items():
-        if TEST_MODE:
+        if TEST_MODE or not complete:
             break  # only a subset was fetched, so absence proves nothing
         if stem not in expected_stems:
             filename = path.name
