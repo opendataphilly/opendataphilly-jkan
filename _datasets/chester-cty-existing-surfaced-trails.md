@@ -8,23 +8,30 @@ maintainer: Chester County GIS
 maintainer_email: gis@chesco.org
 maintainer_link: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/
 maintainer_phone: null
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: '2021-12-16'
-notes: Chester County tax parcels
+notes: 'Surfaced trails as of December 2021.  The definition of a Surfaced Trail is
+  as follows: Any trail that is constructed with improved surface materials (i.e.
+  concrete, asphalt, brick, gravel, cinders, wood, and mulch) and are accessible to
+  the public. Excluded from this designation are existing trail alignments that have
+  a dirt or grass surface.'
 organization: Chester County GIS
 resources:
-- format: CSV
-  name: Existing Surfaced Trails (CSV)
-  url: https://hub.arcgis.com/api/v3/datasets/50a68bfab71c4ac08eafca413816a802_0/downloads/data?format=csv&spatialRefId=4326&where=1%3D1
-- format: GeoJSON
-  name: Existing Surfaced Trails (GeoJSON)
-  url: https://hub.arcgis.com/api/v3/datasets/50a68bfab71c4ac08eafca413816a802_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1
-- format: SHP
-  name: Existing Surfaced Trails (SHP)
-  url: https://hub.arcgis.com/api/v3/datasets/50a68bfab71c4ac08eafca413816a802_0/downloads/data?format=shp&spatialRefId=4326&where=1%3D1
 - format: HTML
   name: Existing Surfaced Trails (Metadata)
   url: https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/50a68bfab71c4ac08eafca413816a802_0/about
+- format: CSV
+  name: Existing Surfaced Trails (CSV)
+  url: https://hub.arcgis.com/api/download/v1/items/50a68bfab71c4ac08eafca413816a802/csv?redirect=true&layers=0
+- format: GeoJSON
+  name: Existing Surfaced Trails (GeoJSON)
+  url: https://hub.arcgis.com/api/download/v1/items/50a68bfab71c4ac08eafca413816a802/geojson?redirect=true&layers=0&spatialRefId=4326
+- format: SHP
+  name: Existing Surfaced Trails (SHP)
+  url: https://hub.arcgis.com/api/download/v1/items/50a68bfab71c4ac08eafca413816a802/shapefile?redirect=true&layers=0
+- format: API
+  name: Existing Surfaced Trails (API)
+  url: https://services.arcgis.com/G4S1dGvn7PIgYd6Y/arcgis/rest/services/Existing_Surfaced_Trails/FeatureServer/0
 schema: philadelphia
 source: Chester County GIS
 tags:
