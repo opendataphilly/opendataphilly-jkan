@@ -24,7 +24,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/0e728b7df59c40d9a8160ee8cb9cbd1c/csv?redirect=true&layers=0
 - format: GeoJSON
   name: 2010 Urbanized Areas Around Chester County PA (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/0e728b7df59c40d9a8160ee8cb9cbd1c/geojson?redirect=true&layers=0
+  url: https://hub.arcgis.com/api/download/v1/items/0e728b7df59c40d9a8160ee8cb9cbd1c/geojson?redirect=true&layers=0&spatialRefId=4326
 - format: SHP
   name: 2010 Urbanized Areas Around Chester County PA (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/0e728b7df59c40d9a8160ee8cb9cbd1c/shapefile?redirect=true&layers=0

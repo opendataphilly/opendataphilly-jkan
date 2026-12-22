@@ -22,7 +22,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/b8c621b0d8b645a7be41695188d826d6/csv?redirect=true&layers=0
 - format: GeoJSON
   name: Police Stations (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/b8c621b0d8b645a7be41695188d826d6/geojson?redirect=true&layers=0
+  url: https://hub.arcgis.com/api/download/v1/items/b8c621b0d8b645a7be41695188d826d6/geojson?redirect=true&layers=0&spatialRefId=4326
 - format: SHP
   name: Police Stations (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/b8c621b0d8b645a7be41695188d826d6/shapefile?redirect=true&layers=0

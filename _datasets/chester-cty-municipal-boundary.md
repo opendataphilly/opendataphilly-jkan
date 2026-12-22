@@ -21,7 +21,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/47617fcb74a14a6c8844a920fe81491c/csv?redirect=true&layers=0
 - format: GeoJSON
   name: Municipal Boundary (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/47617fcb74a14a6c8844a920fe81491c/geojson?redirect=true&layers=0
+  url: https://hub.arcgis.com/api/download/v1/items/47617fcb74a14a6c8844a920fe81491c/geojson?redirect=true&layers=0&spatialRefId=4326
 - format: SHP
   name: Municipal Boundary (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/47617fcb74a14a6c8844a920fe81491c/shapefile?redirect=true&layers=0

@@ -23,7 +23,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/eaa53e43cd0544d19442d57a3762b272/csv?redirect=true&layers=2
 - format: GeoJSON
   name: EMS Response Territory Combined (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/eaa53e43cd0544d19442d57a3762b272/geojson?redirect=true&layers=2
+  url: https://hub.arcgis.com/api/download/v1/items/eaa53e43cd0544d19442d57a3762b272/geojson?redirect=true&layers=2&spatialRefId=4326
 - format: SHP
   name: EMS Response Territory Combined (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/eaa53e43cd0544d19442d57a3762b272/shapefile?redirect=true&layers=2

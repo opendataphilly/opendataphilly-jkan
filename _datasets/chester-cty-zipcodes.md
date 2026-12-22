@@ -22,7 +22,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/98861f4883634b28a2dbe95e41f6deaf/csv?redirect=true&layers=0
 - format: GeoJSON
   name: Zip Codes (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/98861f4883634b28a2dbe95e41f6deaf/geojson?redirect=true&layers=0
+  url: https://hub.arcgis.com/api/download/v1/items/98861f4883634b28a2dbe95e41f6deaf/geojson?redirect=true&layers=0&spatialRefId=4326
 - format: SHP
   name: Zip Codes (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/98861f4883634b28a2dbe95e41f6deaf/shapefile?redirect=true&layers=0

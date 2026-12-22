@@ -26,7 +26,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/c5ad0440c4a2404fab64c8a44abecef2/csv?redirect=true&layers=0
 - format: GeoJSON
   name: Bridges (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/c5ad0440c4a2404fab64c8a44abecef2/geojson?redirect=true&layers=0
+  url: https://hub.arcgis.com/api/download/v1/items/c5ad0440c4a2404fab64c8a44abecef2/geojson?redirect=true&layers=0&spatialRefId=4326
 - format: SHP
   name: Bridges (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/c5ad0440c4a2404fab64c8a44abecef2/shapefile?redirect=true&layers=0

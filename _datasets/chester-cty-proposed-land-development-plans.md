@@ -23,7 +23,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/935df7a97656451aadf235a2b62c8d12/csv?redirect=true&layers=2
 - format: GeoJSON
   name: Proposed Land Development Plans (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/935df7a97656451aadf235a2b62c8d12/geojson?redirect=true&layers=2
+  url: https://hub.arcgis.com/api/download/v1/items/935df7a97656451aadf235a2b62c8d12/geojson?redirect=true&layers=2&spatialRefId=4326
 - format: SHP
   name: Proposed Land Development Plans (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/935df7a97656451aadf235a2b62c8d12/shapefile?redirect=true&layers=2

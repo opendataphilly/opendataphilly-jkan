@@ -22,7 +22,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/5c88d023f9af465e96be8ef2b3486ddd/csv?redirect=true&layers=1
 - format: GeoJSON
   name: Fire Stations (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/5c88d023f9af465e96be8ef2b3486ddd/geojson?redirect=true&layers=1
+  url: https://hub.arcgis.com/api/download/v1/items/5c88d023f9af465e96be8ef2b3486ddd/geojson?redirect=true&layers=1&spatialRefId=4326
 - format: SHP
   name: Fire Stations (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/5c88d023f9af465e96be8ef2b3486ddd/shapefile?redirect=true&layers=1

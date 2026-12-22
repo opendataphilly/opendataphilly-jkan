@@ -22,7 +22,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/beb86449cb744a72a4985cb9fe85ceed/csv?redirect=true&layers=0
 - format: GeoJSON
   name: Hospitals (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/beb86449cb744a72a4985cb9fe85ceed/geojson?redirect=true&layers=0
+  url: https://hub.arcgis.com/api/download/v1/items/beb86449cb744a72a4985cb9fe85ceed/geojson?redirect=true&layers=0&spatialRefId=4326
 - format: SHP
   name: Hospitals (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/beb86449cb744a72a4985cb9fe85ceed/shapefile?redirect=true&layers=0

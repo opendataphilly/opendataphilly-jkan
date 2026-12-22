@@ -21,7 +21,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/ffb0339350ad4a19a10d7e8b6efd5c68/csv?redirect=true&layers=0
 - format: GeoJSON
   name: County Boundary (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/ffb0339350ad4a19a10d7e8b6efd5c68/geojson?redirect=true&layers=0
+  url: https://hub.arcgis.com/api/download/v1/items/ffb0339350ad4a19a10d7e8b6efd5c68/geojson?redirect=true&layers=0&spatialRefId=4326
 - format: SHP
   name: County Boundary (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/ffb0339350ad4a19a10d7e8b6efd5c68/shapefile?redirect=true&layers=0

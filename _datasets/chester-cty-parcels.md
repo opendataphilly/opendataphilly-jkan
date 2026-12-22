@@ -24,7 +24,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/743f6f125f1e41589c0c9841d65a0ade/csv?redirect=true&layers=0
 - format: GeoJSON
   name: Parcels (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/743f6f125f1e41589c0c9841d65a0ade/geojson?redirect=true&layers=0
+  url: https://hub.arcgis.com/api/download/v1/items/743f6f125f1e41589c0c9841d65a0ade/geojson?redirect=true&layers=0&spatialRefId=4326
 - format: SHP
   name: Parcels (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/743f6f125f1e41589c0c9841d65a0ade/shapefile?redirect=true&layers=0

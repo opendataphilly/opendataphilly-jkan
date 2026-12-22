@@ -23,7 +23,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/f6c2dd7c667e43388def5df805574abf/csv?redirect=true&layers=2
 - format: GeoJSON
   name: PSAP Boundary (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/f6c2dd7c667e43388def5df805574abf/geojson?redirect=true&layers=2
+  url: https://hub.arcgis.com/api/download/v1/items/f6c2dd7c667e43388def5df805574abf/geojson?redirect=true&layers=2&spatialRefId=4326
 - format: SHP
   name: PSAP Boundary (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/f6c2dd7c667e43388def5df805574abf/shapefile?redirect=true&layers=2

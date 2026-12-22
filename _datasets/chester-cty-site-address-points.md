@@ -23,7 +23,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/37aa8563d1fb415db286f06198b0140d/csv?redirect=true&layers=0
 - format: GeoJSON
   name: Site Address Points (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/37aa8563d1fb415db286f06198b0140d/geojson?redirect=true&layers=0
+  url: https://hub.arcgis.com/api/download/v1/items/37aa8563d1fb415db286f06198b0140d/geojson?redirect=true&layers=0&spatialRefId=4326
 - format: SHP
   name: Site Address Points (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/37aa8563d1fb415db286f06198b0140d/shapefile?redirect=true&layers=0

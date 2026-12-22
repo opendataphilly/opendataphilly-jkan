@@ -24,7 +24,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/d43c3672eef54e0fa6fbc388ebb2a6ed/csv?redirect=true&layers=0
 - format: GeoJSON
   name: Railroad Lines (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/d43c3672eef54e0fa6fbc388ebb2a6ed/geojson?redirect=true&layers=0
+  url: https://hub.arcgis.com/api/download/v1/items/d43c3672eef54e0fa6fbc388ebb2a6ed/geojson?redirect=true&layers=0&spatialRefId=4326
 - format: SHP
   name: Railroad Lines (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/d43c3672eef54e0fa6fbc388ebb2a6ed/shapefile?redirect=true&layers=0

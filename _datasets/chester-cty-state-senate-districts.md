@@ -22,7 +22,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/27effbf3c74846d1a10caf19ef086b8b/csv?redirect=true&layers=0
 - format: GeoJSON
   name: State Senate Districts (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/27effbf3c74846d1a10caf19ef086b8b/geojson?redirect=true&layers=0
+  url: https://hub.arcgis.com/api/download/v1/items/27effbf3c74846d1a10caf19ef086b8b/geojson?redirect=true&layers=0&spatialRefId=4326
 - format: SHP
   name: State Senate Districts (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/27effbf3c74846d1a10caf19ef086b8b/shapefile?redirect=true&layers=0

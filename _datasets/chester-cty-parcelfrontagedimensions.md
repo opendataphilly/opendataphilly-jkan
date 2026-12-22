@@ -21,7 +21,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/00e4a029de36401187e4fc860c1a8414/csv?redirect=true&layers=0
 - format: GeoJSON
   name: Parcel Frontage Dimensions (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/00e4a029de36401187e4fc860c1a8414/geojson?redirect=true&layers=0
+  url: https://hub.arcgis.com/api/download/v1/items/00e4a029de36401187e4fc860c1a8414/geojson?redirect=true&layers=0&spatialRefId=4326
 - format: SHP
   name: Parcel Frontage Dimensions (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/00e4a029de36401187e4fc860c1a8414/shapefile?redirect=true&layers=0

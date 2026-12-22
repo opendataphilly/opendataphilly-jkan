@@ -23,7 +23,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/cf388b56829c457882ae48e5ff2cb882/csv?redirect=true&layers=3
 - format: GeoJSON
   name: Proposed Subdivision Plans (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/cf388b56829c457882ae48e5ff2cb882/geojson?redirect=true&layers=3
+  url: https://hub.arcgis.com/api/download/v1/items/cf388b56829c457882ae48e5ff2cb882/geojson?redirect=true&layers=3&spatialRefId=4326
 - format: SHP
   name: Proposed Subdivision Plans (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/cf388b56829c457882ae48e5ff2cb882/shapefile?redirect=true&layers=3

@@ -23,7 +23,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/c4844c06f3fb4d5eac75be26a7603780/csv?redirect=true&layers=0
 - format: GeoJSON
   name: Fire Hydrants (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/c4844c06f3fb4d5eac75be26a7603780/geojson?redirect=true&layers=0
+  url: https://hub.arcgis.com/api/download/v1/items/c4844c06f3fb4d5eac75be26a7603780/geojson?redirect=true&layers=0&spatialRefId=4326
 - format: SHP
   name: Fire Hydrants (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/c4844c06f3fb4d5eac75be26a7603780/shapefile?redirect=true&layers=0

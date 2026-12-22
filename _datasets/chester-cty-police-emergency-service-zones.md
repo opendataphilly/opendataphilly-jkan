@@ -22,7 +22,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/10e708d60e8a445da87b83b866cde15a/csv?redirect=true&layers=1
 - format: GeoJSON
   name: Police Emergency Service Zones (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/10e708d60e8a445da87b83b866cde15a/geojson?redirect=true&layers=1
+  url: https://hub.arcgis.com/api/download/v1/items/10e708d60e8a445da87b83b866cde15a/geojson?redirect=true&layers=1&spatialRefId=4326
 - format: SHP
   name: Police Emergency Service Zones (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/10e708d60e8a445da87b83b866cde15a/shapefile?redirect=true&layers=1

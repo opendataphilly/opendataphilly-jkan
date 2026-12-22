@@ -23,7 +23,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/f8cbf11f4dde4c87bc96173596550caa/csv?redirect=true&layers=1
 - format: GeoJSON
   name: Fire ESZ (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/f8cbf11f4dde4c87bc96173596550caa/geojson?redirect=true&layers=1
+  url: https://hub.arcgis.com/api/download/v1/items/f8cbf11f4dde4c87bc96173596550caa/geojson?redirect=true&layers=1&spatialRefId=4326
 - format: SHP
   name: Fire ESZ (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/f8cbf11f4dde4c87bc96173596550caa/shapefile?redirect=true&layers=1

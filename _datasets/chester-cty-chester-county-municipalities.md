@@ -21,7 +21,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/be0c841def474edc8b0ed4a1a688ad4f/csv?redirect=true&layers=0
 - format: GeoJSON
   name: Chester County Municipalities (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/be0c841def474edc8b0ed4a1a688ad4f/geojson?redirect=true&layers=0
+  url: https://hub.arcgis.com/api/download/v1/items/be0c841def474edc8b0ed4a1a688ad4f/geojson?redirect=true&layers=0&spatialRefId=4326
 - format: SHP
   name: Chester County Municipalities (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/be0c841def474edc8b0ed4a1a688ad4f/shapefile?redirect=true&layers=0

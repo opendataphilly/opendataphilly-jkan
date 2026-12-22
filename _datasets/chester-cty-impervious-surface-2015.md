@@ -26,7 +26,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/b7b360cdf009481880cdd6b23705fb5e/csv?redirect=true&layers=0
 - format: GeoJSON
   name: Impervious Surface 2015 (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/b7b360cdf009481880cdd6b23705fb5e/geojson?redirect=true&layers=0
+  url: https://hub.arcgis.com/api/download/v1/items/b7b360cdf009481880cdd6b23705fb5e/geojson?redirect=true&layers=0&spatialRefId=4326
 - format: SHP
   name: Impervious Surface 2015 (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/b7b360cdf009481880cdd6b23705fb5e/shapefile?redirect=true&layers=0

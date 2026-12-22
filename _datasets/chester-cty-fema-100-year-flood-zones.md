@@ -22,7 +22,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/053eb2545cff4487b515602cb6b289cf/csv?redirect=true&layers=0
 - format: GeoJSON
   name: FEMA 100 Year Flood Zones (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/053eb2545cff4487b515602cb6b289cf/geojson?redirect=true&layers=0
+  url: https://hub.arcgis.com/api/download/v1/items/053eb2545cff4487b515602cb6b289cf/geojson?redirect=true&layers=0&spatialRefId=4326
 - format: SHP
   name: FEMA 100 Year Flood Zones (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/053eb2545cff4487b515602cb6b289cf/shapefile?redirect=true&layers=0

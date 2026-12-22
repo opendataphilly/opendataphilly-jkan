@@ -22,7 +22,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/b3a0ba255a7f4fce883621583eca4cdb/csv?redirect=true&layers=1
 - format: GeoJSON
   name: Ambulance Stations (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/b3a0ba255a7f4fce883621583eca4cdb/geojson?redirect=true&layers=1
+  url: https://hub.arcgis.com/api/download/v1/items/b3a0ba255a7f4fce883621583eca4cdb/geojson?redirect=true&layers=1&spatialRefId=4326
 - format: SHP
   name: Ambulance Stations (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/b3a0ba255a7f4fce883621583eca4cdb/shapefile?redirect=true&layers=1

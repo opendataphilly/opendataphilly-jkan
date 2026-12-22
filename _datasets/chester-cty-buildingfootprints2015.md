@@ -24,7 +24,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/feddb705ee2b4a848ad76a2ae8ab7a81/csv?redirect=true&layers=0
 - format: GeoJSON
   name: Building Footprints 2015 (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/feddb705ee2b4a848ad76a2ae8ab7a81/geojson?redirect=true&layers=0
+  url: https://hub.arcgis.com/api/download/v1/items/feddb705ee2b4a848ad76a2ae8ab7a81/geojson?redirect=true&layers=0&spatialRefId=4326
 - format: SHP
   name: Building Footprints 2015 (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/feddb705ee2b4a848ad76a2ae8ab7a81/shapefile?redirect=true&layers=0

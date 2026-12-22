@@ -22,7 +22,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/60e0672bfaa34ab599cbff96bd85ffcb/csv?redirect=true&layers=0
 - format: GeoJSON
   name: Municipal Recreation (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/60e0672bfaa34ab599cbff96bd85ffcb/geojson?redirect=true&layers=0
+  url: https://hub.arcgis.com/api/download/v1/items/60e0672bfaa34ab599cbff96bd85ffcb/geojson?redirect=true&layers=0&spatialRefId=4326
 - format: SHP
   name: Municipal Recreation (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/60e0672bfaa34ab599cbff96bd85ffcb/shapefile?redirect=true&layers=0

@@ -21,7 +21,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/632b39f3682f471ba864e6f6a382c2d0/csv?redirect=true&layers=0
 - format: GeoJSON
   name: District Court Locations (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/632b39f3682f471ba864e6f6a382c2d0/geojson?redirect=true&layers=0
+  url: https://hub.arcgis.com/api/download/v1/items/632b39f3682f471ba864e6f6a382c2d0/geojson?redirect=true&layers=0&spatialRefId=4326
 - format: SHP
   name: District Court Locations (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/632b39f3682f471ba864e6f6a382c2d0/shapefile?redirect=true&layers=0

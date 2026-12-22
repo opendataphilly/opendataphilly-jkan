@@ -22,7 +22,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/385e151292ce4821b65bd16e55063ccc/csv?redirect=true&layers=0
 - format: GeoJSON
   name: US Congressional Districts (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/385e151292ce4821b65bd16e55063ccc/geojson?redirect=true&layers=0
+  url: https://hub.arcgis.com/api/download/v1/items/385e151292ce4821b65bd16e55063ccc/geojson?redirect=true&layers=0&spatialRefId=4326
 - format: SHP
   name: US Congressional Districts (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/385e151292ce4821b65bd16e55063ccc/shapefile?redirect=true&layers=0

@@ -21,7 +21,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/632b39f3682f471ba864e6f6a382c2d0/csv?redirect=true&layers=2
 - format: GeoJSON
   name: Magisterial Districts as of Dec. 1, 2022 (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/632b39f3682f471ba864e6f6a382c2d0/geojson?redirect=true&layers=2
+  url: https://hub.arcgis.com/api/download/v1/items/632b39f3682f471ba864e6f6a382c2d0/geojson?redirect=true&layers=2&spatialRefId=4326
 - format: SHP
   name: Magisterial Districts as of Dec. 1, 2022 (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/632b39f3682f471ba864e6f6a382c2d0/shapefile?redirect=true&layers=2

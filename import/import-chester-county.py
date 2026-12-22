@@ -209,18 +209,43 @@ def epoch_ms_to_date(epoch_ms) -> str | None:
 # Step 2a: Enumerate existing Chester County ODP files
 # ---------------------------------------------------------------------------
 
-def get_existing_odp_files(repo_path: str, md_base_name: str) -> dict[str, Path]:
+def get_existing_odp_files(repo_path: str, md_base_name: str, logger: logging.Logger) -> dict[str, Path]:
     """
-    Return a dict mapping filename stem -> Path for all .md files in
-    _datasets/ whose name starts with md_base_name.
+    Return a dict mapping ArcGIS dataset id ("<item>_<layer>") -> Path for the
+    Chester County files in _datasets/. The id is read from the file's Metadata
+    link, so a file stays matched to its dataset when the title changes upstream.
     """
-    datasets_dir = Path(repo_path) / "_datasets"
     result: dict[str, Path] = {}
-    if not datasets_dir.is_dir():
-        return result
-    for p in datasets_dir.glob(f"{md_base_name}*.md"):
-        result[p.stem] = p
+    for p in sorted((Path(repo_path) / "_datasets").glob(f"{md_base_name}*.md")):
+        dataset_id = dataset_id_in(p.read_text(encoding="utf-8"))
+        if not dataset_id:
+            logger.warning(f"{p.name}: no Hub Metadata link, so it is left alone")
+        elif dataset_id in result:
+            logger.warning(f"{p.name}: same dataset as {result[dataset_id].name}, so it is left alone")
+        else:
+            result[dataset_id] = p
     return result
+
+
+def dataset_id_in(text: str) -> str | None:
+    """The "<item>_<layer>" id in a file's Hub Metadata link, if any."""
+    m = re.search(re.escape(ARCGIS_HUB_BASE_URL) + r"([0-9a-f]{32}_\d+)/about", text)
+    return m.group(1) if m else None
+
+
+def choose_stem(dataset_id: str, name: str, existing: dict[str, Path], taken: set[str]) -> str | None:
+    """
+    The filename stem for a dataset: its existing file's, whatever the title is now;
+    otherwise the slugged name, with the layer number added if another file has that
+    name. None if both are taken.
+    """
+    if dataset_id in existing:
+        return existing[dataset_id].stem
+    base = f"{MD_BASE_NAME}{slugify(name)}"
+    for stem in (base, f"{base}-{dataset_id.rsplit('_', 1)[1]}"):
+        if stem not in taken:
+            return stem
+    return None
 
 
 # ---------------------------------------------------------------------------
@@ -244,7 +269,10 @@ def service_layers(service_url: str, logger: logging.Logger) -> list[dict]:
     if re.search(r"/\d+$", url):
         return [fetch_json(f"{url}?f=json", logger)]
     service = fetch_json(f"{url}?f=json", logger)
-    return [fetch_json(f"{url}/{layer['id']}?f=json", logger) for layer in service.get("layers", [])]
+    if not service.get("layers"):
+        # Counted as unreadable, so the run deletes nothing on a bad answer
+        raise ValueError(f"service lists no layers: {url}")
+    return [fetch_json(f"{url}/{layer['id']}?f=json", logger) for layer in service["layers"]]
 
 
 def layer_url(service_url: str, layer_id: int) -> str:
@@ -270,6 +298,7 @@ def fetch_arcgis_datasets(logger: logging.Logger) -> tuple[dict[str, dict], bool
     complete = True
     url = ARCGIS_SEARCH_URL + "?" + urlencode({"filter": "type='Feature Service'", "limit": 100})
     items = []
+    matched = None
     while url:
         try:
             body = fetch_json(url, logger)
@@ -277,8 +306,12 @@ def fetch_arcgis_datasets(logger: logging.Logger) -> tuple[dict[str, dict], bool
             logger.error(f"ArcGIS search endpoint failed: {exc}. Aborting run.")
             sys.exit(1)
         items += body.get("features", [])
-        logger.info(f"Fetched {len(items)} of {body.get('numberMatched')} catalog items")
+        matched = body.get("numberMatched")
+        logger.info(f"Fetched {len(items)} of {matched} catalog items")
         url = next((link["href"] for link in body.get("links", []) if link.get("rel") == "next"), None)
+    if not isinstance(matched, int) or len(items) < matched:
+        logger.error(f"Search returned {len(items)} of {matched} catalog items")
+        complete = False
 
     for item in items:
         props = item["properties"]
@@ -395,7 +428,8 @@ def build_resources(dataset_id: str, dataset_name: str, layer_url: str) -> list[
         },
         {
             "name": f"{dataset_name} (GeoJSON)",
-            "url": base_download.format(fmt="geojson"),
+            # GeoJSON should be WGS 84; without this some layers come in State Plane feet
+            "url": base_download.format(fmt="geojson") + "&spatialRefId=4326",
             "format": "GeoJSON",
         },
         {
@@ -501,24 +535,6 @@ def read_md_frontmatter(path: Path) -> dict:
 
 
 # ---------------------------------------------------------------------------
-# Slug collision guard
-# ---------------------------------------------------------------------------
-
-def is_collision(filename: str, existing_odp_files: dict[str, Path], repo_path: str) -> bool:
-    """
-    Return True if the target filename exists in _datasets/ but does NOT
-    start with MD_BASE_NAME (i.e., it belongs to a different publisher).
-    """
-    stem = Path(filename).stem
-    datasets_dir = Path(repo_path) / "_datasets"
-    candidate = datasets_dir / filename
-    if not candidate.exists():
-        return False
-    # File exists; check if it's already a Chester County file
-    return stem not in existing_odp_files
-
-
-# ---------------------------------------------------------------------------
 # Main
 # ---------------------------------------------------------------------------
 
@@ -536,7 +552,7 @@ def main() -> None:
     # ------------------------------------------------------------------
     # Step 2a: Enumerate existing Chester County ODP files
     # ------------------------------------------------------------------
-    existing_odp_files = get_existing_odp_files(REPO_PATH, MD_BASE_NAME)
+    existing_odp_files = get_existing_odp_files(REPO_PATH, MD_BASE_NAME, logger)
     logger.info(
         f"Found {len(existing_odp_files)} existing ODP files with prefix \"{MD_BASE_NAME}\""
     )
@@ -560,37 +576,30 @@ def main() -> None:
     # ------------------------------------------------------------------
     counts = {"added": 0, "updated": 0, "deleted": 0}
 
-    # Build a set of expected filename stems from the current ArcGIS results
-    # (used later in Loop 2 to detect removals)
-    expected_stems: set[str] = set()
-
     datasets_dir = Path(REPO_PATH) / "_datasets"
+    # Every filename in _datasets/ (any publisher), plus those claimed during this run
+    taken = {p.stem for p in datasets_dir.glob("*.md")}
 
     for dataset_id, attrs in arcgis_datasets.items():
         name = attrs.get("name", "")
         slug = slugify(name)
-        filename = f"{MD_BASE_NAME}{slug}.md"
-        stem = f"{MD_BASE_NAME}{slug}"
-        expected_stems.add(stem)
-        # logger.info(f"{filename}: owner = {attrs.get('owner')}")
 
         # Exclusion list
         if slug in EXCLUDED_SLUGS:
-            logger.info(f"SKIP {filename} (in EXCLUDED_SLUGS)")
+            logger.info(f"SKIP {name} (in EXCLUDED_SLUGS)")
             continue
 
-        # Slug collision guard
-        if is_collision(filename, existing_odp_files, REPO_PATH):
-            logger.error(
-                f"Slug collision: {filename} already exists and does not belong to "
-                f"Chester County. Skipping dataset \"{name}\" ({dataset_id})."
-            )
+        stem = choose_stem(dataset_id, name, existing_odp_files, taken)
+        if stem is None:
+            logger.error(f"No free filename for \"{name}\" ({dataset_id}); skipping it.")
             continue
+        taken.add(stem)
+        filename = f"{stem}.md"
 
         new_fm = build_frontmatter(dataset_id, attrs, filename, logger)
         target_path = datasets_dir / filename
 
-        if stem not in existing_odp_files:
+        if dataset_id not in existing_odp_files:
             # New dataset
             if DRY_RUN:
                 logger.warning(f"DRY RUN — would ADD {filename} (no file written)")
@@ -605,7 +614,7 @@ def main() -> None:
         else:
             # Existing dataset — compare fields
             try:
-                existing_fm = read_md_frontmatter(existing_odp_files[stem])
+                existing_fm = read_md_frontmatter(existing_odp_files[dataset_id])
             except OSError as exc:
                 logger.error(f"Could not read {filename}: {exc}")
                 continue
@@ -633,10 +642,10 @@ def main() -> None:
     # ------------------------------------------------------------------
     # Step 4: Loop 2 — Delete removed datasets
     # ------------------------------------------------------------------
-    for stem, path in existing_odp_files.items():
+    for dataset_id, path in existing_odp_files.items():
         if TEST_MODE or not complete:
             break  # only a subset was fetched, so absence proves nothing
-        if stem not in expected_stems:
+        if dataset_id not in arcgis_datasets:
             filename = path.name
             if DRY_RUN:
                 logger.warning(f"DRY RUN — would DELETE {filename} (no file deleted)")

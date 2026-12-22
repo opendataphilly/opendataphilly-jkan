@@ -22,7 +22,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/27e6abbc8e7d4c249da815c477393e39/csv?redirect=true&layers=0
 - format: GeoJSON
   name: State House Districts (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/27e6abbc8e7d4c249da815c477393e39/geojson?redirect=true&layers=0
+  url: https://hub.arcgis.com/api/download/v1/items/27e6abbc8e7d4c249da815c477393e39/geojson?redirect=true&layers=0&spatialRefId=4326
 - format: SHP
   name: State House Districts (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/27e6abbc8e7d4c249da815c477393e39/shapefile?redirect=true&layers=0

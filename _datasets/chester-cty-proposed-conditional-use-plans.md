@@ -22,7 +22,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/f76ce5e8663f4f2a881c4de03cb24499/csv?redirect=true&layers=4
 - format: GeoJSON
   name: Proposed Conditional Use Plans (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/f76ce5e8663f4f2a881c4de03cb24499/geojson?redirect=true&layers=4
+  url: https://hub.arcgis.com/api/download/v1/items/f76ce5e8663f4f2a881c4de03cb24499/geojson?redirect=true&layers=4&spatialRefId=4326
 - format: SHP
   name: Proposed Conditional Use Plans (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/f76ce5e8663f4f2a881c4de03cb24499/shapefile?redirect=true&layers=4

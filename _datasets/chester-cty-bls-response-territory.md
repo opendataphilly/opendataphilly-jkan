@@ -23,7 +23,7 @@ resources:
   url: https://hub.arcgis.com/api/download/v1/items/eaa53e43cd0544d19442d57a3762b272/csv?redirect=true&layers=0
 - format: GeoJSON
   name: BLS Response Territory (GeoJSON)
-  url: https://hub.arcgis.com/api/download/v1/items/eaa53e43cd0544d19442d57a3762b272/geojson?redirect=true&layers=0
+  url: https://hub.arcgis.com/api/download/v1/items/eaa53e43cd0544d19442d57a3762b272/geojson?redirect=true&layers=0&spatialRefId=4326
 - format: SHP
   name: BLS Response Territory (SHP)
   url: https://hub.arcgis.com/api/download/v1/items/eaa53e43cd0544d19442d57a3762b272/shapefile?redirect=true&layers=0
