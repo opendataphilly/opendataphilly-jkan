@@ -17,14 +17,18 @@ notes: "Campaign finance reports from 2019 to the present: The tables below show
   \ to understand how we compiled the data and dashboard. \r\n\r\nIf you want to use\
   \ the raw, unfiltered data, please visit the [searchable database](https://apps.phila.gov/search/all).\
   \ Filers can submit reports on via the [campaign finance filing system](https://apps.phila.gov/auth)."
-metadata_modified: 2026-12-20
-modified: R/P1M
+metadata_modified: 2026-12-21
+modified: R/P1D
 organization: City of Philadelphia
 resources:
 - description: ''
   format: HTML
   name: Campaign Finance Dashboard
   url: https://www.phila.gov/cf-dashboard
+- description: Application to search filed reports
+  format: HTML
+  name: Campaign Finance Reports (Application)
+  url: https://apps.phila.gov/search/report
 - description: ''
   format: HTML
   group: 'All Transactions'
@@ -205,6 +209,11 @@ resources:
   group: 'Contributions'
   name: CF Contributions - 2019 to present (API)
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#campfin_contributions
+- description: Application to search contributions
+  format: HTML
+  group: 'Contributions'
+  name: CF Contributions (Application)
+  url: https://apps.phila.gov/search/contributions
 - description: ''
   format: HTML
   group: 'Expenditures'
@@ -295,6 +304,11 @@ resources:
   group: 'Expenditures'
   name: CF Expenditures - 2019 to present (API)
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#campfin_expenditures
+- description: Application to search expenditures
+  format: HTML
+  group: 'Expenditures'
+  name: CF Expenditures (Application)
+  url: https://apps.phila.gov/search/expeditures
 - description: ''
   format: HTML
   group: 'Unpaid Debts'
@@ -355,14 +369,19 @@ resources:
   group: 'Summary'
   name: CF Summary - 2019 to present (API)
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#campfin_summary
+- description: Application to download 2006-2018 records
+  format: HTML
+  group: 'Prior to 2019'
+  name: Campaign Finance Reports 2006-2018 (Application)
+  url: https://apps.phila.gov/search/old-reports
 - description: Metadata about the Zipfile stored in GitHub
   format: HTML
-  group: '2005-2012 Records'
+  group: 'Prior to 2019'
   name: 2005-2012 Campaign Finance Records (Metadata)
   url: https://github.com/CityOfPhiladelphia/phl-campaign-finance-data/blob/master/README.md
 - description: ''
   format: TXT
-  group: '2005-2012 Records'
+  group: 'Prior to 2019'
   name: 2005 - 2012 Campaign Finance Records (zip file)
   url: https://github.com/CityOfPhiladelphia/phl-campaign-finance-data/blob/master/data.zip
 schema: philadelphia
