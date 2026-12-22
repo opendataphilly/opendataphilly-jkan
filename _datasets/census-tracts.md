@@ -31,17 +31,12 @@ resources:
   format: CSV
   group: '2020'
   name: Census Tracts - 2020 (CSV)
-  url: https://opendata-downloads.s3.amazonaws.com/census_tracts_2020.csv
-- description: ''
-  format: SHP
-  group: '2020'
-  name: Census Tracts - 2020 (SHP)
-  url: https://opendata-downloads.s3.amazonaws.com/census_tracts_2020.shp.zip
+  url: https://opendata-downloads.citygeo.phila.city/census_tracts_2020.csv
 - description: ''
   format: GeoJSON
   group: '2020'
   name: Census Tracts - 2020 (GeoJSON, gzip)
-  url: https://opendata-downloads.s3.amazonaws.com/census_tracts_2020.geojson.gz
+  url: https://opendata-downloads.citygeo.phila.city/census_tracts_2020.geojson.gz
 - description: ''
   format: API
   group: '2020'
@@ -56,17 +51,12 @@ resources:
   format: CSV
   group: '2010'
   name: Census Tracts - 2010 (CSV)
-  url: https://opendata-downloads.s3.amazonaws.com/census_tracts_2010.csv
-- description: ''
-  format: SHP
-  group: '2010'
-  name: Census Tracts - 2010 (SHP)
-  url: https://opendata-downloads.s3.amazonaws.com/census_tracts_2010.shp.zip
+  url: https://opendata-downloads.citygeo.phila.city/census_tracts_2010.csv
 - description: ''
   format: GeoJSON
   group: '2010'
   name: Census Tracts - 2010 (GeoJSON, gzip)
-  url: https://opendata-downloads.s3.amazonaws.com/census_tracts_2010.geojson.gz
+  url: https://opendata-downloads.citygeo.phila.city/census_tracts_2010.geojson.gz
 - description: ''
   format: API
   group: '2010'
