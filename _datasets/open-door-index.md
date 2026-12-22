@@ -3,7 +3,7 @@ area_of_interest: City of Philadelphia
 category:
 - Elections / Politics
 created: 2026-11-25
-license: Creative Commons 4.0
+license: Creative Commons CC BY 4.0
 maintainer: Nico Meyering
 maintainer_email: meyeringn@gmail.com
 maintainer_link: https://meyeringn.github.io/open-door-index/
@@ -20,20 +20,20 @@ metadata_modified: 2026-12-22
 modified: 2026-12-11
 organization: Philly Civic Data Commons
 resources:
+- description: What each column means.
+  format: HTML
+  name: Data Dictionary (Metadata)
+  url: https://github.com/meyeringn/philly-civic-data/blob/main/DATA_DICTIONARY.md
 - description: One row per public body per practice.
   format: CSV
   name: Open Door Index Findings (CSV)
   url: https://raw.githubusercontent.com/meyeringn/philly-civic-data/main/data/open-door-index/findings.csv
-- description: What each column means.
-  format: HTML
-  name: Data Dictionary
-  url: https://github.com/meyeringn/philly-civic-data/blob/main/DATA_DICTIONARY.md
 - description: The scorecard as a web page.
   format: HTML
-  name: Open Door Index
+  name: Open Door Index (Application)
   url: https://meyeringn.github.io/open-door-index/
 schema: philadelphia
-source: https://meyeringn.github.io/open-door-index/
+source: null
 tags:
 - public meetings
 - accessibility
