@@ -117,7 +117,7 @@ out4 = sync.sync_text(src4, "P", [("2007", "https://c/7/collection.json", [("Par
                       "2026-12-20", unmatched=miss)[0]
 res = yaml.safe_load(out4.split("---")[1])["resources"]
 assert [(r["name"], str(r.get("group"))) for r in res] == [
-    ("P 2007 (CSV)", "Permits 2007"), ("P - 2007 (Parquet)", "Permits 2007"),
+    ("P 2007 (CSV)", "Permits 2007"), ("P 2007 (Parquet)", "Permits 2007"),
     ("Contractors (CSV)", "Permit Contractors"), ("P - No year (Parquet)", "No year")], res
 assert miss == ["No year"], miss
 
@@ -135,5 +135,54 @@ assert [str(r["group"]) for r in res if r["format"] == "Parquet"] == fema and no
 
 assert sync.derive_label("PPR Program Districts", "ppr_program_districts_2023", "Parks and Recreation Program Districts (2023)") == "2023"
 assert mg("2019 to 2023", ["2020-2024", "2019-2023", "2018-2022"]) == "2019-2023"
+
+# no groups in the file: each collection sits after the City files on its topic and borrows their name
+src7 = "---\ntitle: Complaints Against Police\nmetadata_modified: 2026-01-01\nresources:\n" + "".join(
+    f"- format: {f}\n  name: {n} ({f})\n  url: https://e/{i}\n" for i, (n, f) in enumerate(
+        [("Complaints Against Police", "CSV"), ("Complaints Against Police", "API"),
+         ("CAP Findings", "CSV"), ("CAP Findings", "Metadata"), ("CAP History", "CSV")])) + "schema: philadelphia\n---\n"
+ents7 = [(lbl, f"https://c/{i}/collection.json", [("Parquet", f"https://c/{i}.parquet")])
+         for i, lbl in enumerate(["Findings", "History", None])]
+out7 = sync.sync_text(src7, "Complaints Against Police", ents7, "2026-12-22")[0]
+res = yaml.safe_load(out7.split("---")[1])["resources"]
+assert [r["name"] for r in res] == [
+    "Complaints Against Police (CSV)", "Complaints Against Police (API)", "Complaints Against Police (Parquet)",
+    "CAP Findings (CSV)", "CAP Findings (Metadata)", "CAP Findings (Parquet)",
+    "CAP History (CSV)", "CAP History (Parquet)"], res
+assert sync.sync_text(out7, "Complaints Against Police", ents7, "2027-01-01")[0] == out7
+assert not sync.is_data_name({"format": "HTML", "name": "Land Bank Projects and Properties Metadata (HTML)"})
+assert not sync.is_data_name({"format": "CSV", "name": "Democratic 2015 Primary CSV"})
+assert sync.is_data_name({"format": "CSV", "name": " Population Metrics by Census Tract (CSV) "})
+
+# borrowed City names keep what the file is, and a space before the format
+city = [("2020", "2020 Aerial Imagery (SHP)", 2020)]
+assert sync.city_name("2020 tile index", "2020", "PMTiles", city, "Aerial Photography") is None
+assert sync.city_name("2020", "2020", "PMTiles", city, "Aerial Photography") == "2020 Aerial Imagery (PMTiles)"
+assert sync.city_name("2024", "2024", "Parquet", [("2024", "2024 V Inv.(CSV)", 2024)], "V") == "2024 V Inv. (Parquet)"
+
+# an undated group: yearly files sit after that year's resources, or after the next newer year's
+assert sync.name_year("CF Contributions - 2024 (CSV)") == 2024
+assert sync.name_year("CF Contributions - 2019 to present (API)") is None
+assert sync.name_year("2005 - 2012 Campaign Finance Records (zip file)") is None
+src6 = "---\ntitle: C\nmetadata_modified: 2026-01-01\nresources:\n" + "".join(
+    f"- format: CSV\n  group: All Transactions\n  name: CF All Transactions - {y} (CSV)\n  url: https://e/{y}.csv\n"
+    for y in ("2026", "2025", "2024", "2019 to present")) + \
+    "- format: HTML\n  group: Prior to 2019\n  name: Old reports (HTML)\n  url: https://e/o\nschema: philadelphia\n---\n"
+col6 = {"id": "campfin_transactions", "assets": {f"campfin_transactions-{y}": {
+    "type": "application/vnd.apache.parquet", "href": f"year={y}/t.parquet"} for y in ("2029", "2027", "2026", "2025", "2023", "2018")}}
+D = sync.datetime.date
+assert [p for _, _, p in sync.collection_assets("https://c/t/collection.json", col6, D(2026, 9, 1))][0] == "2026"
+assets6 = sync.collection_assets("https://c/t/collection.json", col6, D(2026, 12, 22))
+assert [p for _, _, p in assets6] == ["2027", "2026", "2025", "2023", "2018"], assets6  # 2029 is > a quarter ahead
+out6 = sync.sync_text(src6, "C", [("Finance: All transactions", "https://c/t/collection.json", assets6)], "2026-12-22")[0]
+res = yaml.safe_load(out6.split("---")[1])["resources"]
+assert [(r["name"], r["group"]) for r in res] == [
+    ("CF All Transactions - 2027 (Parquet)", "All Transactions"),  # no newer City year: top of the group
+    ("CF All Transactions - 2026 (CSV)", "All Transactions"), ("CF All Transactions - 2026 (Parquet)", "All Transactions"),
+    ("CF All Transactions - 2025 (CSV)", "All Transactions"), ("CF All Transactions - 2025 (Parquet)", "All Transactions"),
+    ("CF All Transactions - 2024 (CSV)", "All Transactions"), ("CF All Transactions - 2023 (Parquet)", "All Transactions"),
+    ("CF All Transactions - 2019 to present (CSV)", "All Transactions"),
+    ("Old reports (HTML)", "Prior to 2019"), ("CF All Transactions - 2018 (Parquet)", "Prior to 2019")], res
+assert sync.sync_text(out6, "C", [("Finance: All transactions", "https://c/t/collection.json", assets6)], "2027-01-01")[0] == out6
 
 print("self-check ok")

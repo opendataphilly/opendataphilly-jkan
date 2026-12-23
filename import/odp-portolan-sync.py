@@ -40,6 +40,8 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 ODP_DATASET_RE = re.compile(r"opendataphilly\.org/datasets/([^/?#]+)")
 YEAR_RE = re.compile(r"_((?:18|19|20)\d{2})$")
 TOP_LEVEL_KEY_RE = re.compile(r"^[A-Za-z_]+:")
+# A year partition starting further ahead than this is a typo in the source data (e.g. 2029 in 2026)
+FUTURE_GRACE = datetime.timedelta(days=92)
 DESCRIPTIONS = {
     "GeoParquet": "Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative",
     "Parquet": "Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative",
@@ -73,7 +75,7 @@ def odp_slugs(collection):
             for m in [ODP_DATASET_RE.search(l.get("href", ""))] if m]
 
 
-def collection_assets(collection_url, collection):
+def collection_assets(collection_url, collection, today=None):
     """
     Return [(format, absolute_url, part)] for the current Parquet and PMTiles files.
     part is None, or the partition label ("2026", "No year") of a Hive-partitioned
@@ -81,6 +83,7 @@ def collection_assets(collection_url, collection):
     the tiles go with the newest part because Portolan tiles only the newest year.
     """
     cid = collection["id"]
+    today = today or datetime.date.today()
     fmt = "GeoParquet" if collection.get("geoparquet:geometry_type") or \
         collection.get("table:primary_geometry") else "Parquet"
     parquet, parts, tiles = [], [], []
@@ -91,6 +94,9 @@ def collection_assets(collection_url, collection):
                 parquet.append((fmt, href, None))
             elif key.startswith(cid + "-"):
                 value = key[len(cid) + 1:]
+                if re.fullmatch(r"\d{4}", value) and datetime.date(int(value), 1, 1) > today + FUTURE_GRACE:
+                    print(f"SKIP {cid} year={value}: more than a quarter ahead of {today}")
+                    continue
                 parts.append((fmt, href, "No year" if value == "__HIVE_DEFAULT_PARTITION__" else value))
         elif asset.get("type") == "application/vnd.pmtiles":
             tiles.append(("PMTiles", href, None))
@@ -144,7 +150,7 @@ def group_key(label):
     if m := re.search(r"\b(\d{4})\s*(?:-|to)\s*(\d{4})\b", text):
         lo, hi = int(m.group(1)), int(m.group(2))
         test, text = (lambda y: lo <= y <= hi), text.replace(m.group(0), " ")
-    elif m := re.search(r"\bbefore\s+(\d{4})\b", text):
+    elif m := re.search(r"\b(?:before|prior\s+to)\s+(\d{4})\b", text):
         y0 = int(m.group(1))
         test, text = (lambda y: y < y0), text.replace(m.group(0), " ")
     elif m := re.search(r"\b(\d{4})\s+and\s+before\b", text):
@@ -159,6 +165,57 @@ def group_key(label):
         test = None
     words = {w[:-1] if len(w) > 3 and w.endswith("s") else w for w in re.findall(r"[a-z0-9]+", text)}
     return test, words - GROUP_STOPWORDS
+
+
+def name_year(name):
+    """The one year a resource name is for: "CF Contributions - 2024 (CSV)" -> 2024; ranges and none -> None."""
+    text = re.sub(r"\b\d{4}\s*(?:-|to)\s*(?:\d{4}|present)\b", " ", str(name or ""), flags=re.I)
+    years = set(re.findall(r"\b(?:1[89]|20)\d\d\b", text))
+    return int(years.pop()) if len(years) == 1 else None
+
+
+def city_name(label, group, fmt, city, title=""):
+    """
+    Name a yearly file after the City's files on the same topic, so "Finance: All transactions - 2018"
+    becomes "CF All Transactions - 2018 (Parquet)". The topic is the file's own group or any group
+    sharing the label's words; that year's City file is preferred. None when nothing fits.
+    """
+    year = name_year(label)
+    if not year:
+        return None
+    lwords = group_key(label)[1]
+    pool = [(n, y) for g, n, y in city if g == group or lwords and (gw := group_key(g)[1])
+            and (gw <= lwords or lwords <= gw)]
+    if not pool:
+        return None
+    n, y = next(((n, y) for n, y in pool if y == year), pool[0])
+    if lwords - group_key(title)[1] - group_key(n)[1]:  # the City name would drop what the file is ("tile index")
+        return None
+    return re.sub(rf"\b{y}\b", str(year), base_name(n), count=1) + f" ({fmt})"
+
+
+def base_name(name):
+    """A resource name without its trailing "(format)"."""
+    return name[:name.rfind("(")].rstrip() if name.endswith(")") and "(" in name else name
+
+
+def is_data_name(d):
+    """A City data file named "<topic> (<its format>)", so its name can lend its topic to a Portolan file."""
+    fmt = str(d.get("format") or "")
+    return fmt.lower() not in ("", "html", "metadata") and \
+        str(d.get("name") or "").strip().lower().endswith(f"({fmt.lower()})")
+
+
+def related(label, title, names):
+    """
+    Indexes of City resources on the same topic as a Portolan file that has no City group to join:
+    "Findings" -> "CAP Findings (CSV)"; no label -> resources named after the dataset ("<title> (CSV)").
+    names holds None for resources that are not the City's.
+    """
+    if not label:
+        return [i for i, n in enumerate(names) if n and base_name(n).lower() == title.lower()]
+    lwords = group_key(label)[1]
+    return [i for i, n in enumerate(names) if n and lwords and lwords <= group_key(base_name(n))[1]]
 
 
 def match_group(label, existing):
@@ -276,16 +333,40 @@ def sync_text(text, title, entries, today, prune=False, unmatched=None):
         rest = c if len(c) == 1 else [x for x in c if x not in claimed]
         resolved[g] = rest[0] if len(rest) == 1 else None
 
+    # City files named "<topic> - <year> (<format>)" that yearly Portolan files can borrow names from
+    city = [(str(d.get("group")), str(d["name"]).strip(), name_year(d["name"])) for d in map(parse_block, kept)
+            if not d.get("portolan") and is_data_name(d)]
+    city = [c for c in city if c[2]]
+
     for group, collection_url, assets in entries:
-        new = []
         for fmt, url, *part in assets:
             g = " - ".join(x for x in (group, *part) if x) or None
-            name = f"{title} - {g} ({fmt})" if g else f"{title} ({fmt})"
+            name = city_name(g, resolved.get(g), fmt, city, title) if g else None
+            name = name or (f"{title} - {g} ({fmt})" if g else f"{title} ({fmt})")
             if g in resolved:
                 if resolved[g] is None and unmatched is not None and g not in unmatched:
                     unmatched.append(g)
                 g = resolved[g] or g
             at = max((i for i, x in enumerate(groups) if g and x == g), default=len(kept) - 1) + 1
+            label = " - ".join(x for x in (group, *part) if x)
+            if g not in existing and name_year(label) is None:  # no City group: sit with the City files on its topic
+                parsed = [parse_block(b) for b in kept]
+                rel = related(label, title, [None if d.get("portolan") else d.get("name") and str(d["name"]) for d in parsed])
+                if rel:
+                    at = max(rel + [i for i, d in enumerate(parsed) if d.get("portolan") == collection_url]) + 1
+                    # borrow the name only from a data file named "<topic> (<its format>)"
+                    src = [str(parsed[i]["name"]).strip() for i in rel if is_data_name(parsed[i])]
+                    if label and src:
+                        name = f"{base_name(src[0])} ({fmt})"
+            year = name_year(name)
+            if g and year and group_key(g)[0] is None:  # undated group: sit with that year's resources
+                dated = [(i, name_year(parse_block(kept[i]).get("name"))) for i, x in enumerate(groups) if x == g]
+                spot = [i for i, y in dated if y == year] or [i for i, y in dated if y and y > year]
+                older = [i for i, y in dated if y and y < year]
+                if spot:
+                    at = spot[-1] + 1
+                elif older:  # newer than every City year: lead the dated files
+                    at = older[0]
             kept[at:at] = [build_block(nl, fmt, url, name, collection_url, g, indent)]
             groups[at:at] = [g]
 
@@ -301,11 +382,11 @@ def sync_text(text, title, entries, today, prune=False, unmatched=None):
 
 # --- main ------------------------------------------------------------------
 
-def collect(catalog_url):
+def collect(catalog_url, today):
     """Return {slug: [(collection_id, collection_title, collection_url, assets)]}."""
     by_slug = {}
     for url, col in walk_collections(catalog_url):
-        assets = collection_assets(url, col)
+        assets = collection_assets(url, col, today)
         slugs = odp_slugs(col)
         if not slugs or not assets:
             print(f"SKIP {col.get('id')}: {'no ODP via link' if not slugs else 'no Parquet/PMTiles asset'}")
@@ -326,7 +407,7 @@ def main():
     args = ap.parse_args()
     today = args.today
 
-    by_slug = collect(args.catalog)
+    by_slug = collect(args.catalog, datetime.date.fromisoformat(today))
     # Datasets whose collections have all left the catalog still need visiting, to report or prune them
     for path in (REPO_ROOT / "_datasets").glob("*.md"):
         if path.stem not in by_slug and re.search(r"(?m)^  portolan: ", path.read_text(encoding="utf-8")):
