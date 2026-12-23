@@ -15,14 +15,6 @@ metadata_modified: 2026-12-13
 modified: null
 organization: City of Philadelphia
 resources:
-- description: "Give feedback on and submit missing landmarks of cultural, historical\
-    \ or environmental importance to your neighborhood for use in city maps. The City\
-    \ of Philadelphia's Office of Innovation and Technology continuously updates landmark\
-    \ features on the [City's basemap](https://opendataphilly.org/datasets/philadelphia-basemaps/) for use in atlas.phila.gov, openmaps.phila.gov\
-    \ & other city mapping tools."
-  format: HTML
-  name: City Landmarks Feedback Tool (Visualization)
-  url: https://phl.maps.arcgis.com/apps/CrowdsourceReporter/index.html?appid=7fa0d185a2bd4ada90151b378aea2e1e
 - description: ''
   format: CSV
   name: City Landmarks Points (CSV)
