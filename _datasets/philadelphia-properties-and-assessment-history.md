@@ -36,12 +36,12 @@ resources:
     below - the date of August 2015 shows when this webpage, not the data, was created.***'
   format: CSV
   name: Properties  (CSV)
-  url: https://opendata-downloads.s3.amazonaws.com/opa_properties_public.csv
+  url: https://opendata-downloads.citygeo.phila.city/opa_properties_public.csv
 - description: '***This data updates nightly. Please ignore the ''created by'' date
     below - that date of August 2015 shows when this webpage, not the data, was created.***'
   format: GDB
   name: Properties (File Geodatabase)
-  url: https://opendata-downloads.s3.amazonaws.com/opa_properties_public.gdb.zip
+  url: https://opendata-downloads.citygeo.phila.city/opa_properties_public.gdb.zip
 - description: '***This data updates nightly. Please ignore the ''created by'' date
     below - that date of August 2015 shows when this webpage, not the data, was created.***'
   format: GeoJSON
@@ -68,7 +68,7 @@ resources:
     \ this webpage, not the data, was created.***\r\n\r\n"
   format: CSV
   name: Property Assessment History (CSV)
-  url: https://opendata-downloads.s3.amazonaws.com/assessments.csv
+  url: https://opendata-downloads.citygeo.phila.city/assessments.csv
 - description: '***This data updates nightly. Please ignore the ''created by'' date
     below - the date of August 2015 shows when this webpage, not the data, was
     created.***'
