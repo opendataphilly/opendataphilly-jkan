@@ -13,7 +13,7 @@ maintainer_phone: null
 notes: "These are commercial corridors, centers, districts, and projects that provide\
   \ consumer-oriented goods and services, including retail, food and beverage, and\
   \ personal, professional, and business services. \r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -37,6 +37,16 @@ resources:
   format: HTML
   name: Commercial Corridors (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/564236a55737e1f263ae5e3f/representationdetails/56423a4e902dbdd813db9a55/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Commercial Corridors of Philadelphia (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/commercial_corridors/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/commercial_corridors/commercial_corridors.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Commercial Corridors of Philadelphia (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/commercial_corridors/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/commercial_corridors/commercial_corridors.pmtiles
 schema: philadelphia
 source: ''
 tags:

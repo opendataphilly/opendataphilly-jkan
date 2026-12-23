@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "These dataset, dashboard and app tools identify what city-owned sites have free public Wi-Fi available. Between 2025 and 2026, all of    these sites are slated to receive fiber install and Meraki Wi-Fi routers that greatly increase the speed and quality of available Wi-Fi. The
  dataset and dashboard notes what sites have had this install completed, among other amenities available at each site."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -42,6 +42,16 @@ resources:
   format: HTML
   name: Free Wi-Fi Locations (Metadata)
   url: https://metadata.phila.gov/index.html#home/datasetdetails/67db03916d8a7b02dc1afd7f/representationdetails/67db03926d8a7b02dc1afd8d/?view_287_per_page=50&view_287_page=1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Free Wi-Fi Locations (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/free_wifi_locations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/free_wifi_locations/free_wifi_locations.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Free Wi-Fi Locations (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/free_wifi_locations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/free_wifi_locations/free_wifi_locations.pmtiles
 schema: philadelphia
 source: ''
 tags:

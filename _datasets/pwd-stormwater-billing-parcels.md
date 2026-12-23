@@ -18,7 +18,7 @@ accurate assessment of the impervious area on the parcel, and that there is owne
 associated with the parcel. Over the past 5 years, PWD has made corrections based off deeds
 on file with DOR, BRT information, and other City records. PWD also matched up each DOR parcel
 to a corresponding BRT record that contained the owner information for that parcel."
-metadata_modified: 2026-12-18
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -42,6 +42,16 @@ resources:
   format: HTML
   name: PWD Parcels (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543864620583086178c4e7a/representationdetails/55438a829b989a05172d0cfa/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: PWD Stormwater Billing Parcels (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/pwd_parcels/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/pwd_parcels/pwd_parcels.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: PWD Stormwater Billing Parcels (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/pwd_parcels/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/pwd_parcels/pwd_parcels.pmtiles
 schema: philadelphia
 source: ''
 tags:

@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "***COVID datasets are now a snapshot in time from 2020 - December 2024.***\r\n\r\n
   A break down by census categories of the hospitalizations to date within the city limits."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -86,6 +86,11 @@ resources:
   format: HTML
   name: 2020 - 2024 COVID Hospitalizations by Sex (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5efb5dc2bec0b10015172d9b/representationdetails/5efcee5029365900154eb2f6/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: COVID Hospitalizations (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/covid_hospitalizations_by_week/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/covid_hospitalizations_by_week/covid_hospitalizations_by_week.parquet
 schema: philadelphia
 source: ''
 tags:

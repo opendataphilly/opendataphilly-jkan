@@ -15,7 +15,7 @@ notes: "Count of completed unsafe property complaints aggregated using the H3 re
   - Average area: 1126125 square feet\r\n\
   - Average side length: 659 feet\r\n\
   - Average diameter: 1317 feet"
-metadata_modified: '2026-12-06'
+metadata_modified: 2026-12-22
 modified: R/P1D
 organization: City of Philadelphia
 resources:
@@ -39,6 +39,16 @@ resources:
   format: HTML
   name: L&I Unsafe Buildings (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/69ebac3081ae98ade2769072/representationdetails/69ebac3281ae98ade2769fbd/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Licenses and Inspections Unsafe Property Complaints by Hex Bins (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/hex_unsafe_complaints/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/hex_unsafe_complaints/hex_unsafe_complaints.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Licenses and Inspections Unsafe Property Complaints by Hex Bins (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/hex_unsafe_complaints/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/hex_unsafe_complaints/hex_unsafe_complaints.pmtiles
 schema: philadelphia
 source: ''
 tags:

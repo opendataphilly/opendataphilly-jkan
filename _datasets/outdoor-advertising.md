@@ -11,7 +11,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Locational and relevant attribute data pertaining to billboard and outdoor\
   \ advertising locations throughout the City of Philadelphia.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -35,6 +35,16 @@ resources:
   format: HTML
   name: Outdoor Advertising (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/56cc9cc6de5887880eef8291/representationdetails/56cc9cc6de5887880eef8293/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Outdoor Advertising (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_outdoor_advertising/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_outdoor_advertising/li_outdoor_advertising.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Outdoor Advertising (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_outdoor_advertising/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_outdoor_advertising/li_outdoor_advertising.pmtiles
 schema: philadelphia
 source: ''
 tags:

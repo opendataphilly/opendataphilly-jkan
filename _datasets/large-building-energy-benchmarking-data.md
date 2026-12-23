@@ -13,7 +13,7 @@ notes: "This dataset contains annual building and performance data for those pro
   \ required to report. Property data is pulled from the Office of Property Assessment.\
   \ Energy and water data is self-reported by building owners using the EPA Portfolio\
   \ Manager tool. This data will be updated annually.\r\n\r\n"
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -72,6 +72,30 @@ resources:
   group: '2024'
   name: ' 2024 Properties Not Reported (API)'
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/properties_not_reported_2024/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2024'
+  name: 2024 Properties Reported (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2024/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2024/energy_benchmarking_reported_2024.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2024'
+  name: 2024 Properties Reported (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2024/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2024/energy_benchmarking_reported_2024.pmtiles
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2024'
+  name: Large Building Energy Benchmarking Data - Not reported 2024 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2024/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2024/energy_benchmarking_not_reported_2024.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2024'
+  name: Large Building Energy Benchmarking Data - Not reported 2024 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2024/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2024/energy_benchmarking_not_reported_2024.pmtiles
 - description: ''
   format: HTML
   group: '2023'
@@ -122,6 +146,30 @@ resources:
   group: '2023'
   name: ' 2023 Properties Not Reported (API)'
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/properties_not_reported_2023/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2023'
+  name: 2023 Properties Reported (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2023/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2023/energy_benchmarking_reported_2023.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2023'
+  name: 2023 Properties Reported (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2023/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2023/energy_benchmarking_reported_2023.pmtiles
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2023'
+  name: Large Building Energy Benchmarking Data - Not reported 2023 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2023/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2023/energy_benchmarking_not_reported_2023.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2023'
+  name: Large Building Energy Benchmarking Data - Not reported 2023 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2023/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2023/energy_benchmarking_not_reported_2023.pmtiles
 - description: ''
   format: HTML
   group: '2022'
@@ -172,6 +220,30 @@ resources:
   group: '2022'
   name: ' 2022 Properties Not Reported (API)'
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Properties_Not_Reported_2022/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2022'
+  name: 2022 Properties Reported (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2022/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2022/energy_benchmarking_reported_2022.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2022'
+  name: 2022 Properties Reported (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2022/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2022/energy_benchmarking_reported_2022.pmtiles
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2022'
+  name: Large Building Energy Benchmarking Data - Not reported 2022 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2022/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2022/energy_benchmarking_not_reported_2022.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2022'
+  name: Large Building Energy Benchmarking Data - Not reported 2022 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2022/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2022/energy_benchmarking_not_reported_2022.pmtiles
 - description: ''
   format: HTML
   group: '2021'
@@ -222,6 +294,30 @@ resources:
   group: '2021'
   name: 2021 Properties Not Reported (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Properties_Not_Reported_2021/FeatureServer
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2021'
+  name: 2021 Properties Reported (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2021/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2021/energy_benchmarking_reported_2021.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2021'
+  name: 2021 Properties Reported (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2021/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2021/energy_benchmarking_reported_2021.pmtiles
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2021'
+  name: Large Building Energy Benchmarking Data - Not reported 2021 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2021/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2021/energy_benchmarking_not_reported_2021.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2021'
+  name: Large Building Energy Benchmarking Data - Not reported 2021 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2021/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2021/energy_benchmarking_not_reported_2021.pmtiles
 - description: ''
   format: HTML
   group: '2020'
@@ -272,6 +368,30 @@ resources:
   group: '2020'
   name: 2020 Properties Not Reported (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/ArcGIS/rest/services/Properties_Not_Reported_2020/FeatureServer/0/query?where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2020'
+  name: 2020 Properties Reported (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2020/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2020/energy_benchmarking_reported_2020.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2020'
+  name: 2020 Properties Reported (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2020/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2020/energy_benchmarking_reported_2020.pmtiles
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2020'
+  name: Large Building Energy Benchmarking Data - Not reported 2020 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2020/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2020/energy_benchmarking_not_reported_2020.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2020'
+  name: Large Building Energy Benchmarking Data - Not reported 2020 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2020/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2020/energy_benchmarking_not_reported_2020.pmtiles
 - description: ''
   format: HTML
   group: '2019'
@@ -322,6 +442,30 @@ resources:
   group: '2019'
   name: 2019 Properties Not Reported (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/ArcGIS/rest/services/Properties_Not_Reported_2019/FeatureServer/0/query?where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2019'
+  name: 2019 Properties Reported (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2019/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2019/energy_benchmarking_reported_2019.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2019'
+  name: 2019 Properties Reported (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2019/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2019/energy_benchmarking_reported_2019.pmtiles
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2019'
+  name: Large Building Energy Benchmarking Data - Not reported 2019 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2019/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2019/energy_benchmarking_not_reported_2019.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2019'
+  name: Large Building Energy Benchmarking Data - Not reported 2019 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2019/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2019/energy_benchmarking_not_reported_2019.pmtiles
 - description: ''
   format: HTML
   group: '2018'
@@ -372,6 +516,30 @@ resources:
   group: '2018'
   name: 2018 Properties Not Reported (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Properties_Not_Reported_2018/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2018'
+  name: 2018 Properties Reported (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2018/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2018/energy_benchmarking_reported_2018.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2018'
+  name: 2018 Properties Reported (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2018/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_reported_2018/energy_benchmarking_reported_2018.pmtiles
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2018'
+  name: Large Building Energy Benchmarking Data - Not reported 2018 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2018/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2018/energy_benchmarking_not_reported_2018.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2018'
+  name: Large Building Energy Benchmarking Data - Not reported 2018 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2018/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/energy_benchmarking_not_reported_2018/energy_benchmarking_not_reported_2018.pmtiles
 - description: ''
   format: HTML
   group: '2017'

@@ -23,7 +23,7 @@ notes: "The Department of Licenses & Inspections reviews construction plans and 
   \ the API links to access this data. You can learn more about how to use the API\
   \ at Carto\u2019s SQL API site and in the Carto guide in the section on making calls\
   \ to the API.**"
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: R/P1D
 organization: City of Philadelphia
 resources:
@@ -54,6 +54,18 @@ resources:
   group: 'Permits 2026'
   name: L&I Building & Zoning Permits - 2026 (GeoJSON)
   url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2026-01-01' AND permitissuedate < '2027-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Permits 2026'
+  name: L&I Building & Zoning Permits - 2026 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2026/li_permits.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Permits 2026'
+  name: L&I Building & Zoning Permits - 2026 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/li_permits.pmtiles
 - description: ''
   format: CSV
   group: 'Permits 2025'
@@ -69,6 +81,12 @@ resources:
   group: 'Permits 2025'
   name: L&I Building & Zoning Permits - 2025 (GeoJSON)
   url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2025-01-01' AND permitissuedate < '2026-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Permits 2025'
+  name: L&I Building & Zoning Permits - 2025 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2025/li_permits.parquet
 - description: ''
   format: CSV
   group: 'Permits 2024'
@@ -84,6 +102,12 @@ resources:
   group: 'Permits 2024'
   name: L&I Building & Zoning Permits - 2024 (GeoJSON)
   url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2024-01-01' AND permitissuedate < '2025-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Permits 2024'
+  name: L&I Building & Zoning Permits - 2024 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2024/li_permits.parquet
 - description: ''
   format: CSV
   group: 'Permits 2023'
@@ -99,6 +123,12 @@ resources:
   group: 'Permits 2023'
   name: L&I Building & Zoning Permits - 2023 (GeoJSON)
   url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2023-01-01' AND permitissuedate < '2024-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Permits 2023'
+  name: L&I Building & Zoning Permits - 2023 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2023/li_permits.parquet
 - description: ''
   format: CSV
   group: 'Permits 2022'
@@ -114,6 +144,12 @@ resources:
   group: 'Permits 2022'
   name: L&I Building & Zoning Permits - 2022 (GeoJSON)
   url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2022-01-01' AND permitissuedate < '2023-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Permits 2022'
+  name: L&I Building & Zoning Permits - 2022 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2022/li_permits.parquet
 - description: ''
   format: CSV
   group: 'Permits 2021'
@@ -129,6 +165,12 @@ resources:
   group: 'Permits 2021'
   name: L&I Building & Zoning Permits - 2021 (GeoJSON)
   url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2021-01-01' AND permitissuedate < '2022-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Permits 2021'
+  name: L&I Building & Zoning Permits - 2021 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2021/li_permits.parquet
 - description: ''
   format: CSV
   group: 'Permits 2020'
@@ -144,6 +186,12 @@ resources:
   group: 'Permits 2020'
   name: L&I Building & Zoning Permits - 2020 (GeoJSON)
   url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2020-01-01' AND permitissuedate < '2021-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Permits 2020'
+  name: L&I Building & Zoning Permits - 2020 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2020/li_permits.parquet
 - description: ''
   format: CSV
   group: 'Permits 2019'
@@ -159,6 +207,12 @@ resources:
   group: 'Permits 2019'
   name: L&I Building & Zoning Permits - 2019 (GeoJSON)
   url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2019-01-01' AND permitissuedate < '2020-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Permits 2019'
+  name: L&I Building & Zoning Permits - 2019 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2019/li_permits.parquet
 - description: ''
   format: CSV
   group: 'Permits 2018'
@@ -174,6 +228,12 @@ resources:
   group: 'Permits 2018'
   name: L&I Building & Zoning Permits - 2018 (GeoJSON)
   url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2018-01-01' AND permitissuedate < '2019-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Permits 2018'
+  name: L&I Building & Zoning Permits - 2018 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2018/li_permits.parquet
 - description: ''
   format: CSV
   group: 'Permits 2017'
@@ -189,6 +249,12 @@ resources:
   group: 'Permits 2017'
   name: L&I Building & Zoning Permits - 2017 (GeoJSON)
   url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2017-01-01' AND permitissuedate < '2018-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Permits 2017'
+  name: L&I Building & Zoning Permits - 2017 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2017/li_permits.parquet
 - description: ''
   format: CSV
   group: 'Permits 2016'
@@ -204,6 +270,12 @@ resources:
   group: 'Permits 2016'
   name: L&I Building & Zoning Permits - 2016 (GeoJSON)
   url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2016-01-01' AND permitissuedate < '2017-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Permits 2016'
+  name: L&I Building & Zoning Permits - 2016 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2016/li_permits.parquet
 - description: ''
   format: CSV
   group: 'Permits 2015'
@@ -219,6 +291,12 @@ resources:
   group: 'Permits 2015'
   name: L&I Building & Zoning Permits - 2015 (GeoJSON)
   url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2015-01-01' AND permitissuedate < '2016-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Permits 2015'
+  name: L&I Building & Zoning Permits - 2015 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2015/li_permits.parquet
 - description: ''
   format: CSV
   group: 'Permits 2014'
@@ -234,6 +312,12 @@ resources:
   group: 'Permits 2014'
   name: L&I Building & Zoning Permits - 2014 (GeoJSON)
   url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2014-01-01' AND permitissuedate < '2015-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Permits 2014'
+  name: L&I Building & Zoning Permits - 2014 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2014/li_permits.parquet
 - description: ''
   format: CSV
   group: 'Permits 2013'
@@ -249,6 +333,12 @@ resources:
   group: 'Permits 2013'
   name: L&I Building & Zoning Permits - 2013 (GeoJSON)
   url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2013-01-01' AND permitissuedate < '2014-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Permits 2013'
+  name: L&I Building & Zoning Permits - 2013 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2013/li_permits.parquet
 - description: ''
   format: CSV
   group: 'Permits 2012'
@@ -264,6 +354,12 @@ resources:
   group: 'Permits 2012'
   name: L&I Building & Zoning Permits - 2012 (GeoJSON)
   url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2012-01-01' AND permitissuedate < '2013-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Permits 2012'
+  name: L&I Building & Zoning Permits - 2012 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2012/li_permits.parquet
 - description: ''
   format: CSV
   group: 'Permits 2011'
@@ -279,6 +375,12 @@ resources:
   group: 'Permits 2011'
   name: L&I Building & Zoning Permits - 2011 (GeoJSON)
   url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2011-01-01' AND permitissuedate < '2012-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Permits 2011'
+  name: L&I Building & Zoning Permits - 2011 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2011/li_permits.parquet
 - description: ''
   format: CSV
   group: 'Permits 2010'
@@ -294,6 +396,12 @@ resources:
   group: 'Permits 2010'
   name: L&I Building & Zoning Permits - 2010 (GeoJSON)
   url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2010-01-01' AND permitissuedate < '2011-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Permits 2010'
+  name: L&I Building & Zoning Permits - 2010 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2010/li_permits.parquet
 - description: ''
   format: CSV
   group: 'Permits 2009'
@@ -309,6 +417,12 @@ resources:
   group: 'Permits 2009'
   name: L&I Building & Zoning Permits - 2009 (GeoJSON)
   url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2009-01-01' AND permitissuedate < '2010-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Permits 2009'
+  name: L&I Building & Zoning Permits - 2009 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2009/li_permits.parquet
 - description: ''
   format: CSV
   group: 'Permits 2008'
@@ -324,6 +438,12 @@ resources:
   group: 'Permits 2008'
   name: L&I Building & Zoning Permits - 2008 (GeoJSON)
   url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2008-01-01' AND permitissuedate < '2009-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Permits 2008'
+  name: L&I Building & Zoning Permits - 2008 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2008/li_permits.parquet
 - description: ''
   format: CSV
   group: 'Permits 2007'
@@ -339,6 +459,12 @@ resources:
   group: 'Permits 2007'
   name: L&I Building & Zoning Permits - 2007 (GeoJSON)
   url: https://phl.carto.com/api/v2/sql?&filename=permits&format=geojson&skipfields=cartodb_id&q=SELECT+*+FROM+permits+WHERE+permitissuedate >= '2007-01-01' AND permitissuedate < '2008-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Permits 2007'
+  name: L&I Building & Zoning Permits - 2007 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=2007/li_permits.parquet
 - description: ''
   format: HTML
   group: 'Permit Contractors'
@@ -354,6 +480,12 @@ resources:
   group: 'Permit Contractors'
   name: Permit Contractors (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/PERMIT_CONTRACTORS/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'No year'
+  name: Licenses and Inspections Building and Zoning Permits - No year (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permits/year=__HIVE_DEFAULT_PARTITION__/li_permits.parquet
 schema: philadelphia
 source: ''
 tags:

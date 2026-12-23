@@ -12,7 +12,7 @@ notes: "Rate of recycling per rubbish/recycling district in total tons of recycl
   \ divided by the total tons of rubbish (garbage) collected during the given time\
   \ period, either fiscal year, a fiscal year through a given quarter, or within one\
   \ quarter."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -36,6 +36,16 @@ resources:
   format: HTML
   name: Recycling Diversion Rate (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/555f812df15fcb6c6ed44119/representationdetails/55438ab39b989a05172d0d53/?view_287_per_page=50&view_287_page=1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Recycling Diversion Rate (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/recycling_diversion_rate/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/recycling_diversion_rate/recycling_diversion_rate.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Recycling Diversion Rate (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/recycling_diversion_rate/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/recycling_diversion_rate/recycling_diversion_rate.pmtiles
 schema: philadelphia
 source: ''
 tags:

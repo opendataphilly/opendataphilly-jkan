@@ -13,7 +13,7 @@ maintainer_phone: null
 notes: "District Boundaries for the Department of Licenses & Inspections are pre 2014.\r\
   \nDistricts Broad refers to the five districts which contain their own district\
   \ offices and are a method the department uses to assign and analyze work."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -37,6 +37,18 @@ resources:
   format: HTML
   name: L&I Districts - Broad (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/55676856609f65a12174370b/representationdetails/5571b1b3e4fb1d91393c213b/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Broad'
+  name: L&I Districts - Broad (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/li_districts_broad/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/li_districts_broad/li_districts_broad.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Broad'
+  name: L&I Districts - Broad (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/li_districts_broad/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/li_districts_broad/li_districts_broad.pmtiles
 - description: ''
   format: CSV
   name: L&I Districts (CSV)
@@ -57,6 +69,16 @@ resources:
   format: HTML
   name: L&I Districts (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/55676856609f65a12174370b/representationdetails/5567692969e261cf61e0d589/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Licenses and Inspections Districts (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/li_districts/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/li_districts/li_districts.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Licenses and Inspections Districts (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/li_districts/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/li_districts/li_districts.pmtiles
 schema: philadelphia
 source: ''
 tags:

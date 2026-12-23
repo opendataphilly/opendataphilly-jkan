@@ -11,7 +11,7 @@ maintainer_phone: 215-686-8287
 notes: "The purpose of this dataset is to represent the Zip Code areas for the City\
   \ of Philadelphia.  The edges of Zip Codes are slightly modified for logical and\
   \ cartographic purposes.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -55,6 +55,28 @@ resources:
   format: HTML
   name: ZIP Codes - Line (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/555f813af15fcb6c6ed44153/representationdetails/5571b1cae4fb1d91393c21cc/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Zip Codes (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/zip_codes/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/zip_codes/zip_codes.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Zip Codes (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/zip_codes/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/zip_codes/zip_codes.pmtiles
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Boundary lines'
+  name: Zip Codes - Boundary lines (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/zip_codes_arc/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/zip_codes_arc/zip_codes_arc.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Boundary lines'
+  name: Zip Codes - Boundary lines (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/zip_codes_arc/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/zip_codes_arc/zip_codes_arc.pmtiles
 schema: philadelphia
 source: ''
 tags:

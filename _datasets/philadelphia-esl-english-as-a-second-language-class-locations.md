@@ -11,7 +11,7 @@ maintainer_phone: null
 notes: "Location of English as a Second Language (ESL) classes in Philadelphia. To\
   \ find the best site to visit for ESL classes, or to enroll in training for volunteers\
   \ to become an ESL tutor, please contact the Office of Adult Education at 215-686-5250."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -39,6 +39,16 @@ resources:
   format: HTML
   name: Philadelphia ESL Class Locations (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/59303111dad141495c52d9db/representationdetails/59303112dad141495c52d9df/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Philadelphia ESL (English as a Second Language) Class Locations (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/esl_class_locations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/esl_class_locations/esl_class_locations.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Philadelphia ESL (English as a Second Language) Class Locations (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/esl_class_locations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/esl_class_locations/esl_class_locations.pmtiles
 schema: philadelphia
 source: ''
 tags:

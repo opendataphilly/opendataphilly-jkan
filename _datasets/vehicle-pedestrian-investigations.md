@@ -14,7 +14,7 @@ notes: "Police investigations of pedestrians and vehicles from the Philadelphia 
   can't use the API and you have trouble downloading the full CSV or SHP files, we split up the datasets by year. Please be sure to download data for all of the
   years to see the full dataset. You can learn more about how to use the API at [Carto's SQL API site](https://carto.com/developers/sql-api/) and in the
    [Carto guide in the section on making calls to the API](https://carto.com/developers/sql-api/guides/making-calls/).**"
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -56,6 +56,18 @@ resources:
   group: '2026'
   name: 2026 Vehicle & Pedestrian Inv. (GeoJSON)
   url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2026.geojson.gz
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2026'
+  name: 2026 Vehicle & Pedestrian Inv. (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/year=2026/ppd_car_ped_stops.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2026'
+  name: 2026 Vehicle & Pedestrian Inv. (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/ppd_car_ped_stops.pmtiles
 - description: ''
   format: CSV
   group: '2025'
@@ -66,6 +78,12 @@ resources:
   group: '2025'
   name: 2025 Vehicle & Pedestrian Inv. (GeoJSON)
   url: https://opendata-downloads.citygeo.phila.city/car_ped_stops_2025.geojson.gz
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2025'
+  name: 2025 Vehicle & Pedestrian Inv. (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/year=2025/ppd_car_ped_stops.parquet
 - description: ''
   format: CSV
   group: '2024'
@@ -81,6 +99,12 @@ resources:
   group: '2024'
   name: 2024 Vehicle & Pedestrian Inv. (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=car_ped_stops&format=SHP&skipfields=cartodb_id&q=SELECT%20*%20FROM%20car_ped_stops%20WHERE%20datetimeoccur%20%3E=%20%272024-01-01%27%20AND%20datetimeoccur%20%3C%20%272025-01-01%27
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2024'
+  name: 2024 Vehicle & Pedestrian Inv. (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/year=2024/ppd_car_ped_stops.parquet
 - description: ''
   format: CSV
   group: '2023'
@@ -96,6 +120,12 @@ resources:
   group: '2023'
   name: 2023 Vehicle & Pedestrian Inv. (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=car_ped_stops&format=SHP&skipfields=cartodb_id&q=SELECT%20*%20FROM%20car_ped_stops%20WHERE%20datetimeoccur%20%3E=%20%272023-01-01%27%20AND%20datetimeoccur%20%3C%20%272024-01-01%27
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2023'
+  name: 2023 Vehicle & Pedestrian Inv. (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/year=2023/ppd_car_ped_stops.parquet
 - description: ''
   format: CSV
   group: '2022'
@@ -111,6 +141,12 @@ resources:
   group: '2022'
   name: 2022 Vehicle & Pedestrian Inv. (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=car_ped_stops&format=SHP&skipfields=cartodb_id&q=SELECT%20*%20FROM%20car_ped_stops%20WHERE%20datetimeoccur%20%3E=%20%272022-01-01%27%20AND%20datetimeoccur%20%3C%20%272023-01-01%27
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2022'
+  name: 2022 Vehicle & Pedestrian Inv. (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/year=2022/ppd_car_ped_stops.parquet
 - description: ''
   format: CSV
   group: '2021'
@@ -126,6 +162,12 @@ resources:
   group: '2021'
   name: 2021 Vehicle & Pedestrian Inv. (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=car_ped_stops&format=SHP&skipfields=cartodb_id&q=SELECT%20*%20FROM%20car_ped_stops%20WHERE%20datetimeoccur%20%3E=%20%272021-01-01%27%20AND%20datetimeoccur%20%3C%20%272022-01-01%27
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2021'
+  name: 2021 Vehicle & Pedestrian Inv. (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/year=2021/ppd_car_ped_stops.parquet
 - description: ''
   format: CSV
   group: '2020'
@@ -141,6 +183,12 @@ resources:
   group: '2020'
   name: 2020 Vehicle & Pedestrian Inv. (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=car_ped_stops&format=shp&skipfields=cartodb_id&q=SELECT%20*%20FROM%20car_ped_stops%20WHERE%20datetimeoccur%20%3E=%20%272020-01-01%27%20AND%20datetimeoccur%20%3C%20%272021-01-01%27
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2020'
+  name: 2020 Vehicle & Pedestrian Inv. (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/year=2020/ppd_car_ped_stops.parquet
 - description: ''
   format: CSV
   group: '2019'
@@ -156,6 +204,12 @@ resources:
   group: '2019'
   name: 2019 Vehicle & Pedestrian Inv. (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=car_ped_stops&format=shp&skipfields=cartodb_id&q=SELECT%20*%20FROM%20car_ped_stops%20WHERE%20datetimeoccur%20%3E=%20%272019-01-01%27%20AND%20datetimeoccur%20%3C%20%272020-01-01%27
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2019'
+  name: 2019 Vehicle & Pedestrian Inv. (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/year=2019/ppd_car_ped_stops.parquet
 - description: ''
   format: CSV
   group: '2018'
@@ -171,6 +225,12 @@ resources:
   group: '2018'
   name: 2018 Vehicle & Pedestrian Inv. (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=car_ped_stops&format=shp&skipfields=cartodb_id&q=SELECT%20*%20FROM%20car_ped_stops%20WHERE%20datetimeoccur%20%3E=%20%272018-01-01%27%20AND%20datetimeoccur%20%3C%20%272019-01-01%27
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2018'
+  name: 2018 Vehicle & Pedestrian Inv. (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/year=2018/ppd_car_ped_stops.parquet
 - description: ''
   format: CSV
   group: '2017'
@@ -187,6 +247,12 @@ resources:
   name: 2017 Vehicle & Pedestrian Inv. (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=car_ped_stops&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM car_ped_stops WHERE datetimeoccur >= '2017-01-01' AND datetimeoccur < '2018-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2017'
+  name: 2017 Vehicle & Pedestrian Inv. (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/year=2017/ppd_car_ped_stops.parquet
 - description: ''
   format: CSV
   group: '2016'
@@ -203,6 +269,12 @@ resources:
   name: 2016 Vehicle & Pedestrian Inv. (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=car_ped_stops&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM car_ped_stops WHERE datetimeoccur >= '2016-01-01' AND datetimeoccur < '2017-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2016'
+  name: 2016 Vehicle & Pedestrian Inv. (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/year=2016/ppd_car_ped_stops.parquet
 - description: ''
   format: CSV
   group: '2015'
@@ -219,6 +291,12 @@ resources:
   name: 2015 Vehicle & Pedestrian Inv. (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=car_ped_stops&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM car_ped_stops WHERE datetimeoccur >= '2015-01-01' AND datetimeoccur < '2016-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2015'
+  name: 2015 Vehicle & Pedestrian Inv. (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/year=2015/ppd_car_ped_stops.parquet
 - description: ''
   format: CSV
   group: '2014'
@@ -235,6 +313,12 @@ resources:
   name: 2014 Vehicle & Pedestrian Inv. (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=car_ped_stops&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM car_ped_stops WHERE datetimeoccur >= '2014-01-01' AND datetimeoccur < '2015-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2014'
+  name: 2014 Vehicle & Pedestrian Inv. (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ppd_car_ped_stops/year=2014/ppd_car_ped_stops.parquet
 schema: philadelphia
 source: ''
 tags:

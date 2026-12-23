@@ -9,7 +9,7 @@ maintainer_email: nicholas.jann@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "Economic Opportunity Plans (EOP)\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -49,6 +49,24 @@ resources:
   format: HTML
   name: EOP - OHCD and PIDC (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543868020583086178c4f70/representationdetails/5579da6b992642d1459eb47b/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  group: 'OHCD and PIDC'
+  name: Economic Opportunity Plans - OHCD and PIDC (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/eop_ohcd_pidc/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/eop_ohcd_pidc/eop_ohcd_pidc.parquet
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  group: 'Aviation, Public Property, Streets and Water'
+  name: Economic Opportunity Plans - Aviation, Public Property, Streets and Water (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/eop_avi_nonpubworks_pubprop_streets_water/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/eop_avi_nonpubworks_pubprop_streets_water/eop_avi_nonpubworks_pubprop_streets_water.parquet
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  group: 'Private and Nonprofit'
+  name: Economic Opportunity Plans - Private and Nonprofit (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/eop_private_np/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/eop_private_np/eop_private_np.parquet
 schema: philadelphia
 source: ''
 tags:

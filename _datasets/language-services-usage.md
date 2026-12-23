@@ -11,7 +11,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "This dataset tracks usage of the City's language access services through contracts\
   \ with external vendors for translation and interpretation."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -37,6 +37,11 @@ resources:
   format: HTML
   name: Language Usage (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/634eac83dc2dee002120a9bc/representationdetails/634eac86dc2dee002120a9f3/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: Language Services Usage (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/language_services_usage/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/language_services_usage/language_services_usage.parquet
 schema: philadelphia
 source: ''
 tags:

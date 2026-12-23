@@ -15,7 +15,7 @@ notes: "This dataset is derived from the Neighborhood Food Retail in Philadelphi
   \ looks at neighborhood availability of \"high-produce supply stores\u201D (e.g.,\
   \ supermarkets, produce stores, farmers\u2019 markets) in relation to \u201Clow-produce\
   \ supply stores\u201D (like dollar stores, pharmacies, and convenience stores)."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -43,6 +43,16 @@ resources:
   format: HTML
   name: Neighborhood Food Retail (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/568d4b3c13d1bebc0c2a2b0f/representationdetails/5d4c6e160f63a20011c21727/?view_287_per_page=25&view_287_page=1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Neighborhood Food Retail (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/neighborhood_food_retail/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/neighborhood_food_retail/neighborhood_food_retail.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Neighborhood Food Retail (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/neighborhood_food_retail/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/neighborhood_food_retail/neighborhood_food_retail.pmtiles
 schema: philadelphia
 source: ''
 tags:

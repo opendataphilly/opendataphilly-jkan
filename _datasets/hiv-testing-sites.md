@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: This point layer contains the locations of HIV testing sites in the City of
   Philadelphia.
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,6 +34,16 @@ resources:
   format: HTML
   name: HIV Testing Sites (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5bdb18d8ebc0c27822442a83/representationdetails/5bdb18d9ebc0c27822442a8a/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: HIV Testing Sites (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/hiv_testing_sites/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/hiv_testing_sites/hiv_testing_sites.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: HIV Testing Sites (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/hiv_testing_sites/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/hiv_testing_sites/hiv_testing_sites.pmtiles
 schema: philadelphia
 source: ''
 tags:

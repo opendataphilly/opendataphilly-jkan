@@ -30,7 +30,7 @@ notes: "The Department of Records (DOR) published data for all documents recorde
   \  and in the [Carto guide in the section on making calls to the API](https://carto.com/developers/sql-api/guides/making-calls/).** \n\n
   If you are looking for individual deed records, they are available from the \
   PhilaDOX/iCris system - see https://opendataphilly.org/datasets/philadox-property-documents/"
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: R/P1D
 organization: City of Philadelphia
 resources:
@@ -77,6 +77,18 @@ resources:
   name: Real Estate Transfers - 2026 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date >= '2026-01-01' AND display_date < '2027-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2026'
+  name: Real Estate Transfers - 2026 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2026/real_estate_transfers.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2026'
+  name: Real Estate Transfers - 2026 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/real_estate_transfers.pmtiles
 - description: ''
   format: CSV
   group: '2025'
@@ -88,6 +100,12 @@ resources:
   name: Real Estate Transfers - 2025 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date >= '2025-01-01' AND display_date < '2026-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2025'
+  name: Real Estate Transfers - 2025 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2025/real_estate_transfers.parquet
 - description: ''
   format: CSV
   group: '2024'
@@ -99,6 +117,12 @@ resources:
   name: Real Estate Transfers - 2024 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date >= '2024-01-01' AND display_date < '2025-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2024'
+  name: Real Estate Transfers - 2024 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2024/real_estate_transfers.parquet
 - description: ''
   format: CSV
   group: '2023'
@@ -110,6 +134,12 @@ resources:
   name: Real Estate Transfers - 2023 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date >= '2023-01-01' AND display_date < '2024-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2023'
+  name: Real Estate Transfers - 2023 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2023/real_estate_transfers.parquet
 - description: ''
   format: CSV
   group: '2022'
@@ -121,6 +151,12 @@ resources:
   name: Real Estate Transfers - 2022 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date >= '2022-01-01' AND display_date < '2023-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2022'
+  name: Real Estate Transfers - 2022 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2022/real_estate_transfers.parquet
 - description: ''
   format: CSV
   group: '2021'
@@ -132,6 +168,12 @@ resources:
   name: Real Estate Transfers - 2021 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date >= '2021-01-01' AND display_date < '2022-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2021'
+  name: Real Estate Transfers - 2021 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2021/real_estate_transfers.parquet
 - description: ''
   format: CSV
   group: '2020'
@@ -143,6 +185,12 @@ resources:
   name: Real Estate Transfers - 2020 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date >= '2020-01-01' AND display_date < '2021-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2020'
+  name: Real Estate Transfers - 2020 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2020/real_estate_transfers.parquet
 - description: ''
   format: CSV
   group: '2019'
@@ -154,6 +202,12 @@ resources:
   name: Real Estate Transfers - 2019 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date >= '2019-01-01' AND display_date < '2020-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2019'
+  name: Real Estate Transfers - 2019 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2019/real_estate_transfers.parquet
 - description: ''
   format: CSV
   group: '2018'
@@ -165,6 +219,12 @@ resources:
   name: Real Estate Transfers - 2018 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date >= '2018-01-01' AND display_date < '2019-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2018'
+  name: Real Estate Transfers - 2018 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2018/real_estate_transfers.parquet
 - description: ''
   format: CSV
   group: '2017'
@@ -176,6 +236,12 @@ resources:
   name: Real Estate Transfers - 2017 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date >= '2017-01-01' AND display_date < '2018-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2017'
+  name: Real Estate Transfers - 2017 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2017/real_estate_transfers.parquet
 - description: ''
   format: CSV
   group: '2016'
@@ -187,6 +253,12 @@ resources:
   name: Real Estate Transfers - 2016 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date >= '2016-01-01' AND display_date < '2017-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2016'
+  name: Real Estate Transfers - 2016 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2016/real_estate_transfers.parquet
 - description: ''
   format: CSV
   group: '2015'
@@ -198,6 +270,12 @@ resources:
   name: Real Estate Transfers - 2015 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date >= '2015-01-01' AND display_date < '2016-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2015'
+  name: Real Estate Transfers - 2015 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2015/real_estate_transfers.parquet
 - description: ''
   format: CSV
   group: '2014'
@@ -209,6 +287,12 @@ resources:
   name: Real Estate Transfers - 2014 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date >= '2014-01-01' AND display_date < '2015-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2014'
+  name: Real Estate Transfers - 2014 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2014/real_estate_transfers.parquet
 - description: ''
   format: CSV
   group: '2013'
@@ -220,6 +304,12 @@ resources:
   name: Real Estate Transfers - 2013 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date >= '2013-01-01' AND display_date < '2014-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2013'
+  name: Real Estate Transfers - 2013 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2013/real_estate_transfers.parquet
 - description: ''
   format: CSV
   group: '2012'
@@ -231,6 +321,12 @@ resources:
   name: Real Estate Transfers - 2012 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date >= '2012-01-01' AND display_date < '2013-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2012'
+  name: Real Estate Transfers - 2012 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2012/real_estate_transfers.parquet
 - description: ''
   format: CSV
   group: '2011'
@@ -242,6 +338,12 @@ resources:
   name: Real Estate Transfers - 2011 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date >= '2011-01-01' AND display_date < '2012-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2011'
+  name: Real Estate Transfers - 2011 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2011/real_estate_transfers.parquet
 - description: ''
   format: CSV
   group: '2010'
@@ -253,6 +355,12 @@ resources:
   name: Real Estate Transfers - 2010 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date >= '2010-01-01' AND display_date < '2011-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2010'
+  name: Real Estate Transfers - 2010 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2010/real_estate_transfers.parquet
 - description: ''
   format: CSV
   group: '2009'
@@ -264,6 +372,12 @@ resources:
   name: Real Estate Transfers - 2009 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date >= '2009-01-01' AND display_date < '2010-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2009'
+  name: Real Estate Transfers - 2009 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2009/real_estate_transfers.parquet
 - description: ''
   format: CSV
   group: '2008'
@@ -275,6 +389,12 @@ resources:
   name: Real Estate Transfers - 2008 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date >= '2008-01-01' AND display_date < '2009-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2008'
+  name: Real Estate Transfers - 2008 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2008/real_estate_transfers.parquet
 - description: ''
   format: CSV
   group: '2007'
@@ -286,6 +406,12 @@ resources:
   name: Real Estate Transfers - 2007 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date >= '2007-01-01' AND display_date < '2008-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2007'
+  name: Real Estate Transfers - 2007 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2007/real_estate_transfers.parquet
 - description: ''
   format: CSV
   group: '2006'
@@ -297,6 +423,12 @@ resources:
   name: Real Estate Transfers - 2006 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date >= '2006-01-01' AND display_date < '2007-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2006'
+  name: Real Estate Transfers - 2006 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2006/real_estate_transfers.parquet
 - description: ''
   format: CSV
   group: '2005'
@@ -308,6 +440,12 @@ resources:
   name: Real Estate Transfers - 2005 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date >= '2005-01-01' AND display_date < '2006-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2005'
+  name: Real Estate Transfers - 2005 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2005/real_estate_transfers.parquet
 - description: ''
   format: CSV
   group: '2004'
@@ -319,6 +457,12 @@ resources:
   name: Real Estate Transfers - 2004 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date >= '2004-01-01' AND display_date < '2005-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2004'
+  name: Real Estate Transfers - 2004 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2004/real_estate_transfers.parquet
 - description: ''
   format: CSV
   group: '2003'
@@ -330,6 +474,12 @@ resources:
   name: Real Estate Transfers - 2003 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date >= '2003-01-01' AND display_date < '2004-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2003'
+  name: Real Estate Transfers - 2003 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2003/real_estate_transfers.parquet
 - description: ''
   format: CSV
   group: '2002'
@@ -341,6 +491,12 @@ resources:
   name: Real Estate Transfers - 2002 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date >= '2002-01-01' AND display_date < '2003-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2002'
+  name: Real Estate Transfers - 2002 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2002/real_estate_transfers.parquet
 - description: ''
   format: CSV
   group: '2001'
@@ -352,6 +508,12 @@ resources:
   name: Real Estate Transfers - 2001 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date >= '2001-01-01' AND display_date < '2002-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2001'
+  name: Real Estate Transfers - 2001 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2001/real_estate_transfers.parquet
 - description: ''
   format: CSV
   group: '2000'
@@ -363,6 +525,12 @@ resources:
   name: Real Estate Transfers - 2000 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date >= '2000-01-01' AND display_date < '2001-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2000'
+  name: Real Estate Transfers - 2000 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=2000/real_estate_transfers.parquet
 - description: ''
   format: CSV
   group: '1999 and before'
@@ -376,6 +544,168 @@ resources:
   name: Real Estate Transfers - 1999 and before (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=RTT_SUMMARY&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM RTT_SUMMARY WHERE display_date < '2000-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1999 and before'
+  name: Real Estate Transfers - 1999 and before (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1999/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1999 and before'
+  name: Real Estate Transfers - 1998 and before (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1998/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1999 and before'
+  name: Real Estate Transfers - 1997 and before (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1997/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1999 and before'
+  name: Real Estate Transfers - 1996 and before (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1996/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1999 and before'
+  name: Real Estate Transfers - 1995 and before (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1995/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1999 and before'
+  name: Real Estate Transfers - 1994 and before (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1994/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1999 and before'
+  name: Real Estate Transfers - 1993 and before (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1993/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1999 and before'
+  name: Real Estate Transfers - 1992 and before (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1992/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1999 and before'
+  name: Real Estate Transfers - 1991 and before (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1991/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1999 and before'
+  name: Real Estate Transfers - 1990 and before (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1990/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1999 and before'
+  name: Real Estate Transfers - 1989 and before (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1989/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1999 and before'
+  name: Real Estate Transfers - 1988 and before (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1988/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1999 and before'
+  name: Real Estate Transfers - 1987 and before (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1987/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1999 and before'
+  name: Real Estate Transfers - 1986 and before (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1986/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1999 and before'
+  name: Real Estate Transfers - 1985 and before (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1985/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1999 and before'
+  name: Real Estate Transfers - 1984 and before (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1984/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1999 and before'
+  name: Real Estate Transfers - 1983 and before (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1983/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1999 and before'
+  name: Real Estate Transfers - 1982 and before (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1982/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1999 and before'
+  name: Real Estate Transfers - 1981 and before (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1981/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1999 and before'
+  name: Real Estate Transfers - 1980 and before (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1980/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1999 and before'
+  name: Real Estate Transfers - 1979 and before (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1979/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1999 and before'
+  name: Real Estate Transfers - 1978 and before (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1978/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1999 and before'
+  name: Real Estate Transfers - 1977 and before (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1977/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1999 and before'
+  name: Real Estate Transfers - 1976 and before (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1976/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1999 and before'
+  name: Real Estate Transfers - 1975 and before (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1975/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1999 and before'
+  name: Real Estate Transfers - 1974 and before (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=1974/real_estate_transfers.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'No year'
+  name: Real Estate Transfers - No year (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/real_estate_transfers/year=__HIVE_DEFAULT_PARTITION__/real_estate_transfers.parquet
 schema: philadelphia
 source: ''
 tags:

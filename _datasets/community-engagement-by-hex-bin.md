@@ -14,7 +14,7 @@ notes: "Locations of incidents and obfuscated constituent addresses processed th
   Average area: 1126125 square feet (about 0.04 sq miles)
   Average side length: 659 feet
   Average diameter: 1317 feet."
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -38,6 +38,16 @@ resources:
   format: HTML
   name: Community Engagement Hex Bins (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/68bf24121f5f8802bc7f3664/representationdetails/68bf24131f5f8802bc7f3672/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Community Engagement Hex Bins (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/hex_community_engagement/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/hex_community_engagement/hex_community_engagement.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Community Engagement Hex Bins (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/hex_community_engagement/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/hex_community_engagement/hex_community_engagement.pmtiles
 schema: philadelphia
 source: ''
 tags:

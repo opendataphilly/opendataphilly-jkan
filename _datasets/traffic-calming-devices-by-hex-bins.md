@@ -9,7 +9,7 @@ maintainer: null
 maintainer_email: "michael.matela@phila.gov"
 maintainer_link: null
 maintainer_phone: null
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 notes: "Count of traffic calming devices aggregated into hex bins for visualization for Philly Stat 360."
 organization: City of Philadelphia
@@ -36,6 +36,16 @@ resources:
   format: HTML
   name: Traffic Calming Devices by Hexbins (Metadata)
   url: https://metadata.phila.gov/index.html#home/datasetdetails/65284a481de51d0028f8720e/representationdetails/675a0c777cd90802cb96d7ae/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Traffic Calming Devices by Hexbins (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/hex_traffic_calming/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/hex_traffic_calming/hex_traffic_calming.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Traffic Calming Devices by Hexbins (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/hex_traffic_calming/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/hex_traffic_calming/hex_traffic_calming.pmtiles
 schema: philadelphia
 source: ''
 tags:

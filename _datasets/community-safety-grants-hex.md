@@ -11,7 +11,7 @@ maintainer_email: 'dylan.ponticel@phila.gov'
 maintainer_link: null
 maintainer_phone: null
 notes: 'A table showing the count and total dollars of Commerce Safety and Emergency Grants by R9 hex bin.'
-metadata_modified: '2026-08-28'
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -35,6 +35,16 @@ resources:
   format: HTML
   name: Commerce Safety and Emergency Grants by Hex Bin (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/69ef8031331a43002fe7bd06/representationdetails/69ef8032331a43002fe7bfb7/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Commerce Safety and Emergency Grants by Hex Bin (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/hex_commerce_safety_grants/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/hex_commerce_safety_grants/hex_commerce_safety_grants.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Commerce Safety and Emergency Grants by Hex Bin (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/hex_commerce_safety_grants/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/hex_commerce_safety_grants/hex_commerce_safety_grants.pmtiles
 schema: philadelphia
 source: ''
 tags:

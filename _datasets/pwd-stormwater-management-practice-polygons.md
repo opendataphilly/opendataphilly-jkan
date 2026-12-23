@@ -12,7 +12,7 @@ notes: "This layer represents Green Stormwater Infrastructure Stormwater Managem
   \ Practice types. Integrating Green Stormwater Infrastructure (GSI) into a highly\
   \ developed area such as Philadelphia requires a decentralized and creative approach\
   \ to planning and design.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 redirect_from:
@@ -38,6 +38,16 @@ resources:
   format: HTML
   name: Stormwater Management Practice Polygons (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543864320583086178c4e6f/representationdetails/56eaddf28597748205e975da/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Stormwater Management Practice Polygons (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_stormwater_practices/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_stormwater_practices/pwd_stormwater_practices.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Stormwater Management Practice Polygons (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_stormwater_practices/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_stormwater_practices/pwd_stormwater_practices.pmtiles
 schema: philadelphia
 source: ''
 tags:

@@ -15,7 +15,7 @@ notes: "This dataset contains information about eCLIPSE permit documents of the 
   available when related to completed permits that were initially denied by the Board of Building Standards (BBS) or
   Plumbing Advisory Board (PAB). Similarly, denial documents are only available for BBS or PAB denials related to completed
   permits."
-metadata_modified: 2026-12-12
+metadata_modified: 2026-12-22
 modified: R/P1D
 organization: City of Philadelphia
 resources:
@@ -39,6 +39,16 @@ resources:
   format: API
   name: L&I Permit Documents (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/permit_documents/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Licenses and Inspections Permit Documents (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permit_documents/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permit_documents/li_permit_documents.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Licenses and Inspections Permit Documents (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permit_documents/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_permit_documents/li_permit_documents.pmtiles
 schema: philadelphia
 source: ''
 tags:

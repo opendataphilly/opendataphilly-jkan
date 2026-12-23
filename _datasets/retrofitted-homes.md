@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: Trouble downloading or have questions about this City dataset? Visit the [OpenDataPhilly
   Discussion Group](http://www.phila.gov/data/discuss/)
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -22,6 +22,11 @@ resources:
   format: HTML
   name: Retrofitted Homes (API Documentation)
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#retrofitted_homes
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: Retrofitted Homes (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/retrofitted_homes/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/retrofitted_homes/retrofitted_homes.parquet
 - description: ''
   format: HTML
   name: Retrofitted Homes Metadata

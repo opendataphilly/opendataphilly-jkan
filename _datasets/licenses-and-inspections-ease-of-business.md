@@ -12,7 +12,7 @@ maintainer_phone: null
 notes: "This table provides review times for L&I plan reviews. This does not reflect total permit review times,
   only L&I-specific review times. Total review times are affected by factors outside of L&I's control. Note that
   review times are delayed on permits with variances, so records where variance = 'Y' show longer review periods."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: R/P1D
 organization: City of Philadelphia
 resources:
@@ -28,6 +28,11 @@ resources:
   format: HTML
   name: L&I Ease of Business (Plan Review Times) (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/69bd68334f85501614f78e52/representationdetails/69bd68334f85501614f78e69/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: Licenses and Inspections Ease of Business (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/li_ease_of_business/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/li_ease_of_business/li_ease_of_business.parquet
 schema: philadelphia
 source: ''
 tags:

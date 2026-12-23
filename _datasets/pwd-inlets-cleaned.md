@@ -14,7 +14,7 @@ notes: "Count of water inlets cleaned, aggregated using the H3 resolution 9 hex 
   Average area: 1,126,125 square feet (0.04 sq miles)
   Average side length: 659 feet
   Average diameter: 1317 feet. \r\n\r\n"
-metadata_modified: 2026-12-15
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,6 +34,16 @@ resources:
   format: API
   name: Cleaned Water Inlets by Hex Bin (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/hex_water_inlets/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Cleaned Water Inlets by Hex Bin (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/hex_water_inlets_cleaned/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/hex_water_inlets_cleaned/hex_water_inlets_cleaned.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Cleaned Water Inlets by Hex Bin (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/hex_water_inlets_cleaned/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/hex_water_inlets_cleaned/hex_water_inlets_cleaned.pmtiles
 - description: ''
   format: HTML
   name: Water Inlets (Metadata)

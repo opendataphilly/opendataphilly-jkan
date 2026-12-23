@@ -12,7 +12,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "A 'by-right' sidewalk cafe area refers to a designated, compliant outdoor dining space on a public sidewalk that a restaurant
   operator may utilize upon obtaining a license, without needing special, discretionary approval from City Council."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -36,6 +36,16 @@ resources:
   format: HTML
   name: Sidewalk Cafe By-Right Area (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/69d7d24b7ad0bcbf57edd74b/representationdetails/69d7d24c7ad0bcbf57edef55/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Sidewalk Cafe By-Right Area (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/sidewalk_cafe_by_right_area/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/sidewalk_cafe_by_right_area/sidewalk_cafe_by_right_area.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Sidewalk Cafe By-Right Area (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/sidewalk_cafe_by_right_area/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/sidewalk_cafe_by_right_area/sidewalk_cafe_by_right_area.pmtiles
 schema: philadelphia
 source: ''
 tags:

@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "This layer identifies the active intersection controls for the Street Lighting\
   \ and Traffic Engineering Divisions of the City of Philadelphia Streets Department."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,6 +34,16 @@ resources:
   format: HTML
   name: Intersection Controls (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/555f812af15fcb6c6ed44108/representationdetails/560037a4a1ae355c7e07a0a0/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Intersection Controls (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/intersection_controls/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/intersection_controls/intersection_controls.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Intersection Controls (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/intersection_controls/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/intersection_controls/intersection_controls.pmtiles
 schema: philadelphia
 source: ''
 tags:

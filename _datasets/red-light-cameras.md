@@ -10,7 +10,7 @@ maintainer_email: 'max.steinbrenner@phila.gov'
 maintainer_link: null
 maintainer_phone: null
 notes: "Locations of red light cameras maintained by the Philadelphia Parking Authority."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -26,6 +26,11 @@ resources:
   format: HTML
   name: Red Light Cameras (API Documentation)
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#red_light_camera_locations
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: Red Light Cameras (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/red_light_camera_locations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/red_light_camera_locations/red_light_camera_locations.parquet
 schema: philadelphia
 source: ''
 tags:

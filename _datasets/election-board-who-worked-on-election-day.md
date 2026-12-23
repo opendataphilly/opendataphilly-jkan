@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "This data reflects which Election Board Officials worked on Election Day and\
   \ received payment for their services.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -22,6 +22,11 @@ resources:
   format: HTML
   name: Election Board Who Worked on Election Day (API Documentation)
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#election_worker_general
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: Election Board Who Worked on Election Day (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_worker_general/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_worker_general/election_worker_general.parquet
 - description: ''
   format: HTML
   name: Election Board Officials... Metadata

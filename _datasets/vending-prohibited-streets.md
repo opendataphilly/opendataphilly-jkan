@@ -14,7 +14,7 @@ notes: Streets where vending is prohibited.  Used citywide as base layer for man
   purposes/applications. The street centerline is available for reference purposes
   only and does not represent exact engineering specifications. The Philadelphia Streets
   Department makes no guarantees as to the accuracy of the layer.
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -38,6 +38,16 @@ resources:
   format: HTML
   name: Vending Prohibited Streets (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543867520583086178c4f3d/representationdetails/55438ac69b989a05172d0d73/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Vending Prohibited Streets (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/vending_prohibited_streets/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/vending_prohibited_streets/vending_prohibited_streets.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Vending Prohibited Streets (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/vending_prohibited_streets/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/vending_prohibited_streets/vending_prohibited_streets.pmtiles
 schema: philadelphia
 source: ''
 tags:

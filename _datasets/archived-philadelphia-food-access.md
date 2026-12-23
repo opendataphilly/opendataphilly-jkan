@@ -18,7 +18,7 @@ notes: "The datasets below have been archived and will not receive further updat
   \ different from the more recent data, so it would not make sense to compare the\
   \ two.\r\n\r\nThis dataset is derived from the Walkable Access to Healthy Foods\
   \ in Philadelphia, 2012-2014 report analyses."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -62,6 +62,30 @@ resources:
   format: HTML
   name: 2012-2014 Walkable Access to Healthy Food (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/568d4b3c13d1bebc0c2a2b0f/representationdetails/568d4b3c13d1bebc0c2a2b10/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Walkable access'
+  name: 2012-2014 Walkable Access to Healthy Food (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/walkable_access_healthy_food/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/walkable_access_healthy_food/walkable_access_healthy_food.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Walkable access'
+  name: 2012-2014 Walkable Access to Healthy Food (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/walkable_access_healthy_food/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/walkable_access_healthy_food/walkable_access_healthy_food.pmtiles
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Low access areas'
+  name: 'ARCHIVED: Philadelphia Food Access - Low access areas (GeoParquet)'
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/food_access_lna/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/food_access_lna/food_access_lna.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Low access areas'
+  name: 'ARCHIVED: Philadelphia Food Access - Low access areas (PMTiles)'
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/food_access_lna/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/food_access_lna/food_access_lna.pmtiles
 schema: philadelphia
 source: ''
 tags:

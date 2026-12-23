@@ -22,7 +22,7 @@ notes: "Certain buildings in the City of Philadelphia require periodic inspectio
   \ This dataset contains records related to these building certifications.\r\n\r\n\
   You can find out more information about [fire protection certifications](https://www.phila.gov/departments/department-of-licenses-and-inspections/inspections/fire-protection-certifications/)\
   \ and [maintenance inspections](https://www.phila.gov/departments/department-of-licenses-and-inspections/inspections/maintenance-inspections/)."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -38,6 +38,12 @@ resources:
   format: HTML
   name: L&I Building Certs Summary (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/60998d8277b3d7001b1362d3/representationdetails/645bb6ab1c64910025375900/?view_287_per_page=25&view_287_page=1
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  group: 'Summary'
+  name: L&I Building Certs Summary (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/li_building_cert_summary/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/li_building_cert_summary/li_building_cert_summary.parquet
 - description: ''
   format: CSV
   name: L&I Building Certs (CSV)
@@ -50,6 +56,11 @@ resources:
   format: HTML
   name: L&I Building Certs (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/60998d8277b3d7001b1362d3/representationdetails/60998d8377b3d7001b1362d9/?view_287_per_page=25&view_287_page=1
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: Licenses and Inspections Building Certifications (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/li_building_certs/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/li_building_certs/li_building_certs.parquet
 schema: philadelphia
 source: ''
 tags:

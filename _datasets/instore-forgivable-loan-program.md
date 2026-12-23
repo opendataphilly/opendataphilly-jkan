@@ -11,7 +11,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Contains information about the applicant, business, project, and costs. Used\
   \ for tracking completed projects; including tracking amounts paid."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -31,6 +31,16 @@ resources:
   format: API
   name: Instore Forgivable Loan Program (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/instore_program/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Instore Forgivable Loan Program (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/instore_program/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/instore_program/instore_program.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Instore Forgivable Loan Program (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/instore_program/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/instore_program/instore_program.pmtiles
 - description: ''
   format: HTML
   name: InStore Forgivable Loans (Metadata)

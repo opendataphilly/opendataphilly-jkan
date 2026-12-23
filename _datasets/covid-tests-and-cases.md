@@ -21,7 +21,7 @@ notes: "***COVID datasets are now a snapshot in time from 2020 - December 2024.*
   \ tests by date, zip, and outcome and cases by race, age or sex.  To protect the\
   \ confidentiality of residents, PDPH suppresses the exact data for any categories\
   \ that have less than 6 counts (i.e. of tests or fatalities).\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -37,6 +37,12 @@ resources:
   format: HTML
   name: 2020 - 2024 COVID Tests by Outcome (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5ea725f6890f920015c17af8/representationdetails/5eda5c1bfcec2f0015af6656/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  group: 'Outcome'
+  name: 2020 - 2024 COVID Tests by Outcome (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/covid_cases_by_outcome/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/covid_cases_by_outcome/covid_cases_by_outcome.parquet
 - description: '**For greatest accuracy, please use the latest dataset for all analysis
     and reporting as opposed to any data you downloaded prior to September 29, 2020.
     All datasets now reflect counts from test collection dates instead of the previously
@@ -63,6 +69,12 @@ resources:
   format: HTML
   name: 2020 - 2024 COVID Tests by Date (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5ea725f6890f920015c17af8/representationdetails/5ea73b68890f920015c190d3/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  group: 'Date'
+  name: 2020 - 2024 COVID Tests by Date (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/covid_cases_by_date/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/covid_cases_by_date/covid_cases_by_date.parquet
 - description: ''
   format: CSV
   name: 2020 - 2024 COVID Tests by ZIP (CSV)
@@ -95,6 +107,12 @@ resources:
   format: HTML
   name: 2020 - 2024 COVID Cases by Age (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5ea725f6890f920015c17af8/representationdetails/5ea725f6890f920015c17afc/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  group: 'Age'
+  name: 2020 - 2024 COVID Cases by Age (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/covid_cases_by_age/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/covid_cases_by_age/covid_cases_by_age.parquet
 - description: ''
   format: CSV
   name: 2020 - 2024 COVID Cases by Sex (CSV)
@@ -107,6 +125,12 @@ resources:
   format: HTML
   name: 2020 - 2024 COVID Cases by Sex (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5ea725f6890f920015c17af8/representationdetails/5ea73b819b544f0016339e8b/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  group: 'Sex'
+  name: 2020 - 2024 COVID Cases by Sex (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/covid_cases_by_sex/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/covid_cases_by_sex/covid_cases_by_sex.parquet
 - description: 'This dataset shows the total number of people by race that have tested
     positive for COVID. The number that have tested negative by race is not reported
     often enough on negative tests to include in this dataset. '
@@ -124,6 +148,18 @@ resources:
   format: HTML
   name: 2020 - 2024 COVID Cases by Race (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5ea725f6890f920015c17af8/representationdetails/5f0db610b084460016abaf14/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  group: 'Race'
+  name: 2020 - 2024 COVID Cases by Race (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/covid_cases_by_race/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/covid_cases_by_race/covid_cases_by_race.parquet
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  group: 'ZIP Code'
+  name: COVID Tests and Cases - ZIP Code (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/covid_cases_by_zip/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/covid_cases_by_zip/covid_cases_by_zip.parquet
 schema: philadelphia
 source: ''
 tags:

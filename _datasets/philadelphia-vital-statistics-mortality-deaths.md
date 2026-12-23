@@ -16,7 +16,7 @@ notes: "Vital Statistics tables that contain aggregate metrics on the mortality 
   \ are provided at the city, planning district, and census tract levels of geography.\
   \ Please refer to [this technical notes document](https://metadata.phila.gov/index.html#home/datasetdetails/61c23fb963d616001ef54695/)\
   \ to access detailed technical notes and variable definitions.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -56,6 +56,16 @@ resources:
   format: HTML
   name: 'Mortality Citywide (Metadata) '
   url: https://metadata.phila.gov/#home/datasetdetails/61c23fb963d616001ef54695/representationdetails/61c240e7499c45001e456169/?view_287_per_page=25&view_287_page=1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Philadelphia Vital Statistics - Mortality (Deaths) (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/vital_mortality_pd/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/vital_mortality_pd/vital_mortality_pd.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Philadelphia Vital Statistics - Mortality (Deaths) (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/vital_mortality_pd/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/vital_mortality_pd/vital_mortality_pd.pmtiles
 schema: philadelphia
 source: ''
 tags:

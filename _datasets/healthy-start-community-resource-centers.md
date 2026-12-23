@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Street location, hours and contact information of PDPH-affiliated HealthyStart\
   \ Community Resource Centers."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,6 +34,16 @@ resources:
   format: HTML
   name: Healthy Start CRCs (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5554b3df944fa99e45287063/representationdetails/555d6294f9ee802a10006faf/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Healthy Start Community Resource Centers (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/healthy_start_crcs/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/healthy_start_crcs/healthy_start_crcs.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Healthy Start Community Resource Centers (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/healthy_start_crcs/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/healthy_start_crcs/healthy_start_crcs.pmtiles
 schema: philadelphia
 source: ''
 tags:

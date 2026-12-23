@@ -11,7 +11,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Table to display street names which have aliased street names associated with\
   \ them."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -27,6 +27,11 @@ resources:
   format: HTML
   name: Street Name Alias List (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/555f8134f15fcb6c6ed44137/representationdetails/56004525cb3762684f57a3b0/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: Street Name Alias List (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/street_name_aliases/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/street_name_aliases/street_name_aliases.parquet
 schema: philadelphia
 source: ''
 tags:

@@ -11,7 +11,7 @@ maintainer_phone: null
 notes: "Office of Children and Families (OCF) assets are “brick-and-mortar” locations that offer OCF-funded services and resources.
   This includes Out-of-School Time, Truancy Intervention and Prevention Services, PHLpreK, and free
   meal sites as well as Juvenile Justice programs and Child Welfare Diversion services."
-metadata_modified: 2026-07-30
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -35,6 +35,16 @@ resources:
   format: HTML
   name: OCF Assets Kensington (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/6967ede901763b83ce0b222a/representationdetails/6967ede901763b83ce0b2238/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: OCF Assets Kensington (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/ocf_assets_kensington/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/ocf_assets_kensington/ocf_assets_kensington.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: OCF Assets Kensington (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/ocf_assets_kensington/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/ocf_assets_kensington/ocf_assets_kensington.pmtiles
 schema: philadelphia
 source: ''
 tags:

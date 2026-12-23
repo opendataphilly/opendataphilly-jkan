@@ -12,7 +12,7 @@ maintainer_email: max.steinbrenner@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "To map streets with no through trucks in the City of Philadelphia. "
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -36,6 +36,16 @@ resources:
   format: HTML
   name: Non-Thru Streets for Trucks (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/555f812cf15fcb6c6ed44113/representationdetails/5571b1b9e4fb1d91393c214d/?view_287_page=1&view_287_per_page=25
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Non-Thru Streets for Trucks (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/no_thru_trucks/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/no_thru_trucks/no_thru_trucks.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Non-Thru Streets for Trucks (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/no_thru_trucks/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/no_thru_trucks/no_thru_trucks.pmtiles
 schema: philadelphia
 source: ''
 tags:

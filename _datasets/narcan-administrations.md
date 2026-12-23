@@ -10,7 +10,7 @@ maintainer_email: 'alexander.cottone@phila.gov'
 maintainer_link: null
 maintainer_phone: null
 notes: "Percent change of Narcan administrations in each zip code by year."
-metadata_modified: 2026-12-15
+metadata_modified: 2026-12-22
 modified: R/P1Y
 organization: City of Philadelphia
 resources:
@@ -34,6 +34,11 @@ resources:
   format: HTML
   name: Narcan Administrations By ZIP Code (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/68e7f32189840f02bef320d5/representationdetails/68e7f32189840f02bef320e3/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: Narcan Administrations By ZIP Code (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/narcan_administrations_zip/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/narcan_administrations_zip/narcan_administrations_zip.parquet
 schema: philadelphia
 source: ''
 tags:

@@ -10,7 +10,7 @@ maintainer_email: max.steinbrenner@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "Sites where residents can drop off household trash and recycling."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,6 +34,16 @@ resources:
   format: HTML
   name: Sanitation Convenience Centers (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/613b7db4b114fb001e413f89/representationdetails/613b7db6b114fb001e413f8e/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Sanitation Convenience Centers (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/sanitation_convenience_centers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/sanitation_convenience_centers/sanitation_convenience_centers.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Sanitation Convenience Centers (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/sanitation_convenience_centers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/sanitation_convenience_centers/sanitation_convenience_centers.pmtiles
 schema: philadelphia
 source: ''
 tags:

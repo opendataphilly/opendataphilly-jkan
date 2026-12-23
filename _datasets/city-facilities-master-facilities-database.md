@@ -13,7 +13,7 @@ maintainer_phone: null
 notes: "An inventory of buildings and other fixed assets owned, leased, or operated\
   \ by the City of Philadelphia including buildings, structures, and properties (not\
   \ including surplus properties). Also known as the Master Facilities Database. "
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -37,6 +37,16 @@ resources:
   format: HTML
   name: City Facilities (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/565f096450be9493120352a1/representationdetails/565f1601a6c636480f4abdf8/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: City Facilities (Master Facilities Database) (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/city_facilities/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/city_facilities/city_facilities.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: City Facilities (Master Facilities Database) (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/city_facilities/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/city_facilities/city_facilities.pmtiles
 schema: philadelphia
 source: ''
 tags:

@@ -12,7 +12,7 @@ maintainer_phone: null
 notes: "The location of properties across Philadelphia that are likely to be a vacant\
   \ lot or vacant building based on an assessment of City of Philadelphia administrative\
   \ datasets."
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -36,6 +36,18 @@ resources:
   format: HTML
   name: Vacant Property Indicators - Buildings (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/58078697d414285d25b14e3c/representationdetails/58078698d414285d25b14e41/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Buildings'
+  name: Vacant Property Indicators - Buildings (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/vacant_indicators_bldg/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/vacant_indicators_bldg/vacant_indicators_bldg.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Buildings'
+  name: Vacant Property Indicators - Buildings (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/vacant_indicators_bldg/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/vacant_indicators_bldg/vacant_indicators_bldg.pmtiles
 - description: ''
   format: CSV
   name: Vacant Property Indicators - Land (CSV)
@@ -56,6 +68,18 @@ resources:
   format: HTML
   name: Vacant Property Indicators - Land (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/58078697d414285d25b14e3c/representationdetails/58078a80b9e3a26d110fa20e/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Land'
+  name: Vacant Property Indicators - Land (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/vacant_indicators_land/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/vacant_indicators_land/vacant_indicators_land.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Land'
+  name: Vacant Property Indicators - Land (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/vacant_indicators_land/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/vacant_indicators_land/vacant_indicators_land.pmtiles
 - description: ''
   format: CSV
   name: Vacant Property Indicators - Points (CSV)
@@ -76,30 +100,6 @@ resources:
   format: HTML
   name: Vacant Property Indicators - Points (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/58078697d414285d25b14e3c/representationdetails/59c154f1c8357d22ed035e66/
-- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
-  format: GeoParquet
-  group: 'Buildings'
-  name: Vacant Property Indicators - Buildings (GeoParquet)
-  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/vacant_indicators_bldg/collection.json
-  url: https://data.source.coop/opendataphilly/odp-portolan/property/vacant_indicators_bldg/vacant_indicators_bldg.parquet
-- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
-  format: PMTiles
-  group: 'Buildings'
-  name: Vacant Property Indicators - Buildings (PMTiles)
-  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/vacant_indicators_bldg/collection.json
-  url: https://data.source.coop/opendataphilly/odp-portolan/property/vacant_indicators_bldg/vacant_indicators_bldg.pmtiles
-- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
-  format: GeoParquet
-  group: 'Land'
-  name: Vacant Property Indicators - Land (GeoParquet)
-  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/vacant_indicators_land/collection.json
-  url: https://data.source.coop/opendataphilly/odp-portolan/property/vacant_indicators_land/vacant_indicators_land.parquet
-- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
-  format: PMTiles
-  group: 'Land'
-  name: Vacant Property Indicators - Land (PMTiles)
-  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/vacant_indicators_land/collection.json
-  url: https://data.source.coop/opendataphilly/odp-portolan/property/vacant_indicators_land/vacant_indicators_land.pmtiles
 schema: philadelphia
 source: ''
 tags:

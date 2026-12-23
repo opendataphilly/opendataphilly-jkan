@@ -8,7 +8,7 @@ maintainer: null
 maintainer_email: "henry.bernberg@phila.gov"
 maintainer_link: null
 maintainer_phone: null
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 notes: "The number of 911 calls received categorized by priority and aggregated into hex bins. \
   The hex bins have an average side length of 1,743 ft and an area of 0.29 square miles."
@@ -34,6 +34,16 @@ resources:
   format: HTML
   name: 911 Emergency Calls by Hex Bins (Metadata)
   url: https://metadata.phila.gov/index.html#home/datasetdetails/6759fb2f4d01be031ac17d45/representationdetails/6759fb2f4d01be031ac17d52/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: 911 Emergency Calls by Hex Bins (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/hex_911_calls/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/hex_911_calls/hex_911_calls.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: 911 Emergency Calls by Hex Bins (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/hex_911_calls/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/hex_911_calls/hex_911_calls.pmtiles
 schema: philadelphia
 source: null
 tags:

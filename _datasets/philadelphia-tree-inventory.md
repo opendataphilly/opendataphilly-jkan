@@ -10,7 +10,7 @@ maintainer_email: 'ppr.gis@phila.gov'
 maintainer_link: null
 maintainer_phone: null
 notes: "A comprehensive inventory of all trees within the limits of the City of Philadelphia. This dataset is a snapshot in time from 2021 and will update yearly."
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -164,6 +164,16 @@ resources:
   group: '2021'
   name: 2021 Philadelphia Tree Inventory (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/ArcGIS/rest/services/PPR_Tree_Inventory_2021/FeatureServer/0/query?where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Philadelphia Tree Inventory (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/ppr_tree_inventory/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/ppr_tree_inventory/ppr_tree_inventory.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Philadelphia Tree Inventory (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/ppr_tree_inventory/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/ppr_tree_inventory/ppr_tree_inventory.pmtiles
 schema: philadelphia
 source: ''
 tags:

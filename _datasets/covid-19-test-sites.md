@@ -24,7 +24,7 @@ notes: "A dataset of COVID-19 testing sites. A dataset of COVID-19 testing sites
 
 
   Check a location’s specific details on the map. Then, call or visit the provider’s website before going for a test."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -52,6 +52,16 @@ resources:
   format: HTML
   name: COVID-19 Testing Sites (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5f68a6d5aaef9300168fdf0c/representationdetails/5f68a6d5aaef9300168fdf10/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: COVID-19 Test Sites (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/covid19_testing_sites/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/covid19_testing_sites/covid19_testing_sites.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: COVID-19 Test Sites (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/covid19_testing_sites/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/covid19_testing_sites/covid19_testing_sites.pmtiles
 schema: philadelphia
 source: ''
 tags:

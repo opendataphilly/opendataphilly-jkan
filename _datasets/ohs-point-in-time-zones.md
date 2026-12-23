@@ -10,7 +10,7 @@ maintainer_email: dylan.ponticel@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "Office of Homeless Services (OHS) Point-in-Time (PIT) zones for the Point-in-Time count of the number of people experiencing homelessness."
-metadata_modified: '2026-10-03'
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,6 +34,16 @@ resources:
   format: HTML
   name: OHS Point-in-Time (PIT) Zones (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/6aa0616b96d10104db1f21dc/representationdetails/6aa0616b96d10104db1f21f4/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: OHS Point-in-Time (PIT) Zones (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/ohs_pit_zones/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/ohs_pit_zones/ohs_pit_zones.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: OHS Point-in-Time (PIT) Zones (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/ohs_pit_zones/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/ohs_pit_zones/ohs_pit_zones.pmtiles
 schema: philadelphia
 source: ''
 tags:

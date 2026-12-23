@@ -11,7 +11,7 @@ maintainer_phone: null
 notes: Displays the locations of playgrounds within PPR Boundaries. Playgrounds ARE
   designated as similar age range equipment within a definable distance (not each
   piece of equipment).
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -35,6 +35,16 @@ resources:
   format: HTML
   name: PPR Playgrounds (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5d35e2ef41b8af0010e65660/representationdetails/5d35e2ef41b8af0010e65664/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: PPR Playgrounds (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/ppr_playgrounds/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/ppr_playgrounds/ppr_playgrounds.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: PPR Playgrounds (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/ppr_playgrounds/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/ppr_playgrounds/ppr_playgrounds.pmtiles
 schema: philadelphia
 source: ''
 tags:

@@ -20,7 +20,7 @@ notes: "BACKGROUND - The objective of geotechnical testing is to help determine 
   \ and subsurface lithology results such as depth to bedrock and depth to groundwater\
   \ may be helpful for other users of this layer, but it is important to note that\
   \ these values can vary widely from location to location, even for nearby sites."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -44,6 +44,16 @@ resources:
   format: HTML
   name: Geotechnical Tests (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/6321e815169cc40021d917a6/representationdetails/6321e815169cc40021d917b5/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: PWD Geotechnical Tests (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_geotechnical_tests/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_geotechnical_tests/pwd_geotechnical_tests.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: PWD Geotechnical Tests (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_geotechnical_tests/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_geotechnical_tests/pwd_geotechnical_tests.pmtiles
 schema: philadelphia
 source: ''
 tags:

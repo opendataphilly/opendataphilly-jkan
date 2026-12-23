@@ -11,7 +11,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: A list of humanitarian resources within Philadelphia. Includes homeless shelters,
   health clinics, food pantries, soup kitchens, women and children shelters, etc.
-metadata_modified: 2026-12-20
+metadata_modified: 2026-12-22
 modified: null
 organization: Code for Philly
 resources:
@@ -21,6 +21,11 @@ resources:
   format: CSV
   name: Community Services Dataset
   url: https://raw.githubusercontent.com/CodeForPhilly/RAPper/refs/heads/master/resources.csv
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: Community Services (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/community_services/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/community_services/community_services.parquet
 schema: philadelphia
 source: ''
 tags:

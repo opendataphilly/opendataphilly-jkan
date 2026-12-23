@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Street location and hours of stores and organizations that distribute PDPH\
   \ Freedom Condom-branded condoms."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,6 +34,16 @@ resources:
   format: HTML
   name: Condom Distribution Sites (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/555a509d0ae7565761d9578b/representationdetails/555cdd12d63b640a048a08cc/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Condom Distribution Sites (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/condom_distribution_sites/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/condom_distribution_sites/condom_distribution_sites.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Condom Distribution Sites (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/condom_distribution_sites/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/condom_distribution_sites/condom_distribution_sites.pmtiles
 schema: philadelphia
 source: ''
 tags:

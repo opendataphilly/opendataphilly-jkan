@@ -17,7 +17,7 @@ notes: "Social determinants of health metrics at the city and planning district 
   \ and [mortality (deaths)](https://www.opendataphilly.org/datasets/philadelphia-vital-statistics-mortality-deaths)\
   \ by planning district or citywide. [Population metrics](https://www.opendataphilly.org/datasets/philadelphia-vital-statistics-population-metrics)\
   \ are provided at the city, planning district, and census tract levels of geography.\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -57,6 +57,16 @@ resources:
   format: HTML
   name: SDOH Citywide (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/61c23fb963d616001ef54695/representationdetails/62756c9f81fda7001ee99c16/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Philadelphia Vital Statistics - Social Determinants of Health (SDOH) (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/vital_social_determinants_pd/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/vital_social_determinants_pd/vital_social_determinants_pd.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Philadelphia Vital Statistics - Social Determinants of Health (SDOH) (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/vital_social_determinants_pd/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/vital_social_determinants_pd/vital_social_determinants_pd.pmtiles
 schema: philadelphia
 source: ''
 tags:

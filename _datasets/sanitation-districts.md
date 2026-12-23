@@ -11,7 +11,7 @@ maintainer_link: null
 maintainer_phone: 215-686-8287
 notes: "Boundaries of city sanitation districts.  Collection areas are subdivisions\
   \ of districts.  Districts are aggregated up to Sanitation Areas. "
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -55,6 +55,28 @@ resources:
   format: HTML
   name: Sanitation Districts - Line (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/555f8130f15fcb6c6ed44123/representationdetails/5571b1c0e4fb1d91393c216c/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Sanitation Districts (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/sanitation_districts/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/sanitation_districts/sanitation_districts.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Sanitation Districts (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/sanitation_districts/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/sanitation_districts/sanitation_districts.pmtiles
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Boundary lines'
+  name: Sanitation Districts - Boundary lines (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/sanitation_districts_arc/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/sanitation_districts_arc/sanitation_districts_arc.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Boundary lines'
+  name: Sanitation Districts - Boundary lines (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/sanitation_districts_arc/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/sanitation_districts_arc/sanitation_districts_arc.pmtiles
 schema: philadelphia
 source: ''
 tags:

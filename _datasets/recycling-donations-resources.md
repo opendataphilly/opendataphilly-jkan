@@ -10,7 +10,7 @@ maintainer_email: null
 maintainer_link: null
 maintainer_phone: null
 notes: "A dataset of the places to donate or recycle items in Philadelphia."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -38,6 +38,16 @@ resources:
   format: HTML
   name: Recycling and Donations Resources (Metadata)
   url: https://metadata.phila.gov/index.html#home/datasetdetails/66d89fdafc703302ea7104ec/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Recycling and Donations Resources (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/recycling_and_donations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/recycling_and_donations/recycling_and_donations.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Recycling and Donations Resources (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/recycling_and_donations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/recycling_and_donations/recycling_and_donations.pmtiles
 schema: philadelphia
 source: ''
 tags:

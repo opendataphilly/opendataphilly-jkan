@@ -12,7 +12,7 @@ notes: "Street lane closures for general public use. This is the master layer de
   \ the Lane Closures due to permitted road work. This layer shows the type and purpose\
   \ of working being done, the effective dates of the permits issued, as well the\
   \ status of the work.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -36,6 +36,16 @@ resources:
   format: API
   name: Street Lane Closures (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/LaneClosure_Master/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Street Lane Closures (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/lane_closures/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/lane_closures/lane_closures.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Street Lane Closures (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/lane_closures/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/lane_closures/lane_closures.pmtiles
 schema: philadelphia
 source: ''
 tags:

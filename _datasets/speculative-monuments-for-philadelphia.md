@@ -12,7 +12,7 @@ notes: "This data describes proposals for future monuments collected from Philad
   residents and visitors to during Monument Lab events in May 2015 and Autumn 2017. Each proposal was transcribed
   and analyzed by the Monument Lab team, and is identified with the location of the
   proposed monument. In May 2015, 450 proposals were collected from residents and visitors during a three week exhibition in the City Hall courtyard. In Autumn 2017, 4,500 proposals were collected from residents and visitors during a citywide exhibition held at 10 sites. Each proposal is identified by the location of the proposed monutment and include age and zip code of the proposer."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: Monument Lab
 resources:
@@ -44,6 +44,30 @@ resources:
   format: 'SHP'
   name: Monument proposals from 2015 Discovery Phase Exhibition (Shapefile)
   url: https://raw.githubusercontent.com/MonumentLab/Philadelphia-2015-data/refs/heads/main/monument_lab_master.zip
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2017 Citywide Exhibition'
+  name: Speculative Monuments for Philadelphia - 2017 Citywide Exhibition (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/monument_lab_2017/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/monument_lab_2017/monument_lab_2017.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2017 Citywide Exhibition'
+  name: Speculative Monuments for Philadelphia - 2017 Citywide Exhibition (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/monument_lab_2017/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/monument_lab_2017/monument_lab_2017.pmtiles
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2015 Discovery Phase'
+  name: Speculative Monuments for Philadelphia - 2015 Discovery Phase (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/monument_lab_2015/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/monument_lab_2015/monument_lab_2015.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2015 Discovery Phase'
+  name: Speculative Monuments for Philadelphia - 2015 Discovery Phase (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/monument_lab_2015/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/monument_lab_2015/monument_lab_2015.pmtiles
 schema: philadelphia
 source: ''
 tags:

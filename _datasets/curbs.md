@@ -11,7 +11,7 @@ maintainer_phone: null
 notes: "This data includes curb edges with cartways and curb edges without cartways\
   \ to represent travelways within the City of Philadelphia and it aids in placement\
   \ of street centerline.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -75,6 +75,42 @@ resources:
   format: HTML
   name: Curblines (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/557f30c5dcec614c29ce8b69/representationdetails/6423095a9ac8f900295f95ec/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Polygons'
+  name: Curbs - Polygons (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/curbs/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/curbs/curbs.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Polygons'
+  name: Curbs - Polygons (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/curbs/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/curbs/curbs.pmtiles
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Polygons without cartways'
+  name: Curbs - Polygons without cartways (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/curbs_no_cartways/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/curbs_no_cartways/curbs_no_cartways.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Polygons without cartways'
+  name: Curbs - Polygons without cartways (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/curbs_no_cartways/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/curbs_no_cartways/curbs_no_cartways.pmtiles
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Lines'
+  name: Curbs - Lines (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/curblines/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/curblines/curblines.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Lines'
+  name: Curbs - Lines (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/curblines/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/curblines/curblines.pmtiles
 schema: philadelphia
 source: ''
 tags:

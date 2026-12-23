@@ -9,7 +9,7 @@ maintainer_email: publicsafetygis@phila.gov
 maintainer_link: null
 maintainer_phone: 215-686-8287
 notes: "Police division boundaries.  Divisions are aggregations of police districts."
-metadata_modified: 2026-12-15
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -33,6 +33,16 @@ resources:
   format: HTML
   name: Police Divisions (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543865e20583086178c4ee1/representationdetails/55672e2324fe83ea498f1eb9/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Police Divisions (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/police_divisions/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/police_divisions/police_divisions.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Police Divisions (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/police_divisions/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/police_divisions/police_divisions.pmtiles
 schema: philadelphia
 source: ''
 tags:

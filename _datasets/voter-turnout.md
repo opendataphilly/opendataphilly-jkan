@@ -11,7 +11,7 @@ maintainer_phone: null
 notes: "The current dataset captures voter registration counts and voter 'turnout', or the percentage of registered voters who voted in each election, since 2015.
   The data is aggregated at various levels including the political precinct (division), political ward, and city-wide and shows results for different elections (primary, general,
   special). Historical releases of this data prior to 2015 were separate datasets, one for voter turnout and one for voter registration."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -27,6 +27,12 @@ resources:
   format: HTML
   name: Current Citywide Election Turnout & Registration (Metadata)
   url: https://metadata.phila.gov/index.html#home/datasetdetails/6633fd84caf00b00299deb53/representationdetails/663407e3caf00b00299e4553/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  group: 'Citywide'
+  name: Current Citywide Election Turnout & Registration (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_turnout_city/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_turnout_city/election_turnout_city.parquet
 - description: 'This data is aggregated at the political ward level from 2015 to the current available year.'
   format: CSV
   name: Current Wards Election Turnout & Registration (CSV)
@@ -51,6 +57,12 @@ resources:
   format: HTML
   name: Current Wards Rank Election Turnout & Registration (Metadata)
   url: https://metadata.phila.gov/index.html#home/datasetdetails/6633fd84caf00b00299deb53/representationdetails/663408811fe0bf00284a7c70/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  group: 'Ward'
+  name: Current Wards Election Turnout & Registration (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_turnout_ward/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_turnout_ward/election_turnout_ward.parquet
 - description: 'This data is aggregated at the political division (aka precinct) level from 2015 to the current available year.'
   format: CSV
   name: Current Precinct Election Turnout & Registration (CSV)
@@ -87,6 +99,18 @@ resources:
   format: HTML
   name: 2014 Voter Turnout General (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543868120583086178c4f73/representationdetails/55438acf9b989a05172d0d82/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  group: 'Top and bottom wards'
+  name: Voter Election Registration and Turnout - Top and bottom wards (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_turnout_ward_rank_5/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_turnout_ward_rank_5/election_turnout_ward_rank_5.parquet
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  group: 'Division'
+  name: Voter Election Registration and Turnout - Division (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_turnout_division/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/elections_politics/election_turnout_division/election_turnout_division.parquet
 schema: philadelphia
 source: ''
 tags:

@@ -16,7 +16,7 @@ notes: "This dataset includes the number of newly identified (incident) children
   \ is for 2015 and the census tract data is for 2013-2015.\r\n\r\nCell counts with\
   \ missing values are those with less than six observations, which was truncated\
   \ to ensure confidentiality. Cells with values of zero were included."
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -49,6 +49,18 @@ resources:
   group: 'By ZIP Code'
   name: Philadelphia Child Blood Lead Levels By Zip Code (API)
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#child_blood_lead_levels_by_zip
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'By ZIP Code'
+  name: Philadelphia Child Blood Lead Levels - ZIP Code (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/child_blood_lead_levels_by_zip/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/child_blood_lead_levels_by_zip/child_blood_lead_levels_by_zip.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'By ZIP Code'
+  name: Philadelphia Child Blood Lead Levels - ZIP Code (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/child_blood_lead_levels_by_zip/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/child_blood_lead_levels_by_zip/child_blood_lead_levels_by_zip.pmtiles
 - description: ''
   format: HTML
   group: 'By Census Tract'
@@ -74,6 +86,18 @@ resources:
   group: 'By Census Tract'
   name: Philadelphia Child Blood Lead Levels By Census Tract (API)
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#child_blood_lead_levels_by_ct
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'By Census Tract'
+  name: Philadelphia Child Blood Lead Levels - Census Tract (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/child_blood_lead_levels_by_ct/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/child_blood_lead_levels_by_ct/child_blood_lead_levels_by_ct.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'By Census Tract'
+  name: Philadelphia Child Blood Lead Levels - Census Tract (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/child_blood_lead_levels_by_ct/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/child_blood_lead_levels_by_ct/child_blood_lead_levels_by_ct.pmtiles
 schema: philadelphia
 source: ''
 tags:

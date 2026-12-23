@@ -11,7 +11,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Dates and locations of when lots were cleaned (removing weeds, debris, etc.)\
   \ through the City of Philadelphia's Community Life Improvement Program."
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -65,6 +65,16 @@ resources:
   group: '2012-2013'
   name: 2012 - 2013 Vacant Lot Cleanups (API)
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#vacant_lot_cleanups
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Vacant Lot Cleanups (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/clip_vacant_lot_cleanups/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/clip_vacant_lot_cleanups/clip_vacant_lot_cleanups.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Vacant Lot Cleanups (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/clip_vacant_lot_cleanups/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/clip_vacant_lot_cleanups/clip_vacant_lot_cleanups.pmtiles
 schema: philadelphia
 source: ''
 tags:

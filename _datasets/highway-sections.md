@@ -16,7 +16,7 @@ notes: "This layer delineates the fifty-six sections of the Highway Division of 
   \ and maintaining of the streets within each of the six districts. Examples of maintenance\
   \ include: paving, snow removal, concrete maintenance, and the monitoring/repairing\
   \ of ditches and potholes.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -40,6 +40,16 @@ resources:
   format: HTML
   name: Highway Sections (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/555f8128f15fcb6c6ed44101/representationdetails/5571b1b2e4fb1d91393c2135/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Highway Sections (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/highway_sections/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/highway_sections/highway_sections.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Highway Sections (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/highway_sections/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/highway_sections/highway_sections.pmtiles
 schema: philadelphia
 source: ''
 tags:

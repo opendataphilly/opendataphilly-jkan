@@ -13,7 +13,7 @@ notes: "The City of Philadelphia gives preference to certified local businesses 
   \ its Local Business Entity program. This dataset provides a list of currently certified\
   \ local businesses registered with the City of Philadelphia.\r\n\r\nFor more information,\
   \ visit:\r\nhttps://www.phila.gov/departments/procurement-department/local-preference/"
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,6 +34,11 @@ resources:
   format: HTML
   name: City-Registered Local Businesses (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/609bdbbeb73ca4001bcbf275/representationdetails/609bdbbfb73ca4001bcbf279/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: City-Registered Local Businesses (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/registered_local_businesses/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/registered_local_businesses/registered_local_businesses.parquet
 schema: philadelphia
 source: ''
 tags:

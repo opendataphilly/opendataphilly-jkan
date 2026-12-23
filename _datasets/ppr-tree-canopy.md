@@ -19,7 +19,7 @@ notes: "2018 data: This dataset was developed as part of an Urban Tree Canopy (U
   \ off the 2015 Leaf-Off 3\" AccuPLUS Imagery representing changes in tree canopy\
   \ visible within the imagery. Heights have been derived separately for each tree\
   \ canopy outline from 2015 LiDAR data capture."
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -99,6 +99,16 @@ resources:
   group: '2015 Canopy Points'
   name: PPR 2015 Tree Canopy Points (API)
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#ppr_tree_canopy_points_2015
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: PPR Tree Canopy (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/ppr_tree_canopy_change/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/ppr_tree_canopy_change/ppr_tree_canopy_change.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: PPR Tree Canopy (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/ppr_tree_canopy_change/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/ppr_tree_canopy_change/ppr_tree_canopy_change.pmtiles
 schema: philadelphia
 source: ''
 tags:

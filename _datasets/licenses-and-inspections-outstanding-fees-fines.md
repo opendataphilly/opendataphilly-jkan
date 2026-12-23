@@ -11,7 +11,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "This dataset shows combined outstanding fee and fine totals for cases where an investigation has been completed and a balance is
   due. Records from this table can be joined to cases on jobid for more case details, including location."
-metadata_modified: 2026-07-29
+metadata_modified: 2026-12-22
 modified: R/P1D
 organization: City of Philadelphia
 resources:
@@ -27,6 +27,11 @@ resources:
   format: HTML
   name: L&I Outstanding Fees and Fines (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/69d3d821a778ecdbc224c3c0/representationdetails/69d3d821a778ecdbc224c519/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: 'Licenses and Inspections: Outstanding Fees and Fines (Parquet)'
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/li_outstanding_fees/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/li_outstanding_fees/li_outstanding_fees.parquet
 schema: philadelphia
 source: ''
 tags:

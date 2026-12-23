@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "This layer identifies the point locations of the city owned bridges that are\
   \ maintained by the Bridge Division of the City of Philadelphia Streets Department."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,6 +34,16 @@ resources:
   format: HTML
   name: City Owned Bridges (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/555f8126f15fcb6c6ed440f8/representationdetails/55438a959b989a05172d0d22/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: City Owned Bridges (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/city_owned_bridges/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/city_owned_bridges/city_owned_bridges.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: City Owned Bridges (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/city_owned_bridges/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/city_owned_bridges/city_owned_bridges.pmtiles
 schema: philadelphia
 source: ''
 tags:

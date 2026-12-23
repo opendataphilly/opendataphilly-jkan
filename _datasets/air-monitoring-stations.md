@@ -11,7 +11,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Street location and types of pollutants sampled at each PDPH air monitoring\
   \ station."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -27,6 +27,16 @@ resources:
   format: HTML
   name: Air Monitoring Stations (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5554b3720eb18d837ab45ae2/representationdetails/5554b78cecbb7bb358453714/?view_287_per_page=25&view_287_page=1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Air Monitoring Stations (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/air_monitoring_stations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/air_monitoring_stations/air_monitoring_stations.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Air Monitoring Stations (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/air_monitoring_stations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/air_monitoring_stations/air_monitoring_stations.pmtiles
 schema: philadelphia
 source: ''
 tags:

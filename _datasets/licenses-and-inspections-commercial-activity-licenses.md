@@ -11,7 +11,7 @@ maintainer_phone: null
 notes: "Commercial Activity Licenses are required by entities doing business in the\
   \ City of Philadelphia. Information includes license number, application date, issuance\
   \ date, applicant information, business entity name and other related information."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: R/P1D
 organization: City of Philadelphia
 resources:
@@ -31,6 +31,11 @@ resources:
   format: HTML
   name: L&I Commercial Activity Licenses (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543ca6f5c4ae4cd66d3ff59/representationdetails/5e9a06fb98cc42001606f331/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: Licenses and Inspections Commercial Activity Licenses (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/li_com_act_licenses/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/li_com_act_licenses/li_com_act_licenses.parquet
 schema: philadelphia
 source: ''
 tags:

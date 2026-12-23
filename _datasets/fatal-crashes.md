@@ -20,7 +20,7 @@ notes: "This data set shows all fatal crashes and their investigative outcomes f
   \ involves further investigation to confirm initial reports. If you want to analyze\
   \ the location of crashes in Philadelphia, use OTIS' dataset. If you want to understand\
   \ the investigative outcomes of crashes, use the PPD dataset.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -50,6 +50,16 @@ resources:
   format: HTML
   name: Fatal Crashes (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5d89169eb5d0de0010bf1ed1/representationdetails/5d89169fb5d0de0010bf1ed5/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Fatal Crashes (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/fatal_crashes/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/fatal_crashes/fatal_crashes.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Fatal Crashes (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/fatal_crashes/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/fatal_crashes/fatal_crashes.pmtiles
 schema: philadelphia
 source: ''
 tags:

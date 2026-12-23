@@ -20,7 +20,7 @@ notes: "__This data does not necessarily represent current salaries of employees
   \ the BASE_SALARY column is blank, it represents part-time, temporary, or seasonal\
   \ employees paid by the hour. Please see [metadata](https://metadata.phila.gov/#home/datasetdetails/5543865520583086178c4ebd/representationdetails/604284dc49a209001d746460/?view_287_per_page=25&view_287_page=1)\
   \ for detailed explanations of each field."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: R/P3M
 organization: City of Philadelphia
 resources:
@@ -40,6 +40,11 @@ resources:
   format: HTML
   name: Employee Earnings - 2019 to this year's most recent quarter (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543865520583086178c4ebd/representationdetails/604284dc49a209001d746460/?view_287_per_page=25&view_287_page=1
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: City Employee Earnings (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/city_employee_earnings/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/city_employee_earnings/city_employee_earnings.parquet
 schema: philadelphia
 source: ''
 tags:

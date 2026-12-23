@@ -12,7 +12,7 @@ maintainer_phone: null
 notes: "The boundaries of the four designated pilot areas included in the Philly Rising\
   \ program. Philly Rising focuses on areas with chronic quality of life concerns\
   \ and works with residents and community groups to address neighborhood issues."
-metadata_modified: 2026-12-15
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -36,6 +36,16 @@ resources:
   format: HTML
   name: Philly Rising Boundaries (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/56d07020dca5c8a55b04aafc/representationdetails/56d07020dca5c8a55b04aafe/?view_287_per_page=25&view_287_page=1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Philly Rising Boundaries (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/phillyrising_boundaries/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/phillyrising_boundaries/phillyrising_boundaries.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Philly Rising Boundaries (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/phillyrising_boundaries/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/phillyrising_boundaries/phillyrising_boundaries.pmtiles
 schema: philadelphia
 source: ''
 tags:

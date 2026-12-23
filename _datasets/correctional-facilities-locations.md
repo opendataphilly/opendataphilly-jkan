@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "These layers illustrate 10 correctional facilities in the City, administered\
   \ by the Philadelphia Prisons System.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,6 +34,18 @@ resources:
   format: HTML
   name: Correctional Facilities - Points (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/55774240220d94f32b2107a6/representationdetails/557743e40095de8a30db4090/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Points'
+  name: Correctional Facilities - Points (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/correctional_facilities_points/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/correctional_facilities_points/correctional_facilities_points.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Points'
+  name: Correctional Facilities - Points (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/correctional_facilities_points/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/correctional_facilities_points/correctional_facilities_points.pmtiles
 - description: 'Update Frequency: As Needed'
   format: CSV
   name: Correctional Facilities - Polygons (CSV)
@@ -54,6 +66,18 @@ resources:
   format: HTML
   name: Correctional Facilities - Polygons (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/55774240220d94f32b2107a6/representationdetails/56731bc259baa355023e2867/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Areas'
+  name: Correctional Facilities Locations - Areas (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/correctional_facilities/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/correctional_facilities/correctional_facilities.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Areas'
+  name: Correctional Facilities Locations - Areas (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/correctional_facilities/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/correctional_facilities/correctional_facilities.pmtiles
 schema: philadelphia
 source: ''
 tags:

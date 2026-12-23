@@ -10,7 +10,7 @@ maintainer_email: darshna.patel@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "City Council Districts for a variety of different years. The current districts may be updated as needed. The 1990, 2000 and 2016 districts are historical and are not updated."
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -39,6 +39,18 @@ resources:
   group: '2024'
   name: City Council Districts - 2024 (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Council_Districts_2024/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2024'
+  name: City Council Districts - 2024 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/council_districts_2024/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/council_districts_2024/council_districts_2024.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2024'
+  name: City Council Districts - 2024 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/council_districts_2024/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/council_districts_2024/council_districts_2024.pmtiles
 - description: ''
   format: HTML
   group: '2016'
@@ -64,6 +76,18 @@ resources:
   group: '2016'
   name: City Council Districts - 2016 (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Council_Districts_2016/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2016'
+  name: City Council Districts - 2016 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/council_districts_2016/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/council_districts_2016/council_districts_2016.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2016'
+  name: City Council Districts - 2016 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/council_districts_2016/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/council_districts_2016/council_districts_2016.pmtiles
 - description: ''
   format: HTML
   group: '2000'
@@ -89,6 +113,18 @@ resources:
   group: '2000'
   name: City Council Districts - 2000 (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Council_Districts_2000/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2000'
+  name: City Council Districts - 2000 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/council_districts_2000/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/council_districts_2000/council_districts_2000.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2000'
+  name: City Council Districts - 2000 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/council_districts_2000/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/council_districts_2000/council_districts_2000.pmtiles
 - description: ''
   format: HTML
   group: '1990'
@@ -114,6 +150,18 @@ resources:
   group: '1990'
   name: City Council Districts - 1990 (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Council_Districts_1990/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1990'
+  name: City Council Districts - 1990 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/council_districts_1990/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/council_districts_1990/council_districts_1990.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '1990'
+  name: City Council Districts - 1990 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/council_districts_1990/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/council_districts_1990/council_districts_1990.pmtiles
 schema: philadelphia
 source: ''
 tags:

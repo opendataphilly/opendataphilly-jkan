@@ -13,7 +13,7 @@ notes: "Polygon boundaries of Philadelphia Parks and Recreation (PPR) operationa
   \ districts as established by PPR's GIS staff and reviewed, revised, and approved\
   \ by PPR's executive staff. These boundaries were revised from boundaries that were\
   \ in place in prior years.\r\n\r\n"
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -47,6 +47,18 @@ resources:
   group: '2018'
   name: 2018 PPR Districts (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/PPR_Districts_2018/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2018'
+  name: 2018 PPR Districts (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/ppr_districts_2018/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/ppr_districts_2018/ppr_districts_2018.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2018'
+  name: 2018 PPR Districts (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/ppr_districts_2018/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/ppr_districts_2018/ppr_districts_2018.pmtiles
 - description: ''
   format: HTML
   group: '2011'
@@ -72,6 +84,18 @@ resources:
   group: '2011'
   name: 2011 PPR Districts (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/PPR_Districts_2011/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2011'
+  name: 2011 PPR Districts (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/ppr_districts_2011/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/ppr_districts_2011/ppr_districts_2011.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2011'
+  name: 2011 PPR Districts (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/ppr_districts_2011/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/ppr_districts_2011/ppr_districts_2011.pmtiles
 schema: philadelphia
 source: ''
 tags:

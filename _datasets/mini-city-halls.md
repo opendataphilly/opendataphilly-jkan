@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Facilitated by the Mayor's Office of Community Engagement, Mini City Halls are community spaces throughout the
   City - located in each of the 10 Council Districts, where constituents can receive assistance on a range of city services."
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,6 +34,16 @@ resources:
   format: HTML
   name: Mini City Halls Locations (Metadata)
   url: https://metadata.phila.gov/index.html#home/datasetdetails/68c022a767290502ffa66e3e/representationdetails/68c022a867290502ffa66e4e/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Mini City Halls Locations (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/mini_city_halls/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/mini_city_halls/mini_city_halls.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Mini City Halls Locations (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/mini_city_halls/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/mini_city_halls/mini_city_halls.pmtiles
 schema: philadelphia
 source: ''
 tags:

@@ -13,7 +13,7 @@ notes: "The Center City District (CCD) is a business improvement district. The m
   \ is to keep Center City clean, safe, and fun. CCD also makes phyiscal improvements\
   \ to center city by installing and maintain lighting, signs, banners trees and landscape.\
   \ This layer displays their policing boundary.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -57,6 +57,16 @@ resources:
   format: HTML
   name: Center City Business Improvement District Boundary (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/557aed5d4d72efc5445ab0c1/representationdetails/557f30e0c579ea311699bb41/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Center City District Police Boundary (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ccd_police/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ccd_police/ccd_police.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Center City District Police Boundary (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ccd_police/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ccd_police/ccd_police.pmtiles
 schema: philadelphia
 source: ''
 tags:

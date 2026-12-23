@@ -10,7 +10,7 @@ maintainer_email: chris.park@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "Community compost network sites located throughout the City of Philadelphia."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,6 +34,16 @@ resources:
   format: HTML
   name: Community Compost Network Site (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/61771d5747d34d0021b05b19/representationdetails/61771d5847d34d0021b05b1d/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Community Compost Network Site (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/community_compost_sites/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/community_compost_sites/community_compost_sites.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Community Compost Network Site (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/community_compost_sites/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/community_compost_sites/community_compost_sites.pmtiles
 schema: philadelphia
 source: ''
 tags:

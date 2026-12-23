@@ -16,7 +16,7 @@ notes: "Please note that the enterprise zones expired in the early 2000s, theref
   \ businesses in blighted areas. Blighted areas are defined as meeting one of seven\
   \ city mandated criteria, including unsafe, unsanitary and inadequate conditions;\
   \ economically or socially undesirable land use; and faulty street and lot layout."
-metadata_modified: 2026-12-20
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -36,6 +36,16 @@ resources:
   format: API
   name: Philadelphia Enterprise Zones (API)
   url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/CityPhilly/MapServer
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Enterprise Zones (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/enterprise_zones_2012/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/enterprise_zones_2012/enterprise_zones_2012.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Enterprise Zones (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/enterprise_zones_2012/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/enterprise_zones_2012/enterprise_zones_2012.pmtiles
 schema: philadelphia
 source: ''
 tags:

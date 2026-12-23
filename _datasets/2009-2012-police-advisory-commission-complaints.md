@@ -9,7 +9,7 @@ maintainer_email: 'maps@phila.gov'
 maintainer_link: null
 maintainer_phone: null
 notes: "If looking for current information, please use the [https://opendataphilly.org/datasets/complaints-against-police/](latest Complaints Against Police datasets). The datasets below show historical information about Complaints filed with the Police Advisory Commission, when it was in operation, against Philadelphia Police officers. The information came directly from Police Advisory Commission Complaint Database."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -33,6 +33,16 @@ resources:
   format: HTML
   name: PAC Complaints (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543867220583086178c4f2f/representationdetails/55438abc9b989a05172d0d64/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: 2009-2012 Police Advisory Commission Complaints (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/pac_complaints_2009_2012/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/pac_complaints_2009_2012/pac_complaints_2009_2012.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: 2009-2012 Police Advisory Commission Complaints (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/pac_complaints_2009_2012/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/pac_complaints_2009_2012/pac_complaints_2009_2012.pmtiles
 schema: philadelphia
 source: ''
 tags:

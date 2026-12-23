@@ -13,7 +13,7 @@ notes: A sewershed is the area of land where all the sewers flow to a single end
   in most cases it is a regulator/permitted outfall, but in cases when the flow can
   be split between multiple regulators/permitted outfalls, the area above the point
   of split is treated as a separate sewershed.
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -37,6 +37,16 @@ resources:
   format: HTML
   name: Sewersheds (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5d9ca890f062300010d99a25/representationdetails/5d9ca890f062300010d99a29/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: PWD Sewersheds (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_sewersheds/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_sewersheds/pwd_sewersheds.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: PWD Sewersheds (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_sewersheds/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_sewersheds/pwd_sewersheds.pmtiles
 schema: philadelphia
 source: ''
 tags:

@@ -11,7 +11,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "An inventory of cultural landmarks found within the borders of the City of\
   \ Philadelphia. This data is used to populate the [City's basemap](https://opendataphilly.org/datasets/philadelphia-basemaps/)."
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -43,6 +43,18 @@ resources:
   format: HTML
   name: City Landmarks Points (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5cb8880202af7336c3f3bf6e/representationdetails/5cb8893102af7336c3f3c5a7/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Points'
+  name: City Landmarks Points (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/landmark_points/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/landmark_points/landmark_points.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Points'
+  name: City Landmarks Points (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/landmark_points/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/landmark_points/landmark_points.pmtiles
 - description: ''
   format: CSV
   name: City Landmarks Polygons (CSV)
@@ -75,18 +87,12 @@ resources:
   format: HTML
   name: City Landmarks Aliases (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5cb8880202af7336c3f3bf6e/representationdetails/5cb88968f2366d2ccf797f65/
-- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
-  format: GeoParquet
-  group: 'Points'
-  name: City Landmarks - Points (GeoParquet)
-  portolan: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/landmark_points/collection.json
-  url: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/landmark_points/landmark_points.parquet
-- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
-  format: PMTiles
-  group: 'Points'
-  name: City Landmarks - Points (PMTiles)
-  portolan: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/landmark_points/collection.json
-  url: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/landmark_points/landmark_points.pmtiles
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  group: 'Aliases'
+  name: City Landmarks Aliases (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/landmark_alias/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/landmark_alias/landmark_alias.parquet
 - description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
   format: GeoParquet
   group: 'Areas'
@@ -99,12 +105,6 @@ resources:
   name: City Landmarks - Areas (PMTiles)
   portolan: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/landmark_poly/collection.json
   url: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/landmark_poly/landmark_poly.pmtiles
-- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
-  format: Parquet
-  group: 'Aliases'
-  name: City Landmarks - Aliases (Parquet)
-  portolan: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/landmark_alias/collection.json
-  url: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/landmark_alias/landmark_alias.parquet
 schema: philadelphia
 source: ''
 tags:

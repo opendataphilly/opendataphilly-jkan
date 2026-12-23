@@ -10,7 +10,7 @@ maintainer_email: ''
 maintainer_link: null
 maintainer_phone: null
 notes: "Number of bad AQI (air quality index) days, dating back to 1990."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -26,6 +26,11 @@ resources:
   format: HTML
   name: Air Quality Index Days (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/55f6ddb7486f67ee03d23200/representationdetails/55f7396b4ce634b5155fa5eb/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: Air Quality Index Days (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/air_quality_index_days/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/air_quality_index_days/air_quality_index_days.parquet
 schema: philadelphia
 source: ''
 tags:

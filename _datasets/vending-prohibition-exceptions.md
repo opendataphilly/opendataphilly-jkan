@@ -12,7 +12,7 @@ maintainer_email: ligisteam@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: A layer providing exceptions to the vending prohibition streets layer as indicated by the City of Philadelphia's legislative process. Features represent streets or intersections whereby the City has made exceptions to certain or all vending restrictions. Specific exception parameters are summarized in the "REMARKS" column and can be found in full detail by accessing specific sections/subsections of the Philadelphia Code.
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -36,6 +36,16 @@ resources:
   format: HTML
   name: Vending Prohibition Exceptions (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/63ea7b833a6d260011344674/representationdetails/63ea7b833a6d260011344683/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Vending Prohibition Exceptions (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/vending_prohibition_exceptions/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/vending_prohibition_exceptions/vending_prohibition_exceptions.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Vending Prohibition Exceptions (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/vending_prohibition_exceptions/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/vending_prohibition_exceptions/vending_prohibition_exceptions.pmtiles
 schema: philadelphia
 source: ''
 tags:

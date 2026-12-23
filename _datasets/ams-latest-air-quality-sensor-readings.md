@@ -16,7 +16,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "The latest air quality sensor readings managed by the Air Management Systems\
   \ (AMS) division of the Philadelphia Department of Public Health (PDPH)"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -40,6 +40,16 @@ resources:
   format: HTML
   name: Latest core site readings (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5554b3720eb18d837ab45ae2/representationdetails/626ae9dc25c384001f0247cd/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: AMS Latest Air Quality Sensor Readings (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/ams_latest_readings/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/ams_latest_readings/ams_latest_readings.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: AMS Latest Air Quality Sensor Readings (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/ams_latest_readings/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/ams_latest_readings/ams_latest_readings.pmtiles
 schema: philadelphia
 source: ''
 tags:

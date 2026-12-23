@@ -11,7 +11,7 @@ maintainer_phone: null
 notes: "The City of Philadelphia Office of Children and Families (OCF) partners with local food banks to find locations in the city for meal sites. The food banks provide information
   such as address, hours of operation, and eligibility that OCF enters to feed the meal site finder application. As needed,
   OCF updates the active status of each site."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 redirect_from:
@@ -41,6 +41,16 @@ resources:
   format: HTML
   name: Food and Meal Sites (Metadata)
   url: https://metadata.phila.gov/index.html#home/datasetdetails/67228437020f2e02bd334618/representationdetails/67228438020f2e02bd334692/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Philadelphia Free Food and Meal Sites (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/free_meal_sites/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/free_meal_sites/free_meal_sites.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Philadelphia Free Food and Meal Sites (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/free_meal_sites/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/free_meal_sites/free_meal_sites.pmtiles
 schema: philadelphia
 source: ''
 tags:

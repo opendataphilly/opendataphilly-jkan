@@ -12,7 +12,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Polygon description of use rights for ingress/egress, driveways, alleyways,\
   \ utilities, drainage and subsurface areas."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -36,6 +36,16 @@ resources:
   format: HTML
   name: DOR Easement (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543864520583086178c4e79/representationdetails/55438a829b989a05172d0cf9/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Department of Records Easements (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/dor_easements/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/dor_easements/dor_easements.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Department of Records Easements (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/dor_easements/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/dor_easements/dor_easements.pmtiles
 schema: philadelphia
 source: ''
 tags:

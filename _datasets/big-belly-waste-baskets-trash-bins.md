@@ -9,7 +9,7 @@ maintainer_email: max.steinbrenner@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "Big Belly brand waste baskets maintained/collected by the City of Philadelphia."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -29,6 +29,16 @@ resources:
   format: HTML
   name: Big Belly Waste Baskets (Trash Bins) (API Documentation)
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#wastebaskets_big_belly
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Big Belly Waste Baskets (Trash Bins) (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/big_belly_baskets/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/big_belly_baskets/big_belly_baskets.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Big Belly Waste Baskets (Trash Bins) (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/big_belly_baskets/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/big_belly_baskets/big_belly_baskets.pmtiles
 - description: ''
   format: CSV
   name: Big Belly Waste/Trash Bins (CSV)

@@ -10,7 +10,7 @@ maintainer_email: null
 maintainer_link: null
 maintainer_phone: null
 notes: "The Litter Index is used to compare the relative cleanliness of different areas of the city of Philadelphia. This data will be updated annually."
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -44,6 +44,18 @@ resources:
   group: 'Block Scores 2017-2025'
   name: Litter Index Blocks Scores 2017 - 2025 (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Litter_Index_Blocks/FeatureServer/1/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Block Scores 2017-2025'
+  name: Litter Index - Blocks (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/litter_index_blocks/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/litter_index_blocks/litter_index_blocks.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Block Scores 2017-2025'
+  name: Litter Index - Blocks (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/litter_index_blocks/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/litter_index_blocks/litter_index_blocks.pmtiles
 - description: ''
   format: HTML
   group: 'Neighborhood Scores 2017-2025'
@@ -69,6 +81,18 @@ resources:
   group: 'Neighborhood Scores 2017-2025'
   name: Litter Index Neighborhood Scores 2017-2025 (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Litter_Index_Neighborhoods/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Neighborhood Scores 2017-2025'
+  name: Litter Index - Neighborhoods (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/litter_index_neighborhoods/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/litter_index_neighborhoods/litter_index_neighborhoods.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Neighborhood Scores 2017-2025'
+  name: Litter Index - Neighborhoods (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/litter_index_neighborhoods/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/litter_index_neighborhoods/litter_index_neighborhoods.pmtiles
 - description: ''
   format: HTML
   group: 'Surveys 2017-2024'

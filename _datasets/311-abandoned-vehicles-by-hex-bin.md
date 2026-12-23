@@ -11,7 +11,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Count of 311 reports for abandoned vehicles aggregated hex bins for visualization for Philly Stat 360. \
 Each hexbin is approximately 659 feet on each side or approximately 0.04 sq miles or 4 city blocks."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: R/P1D
 organization: City of Philadelphia
 redirect_from:
@@ -37,6 +37,16 @@ resources:
   format: HTML
   name: Abandoned Vehicles by Hex Bins (Metadata)
   url: https://metadata.phila.gov/index.html#home/datasetdetails/5543864d20583086178c4e98/representationdetails/675a0c727cd90802cb96d6dc/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: 311 Abandoned Vehicles by Hex Bins (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/hex_abandoned_vehicles/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/hex_abandoned_vehicles/hex_abandoned_vehicles.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: 311 Abandoned Vehicles by Hex Bins (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/hex_abandoned_vehicles/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/hex_abandoned_vehicles/hex_abandoned_vehicles.pmtiles
 schema: philadelphia
 source: ''
 tags:

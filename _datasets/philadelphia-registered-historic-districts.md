@@ -15,7 +15,7 @@ notes: "Historic districts listed on the Philadelphia Register. Data was updated
   \ the Philadelphia City Planning Commission in August 2017.  The public can confirm\
   \ a property\u2019s historic status by contacting the Historical Commission at 215-686-7660.\r\
   \n\r\nYou can also download a dataset of the [Historic sites](https://www.opendataphilly.org/datasets/philadelphia-registered-historic-properties)."
-metadata_modified: 2026-12-15
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -39,6 +39,16 @@ resources:
   format: HTML
   name: Philadelphia Registered Historic Districts (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5953c707a00b875468083217/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Philadelphia Registered Historic Districts (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/historicdistricts_local/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/historicdistricts_local/historicdistricts_local.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Philadelphia Registered Historic Districts (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/historicdistricts_local/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/historicdistricts_local/historicdistricts_local.pmtiles
 schema: philadelphia
 source: ''
 tags:

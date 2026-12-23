@@ -18,7 +18,7 @@ notes: "To prevent homeowners from becoming homeless due to foreclosure, the Cit
   \ to foreclosure with City-funded housing counseling, outreach, a hotline and legal\
   \ assistance. Working together, the City and the Court have created and implemented\
   \ a national model.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,6 +34,11 @@ resources:
   format: HTML
   name: Homes Saved (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543868720583086178c4f86/representationdetails/55438ad89b989a05172d0d8f/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: Homes Saved (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/homes_saved/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/homes_saved/homes_saved.parquet
 schema: philadelphia
 source: ''
 tags:

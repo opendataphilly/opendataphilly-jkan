@@ -22,7 +22,7 @@ notes: "A code violation notice is issued from the Streets Department when a per
   \ also use the API links to access this data. You can learn more about how to use\
   \ the API at CARTO\u2019s SQL API site and in the CARTO guide in the section on\
   \ making calls to the API.**"
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: R/P1D
 organization: City of Philadelphia
 resources:
@@ -47,6 +47,18 @@ resources:
   name: Code Violation Notices 2026 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=streets_code_violation_notices&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM streets_code_violation_notices WHERE date_added >= '2026-01-01' AND date_added < '2027-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2026'
+  name: Code Violation Notices 2026 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2026/streets_code_violation_notices.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2026'
+  name: Code Violation Notices 2026 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/streets_code_violation_notices.pmtiles
 - description: ''
   format: CSV
   group: '2025'
@@ -60,6 +72,12 @@ resources:
   name: Code Violation Notices 2025 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=streets_code_violation_notices&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM streets_code_violation_notices WHERE date_added >= '2025-01-01' AND date_added < '2026-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2025'
+  name: Code Violation Notices 2025 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2025/streets_code_violation_notices.parquet
 - description: ''
   format: CSV
   group: '2024'
@@ -73,6 +91,12 @@ resources:
   name: Code Violation Notices 2024 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=streets_code_violation_notices&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM streets_code_violation_notices WHERE date_added >= '2024-01-01' AND date_added < '2025-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2024'
+  name: Code Violation Notices 2024 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2024/streets_code_violation_notices.parquet
 - description: ''
   format: CSV
   group: '2023'
@@ -86,6 +110,12 @@ resources:
   name: Code Violation Notices 2023 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=streets_code_violation_notices&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM streets_code_violation_notices WHERE date_added >= '2023-01-01' AND date_added < '2024-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2023'
+  name: Code Violation Notices 2023 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2023/streets_code_violation_notices.parquet
 - description: ''
   format: CSV
   group: '2022'
@@ -99,6 +129,12 @@ resources:
   name: Code Violation Notices 2022 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=streets_code_violation_notices&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM streets_code_violation_notices WHERE date_added >= '2022-01-01' AND date_added < '2023-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2022'
+  name: Code Violation Notices 2022 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2022/streets_code_violation_notices.parquet
 - description: ''
   format: CSV
   group: '2021'
@@ -112,6 +148,12 @@ resources:
   name: Code Violation Notices 2021 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=streets_code_violation_notices&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM streets_code_violation_notices WHERE date_added >= '2021-01-01' AND date_added < '2022-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2021'
+  name: Code Violation Notices 2021 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2021/streets_code_violation_notices.parquet
 - description: ''
   format: CSV
   group: '2020'
@@ -125,6 +167,12 @@ resources:
   name: Code Violation Notices 2020 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=streets_code_violation_notices&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM streets_code_violation_notices WHERE date_added >= '2020-01-01' AND date_added < '2021-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2020'
+  name: Code Violation Notices 2020 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2020/streets_code_violation_notices.parquet
 - description: ''
   format: CSV
   group: '2019'
@@ -138,6 +186,12 @@ resources:
   name: Code Violation Notices 2019 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=streets_code_violation_notices&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM streets_code_violation_notices WHERE date_added >= '2019-01-01' AND date_added < '2020-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2019'
+  name: Code Violation Notices 2019 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2019/streets_code_violation_notices.parquet
 - description: ''
   format: CSV
   group: '2018'
@@ -151,6 +205,12 @@ resources:
   name: Code Violation Notices 2018 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=streets_code_violation_notices&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM streets_code_violation_notices WHERE date_added >= '2018-01-01' AND date_added < '2019-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2018'
+  name: Code Violation Notices 2018 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2018/streets_code_violation_notices.parquet
 - description: ''
   format: CSV
   group: '2017'
@@ -164,6 +224,12 @@ resources:
   name: Code Violation Notices 2017 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=streets_code_violation_notices&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM streets_code_violation_notices WHERE date_added >= '2017-01-01' AND date_added < '2018-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2017'
+  name: Code Violation Notices 2017 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2017/streets_code_violation_notices.parquet
 - description: ''
   format: CSV
   group: '2016'
@@ -177,6 +243,12 @@ resources:
   name: Code Violation Notices 2016 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=streets_code_violation_notices&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM streets_code_violation_notices WHERE date_added >= '2016-01-01' AND date_added < '2017-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2016'
+  name: Code Violation Notices 2016 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2016/streets_code_violation_notices.parquet
 - description: ''
   format: CSV
   group: '2015'
@@ -190,6 +262,12 @@ resources:
   name: Code Violation Notices 2015 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=streets_code_violation_notices&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM streets_code_violation_notices WHERE date_added >= '2015-01-01' AND date_added < '2016-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2015'
+  name: Code Violation Notices 2015 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2015/streets_code_violation_notices.parquet
 - description: ''
   format: CSV
   group: '2014'
@@ -203,6 +281,12 @@ resources:
   name: Code Violation Notices 2014 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=streets_code_violation_notices&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM streets_code_violation_notices WHERE date_added >= '2014-01-01' AND date_added < '2015-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2014'
+  name: Code Violation Notices 2014 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2014/streets_code_violation_notices.parquet
 - description: ''
   format: CSV
   group: '2013'
@@ -216,6 +300,12 @@ resources:
   name: Code Violation Notices 2013 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=streets_code_violation_notices&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM streets_code_violation_notices WHERE date_added >= '2013-01-01' AND date_added < '2014-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2013'
+  name: Code Violation Notices 2013 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2013/streets_code_violation_notices.parquet
 - description: ''
   format: CSV
   group: '2012'
@@ -229,6 +319,12 @@ resources:
   name: Code Violation Notices 2012 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=streets_code_violation_notices&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM streets_code_violation_notices WHERE date_added >= '2012-01-01' AND date_added < '2013-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2012'
+  name: Code Violation Notices 2012 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2012/streets_code_violation_notices.parquet
 - description: ''
   format: CSV
   group: '2011'
@@ -242,6 +338,12 @@ resources:
   name: Code Violation Notices 2011 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=streets_code_violation_notices&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM streets_code_violation_notices WHERE date_added >= '2011-01-01' AND date_added < '2012-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2011'
+  name: Code Violation Notices 2011 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2011/streets_code_violation_notices.parquet
 - description: ''
   format: CSV
   group: '2010'
@@ -255,6 +357,12 @@ resources:
   name: Code Violation Notices 2010 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=streets_code_violation_notices&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM streets_code_violation_notices WHERE date_added >= '2010-01-01' AND date_added < '2011-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2010'
+  name: Code Violation Notices 2010 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2010/streets_code_violation_notices.parquet
 - description: ''
   format: CSV
   group: '2009'
@@ -268,6 +376,12 @@ resources:
   name: Code Violation Notices 2009 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=streets_code_violation_notices&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM streets_code_violation_notices WHERE date_added >= '2009-01-01' AND date_added < '2010-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2009'
+  name: Code Violation Notices 2009 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/streets_code_violation_notices/year=2009/streets_code_violation_notices.parquet
 schema: philadelphia
 source: ''
 tags:

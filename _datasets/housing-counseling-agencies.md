@@ -15,7 +15,7 @@ notes: "DHCD has long supported neighborhood-based and citywide organizations of
   \ provided by these agencies include mortgage counseling, default and delinquency\
   \ counseling, tenant support and housing consumer education. Through these services\
   \ prospective homeowners can avoid predatory loans, a significant cause of foreclosure."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -43,6 +43,16 @@ resources:
   format: HTML
   name: Housing Counseling Agencies (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5654bc6d38317f7a1b7d0bdb/representationdetails/565ca9c095ee49602a610a7f/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Housing Counseling Agencies (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/housing_counseling_agencies/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/housing_counseling_agencies/housing_counseling_agencies.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Housing Counseling Agencies (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/housing_counseling_agencies/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/housing_counseling_agencies/housing_counseling_agencies.pmtiles
 schema: philadelphia
 source: ''
 tags:

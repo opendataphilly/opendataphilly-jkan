@@ -16,7 +16,7 @@ notes: "This dataset includes people released to Philadelphia from the Philadelp
   \ the year analyzed. The dataset also only includes people released to Philadelphia\
   \ who have been charged with a criminal non-summary type offense in the Philadelphia\
   \ adult criminal justice system."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -44,6 +44,11 @@ resources:
   format: HTML
   name: 2015 releases (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5aa2d3a0fa1ccb42fc2b00df/representationdetails/5aa2d3a1fa1ccb42fc2b00e3/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: People Released to Philadelphia from Prison & Jail (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/pdp_state_releases/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/pdp_state_releases/pdp_state_releases.parquet
 schema: philadelphia
 source: ''
 tags:

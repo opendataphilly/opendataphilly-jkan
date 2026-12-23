@@ -9,7 +9,7 @@ maintainer_email: ''
 maintainer_link: null
 maintainer_phone: null
 notes: "A list of hospitals and their location in Philadelphia."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -33,6 +33,16 @@ resources:
   format: HTML
   name: Philadelphia Hospitals (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543867420583086178c4f38/representationdetails/55438ac29b989a05172d0d6e/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Philadelphia Hospitals (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/hospitals/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/hospitals/hospitals.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Philadelphia Hospitals (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/hospitals/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/hospitals/hospitals.pmtiles
 schema: philadelphia
 source: ''
 tags:

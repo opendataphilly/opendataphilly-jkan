@@ -17,7 +17,7 @@ notes: "Violations issued by the Department of Licenses and Inspections in refer
   \ use the API at Carto\u2019s SQL API site and in the Carto guide in the section\
   \ on making calls to the API.**\r\
   \n"
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: R/P1D
 organization: City of Philadelphia
 resources:
@@ -46,6 +46,18 @@ resources:
   name: L&I Violations - 2026 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=violations&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM violations WHERE violationdate >= '2026-01-01' AND violationdate < '2027-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Violations 2026'
+  name: L&I Violations - 2026 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2026/li_violations.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Violations 2026'
+  name: L&I Violations - 2026 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/li_violations.pmtiles
 - description: ''
   format: CSV
   group: 'Violations 2025'
@@ -59,6 +71,12 @@ resources:
   name: L&I Violations - 2025 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=violations&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM violations WHERE violationdate >= '2025-01-01' AND violationdate < '2026-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Violations 2025'
+  name: L&I Violations - 2025 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2025/li_violations.parquet
 - description: ''
   format: CSV
   group: 'Violations 2024'
@@ -72,6 +90,12 @@ resources:
   name: L&I Violations - 2024 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=violations&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM violations WHERE violationdate >= '2024-01-01' AND violationdate < '2025-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Violations 2024'
+  name: L&I Violations - 2024 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2024/li_violations.parquet
 - description: ''
   format: CSV
   group: 'Violations 2023'
@@ -85,6 +109,12 @@ resources:
   name: L&I Violations - 2023 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=violations&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM violations WHERE violationdate >= '2023-01-01' AND violationdate < '2024-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Violations 2023'
+  name: L&I Violations - 2023 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2023/li_violations.parquet
 - description: ''
   format: CSV
   group: 'Violations 2022'
@@ -98,6 +128,12 @@ resources:
   name: L&I Violations - 2022 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=violations&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM violations WHERE violationdate >= '2022-01-01' AND violationdate < '2023-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Violations 2022'
+  name: L&I Violations - 2022 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2022/li_violations.parquet
 - description: ''
   format: CSV
   group: 'Violations 2021'
@@ -111,6 +147,12 @@ resources:
   name: L&I Violations - 2021 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=violations&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM violations WHERE violationdate >= '2021-01-01' AND violationdate < '2022-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Violations 2021'
+  name: L&I Violations - 2021 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2021/li_violations.parquet
 - description: ''
   format: CSV
   group: 'Violations 2020'
@@ -124,6 +166,12 @@ resources:
   name: L&I Violations - 2020 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=violations&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM violations WHERE violationdate >= '2020-01-01' AND violationdate < '2021-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Violations 2020'
+  name: L&I Violations - 2020 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2020/li_violations.parquet
 - description: ''
   format: CSV
   group: 'Violations 2019'
@@ -137,6 +185,12 @@ resources:
   name: L&I Violations - 2019 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=violations&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM violations WHERE violationdate >= '2019-01-01' AND violationdate < '2020-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Violations 2019'
+  name: L&I Violations - 2019 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2019/li_violations.parquet
 - description: ''
   format: CSV
   group: 'Violations 2018'
@@ -150,6 +204,12 @@ resources:
   name: L&I Violations - 2018 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=violations&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM violations WHERE violationdate >= '2018-01-01' AND violationdate < '2019-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Violations 2018'
+  name: L&I Violations - 2018 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2018/li_violations.parquet
 - description: ''
   format: CSV
   group: 'Violations 2017'
@@ -163,6 +223,12 @@ resources:
   name: L&I Violations - 2017 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=violations&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM violations WHERE violationdate >= '2017-01-01' AND violationdate < '2018-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Violations 2017'
+  name: L&I Violations - 2017 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2017/li_violations.parquet
 - description: ''
   format: CSV
   group: 'Violations 2016'
@@ -176,6 +242,12 @@ resources:
   name: L&I Violations - 2016 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=violations&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM violations WHERE violationdate >= '2016-01-01' AND violationdate < '2017-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Violations 2016'
+  name: L&I Violations - 2016 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2016/li_violations.parquet
 - description: ''
   format: CSV
   group: 'Violations 2015'
@@ -189,6 +261,12 @@ resources:
   name: L&I Violations - 2015 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=violations&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM violations WHERE violationdate >= '2015-01-01' AND violationdate < '2016-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Violations 2015'
+  name: L&I Violations - 2015 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2015/li_violations.parquet
 - description: ''
   format: CSV
   group: 'Violations 2014'
@@ -202,6 +280,12 @@ resources:
   name: L&I Violations - 2014 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=violations&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM violations WHERE violationdate >= '2014-01-01' AND violationdate < '2015-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Violations 2014'
+  name: L&I Violations - 2014 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2014/li_violations.parquet
 - description: ''
   format: CSV
   group: 'Violations 2013'
@@ -215,6 +299,12 @@ resources:
   name: L&I Violations - 2013 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=violations&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM violations WHERE violationdate >= '2013-01-01' AND violationdate < '2014-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Violations 2013'
+  name: L&I Violations - 2013 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2013/li_violations.parquet
 - description: ''
   format: CSV
   group: 'Violations 2012'
@@ -228,6 +318,12 @@ resources:
   name: L&I Violations - 2012 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=violations&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM violations WHERE violationdate >= '2012-01-01' AND violationdate < '2013-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Violations 2012'
+  name: L&I Violations - 2012 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2012/li_violations.parquet
 - description: ''
   format: CSV
   group: 'Violations 2011'
@@ -241,6 +337,12 @@ resources:
   name: L&I Violations - 2011 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=violations&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM violations WHERE violationdate >= '2011-01-01' AND violationdate < '2012-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Violations 2011'
+  name: L&I Violations - 2011 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2011/li_violations.parquet
 - description: ''
   format: CSV
   group: 'Violations 2010'
@@ -254,6 +356,12 @@ resources:
   name: L&I Violations - 2010 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=violations&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM violations WHERE violationdate >= '2010-01-01' AND violationdate < '2011-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Violations 2010'
+  name: L&I Violations - 2010 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2010/li_violations.parquet
 - description: ''
   format: CSV
   group: 'Violations 2009'
@@ -267,6 +375,12 @@ resources:
   name: L&I Violations - 2009 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=violations&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM violations WHERE violationdate >= '2009-01-01' AND violationdate < '2010-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Violations 2009'
+  name: L&I Violations - 2009 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2009/li_violations.parquet
 - description: ''
   format: CSV
   group: 'Violations 2008'
@@ -280,6 +394,12 @@ resources:
   name: L&I Violations - 2008 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=violations&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM violations WHERE violationdate >= '2008-01-01' AND violationdate < '2009-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Violations 2008'
+  name: L&I Violations - 2008 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2008/li_violations.parquet
 - description: ''
   format: CSV
   group: 'Violations 2007'
@@ -293,6 +413,12 @@ resources:
   name: L&I Violations - 2007 (SHP)
   url: https://phl.carto.com/api/v2/sql?filename=violations&format=shp&skipfields=cartodb_id&q=SELECT
     * FROM violations WHERE violationdate >= '2007-01-01' AND violationdate < '2008-01-01'
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Violations 2007'
+  name: L&I Violations - 2007 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=2007/li_violations.parquet
 - description: ''
   format: HTML
   group: 'Unsafe Buildings'
@@ -323,6 +449,18 @@ resources:
   group: 'Unsafe Buildings'
   name: L&I Unsafe Buildings (API)
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#unsafe
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Unsafe Buildings'
+  name: Licenses and Inspections Code Violations - L&I Unsafe Buildings (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_unsafe/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_unsafe/li_unsafe.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Unsafe Buildings'
+  name: Licenses and Inspections Code Violations - L&I Unsafe Buildings (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_unsafe/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_unsafe/li_unsafe.pmtiles
 - description: ''
   format: HTML
   group: 'Imminently Dangerous Buildings'
@@ -353,6 +491,18 @@ resources:
   group: 'Imminently Dangerous Buildings'
   name: L&I Imminently Dangerous Buildings (API)
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#imm_dang
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Imminently Dangerous Buildings'
+  name: Licenses and Inspections Code Violations - L&I Imminently Dangerous Buildings (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_imm_dang/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_imm_dang/li_imm_dang.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Imminently Dangerous Buildings'
+  name: Licenses and Inspections Code Violations - L&I Imminently Dangerous Buildings (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_imm_dang/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_imm_dang/li_imm_dang.pmtiles
 - description: ''
   format: HTML
   group: 'Violation Definitions'
@@ -383,6 +533,12 @@ resources:
   group: 'Contractor Violations'
   name: L&I Contractor Violations (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/CONTRACTOR_VIOLATIONS/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'L&I Code Violations - No year'
+  name: Licenses and Inspections Code Violations - L&I Code Violations - No year (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_violations/year=__HIVE_DEFAULT_PARTITION__/li_violations.parquet
 schema: philadelphia
 source: ''
 tags:

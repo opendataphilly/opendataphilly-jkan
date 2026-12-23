@@ -12,7 +12,7 @@ notes: "This point layer contains all the stormwater outfalls. The Purpose of th
   \ data is to describe the asset both locationally and via its attributes which are\
   \ extensive for a GIS dataset and which are maintained. This data will serve as\
   \ a platform for planning, analysis and research at PWD.\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 redirect_from:
@@ -38,6 +38,16 @@ resources:
   format: HTML
   name: Stormwater Outfalls (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/56018532077169215719b5c9/representationdetails/5612cd02e1f964e95ab0fdc2/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Stormwater Outfalls (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_stormwater_outfalls/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_stormwater_outfalls/pwd_stormwater_outfalls.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Stormwater Outfalls (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_stormwater_outfalls/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_stormwater_outfalls/pwd_stormwater_outfalls.pmtiles
 schema: philadelphia
 source: ''
 tags:

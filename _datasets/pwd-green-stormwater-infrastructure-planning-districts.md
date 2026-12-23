@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "District planning areas for Green City, Clean Waters stormwater management\
   \ strategic planning. \r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 redirect_from:
@@ -36,6 +36,16 @@ resources:
   format: HTML
   name: GSI Planning Districts (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/557f30c5dcec614c29ce8b6c/representationdetails/603500035a6419001b751794/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Green Stormwater Infrastructure Planning Districts (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_gsi_planning_districts/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_gsi_planning_districts/pwd_gsi_planning_districts.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Green Stormwater Infrastructure Planning Districts (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_gsi_planning_districts/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_gsi_planning_districts/pwd_gsi_planning_districts.pmtiles
 schema: philadelphia
 source: ''
 tags:

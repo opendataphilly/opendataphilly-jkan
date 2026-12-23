@@ -17,7 +17,7 @@ notes: "Vital Statistics tables that contain aggregate metrics on the natality (
   \ Please refer to the metadata links below for variable definitions and [this technical\
   \ notes document](https://metadata.phila.gov/index.html#home/datasetdetails/61c23fb963d616001ef54695/)\
   \ to access detailed technical notes about the datasets.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -57,6 +57,16 @@ resources:
   format: HTML
   name: Natality Citywide (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/61c23fb963d616001ef54695/representationdetails/624cb0c4782b6a001ebc26f3/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Philadelphia Vital Statistics - Natality (Births) (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/vital_natality_pd/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/vital_natality_pd/vital_natality_pd.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Philadelphia Vital Statistics - Natality (Births) (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/vital_natality_pd/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/vital_natality_pd/vital_natality_pd.pmtiles
 schema: philadelphia
 source: ''
 tags:

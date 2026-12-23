@@ -13,7 +13,7 @@ notes: "Boat launches across the city are places where boats (kayaks, canoes, an
   \ or motorboats) can be launched onto the Schuylkill River or Delaware River. This\
   \ dataset identifies the boat launches/ramps located on PPR property or boat launches\
   \ PPR administers directly. "
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -37,6 +37,16 @@ resources:
   format: HTML
   name: Boat Launches (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5ee3f00f4a0bac0015918443/representationdetails/5ee3f0104a0bac0015918472/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: PPR Boat Launches (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/ppr_boat_launches/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/ppr_boat_launches/ppr_boat_launches.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: PPR Boat Launches (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/ppr_boat_launches/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/ppr_boat_launches/ppr_boat_launches.pmtiles
 schema: philadelphia
 source: ''
 tags:

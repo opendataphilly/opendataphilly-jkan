@@ -12,7 +12,7 @@ maintainer_phone: null
 notes: "Please note that the dataset below is a snapshot of data captured at one time\
   \ and does not receive regular updates.\r\n\r\nThe Highway Districts dataset shows\
   \ the boundaries of highway districts used for managing maintenance of roads. "
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -36,6 +36,16 @@ resources:
   format: HTML
   name: Highway Districts (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/555f8128f15fcb6c6ed440ff/representationdetails/55438a7e9b989a05172d0cef
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Highway Districts (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/highway_districts/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/highway_districts/highway_districts.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Highway Districts (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/highway_districts/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/highway_districts/highway_districts.pmtiles
 - description: ''
   format: CSV
   name: Highway Districts - Line (CSV)
@@ -56,6 +66,18 @@ resources:
   format: HTML
   name: Highway Districts - Line (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/555f8128f15fcb6c6ed440ff/representationdetails/5571b1b2e4fb1d91393c2134/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Boundary lines'
+  name: Highway Districts - Boundary lines (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/highway_districts_arc/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/highway_districts_arc/highway_districts_arc.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Boundary lines'
+  name: Highway Districts - Boundary lines (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/highway_districts_arc/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/highway_districts_arc/highway_districts_arc.pmtiles
 schema: philadelphia
 source: ''
 tags:

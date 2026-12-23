@@ -11,7 +11,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Polygon boundaries of PPR's program districts as established by PPR's GIS\
   \ staff and reviewed, revised, and approved by PPR's executive staff."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -55,6 +55,30 @@ resources:
   format: HTML
   name: 2023 PPR Program Districts (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/57c9fe0829250a01219e87a9/representationdetails/639ccb374040d40025801f9a/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Parks and Recreation Program Districts'
+  name: PPR Program Districts - Parks and Recreation Program Districts (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/ppr_prog_districts/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/ppr_prog_districts/ppr_prog_districts.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Parks and Recreation Program Districts'
+  name: PPR Program Districts - Parks and Recreation Program Districts (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/ppr_prog_districts/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/ppr_prog_districts/ppr_prog_districts.pmtiles
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2023'
+  name: PPR Program Districts - 2023 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/ppr_prog_districts_2023/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/ppr_prog_districts_2023/ppr_prog_districts_2023.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2023'
+  name: PPR Program Districts - 2023 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/ppr_prog_districts_2023/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/ppr_prog_districts_2023/ppr_prog_districts_2023.pmtiles
 schema: philadelphia
 source: ''
 tags:

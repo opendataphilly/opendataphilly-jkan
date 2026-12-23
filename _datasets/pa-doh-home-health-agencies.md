@@ -13,7 +13,7 @@ notes: "Locations of home health care agencies in Pennsylvania, according to the
   in providing skilled nursing services, home health aides, and other therapeutic
   services, such as physical therapy, in patients' homes."
 
-metadata_modified: 2026-12-20
+metadata_modified: 2026-12-22
 modified: 2025-12-01
 organization: PA Department of Health
 redirect_from:
@@ -39,6 +39,16 @@ resources:
   format: API
   name: PA Home Health Agencies 2025 (API)
   url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/DepHealth/MapServer
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: PA Home Health Agencies (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/pa_home_health_agencies/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/pa_home_health_agencies/pa_home_health_agencies.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: PA Home Health Agencies (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/pa_home_health_agencies/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/pa_home_health_agencies/pa_home_health_agencies.pmtiles
 schema: philadelphia
 source: null
 tags:

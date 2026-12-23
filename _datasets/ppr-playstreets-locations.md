@@ -16,7 +16,7 @@ notes: "The streets involved in the PPR Playstreets\
   \ summer months when school meals are not available. Two datasets are provided: \
   \ one based on the center point of platystreet blocks and one that represents the \
   \ road centerline segment (a line). \r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 redirect_from:
@@ -58,6 +58,30 @@ resources:
   format: API
   name: Playstreet Locations as Road Centerlines  (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/ppr_play_streets_centerline/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Points'
+  name: PPR Playstreets Locations - Points (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/ppr_playstreets/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/ppr_playstreets/ppr_playstreets.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Points'
+  name: PPR Playstreets Locations - Points (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/ppr_playstreets/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/ppr_playstreets/ppr_playstreets.pmtiles
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Street segments'
+  name: PPR Playstreets Locations - Street segments (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/ppr_playstreets_centerline/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/ppr_playstreets_centerline/ppr_playstreets_centerline.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Street segments'
+  name: PPR Playstreets Locations - Street segments (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/ppr_playstreets_centerline/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/ppr_playstreets_centerline/ppr_playstreets_centerline.pmtiles
 schema: philadelphia
 source: ''
 tags:

@@ -22,7 +22,7 @@ notes: "Late last year, the City of Philadelphia began posting online certain da
   \ words, the file labeled \"Complaints Against Police March 2018 Data\" was uploaded\
   \ by the City in March 2018 before being replaced the next month.\r\n\r\nThe original\
   \ data are available here: https://www.opendataphilly.org/datasets/complaints-against-police"
-metadata_modified: 2026-12-20
+metadata_modified: 2026-12-22
 modified: null
 organization: Philly Declaration
 resources:
@@ -67,6 +67,24 @@ resources:
   format: CSV
   name: Corrected CAP Complainants July 2018 Data
   url: https://github.com/PhillyDeclaration/Philadelphia-Police-Accountability-Project/blob/master/ppd_complaint_complainants_7-18_corrected.csv
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  group: 'Complaints (July 2018)'
+  name: Philadelphia Police Complaint Archive - Complaints (July 2018) (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/police_complaints_2018_07/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/police_complaints_2018_07/police_complaints_2018_07.parquet
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  group: 'Findings (July 2018)'
+  name: Philadelphia Police Complaint Archive - Findings (July 2018) (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/police_complaint_findings_2018_07/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/police_complaint_findings_2018_07/police_complaint_findings_2018_07.parquet
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  group: 'Complainants (July 2018)'
+  name: Philadelphia Police Complaint Archive - Complainants (July 2018) (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/police_complaint_complainants_2018_07/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/police_complaint_complainants_2018_07/police_complaint_complainants_2018_07.parquet
 schema: philadelphia
 source: ''
 tags:

@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "This point layer contains all the wastewater and stormwater inlets in Philadelphia\
   \ with latitude and longitude coordinates. \r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 redirect_from:
@@ -36,6 +36,16 @@ resources:
   format: API
   name: Water Inlets (API)
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#inlets
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Water Inlets (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_inlets/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_inlets/pwd_inlets.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Water Inlets (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_inlets/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_inlets/pwd_inlets.pmtiles
 schema: philadelphia
 source: ''
 tags:

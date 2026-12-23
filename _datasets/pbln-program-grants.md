@@ -13,7 +13,7 @@ notes: 'Philadelphia Business Lending Network (PBLN) Incentive Grant Program is 
   owners to get a loan for business startup, growth, or purchase of commercial property. This program builds on the innovative
   Philadelphia Business Lending Network to provide additional funds in the form of grants, up to $35,000, up to 50% of loan amount,
   to qualifying low-to-moderate income small businesses who obtain loans through the members of Philadelphia Business Lending Network.'
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -37,6 +37,16 @@ resources:
   format: HTML
   name: PBLN Program Grants (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/684314f10e388302d5089ebe/representationdetails/684314f10e388302d5089ecd/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Philadelphia Business Lending Network Incentive Grant Program (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/pbln_incentive_grants/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/pbln_incentive_grants/pbln_incentive_grants.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Philadelphia Business Lending Network Incentive Grant Program (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/pbln_incentive_grants/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/pbln_incentive_grants/pbln_incentive_grants.pmtiles
 schema: philadelphia
 source: ''
 tags:

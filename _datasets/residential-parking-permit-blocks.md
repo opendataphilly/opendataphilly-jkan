@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: Trouble downloading or have questions about this City dataset? Visit the [OpenDataPhilly
   Discussion Group](http://www.phila.gov/data/discuss/)
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -30,6 +30,16 @@ resources:
   format: HTML
   name: Residential Parking Permit Blocks (API Documentation)
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#residential_parking_permit_blocks
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Residential Parking Permit Blocks (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/residential_parking_permit_blocks/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/residential_parking_permit_blocks/residential_parking_permit_blocks.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Residential Parking Permit Blocks (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/residential_parking_permit_blocks/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/residential_parking_permit_blocks/residential_parking_permit_blocks.pmtiles
 - description: ''
   format: HTML
   name: Residential Parking Permit Blocks Metadata

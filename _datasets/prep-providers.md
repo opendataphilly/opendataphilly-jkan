@@ -9,7 +9,7 @@ maintainer_email: ''
 maintainer_link: null
 maintainer_phone: null
 notes: This point layer contains the locations of PrEP providers in the City of Philadelphia.
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -33,6 +33,16 @@ resources:
   format: HTML
   name: PrEP Providers (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5bc5139052f3553adb2f162c/representationdetails/5bc5139652f3553adb2f1634/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: PrEP Providers (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/prep_providers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/prep_providers/prep_providers.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: PrEP Providers (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/prep_providers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/prep_providers/prep_providers.pmtiles
 schema: philadelphia
 source: ''
 tags:

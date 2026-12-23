@@ -19,7 +19,7 @@ notes: "This layer was developed to aid the Traffic Division in planning, organi
   \ labeling the polygon borders.  Contact the Streets GIS unit for public consumption\
   \ of the corresponding arc layer.\r\
   \n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -63,6 +63,28 @@ resources:
   format: HTML
   name: Traffic PM Districts - Line (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/555f8138f15fcb6c6ed4414a/representationdetails/5571b1c8e4fb1d91393c21ac/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Traffic Preventative Maintenance Districts (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/traffic_pm_districts/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/traffic_pm_districts/traffic_pm_districts.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Traffic Preventative Maintenance Districts (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/traffic_pm_districts/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/traffic_pm_districts/traffic_pm_districts.pmtiles
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Boundary lines'
+  name: Traffic Preventative Maintenance Districts - Boundary lines (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/traffic_pm_districts_arc/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/traffic_pm_districts_arc/traffic_pm_districts_arc.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Boundary lines'
+  name: Traffic Preventative Maintenance Districts - Boundary lines (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/traffic_pm_districts_arc/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/traffic_pm_districts_arc/traffic_pm_districts_arc.pmtiles
 schema: philadelphia
 source: ''
 tags:

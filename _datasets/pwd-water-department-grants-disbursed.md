@@ -18,7 +18,7 @@ notes: "Collection Process:  This data set reflects the recipients, award amount
   \ be useful to community organizations interested in serving as stewards of green\
   \ infrastructure located in their area. And it can be useful to businesses impacted\
   \ by PWD projects.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 redirect_from:
@@ -64,6 +64,16 @@ resources:
   format: HTML
   name: GSI SoakItUp Adoption Sites (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543867620583086178c4f43/representationdetails/5618025d210ba1dc0238ce6c/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Water Department Grants Disbursed (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_soak_it_up_sites/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_soak_it_up_sites/pwd_soak_it_up_sites.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Water Department Grants Disbursed (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_soak_it_up_sites/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_soak_it_up_sites/pwd_soak_it_up_sites.pmtiles
 schema: philadelphia
 source: ''
 tags:

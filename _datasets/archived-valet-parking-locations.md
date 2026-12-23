@@ -9,7 +9,7 @@ maintainer_email: ''
 maintainer_link: null
 maintainer_phone: null
 notes: "Data is from 2015 and does not currently receive any updates. "
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -25,6 +25,11 @@ resources:
   format: HTML
   name: Valet Parking Locations (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/556dfd72b80630b12e5de299/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: 'ARCHIVED: Valet Parking Locations (Parquet)'
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/valet_parking_locations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/valet_parking_locations/valet_parking_locations.parquet
 schema: philadelphia
 source: ''
 tags:

@@ -17,7 +17,7 @@ notes: "The datasets below have been archived and will not receive further updat
   \ 2015 data is vastly different from the 2017 data, so it would not make sense to\
   \ compare the two. \r\n\r\nThe Litter Index is used to compare the relative cleanliness\
   \ of different areas of the city of Philadelphia."
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -46,6 +46,18 @@ resources:
   group: '2015'
   name: Litter Index 2015 (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Litter_Index/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2015'
+  name: Litter Index 2015 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/litter_index_2015/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/litter_index_2015/litter_index_2015.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2015'
+  name: Litter Index 2015 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/litter_index_2015/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/litter_index_2015/litter_index_2015.pmtiles
 - description: ''
   format: HTML
   group: '2007-2014'
@@ -71,6 +83,18 @@ resources:
   group: '2007-2014'
   name: Litter Index 2007-2014 (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Litter_Index_before_2015/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2007-2014'
+  name: 'ARCHIVED: 2007-2015 Litter Index - 2007 to 2014 (GeoParquet)'
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/litter_index_2007_2014/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/litter_index_2007_2014/litter_index_2007_2014.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2007-2014'
+  name: 'ARCHIVED: 2007-2015 Litter Index - 2007 to 2014 (PMTiles)'
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/litter_index_2007_2014/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/litter_index_2007_2014/litter_index_2007_2014.pmtiles
 schema: philadelphia
 source: ''
 tags:

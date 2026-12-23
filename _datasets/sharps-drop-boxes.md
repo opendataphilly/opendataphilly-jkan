@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: This point layer contains the locations of sharps (needle) drop boxes in the
   City of Philadelphia.
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,6 +34,16 @@ resources:
   format: HTML
   name: Sharps Drop Boxes (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5be0715cbcb5f50859f6266b/representationdetails/5be0715cbcb5f50859f6266f/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Sharps Drop Boxes (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/sharps_drop_boxes/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/sharps_drop_boxes/sharps_drop_boxes.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Sharps Drop Boxes (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/sharps_drop_boxes/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/sharps_drop_boxes/sharps_drop_boxes.pmtiles
 schema: philadelphia
 source: ''
 tags:

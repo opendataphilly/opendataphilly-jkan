@@ -13,7 +13,7 @@ notes: Data includes point-locations and names of Municipal Waste Operations, or
   Waste Management Municipal Waste Program. Related subtypes included are composting
   facilities, abandoned landfills, active landfills, and transfer stations.  Originally
   released in 2006.  Updated quarterly.
-metadata_modified: 2026-12-20
+metadata_modified: 2026-12-22
 modified: 2026-10-01
 organization: PA Department of Environmental Protection
 redirect_from:
@@ -39,6 +39,16 @@ resources:
   format: API
   name: Municipal Waste Operations 2026 (API)
   url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/DEP/MapServer
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: PA Municipal Waste Operations (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pa_municipal_waste_operations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pa_municipal_waste_operations/pa_municipal_waste_operations.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: PA Municipal Waste Operations (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pa_municipal_waste_operations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pa_municipal_waste_operations/pa_municipal_waste_operations.pmtiles
 schema: philadelphia
 source: null
 tags:

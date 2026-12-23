@@ -12,7 +12,7 @@ notes: "Private Green Stormwater Infrastructure Project data in a tabular relati
   \ database. Location point data is digitized manually with a tracking number. Tabular\
   \ data is queried and joined to point feature class before export to GEODB2 SDE\
   \ databases."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 redirect_from:
@@ -38,6 +38,18 @@ resources:
   format: HTML
   name: GSI Private Regulation Projects (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543864320583086178c4e6f/representationdetails/56eacd1e6025b39f1faada86/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Regulations'
+  name: GSI Private Projects - Regulation (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_gsi_private_regs/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_gsi_private_regs/pwd_gsi_private_regs.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Regulations'
+  name: GSI Private Projects - Regulation (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_gsi_private_regs/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_gsi_private_regs/pwd_gsi_private_regs.pmtiles
 - description: ''
   format: CSV
   name: GSI Private Projects - Retrofit (CSV)
@@ -58,6 +70,18 @@ resources:
   format: HTML
   name: GSI Private Projects - Retrofit (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543864320583086178c4e6f/representationdetails/56eac614811ca6960530c8bc/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Retrofits'
+  name: GSI Private Projects - Retrofit (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_gsi_private_retrofit/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_gsi_private_retrofit/pwd_gsi_private_retrofit.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Retrofits'
+  name: GSI Private Projects - Retrofit (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_gsi_private_retrofit/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_gsi_private_retrofit/pwd_gsi_private_retrofit.pmtiles
 schema: philadelphia
 source: ''
 tags:

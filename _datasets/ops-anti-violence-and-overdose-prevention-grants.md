@@ -9,7 +9,7 @@ maintainer: ''
 maintainer_email: rafael.serrano@phila.gov
 maintainer_link: null
 maintainer_phone: null
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: null
 notes: "This dataset represents anti-violence and overdose prevention grants administered by the Office of Public Safety.
     Data includes the program location and ZIP codes served."
@@ -57,6 +57,30 @@ resources:
   format: HTML
   name: OPS Grants Service Areas (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/69d3dd462153dfac223acde0/representationdetails/69d3dd462153dfac223acdf5/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Service areas'
+  name: OPS Grants Service Areas (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ops_grant_service_areas/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ops_grant_service_areas/ops_grant_service_areas.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Service areas'
+  name: OPS Grants Service Areas (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ops_grant_service_areas/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ops_grant_service_areas/ops_grant_service_areas.pmtiles
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Awards'
+  name: OPS Anti Violence and Overdose Prevention Grants - Awards (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ops_grant_awards/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ops_grant_awards/ops_grant_awards.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Awards'
+  name: OPS Anti Violence and Overdose Prevention Grants - Awards (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ops_grant_awards/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/ops_grant_awards/ops_grant_awards.pmtiles
 schema: philadelphia
 source: 'Office of Public Safety'
 tags:

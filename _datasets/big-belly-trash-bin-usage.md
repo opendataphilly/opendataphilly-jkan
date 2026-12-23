@@ -9,7 +9,7 @@ maintainer_email: max.steinbrenner@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: BigBelly trash receptacle data from January 1, 2014 through June 17, 2014.
-metadata_modified: 2026-12-19
+metadata_modified: 2026-12-22
 modified: 2014-06-17
 organization: City of Philadelphia
 resources:
@@ -25,6 +25,11 @@ resources:
   format: HTML
   name: 2014 Big Belly Trash Bin Usage (API Documentation)
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#big_belly_trash_bin_usage
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: Big Belly Trash Bin Usage (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/big_belly_trash_bin_usage/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/big_belly_trash_bin_usage/big_belly_trash_bin_usage.parquet
 schema: philadelphia
 source: ''
 tags:

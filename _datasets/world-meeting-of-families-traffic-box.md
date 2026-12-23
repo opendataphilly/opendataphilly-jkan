@@ -12,7 +12,7 @@ maintainer_phone: null
 notes: "Traffic box for the 2015 World Meeting of Families in Philadelphia, PA.  The\
   \ boundaries and bordering streets were released during a press conference at City\
   \ Hall on August 5th, 2015.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -36,6 +36,16 @@ resources:
   format: HTML
   name: Traffic Box (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/55d493905b182fd73e3b0428/representationdetails/55d494ecbdffa7cf3e3899a6/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: World Meeting of Families Traffic Box (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/wmof_traffic_box/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/wmof_traffic_box/wmof_traffic_box.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: World Meeting of Families Traffic Box (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/wmof_traffic_box/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/wmof_traffic_box/wmof_traffic_box.pmtiles
 schema: philadelphia
 source: ''
 tags:

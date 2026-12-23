@@ -13,7 +13,7 @@ notes: 'Data includes location touchdown points and corresponding dates of Torna
   in Pennsylvania from 1950 to 2004, according to the National Weather Service''s
   Storm Prediction Center (SPC). Data originates from the Severe Thunderstorm Database
   and the National Oceanic and Atmosphere Administration Storm Data publication. '
-metadata_modified: 2026-12-20
+metadata_modified: 2026-12-22
 modified: null
 organization: Storm Prediction Center
 redirect_from:
@@ -39,6 +39,16 @@ resources:
   format: API
   name: Tornadoes, 1950-2004 (API)
   url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/NationalWeatherService/MapServer
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: PA Tornadoes, 1950-2004 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pa_tornadoes_1950_2004/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pa_tornadoes_1950_2004/pa_tornadoes_1950_2004.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: PA Tornadoes, 1950-2004 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pa_tornadoes_1950_2004/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pa_tornadoes_1950_2004/pa_tornadoes_1950_2004.pmtiles
 schema: philadelphia
 source: null
 tags:

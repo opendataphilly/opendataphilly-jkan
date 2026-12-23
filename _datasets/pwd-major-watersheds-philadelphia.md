@@ -15,7 +15,7 @@ notes: "Polygon feature class representing major watersheds in Philadelphia. Dat
   \ model) using ArcHydro watershed extraction tools. Major Watersheds are dissolved\
   \ from subshed boundaries which reflect surface flow in relationship to stormwater\
   \ inlets and outfalls.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 redirect_from:
@@ -37,6 +37,16 @@ resources:
   format: API
   name: Major Watersheds - Philadelphia (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Major_Watersheds_Phila/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Major Watersheds - Philadelphia (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_major_watersheds/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_major_watersheds/pwd_major_watersheds.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Major Watersheds - Philadelphia (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_major_watersheds/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_major_watersheds/pwd_major_watersheds.pmtiles
 - description: ''
   format: HTML
   name: Major Watersheds  - Philadelphia (Metadata)

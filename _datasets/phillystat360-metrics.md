@@ -13,7 +13,7 @@ maintainer: null
 maintainer_email: henry.bernberg@phila.gov
 maintainer_link: null
 maintainer_phone: null
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 notes: "Aggregated data used to populate cards and charts on the Philly Stat 360 dashbaord."
 organization: City of Philadelphia
@@ -30,6 +30,11 @@ resources:
   format: HTML
   name: Metrics for Philly Stat 360 (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/67816250143893030c99c35d/representationdetails/67816250143893030c99c36c/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: Metrics for Philly Stat 360 (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/phillystat360_metrics/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/phillystat360_metrics/phillystat360_metrics.parquet
 schema: philadelphia
 source: ''
 tags:

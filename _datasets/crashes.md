@@ -13,7 +13,7 @@ notes: "This data set contains crash data for many years from the Pennsylvania\
   \ Department of Transportation (Penn DOT). This is a subset of the [annual Crash\
   \ Data compiled](https://crashinfo.penndot.gov/PCIT/welcome.html) and released by\
   \ Penn DOT for the entire state."
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -48,6 +48,18 @@ resources:
   group: '2020-2024'
   name: Crash Data 2020-2024 (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/collision_crash_2020_2024/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2020-2024'
+  name: Crashes data - 2020 to 2024 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_2020_2024/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_2020_2024/crashes_2020_2024.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2020-2024'
+  name: Crashes data - 2020 to 2024 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_2020_2024/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_2020_2024/crashes_2020_2024.pmtiles
 - description: This is a subset of the annual Crash Data compiled and released by
     Penn DOT for the entire state. This data set contains only those crashes that
     occurred within the City limits.
@@ -75,6 +87,18 @@ resources:
   group: '2019-2023'
   name: Crash Data 2019-2023 (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/collision_crash_2019_2023/FeatureServer/1/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2019-2023'
+  name: Crashes data - 2019 to 2023 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_2019_2023/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_2019_2023/crashes_2019_2023.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2019-2023'
+  name: Crashes data - 2019 to 2023 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_2019_2023/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_2019_2023/crashes_2019_2023.pmtiles
 - description: ''
   format: HTML
   group: '2018-2022'
@@ -100,6 +124,18 @@ resources:
   group: '2018-2022'
   name: Crash Data 2018-2022 (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/collision_crash_2018_2022/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2018-2022'
+  name: Crashes data - 2018 to 2022 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_2018_2022/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_2018_2022/crashes_2018_2022.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2018-2022'
+  name: Crashes data - 2018 to 2022 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_2018_2022/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_2018_2022/crashes_2018_2022.pmtiles
 - description: ''
   format: HTML
   group: '2016-2020'
@@ -134,6 +170,18 @@ resources:
   group: '2016-2020'
   name: Crash Data 2016-2020 (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/ArcGIS/rest/services/COLLISION_CRASH_2016_2020/FeatureServer/0/query?where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2016-2020'
+  name: Crashes data - 2016 to 2020 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_2016_2020/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_2016_2020/crashes_2016_2020.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2016-2020'
+  name: Crashes data - 2016 to 2020 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_2016_2020/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/crashes_2016_2020/crashes_2016_2020.pmtiles
 - description: ''
   format: HTML
   group: '2007-2017'

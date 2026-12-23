@@ -17,7 +17,7 @@ notes: "The data is used to determine the day of sanitation collection (rubbish 
   \ can tell you if both sides of the arc belong to one of the bounding polygons.\
   \  All the arcs, including those with no boundary info, have naming attributes for\
   \ labeling the polygon borders. "
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -57,10 +57,32 @@ resources:
   format: API
   name: Sanitation Collection Boundary - Line (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Rubbish_Recyc_Coll_Bnd_Arcs/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Boundary lines'
+  name: Sanitation Collection Boundary - Line (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/collection_day_boundaries_arc/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/collection_day_boundaries_arc/collection_day_boundaries_arc.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Boundary lines'
+  name: Sanitation Collection Boundary - Line (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/collection_day_boundaries_arc/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/collection_day_boundaries_arc/collection_day_boundaries_arc.pmtiles
 - description: ''
   format: HTML
   name: Sanitation Collection - Line (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/555f812ff15fcb6c6ed44120/representationdetails/5571b1c0e4fb1d91393c216b/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Sanitation Collection Day Boundary (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/collection_day_boundaries/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/collection_day_boundaries/collection_day_boundaries.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Sanitation Collection Day Boundary (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/collection_day_boundaries/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/collection_day_boundaries/collection_day_boundaries.pmtiles
 schema: philadelphia
 source: ''
 tags:

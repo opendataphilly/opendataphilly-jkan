@@ -11,7 +11,7 @@ maintainer_email: 'ligisteam@phila.gov'
 maintainer_link: null
 maintainer_phone: null
 notes: "This dataset contains tabular data about dumpsters that are serviced by a licensed business. Dumpsters in this dataset can be joined to dumpster business licenses to obtain the approximate locations of dumpsters."
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: R/P1D
 organization: City of Philadelphia
 resources:
@@ -27,6 +27,11 @@ resources:
   format: HTML
   name: L&I Dumpsters (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/69fdfba5c9020029d9ca5fa4/representationdetails/69fdfba5c9020029d9ca5fb9/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: Licenses and Inspections Dumpsters (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/li_dumpsters/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/li_dumpsters/li_dumpsters.parquet
 schema: philadelphia
 source: ''
 tags:

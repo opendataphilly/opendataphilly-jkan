@@ -16,7 +16,7 @@ changing or is not publicly available. If you have specific questions about a sc
 This dataset includes the location of schools in the City of Philadelphia with attribute information for address,
 grade level, type, and status. The institution types are displayed by default using the following subtypes:
 district (public schools), charter and private (including archdiocesan). There is also a point layer of [Schools](https://opendataphilly.org/datasets/schools/) available."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -40,6 +40,16 @@ resources:
   format: HTML
   name: Schools Parcels (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543866320583086178c4ef1/representationdetails/6446a22a1d2543002851798d/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Schools Parcels (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/schools_parcels/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/schools_parcels/schools_parcels.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Schools Parcels (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/schools_parcels/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/schools_parcels/schools_parcels.pmtiles
 schema: philadelphia
 source: ''
 tags:

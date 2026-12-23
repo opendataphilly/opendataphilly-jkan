@@ -14,7 +14,7 @@ notes: 'The purpose of this grant program is to support and encourage the growth
   manufacturing companies in the city. For the purpose of this grant program, the manufacturing industry is
   defined as companies engaged in the production of goods through the use of tools, labor, and machinery.
   This includes but is not limited to companies producing consumer goods, industrial goods, and medical devices.'
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -38,6 +38,16 @@ resources:
   format: HTML
   name: PHL Made Grant Program (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/683e06735679e40300ab525d/representationdetails/683e06735679e40300ab5276/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: PHL Made Grant Program (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/phl_made_grants/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/phl_made_grants/phl_made_grants.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: PHL Made Grant Program (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/phl_made_grants/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/phl_made_grants/phl_made_grants.pmtiles
 schema: philadelphia
 source: ''
 tags:

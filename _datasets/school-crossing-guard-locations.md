@@ -12,7 +12,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "School crossing guard location data is used by Engineers and Public Safety to ensure the safety of children
   and other pedestrians when they cross streets around school zones."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -36,6 +36,16 @@ resources:
   format: HTML
   name: School Crossing Guards Locations (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/555f8130f15fcb6c6ed44126/representationdetails/570ead5d07ccfaed686d88ca/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: School Crossing Guards Locations (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/school_crossing_guards/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/school_crossing_guards/school_crossing_guards.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: School Crossing Guards Locations (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/school_crossing_guards/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/school_crossing_guards/school_crossing_guards.pmtiles
 schema: philadelphia
 source: ''
 tags:

@@ -11,7 +11,7 @@ maintainer_phone: null
 notes: "The Office of Clean & Green Initiatives perform two 13-week Citywide Intergovernmental Cleaning events a year.
   The event includes 13 (or more) City agencies, Departments and partners working together to clean the City of Quality
   of Life issues."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -35,6 +35,16 @@ resources:
   format: HTML
   name: Citywide Cleaning Program Tasks (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/6917689526eaa11f9bd24a7c/representationdetails/6917689526eaa11f9bd24a8a/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Citywide Cleaning Program Tasks (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/citywide_cleaning_tasks/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/citywide_cleaning_tasks/citywide_cleaning_tasks.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Citywide Cleaning Program Tasks (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/citywide_cleaning_tasks/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/citywide_cleaning_tasks/citywide_cleaning_tasks.pmtiles
 schema: philadelphia
 source: ''
 tags:

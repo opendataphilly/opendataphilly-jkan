@@ -15,7 +15,7 @@ notes: "The table below shows which job positions have received a waiver from th
   \ Philadelphia within six months after your appointment date.\r\n-Civil service\
   \ positions: you must live in Philadelphia for one year before your appointment\
   \ date."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -31,6 +31,11 @@ resources:
   format: HTML
   name: Residency Waivers (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/63065d27c87ca20022c50942/representationdetails/63065d27c87ca20022c50951/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: Residency Waivers (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/hr_residency_waiver/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/hr_residency_waiver/hr_residency_waiver.parquet
 schema: philadelphia
 source: ''
 tags:

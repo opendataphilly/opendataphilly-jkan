@@ -15,7 +15,7 @@ notes: "This layer was developed to aid the Street Lighting Division in planning
   \ referencing, and maintaining the active street poles within the City of Philadelphia.\
   \  Examples include: providing information regarding group replacement projects\
   \ and any individual edits, using tables from layer for billing, and aiding cityworks."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -39,6 +39,16 @@ resources:
   format: HTML
   name: Street Poles (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/555f8135f15fcb6c6ed4413a/representationdetails/5571b1c4e4fb1d91393c2183/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Street Poles (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/street_poles/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/street_poles/street_poles.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Street Poles (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/street_poles/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/street_poles/street_poles.pmtiles
 schema: philadelphia
 source: ''
 tags:

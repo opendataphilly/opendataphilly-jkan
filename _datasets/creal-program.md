@@ -12,7 +12,7 @@ maintainer_phone: null
 notes: "Commercial Real Estate Acquisition Loan Program (CREAL) is a City of Philadelphia program administered through a CDFI,
   currently the Women's Opportunities Resource Center (WORC). This program is designed to assist undercapitalized business owners
   in securing loans to purchase commercial spaces for their operations."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -36,6 +36,16 @@ resources:
   format: HTML
   name: CREAL Program (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/6841f4f00a303102cebacd0f/representationdetails/6841f4f00a303102cebacd27/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: CREAL Loan Program (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/creal_loans/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/creal_loans/creal_loans.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: CREAL Loan Program (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/creal_loans/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/creal_loans/creal_loans.pmtiles
 schema: philadelphia
 source: ''
 tags:

@@ -12,7 +12,7 @@ notes: "Every call received by the Customer Information Unit for issues like ope
   \ hydrants, cave ins, and more. Calls are categorized as to the type of issue at\
   \ hand. Includes outcomes of calls. Billing matters are referred to the Water Revenue\
   \ Bureau."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -24,6 +24,11 @@ resources:
   format: HTML
   name: PWD Customer Service Calls (API Documentation)
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#pwd_customer_service_calls
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: PWD Customer Service Calls (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_customer_service_calls/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_customer_service_calls/pwd_customer_service_calls.parquet
 - description: ''
   format: HTML
   name: Customer Service Calls (Metadata)

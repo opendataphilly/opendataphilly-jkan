@@ -13,7 +13,7 @@ notes: "There are currently 65 Police Service Areas (PSA) boundaries in Philadel
   \ with two to four per District. These boundaries replaced a much smaller boundary,\
   \ Sectors in 2009. In several Districts, PSA's split Sector boundaries and therefore\
   \ a historical comparison would not necessarily be accurate.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -37,6 +37,16 @@ resources:
   format: HTML
   name: Police Service Areas (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543864420583086178c4e75/representationdetails/55438a809b989a05172d0cf4/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Police Service Areas (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/police_service_areas/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/police_service_areas/police_service_areas.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Police Service Areas (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/police_service_areas/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/police_service_areas/police_service_areas.pmtiles
 schema: philadelphia
 source: ''
 tags:

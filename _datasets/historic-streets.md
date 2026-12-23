@@ -10,7 +10,7 @@ maintainer_email: michael.matela@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "To map older streets with historical value in the City of Philadelphia."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,6 +34,18 @@ resources:
   format: HTML
   name: Historic Streets - Line (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/555f8129f15fcb6c6ed44105/representationdetails/5571b1b3e4fb1d91393c2138/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Lines'
+  name: Historic Streets - Line (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/historic_streets/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/historic_streets/historic_streets.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Lines'
+  name: Historic Streets - Line (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/historic_streets/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/historic_streets/historic_streets.pmtiles
 - description: ''
   format: CSV
   name: Historic Streets - Polygon (CSV)
@@ -54,6 +66,18 @@ resources:
   format: HTML
   name: Historic Streets - Polygon (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/555f8129f15fcb6c6ed44105/representationdetails/5571b1b3e4fb1d91393c2139/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Areas'
+  name: Historic Streets - Areas (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/historic_streets_poly/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/historic_streets_poly/historic_streets_poly.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Areas'
+  name: Historic Streets - Areas (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/historic_streets_poly/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/arts_culture_history/historic_streets_poly/historic_streets_poly.pmtiles
 schema: philadelphia
 source: ''
 tags:

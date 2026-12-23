@@ -9,7 +9,7 @@ maintainer_email: ''
 maintainer_link: null
 maintainer_phone: null
 notes: 'Bagged leaf dropoff locations operated by the Streets Department during 7-week period in autumn.'
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -37,6 +37,16 @@ resources:
   format: HTML
   name: Leaf collection season information
   url: https://www.phila.gov/services/trash-recycling-city-upkeep/recycle-fall-leaves/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Leaf Dropoff Sites (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/leaf_dropoff_sites/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/leaf_dropoff_sites/leaf_dropoff_sites.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Leaf Dropoff Sites (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/leaf_dropoff_sites/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/leaf_dropoff_sites/leaf_dropoff_sites.pmtiles
 schema: philadelphia
 source: ''
 tags:

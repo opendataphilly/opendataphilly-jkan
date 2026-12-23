@@ -17,7 +17,7 @@ notes: "For matching and analyzing demographic data collected and compiled by th
   \ U.S. Census Bureau & American Community Survey(ACS) to the geography of Census\
   \ Block Group boundaries within the City of Philadelphia. These boundaries can change\
   \ every ten years when the decennial census is conducted."
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -72,6 +72,18 @@ resources:
   group: '2010'
   name: Census Block Groups - 2010 (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Census_Block_Groups_2010/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2010'
+  name: Census Block Groups - 2010 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/census_block_groups_2010/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/census_block_groups_2010/census_block_groups_2010.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2010'
+  name: Census Block Groups - 2010 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/census_block_groups_2010/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/census_block_groups_2010/census_block_groups_2010.pmtiles
 
 - description: ''
   format: HTML
@@ -98,6 +110,18 @@ resources:
   group: '2000'
   name: Census Block Groups - 2000 (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Census_Block_Groups_2000/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2000'
+  name: Census Block Groups - 2000 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/census_block_groups_2000/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/census_block_groups_2000/census_block_groups_2000.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2000'
+  name: Census Block Groups - 2000 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/census_block_groups_2000/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/census_block_groups_2000/census_block_groups_2000.pmtiles
 
 - description: ''
   format: HTML
@@ -124,6 +148,18 @@ resources:
   group: '1990'
   name: Census Block Groups - 1990 (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Census_Block_Groups_1990/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1990'
+  name: Census Block Groups - 1990 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/census_block_groups_1990/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/census_block_groups_1990/census_block_groups_1990.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '1990'
+  name: Census Block Groups - 1990 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/census_block_groups_1990/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/census_block_groups_1990/census_block_groups_1990.pmtiles
 schema: philadelphia
 source: ''
 tags:

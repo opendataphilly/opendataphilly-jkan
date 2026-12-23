@@ -9,7 +9,7 @@ maintainer: 'Robert Cheetham'
 maintainer_email: info@opendataphilly.org
 maintainer_link: null
 maintainer_phone: null
-metadata_modified: 2026-12-21
+metadata_modified: 2026-12-22
 modified: '2024-04-24'
 notes: 'This dataset includes neighborhood boundaries for 150+ neighborhoods in Philadelphia.
   The data was gathered from a mix of publicly available maps, including from the City of Philadelphia,
@@ -32,6 +32,16 @@ resources:
   format: Parquet
   name: Philadelphia Neighborhoods GeoParquet
   url: https://github.com/opendataphilly/odp-data-storage/blob/master/philadelphia-neighborhoods/philadelphia-neighborhoods.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Philadelphia Neighborhoods (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/philadelphia_neighborhoods/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/philadelphia_neighborhoods/philadelphia_neighborhoods.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Philadelphia Neighborhoods (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/philadelphia_neighborhoods/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/philadelphia_neighborhoods/philadelphia_neighborhoods.pmtiles
 schema: philadelphia
 source: 'Robert Cheetham'
 tags:

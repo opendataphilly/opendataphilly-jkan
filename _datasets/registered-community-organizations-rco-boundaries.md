@@ -11,7 +11,7 @@ maintainer_phone: null
 notes: "Boundaries of Registered Community Organizations (RCO) as established under\
   \ the City of Philadelphia Zoning Code enacted December 15, 2011 and made effective\
   \ August 22, 2012.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -35,6 +35,16 @@ resources:
   format: HTML
   name: RCO Boundaries (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543866e20583086178c4f20/representationdetails/55438ab59b989a05172d0d57/?view_287_per_page=25&view_287_page=1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Registered Community Organizations (RCO) Boundaries (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/zoning_rco/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/zoning_rco/zoning_rco.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Registered Community Organizations (RCO) Boundaries (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/zoning_rco/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/zoning_rco/zoning_rco.pmtiles
 schema: philadelphia
 source: ''
 tags:

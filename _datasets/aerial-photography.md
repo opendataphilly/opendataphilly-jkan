@@ -11,7 +11,7 @@ maintainer_email: brian.ivey@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "Data includes aerial photography of the City of Philadelphia."
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -95,6 +95,18 @@ resources:
   group: '2020'
   name: 2020 Imagery Tile Index (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Tile_Index_2020/FeatureServer
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2020'
+  name: Aerial Photography (imagery) - 2020 tile index (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2020/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2020/aerial_tile_index_2020.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2020'
+  name: Aerial Photography (imagery) - 2020 tile index (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2020/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2020/aerial_tile_index_2020.pmtiles
 - description: ''
   format: HTML
   group: '2019'
@@ -125,6 +137,18 @@ resources:
   group: '2019'
   name: 2019 Imagery Tile Index (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Tile_Index_2019/FeatureServer
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2019'
+  name: Aerial Photography (imagery) - 2019 tile index (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2019/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2019/aerial_tile_index_2019.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2019'
+  name: Aerial Photography (imagery) - 2019 tile index (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2019/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2019/aerial_tile_index_2019.pmtiles
 - description: ''
   format: HTML
   group: '2018'
@@ -155,6 +179,18 @@ resources:
   group: '2018'
   name: 2018 Imagery Tile Index (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Tile_Index_2018/FeatureServer
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2018'
+  name: 2018 Imagery Tile Index (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2018/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2018/aerial_tile_index_2018.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2018'
+  name: 2018 Imagery Tile Index (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2018/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2018/aerial_tile_index_2018.pmtiles
 - description: ''
   format: HTML
   group: '2017'
@@ -185,6 +221,18 @@ resources:
   group: '2017'
   name: 2017 Aerial Photography Tile Index (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Tile_Index_2017_3in/FeatureServer
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2017'
+  name: Aerial Photography (imagery) - 2017 tile index (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2017/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2017/aerial_tile_index_2017.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2017'
+  name: Aerial Photography (imagery) - 2017 tile index (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2017/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2017/aerial_tile_index_2017.pmtiles
 - description: ''
   format: HTML
   group: '2016'
@@ -210,6 +258,18 @@ resources:
   group: '2016'
   name: 2016 Aerial Photography Tile Index (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Tile_Index_2016_3in/FeatureServer
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2016'
+  name: Aerial Photography (imagery) - 2016 tile index (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2016/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2016/aerial_tile_index_2016.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2016'
+  name: Aerial Photography (imagery) - 2016 tile index (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2016/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2016/aerial_tile_index_2016.pmtiles
 - description: ''
   format: HTML
   group: '2015'
@@ -240,6 +300,18 @@ resources:
   group: '2015'
   name: 2015 Aerial Imagery Tile Index (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Tile_Index_2015/FeatureServer
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2015'
+  name: Aerial Photography (imagery) - 2015 tile index (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2015/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2015/aerial_tile_index_2015.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2015'
+  name: Aerial Photography (imagery) - 2015 tile index (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2015/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2015/aerial_tile_index_2015.pmtiles
 - description: ''
   format: HTML
   group: '2014'
@@ -270,6 +342,18 @@ resources:
   group: '2014'
   name: 2014 Aerial Photography Tile Index (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Tile_Index_2014/FeatureServer
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2014'
+  name: Aerial Photography (imagery) - 2014 tile index (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2014/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2014/aerial_tile_index_2014.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2014'
+  name: Aerial Photography (imagery) - 2014 tile index (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2014/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2014/aerial_tile_index_2014.pmtiles
 - description: ''
   format: HTML
   group: '2012'
@@ -300,6 +384,18 @@ resources:
   group: '2012'
   name: 2012 Aerial Photography Tile Index (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Tile_Index_2012/FeatureServer
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2012'
+  name: 2012 Aerial Photography Tile Index (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2012/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2012/aerial_tile_index_2012.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2012'
+  name: 2012 Aerial Photography Tile Index (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2012/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2012/aerial_tile_index_2012.pmtiles
 - description: ''
   format: HTML
   group: '2011 Leaf-Off'
@@ -380,6 +476,18 @@ resources:
   group: '2010'
   name: 2010 Aerial Photography Tile Index (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Tile_Index_2010/FeatureServer
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2010'
+  name: Aerial Photography (imagery) - 2010 tile index (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2010/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2010/aerial_tile_index_2010.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2010'
+  name: Aerial Photography (imagery) - 2010 tile index (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2010/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2010/aerial_tile_index_2010.pmtiles
 - description: ''
   format: HTML
   group: '2009'
@@ -410,6 +518,18 @@ resources:
   group: '2009'
   name: 2009 Aerial Photography Tile Index (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Tile_index_2009/FeatureServer
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2009'
+  name: Aerial Photography (imagery) - 2009 tile index (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2009/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2009/aerial_tile_index_2009.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2009'
+  name: Aerial Photography (imagery) - 2009 tile index (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2009/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2009/aerial_tile_index_2009.pmtiles
 - description: ''
   format: HTML
   group: '2008'
@@ -440,6 +560,18 @@ resources:
   group: '2008'
   name: 2008 Aerial Photography Tile Index (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Tile_Index_2008/FeatureServer
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2008'
+  name: Aerial Photography (imagery) - 2008 tile index (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2008/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2008/aerial_tile_index_2008.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2008'
+  name: Aerial Photography (imagery) - 2008 tile index (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2008/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2008/aerial_tile_index_2008.pmtiles
 - description: ''
   format: HTML
   group: '2005'
@@ -470,6 +602,18 @@ resources:
   group: '2005'
   name: 2005 Aerial Photography Tile Index (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Tile_Index_2005/FeatureServer
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2005'
+  name: Aerial Photography (imagery) - 2005 tile index (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2005/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2005/aerial_tile_index_2005.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2005'
+  name: Aerial Photography (imagery) - 2005 tile index (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2005/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2005/aerial_tile_index_2005.pmtiles
 - description: ''
   format: HTML
   group: '2004'
@@ -500,6 +644,18 @@ resources:
   group: '2004'
   name: 2004 Aerial Photography Tile Index (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Tile_Index_2004/FeatureServer
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2004'
+  name: Aerial Photography (imagery) - 2004 tile index (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2004/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2004/aerial_tile_index_2004.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2004'
+  name: Aerial Photography (imagery) - 2004 tile index (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2004/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2004/aerial_tile_index_2004.pmtiles
 - description: ''
   format: HTML
   group: '2000'
@@ -530,6 +686,18 @@ resources:
   group: '2000'
   name: 2000 Aerial Photography Tile Index (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Tile_Index_2000/FeatureServer
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2000'
+  name: 2000 Aerial Photography Tile Index (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2000/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2000/aerial_tile_index_2000.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2000'
+  name: 2000 Aerial Photography Tile Index (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2000/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2000/aerial_tile_index_2000.pmtiles
 - description: ''
   format: HTML
   group: '1996'
@@ -560,6 +728,18 @@ resources:
   group: '1996'
   name: 1996 Aerial Photography Tile Index (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Tile_Index_1996/FeatureServer
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '1996'
+  name: Aerial Photography (imagery) - 1996 tile index (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_1996/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_1996/aerial_tile_index_1996.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '1996'
+  name: Aerial Photography (imagery) - 1996 tile index (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_1996/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_1996/aerial_tile_index_1996.pmtiles
 - description: These rasters were created by the Greater Philadelphia Geohistory Network
     and is hosted by the City of Philadelphia with their permission.
   format: HTML
@@ -641,6 +821,18 @@ resources:
   format: HTML
   name: Aerial Photography (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543864c20583086178c4e94/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2011 tile index'
+  name: Aerial Photography (imagery) - 2011 tile index (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2011/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2011/aerial_tile_index_2011.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2011 tile index'
+  name: Aerial Photography (imagery) - 2011 tile index (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2011/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/aerial_tile_index_2011/aerial_tile_index_2011.pmtiles
 schema: philadelphia
 source: ''
 tags:

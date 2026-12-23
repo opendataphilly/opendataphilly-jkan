@@ -9,7 +9,7 @@ maintainer_email: ''
 maintainer_link: null
 maintainer_phone: 215-686-5259
 notes: "The location of primary care health centers.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -33,6 +33,16 @@ resources:
   format: HTML
   name: Health Centers (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543867320583086178c4f36/representationdetails/55438ac19b989a05172d0d6c/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Health Centers (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/health_centers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/health_centers/health_centers.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Health Centers (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/health_centers/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/health_centers/health_centers.pmtiles
 schema: philadelphia
 source: ''
 tags:

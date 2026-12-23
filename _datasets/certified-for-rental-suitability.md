@@ -10,7 +10,7 @@ maintainer_email: ligisteam@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "Properties that have applied and been approved as suitable for renting. "
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,6 +34,11 @@ resources:
   format: HTML
   name: Rental Suitability (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543865a20583086178c4ed2/representationdetails/6282b049d70d0e0022890ec2/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: Certified for Rental Suitability (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/li_rental_suitability/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/li_rental_suitability/li_rental_suitability.parquet
 schema: philadelphia
 source: ''
 tags:

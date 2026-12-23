@@ -16,7 +16,7 @@ notes: Projects and properties that the Philadelphia Land Bank has been asked to
   new meeting records arrive, usually monthly. The projects file has one row per project
   and the properties file one row per OPA account number. See the metadata page for
   how each step is recorded.
-metadata_modified: 2026-12-21
+metadata_modified: 2026-12-22
 modified: null
 organization: Build Philly Now
 resources:
@@ -37,10 +37,22 @@ resources:
   format: CSV
   name: Land Bank Projects (CSV)
   url: https://map.buildphillynow.org/landbankwatch/projects.csv
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  group: 'Projects'
+  name: Land Bank Projects (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/land_bank_projects/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/land_bank_projects/land_bank_projects.parquet
 - description: One row per property (OPA account number).
   format: CSV
   name: Land Bank Properties (CSV)
   url: https://map.buildphillynow.org/landbankwatch/properties.csv
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  group: 'Properties'
+  name: Land Bank Properties (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/land_bank_properties/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/land_bank_properties/land_bank_properties.parquet
 schema: philadelphia
 source: https://map.buildphillynow.org/landbankwatch
 tags:

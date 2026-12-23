@@ -14,7 +14,7 @@ notes: "Point locations and names of Residual Waste Operations, a PA Department 
   \ or wastewater treatment facility. Sub-facility types include generators, impoundments,\
   \ incinerators, land application, landfills, processing facilities and transfer\
   \ stations. Updated quarterly."
-metadata_modified: 2026-12-20
+metadata_modified: 2026-12-22
 modified: 2026-10-01
 organization: PA Department of Environmental Protection
 resources:
@@ -38,6 +38,16 @@ resources:
   format: API
   name: PA Residual Waste Operations 2026 (API)
   url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/DEP/MapServer
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: PA Residual Waste Operations (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pa_residual_waste_operations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pa_residual_waste_operations/pa_residual_waste_operations.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: PA Residual Waste Operations (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pa_residual_waste_operations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pa_residual_waste_operations/pa_residual_waste_operations.pmtiles
 schema: philadelphia
 source: https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=286
 tags:

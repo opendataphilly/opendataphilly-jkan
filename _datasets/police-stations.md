@@ -9,7 +9,7 @@ maintainer_email: publicsafetygis@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "Locations of Police Stations.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -33,6 +33,16 @@ resources:
   format: HTML
   name: Police Stations (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543864720583086178c4e7f/representationdetails/55438a849b989a05172d0cff/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Police Stations (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/police_stations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/police_stations/police_stations.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Police Stations (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/police_stations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/police_stations/police_stations.pmtiles
 schema: philadelphia
 source: ''
 tags:

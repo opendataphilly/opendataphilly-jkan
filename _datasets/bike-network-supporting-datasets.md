@@ -15,7 +15,7 @@ notes: "This dataset combines data from various City of Philadelphia departments
    paths. Each dataset has its own parameters, dates, and sources, and individuals
    are encouraged to view the metadata associated with this data.
    <i>This dataset is experimental and remains a work in progress. Please use with caution.</i>"
-metadata_modified: 2026-12-15
+metadata_modified: 2026-12-22
 modified: 2012-09-01
 organization: City of Philadelphia
 resources:
@@ -31,6 +31,54 @@ resources:
   format: API
   name: 'Bike Network - Supporting Datasets REST API'
   url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/PhiladelphiaBikeNetwork_SupportingDatasets/MapServer
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2012'
+  name: Bike Network - Supporting Datasets - 2012 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/bike_connector_streets_2012/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/bike_connector_streets_2012/bike_connector_streets_2012.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2012'
+  name: Bike Network - Supporting Datasets - 2012 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/bike_connector_streets_2012/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/bike_connector_streets_2012/bike_connector_streets_2012.pmtiles
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2012'
+  name: Bike Network - Supporting Datasets - 2012 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/bike_network_2012/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/bike_network_2012/bike_network_2012.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2012'
+  name: Bike Network - Supporting Datasets - 2012 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/bike_network_2012/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/bike_network_2012/bike_network_2012.pmtiles
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2012'
+  name: Bike Network - Supporting Datasets - 2012 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/bike_regional_connections_2012/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/bike_regional_connections_2012/bike_regional_connections_2012.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2012'
+  name: Bike Network - Supporting Datasets - 2012 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/bike_regional_connections_2012/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/bike_regional_connections_2012/bike_regional_connections_2012.pmtiles
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2012'
+  name: Bike Network - Supporting Datasets - 2012 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/bike_trails_sidepaths_2012/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/bike_trails_sidepaths_2012/bike_trails_sidepaths_2012.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2012'
+  name: Bike Network - Supporting Datasets - 2012 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/bike_trails_sidepaths_2012/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/bike_trails_sidepaths_2012/bike_trails_sidepaths_2012.pmtiles
 schema: philadelphia
 source: ''
 tags:

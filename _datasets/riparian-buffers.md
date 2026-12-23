@@ -17,7 +17,7 @@ notes: 'Areas of stream bank sections (including main stem, tributaries and smal
   Pennsylvania Stream ReLeaf programs. For the followup work in 2012, only three counties
   were completed with Heritage Conservancy performing the work in
   Philadelphia and Bucks counties, and Montgomery County mapped by the county.'
-metadata_modified: 2026-12-20
+metadata_modified: 2026-12-22
 modified: null
 organization: Heritage Conservancy
 resources:
@@ -49,6 +49,30 @@ resources:
   format: API
   name: Riparian Forest Buffers (API)
   url: https://mapservices.pasda.psu.edu/server/rest/services/pasda/HeritageConservancy/MapServer
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2000'
+  name: Riparian Buffers - 2000 (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/riparian_buffers_se_pa_2000/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/riparian_buffers_se_pa_2000/riparian_buffers_se_pa_2000.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2000'
+  name: Riparian Buffers - 2000 (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/riparian_buffers_se_pa_2000/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/riparian_buffers_se_pa_2000/riparian_buffers_se_pa_2000.pmtiles
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Forest Buffer Assessment (2012)'
+  name: Riparian Buffers - Forest Buffer Assessment (2012) (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/riparian_buffer_assessment_2012/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/riparian_buffer_assessment_2012/riparian_buffer_assessment_2012.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Forest Buffer Assessment (2012)'
+  name: Riparian Buffers - Forest Buffer Assessment (2012) (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/riparian_buffer_assessment_2012/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/riparian_buffer_assessment_2012/riparian_buffer_assessment_2012.pmtiles
 schema: philadelphia
 source: null
 tags:

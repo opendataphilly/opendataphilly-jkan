@@ -19,7 +19,7 @@ notes: "***COVID datasets are now a snapshot in time from 2020 - December 2024.\
   \ or age. You can [find COVID cases datasets here](https://www.opendataphilly.org/datasets/covid-tests-and-cases).\
   \ To protect the confidentiality of residents, PDPH suppresses the exact data for\
   \ any categories that have less than 6 counts (i.e. of cases or fatalities)."
-metadata_modified: 2026-12-15
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -82,6 +82,11 @@ resources:
   format: HTML
   name: 2020 - 2024 COVID Deaths by Age (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5eb30f62d4c4600016078aad/representationdetails/5ed10dcbfcaa5a001553c1d4?ref=ref%3Dview_280_search%253Dcovid%252520deaths%2526view_280_page%253D1
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: COVID Deaths (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/covid_deaths_by_week/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/covid_deaths_by_week/covid_deaths_by_week.parquet
 schema: philadelphia
 source: ''
 tags:

@@ -22,7 +22,7 @@ notes: "From the Streets Department snow emergency route page\r\n\r\nWhen snow a
   \ emergency routes. The snow emergency routes shapefile/geojson is built by filtering\
   \ the street centerline layer to include only those rows where the seg_id is contained\
   \ in this list."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -46,6 +46,16 @@ resources:
   format: HTML
   name: Snow Emergency Routes (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/555f8132f15fcb6c6ed4412d/representationdetails/55438ab49b989a05172d0d54/?view_286_sort=field_12|asc
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Snow Emergency Routes (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/snow_emergency_routes/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/snow_emergency_routes/snow_emergency_routes.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Snow Emergency Routes (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/snow_emergency_routes/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/snow_emergency_routes/snow_emergency_routes.pmtiles
 schema: philadelphia
 source: ''
 tags:

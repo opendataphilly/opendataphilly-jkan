@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: Locations of hydration station and water fountains on or near Philadelphia
   Parks and Recreation (PPR) assets.
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,6 +34,16 @@ resources:
   format: HTML
   name: PPR Hydration Stations (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5c38b6ee1726020857ac5473/representationdetails/5c38b6f01726020857ac5477/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: PPR Hydration Stations (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/ppr_hydration_stations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/ppr_hydration_stations/ppr_hydration_stations.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: PPR Hydration Stations (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/ppr_hydration_stations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/ppr_hydration_stations/ppr_hydration_stations.pmtiles
 schema: philadelphia
 source: ''
 tags:

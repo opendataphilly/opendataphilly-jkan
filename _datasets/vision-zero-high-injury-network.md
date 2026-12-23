@@ -14,7 +14,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "This data contains the High Injury Network. It is derived using spatial data\
   \ analysis of crash data from the Pennsylvania Department of Transportation."
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -109,6 +109,16 @@ resources:
   group: '2017'
   name: High Injury Network - 2017 (API)
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#high_injury_network_2017
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Vision Zero High Injury Network (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/vision_zero_high_injury_network/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/vision_zero_high_injury_network/vision_zero_high_injury_network.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Vision Zero High Injury Network (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/vision_zero_high_injury_network/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/vision_zero_high_injury_network/vision_zero_high_injury_network.pmtiles
 schema: philadelphia
 source: ''
 tags:

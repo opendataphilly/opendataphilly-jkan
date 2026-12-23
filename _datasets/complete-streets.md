@@ -15,7 +15,7 @@ notes: "The Complete Streets Layer combines the Street Types developed by the Ci
   \ developers, planners, engineers and community groups to easily identify their\
   \ street type and associated pedestrian, bicycle and other travel priorities to\
   \ be included during the planning of new streets or large developments."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -39,6 +39,16 @@ resources:
   format: HTML
   name: Complete Streets (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543867320583086178c4f34/representationdetails/55438ac09b989a05172d0d6a/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Complete Streets (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/complete_streets/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/complete_streets/complete_streets.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Complete Streets (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/complete_streets/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/complete_streets/complete_streets.pmtiles
 schema: philadelphia
 source: ''
 tags:

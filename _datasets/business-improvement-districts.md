@@ -15,7 +15,7 @@ as well the University City District and Sports Complex District. More informati
 This data set may be helpful to property owners, property purchasers or title companies seeking to know if a property exists within a BID.
 Note that this dataset may include errors or outdated information. Therefore, it is strongly recommended that interested parties contact BID
 organizations directly with inquiries.'
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -39,6 +39,16 @@ resources:
   format: HTML
   name: BID Districts (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/66e9e4593f4f0c02f116a84e/representationdetails/66e9e45a3f4f0c02f116a879/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Business Improvement Districts (BID) (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/business_improvement_districts/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/business_improvement_districts/business_improvement_districts.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Business Improvement Districts (BID) (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/business_improvement_districts/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/business_improvement_districts/business_improvement_districts.pmtiles
 schema: philadelphia
 source: ''
 tags:

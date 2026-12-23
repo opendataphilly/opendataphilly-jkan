@@ -13,7 +13,7 @@ notes: "Information regarding individuals who have applied for trades licenses s
   \ as General Contractor, Master Plumber, and more. Information includes the individual's\
   \ name, license number, license status issue date, expiration date, company name,\
   \ and revenue code.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: R/P1D
 organization: City of Philadelphia
 resources:
@@ -33,6 +33,11 @@ resources:
   format: API
   name: L&I Trade Licenses (API)
   url: https://cityofphiladelphia.github.io/carto-api-explorer/#trade_licenses
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: Licenses and Inspections Trade Licenses (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_trade_licenses/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_trade_licenses/li_trade_licenses.parquet
 schema: philadelphia
 source: ''
 tags:

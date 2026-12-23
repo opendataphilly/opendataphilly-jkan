@@ -12,7 +12,7 @@ notes: "The subsection layer was developed to aid the Highway Division in the pl
   \ organizing, and maintaining of the streets within each of the fifty-six sections.\
   \  Examples include: paving, snow removal, concrete maintenance, and the monitoring/repairing\
   \ of ditches and potholes."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -36,6 +36,16 @@ resources:
   format: HTML
   name: Highway Subsections (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/555f8128f15fcb6c6ed44103/representationdetails/5571b1b2e4fb1d91393c2137?ref=ref%3Dview_280_search%253DHighway%252520Subsections%2526view_280_page%253D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Highway Subsections (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/highway_subsections/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/highway_subsections/highway_subsections.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Highway Subsections (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/highway_subsections/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/highway_subsections/highway_subsections.pmtiles
 - description: ''
   format: CSV
   name: Highway Subsections - Line (CSV)
@@ -56,6 +66,18 @@ resources:
   format: HTML
   name: Highway Subsections - Line (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/555f8128f15fcb6c6ed44103/representationdetails/5571b1b2e4fb1d91393c2136/?view_287_per_page=25&view_287_page=1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Boundary lines'
+  name: Highway Subsections - Boundary lines (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/highway_subsections_arc/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/highway_subsections_arc/highway_subsections_arc.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Boundary lines'
+  name: Highway Subsections - Boundary lines (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/highway_subsections_arc/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/highway_subsections_arc/highway_subsections_arc.pmtiles
 schema: philadelphia
 source: ''
 tags:

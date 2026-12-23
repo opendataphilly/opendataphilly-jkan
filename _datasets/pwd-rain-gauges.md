@@ -11,7 +11,7 @@ maintainer_phone: null
 notes: "The purpose of this data is to describe the Rain Gauges both locationally\
   \ and via their attributes. This data shows the location and attributes of Rain\
   \ Gauges throughout the City of Philadelphia."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 redirect_from:
@@ -37,6 +37,16 @@ resources:
   format: HTML
   name: Rain Gauge Network (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5601852f077169215719b5c5/representationdetails/5612c96db96c129517118d00/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Rain Gauges (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_rain_gauges/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_rain_gauges/pwd_rain_gauges.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Rain Gauges (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_rain_gauges/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_rain_gauges/pwd_rain_gauges.pmtiles
 schema: philadelphia
 source: ''
 tags:

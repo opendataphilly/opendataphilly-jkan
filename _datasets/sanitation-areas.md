@@ -11,7 +11,7 @@ maintainer_link: null
 maintainer_phone: 215-686-8287
 notes: "Data includes the boundaries for city sanitation areas (which are aggregations\
   \ of Sanitation Districts)."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -35,6 +35,16 @@ resources:
   format: HTML
   name: Sanitation Areas (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/555f812ff15fcb6c6ed4411f/representationdetails/55438a869b989a05172d0d02/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Sanitation Areas (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/sanitation_areas/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/sanitation_areas/sanitation_areas.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Sanitation Areas (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/boundaries/sanitation_areas/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/boundaries/sanitation_areas/sanitation_areas.pmtiles
 schema: philadelphia
 source: ''
 tags:

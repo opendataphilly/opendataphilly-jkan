@@ -15,7 +15,7 @@ notes: "This layer is dissolved and queried from PWD's internal sewer shed featu
   \ models. Data DevelopmentBase Modelsheds are maintained regularly and delineate\
   \ waste water and stormwater and combined sewer catchments in Philadelphia. Storm\
   \ water and waste water pipe flow are analyzed to delineate the shed boundaries."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -39,6 +39,16 @@ resources:
   format: HTML
   name: Combined Sewer Service Area (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543864220583086178c4e6a/representationdetails/55438a7b9b989a05172d0ce9/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Combined Sewer Service Area (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/combined_sewer_service_area/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/combined_sewer_service_area/combined_sewer_service_area.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Combined Sewer Service Area (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/combined_sewer_service_area/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/combined_sewer_service_area/combined_sewer_service_area.pmtiles
 schema: philadelphia
 source: ''
 tags:

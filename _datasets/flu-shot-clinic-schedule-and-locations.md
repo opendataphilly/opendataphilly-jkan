@@ -11,7 +11,7 @@ maintainer_phone: 215-685-6458
 notes: "Flu shot clinic schedule and locations for the City of Philadelphia. Locations\
   \ include Philadelphia Department of Public Health District Health Centers, federally\
   \ qualified health centers and community flu clinics.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -35,6 +35,16 @@ resources:
   format: HTML
   name: Flu Shots (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543868920583086178c4f8d/representationdetails/55438adc9b989a05172d0d94/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Flu Shot Clinic Schedule and Locations (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/flu_shot_clinics/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/flu_shot_clinics/flu_shot_clinics.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Flu Shot Clinic Schedule and Locations (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/flu_shot_clinics/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/flu_shot_clinics/flu_shot_clinics.pmtiles
 schema: philadelphia
 source: ''
 tags:

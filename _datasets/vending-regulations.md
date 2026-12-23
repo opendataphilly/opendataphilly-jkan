@@ -17,7 +17,7 @@ notes: "This dataset shows areas where vending activity is regulated by Chapter 
   the locations of vending prohibitions, exceptions to vending prohibitions, and neighborhood business districts (AKA special vending districts). The polygons
   in this dataset show the locations of vending regulations and relevant details like code references, links to the code reference, and regulation types
   (prohibitions, exceptions, or special vending districts). This dataset is updated on an as needed basis as governing legislation is passed."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -41,6 +41,16 @@ resources:
   format: HTML
   name: Vending Regulations (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/68dc3436b2124802ba44e917/representationdetails/68dc3436b2124802ba44e925/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Vending Regulations (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/vending_regulations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/vending_regulations/vending_regulations.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Vending Regulations (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/vending_regulations/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/vending_regulations/vending_regulations.pmtiles
 schema: philadelphia
 source: ''
 tags:

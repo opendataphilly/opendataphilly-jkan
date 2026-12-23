@@ -19,7 +19,7 @@ notes: "The Department of Licenses and Inspections accepts applications for appe
   \ could have multiple appeal types, so those are provided as a dataset below as\
   \ well. \r\n\r\nThe Board Decisions datasets shows the decisions made by the Appeal\
   \ Boards (LIRB, ZBA, BBS).\r\n\r\n"
-metadata_modified: 2026-12-15
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -63,6 +63,24 @@ resources:
   format: HTML
   name: L&I Court Appeals (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5982021bae62375051e8e369/representationdetails/5e98979c1c7151001706ef09/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  group: 'L&I Court Appeals'
+  name: L&I Court Appeals (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_court_appeals/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_court_appeals/li_court_appeals.parquet
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'L&I Appeals'
+  name: L&I Appeals (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_appeals/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_appeals/li_appeals.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'L&I Appeals'
+  name: L&I Appeals (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_appeals/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_appeals/li_appeals.pmtiles
 - description: ''
   format: CSV
   name: L&I Board Decisions (CSV)
@@ -83,6 +101,12 @@ resources:
   format: HTML
   name: L&I Board Decisions (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5981e6ae90e53c5054148db1/representationdetails/5e9864449452850017b87407/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  group: 'L&I Board Decisions'
+  name: L&I Board Decisions (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_board_decisions/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/land_use_zoning/li_board_decisions/li_board_decisions.parquet
 schema: philadelphia
 source: ''
 tags:

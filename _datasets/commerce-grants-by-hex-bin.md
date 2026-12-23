@@ -19,7 +19,7 @@ notes: "Count of Commerce grants aggregated using H3 resolution 9 hex bins for v
   Average area: 1126125 sq feet (0.04 sq miles)
   Average side length: 659 feet
   Average diameter: 1317 feet"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: '2025-04-23'
 organization: City of Philadelphia
 resources:
@@ -43,6 +43,16 @@ resources:
   format: HTML
   name: Commerce Grants by Hex Bin (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/69ea312a0196f96b74204895/representationdetails/69ea312a0196f96b742048a9/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Commerce Grants by Hex Bin (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/hex_commerce_grants/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/hex_commerce_grants/hex_commerce_grants.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Commerce Grants by Hex Bin (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/hex_commerce_grants/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/hex_commerce_grants/hex_commerce_grants.pmtiles
 schema: philadelphia
 source: ''
 tags:

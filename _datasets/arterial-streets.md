@@ -11,7 +11,7 @@ maintainer_phone: null
 notes: "The Arterial layer was developed to aid various city agencies with planning,\
   \ organizing, and maintaining the streets of the City of Philadelphia.  These agencies\
   \ include PWD, PCPC, Police, BRT, Health, etc."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -35,6 +35,16 @@ resources:
   format: HTML
   name: Street Arterials (Metadata)
   url: https://metadata.phila.gov/index.html#home/datasetdetails/555f8124f15fcb6c6ed440f2/representationdetails/5571b1a5e4fb1d91393c2105/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Arterial Streets (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/arterial_streets/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/arterial_streets/arterial_streets.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Arterial Streets (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/arterial_streets/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/arterial_streets/arterial_streets.pmtiles
 schema: philadelphia
 source: ''
 tags:

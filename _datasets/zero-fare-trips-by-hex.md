@@ -15,7 +15,7 @@ notes: "A table displaying the trips taken by Zero Fare participants by r7 hex b
   Average area: 1126125 sq feet (0.04 sq miles)
   Average side length: 659 feet
   Average diameter: 1317 feet"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -39,6 +39,16 @@ resources:
   format: HTML
   name: Zero Fare Trips by Hex Bin (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/6a456a46824fcde93014c714/representationdetails/6a456a46824fcde93014c9c7/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Zero Fare Trips by Hex Bin (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/zero_fare_trips_hex/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/zero_fare_trips_hex/zero_fare_trips_hex.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Zero Fare Trips by Hex Bin (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/zero_fare_trips_hex/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/zero_fare_trips_hex/zero_fare_trips_hex.pmtiles
 schema: philadelphia
 source: ''
 tags:

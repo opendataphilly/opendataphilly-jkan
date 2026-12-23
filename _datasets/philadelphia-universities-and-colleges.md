@@ -12,7 +12,7 @@ notes: "The purpose of this dataset is to provide the geographic locations of th
   \ college and universities in Philadelphia along with their attribute data attached\
   \ to each polygon.\r\n\r\n\r\
   \n"
-metadata_modified: 2026-12-18
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -36,6 +36,16 @@ resources:
   format: HTML
   name: Universities and Colleges (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/56ccbdb319eb87e11e04a201/representationdetails/56ccbdb319eb87e11e04a203/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Philadelphia Universities and Colleges (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/universities_colleges/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/universities_colleges/universities_colleges.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Philadelphia Universities and Colleges (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/universities_colleges/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/universities_colleges/universities_colleges.pmtiles
 schema: philadelphia
 source: ''
 tags:

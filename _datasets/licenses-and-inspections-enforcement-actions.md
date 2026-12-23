@@ -13,7 +13,7 @@ notes: "An enforcement action is L&I’s legally authorized intervention to stop
   and ensure compliance with city codes through notices, orders, fines, or operational restrictions. This datasets represents enforcement
   actions of the types listed in the metadata related to L&I cases where an investigation has been completed. Enforcement actions can be joined
   by parentjobid to cases (jobid). Case data contains more detail, including location."
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: R/P1D
 organization: City of Philadelphia
 resources:
@@ -29,6 +29,11 @@ resources:
   format: API
   name: L&I Enforcement Actions  (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/enforcement_actions/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: L&I Enforcement Actions (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_enforcement_actions/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/li_enforcement_actions/li_enforcement_actions.parquet
 schema: philadelphia
 source: ''
 tags:

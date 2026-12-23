@@ -12,7 +12,7 @@ maintainer_email: max.steinbrenner@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "A listing of \"places\" and their corresponding addresses to be used for geocoding."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -28,6 +28,11 @@ resources:
   format: HTML
   name: Street Place Names (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/555f8135f15fcb6c6ed4413d/representationdetails/5600448e98921a80119fa28b/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  name: Street Place Names (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/street_place_names/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/street_place_names/street_place_names.parquet
 schema: philadelphia
 source: ''
 tags:

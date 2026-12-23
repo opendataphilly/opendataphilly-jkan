@@ -11,7 +11,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Dataset with the contact information for Housing Counseling Agencies, Neighborhood\
   \ Advisory Committees, and Neighborhood Energy Centers.\r\n\r\n."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -35,6 +35,16 @@ resources:
   format: HTML
   name: Neighborhood Resources (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5e62aa9a455613001756d098/representationdetails/5e62aa9b455613001756d09c/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Neighborhood Resources (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/neighborhood_resources/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/neighborhood_resources/neighborhood_resources.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Neighborhood Resources (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/neighborhood_resources/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/neighborhood_resources/neighborhood_resources.pmtiles
 schema: philadelphia
 source: ''
 tags:

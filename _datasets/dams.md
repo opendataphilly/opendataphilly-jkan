@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "This layer shows point representation of all the dams in Philadelphia with\
   \ latitude and longitude coordinates.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,6 +34,16 @@ resources:
   format: HTML
   name: Dams (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/560184fd077169215719b5a6/representationdetails/5612c7e4b96c129517118cc9/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Dams (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/dams/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/dams/dams.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Dams (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/dams/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/dams/dams.pmtiles
 schema: philadelphia
 source: ''
 tags:

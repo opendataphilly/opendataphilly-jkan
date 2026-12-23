@@ -11,7 +11,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Secure vehicle perimeter for the 2015 World Meeting of Families in Philadelphia,\
   \ PA."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -35,6 +35,16 @@ resources:
   format: HTML
   name: WMoF Secure Vehicle Perimeter (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/55e0bb7fa08fd3ab7a6bcd25/representationdetails/55e0bc1fa08fd3ab7a6bcd2c/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: World Meeting of Families Secure Vehicle Perimeter (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/wmof_secure_vehicle_perimeter/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/wmof_secure_vehicle_perimeter/wmof_secure_vehicle_perimeter.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: World Meeting of Families Secure Vehicle Perimeter (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/public_safety/wmof_secure_vehicle_perimeter/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/public_safety/wmof_secure_vehicle_perimeter/wmof_secure_vehicle_perimeter.pmtiles
 schema: philadelphia
 source: ''
 tags:

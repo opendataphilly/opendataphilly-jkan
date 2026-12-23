@@ -12,7 +12,7 @@ maintainer_phone: null
 notes: "Federal Emergency Management Administration (FEMA) data clipped to Philadelphia. Please note, FEMA is moving away from solely using '100-year' and '500-year'
   flood terminology by emphasizing the more accurate and technical phrase '1-percent annual chance flood' for a 100-year flood and '0.2-percent annual chance flood'
   for a 500-year flood, focusing on the probability of occurrence rather than the time frame implied by the 'year' designation.\r\n\r\nUpdate Frequency: As released by FEMA"
-metadata_modified: 2026-12-19
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -41,6 +41,18 @@ resources:
   group: '2023'
   name: 2023 FEMA Flood Plain (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/fema_floodplain_2023/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2023'
+  name: 2023 FEMA Flood Plain (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/fema_floodplain_2023/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/fema_floodplain_2023/fema_floodplain_2023.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2023'
+  name: 2023 FEMA Flood Plain (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/fema_floodplain_2023/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/fema_floodplain_2023/fema_floodplain_2023.pmtiles
 - description: ''
   format: HTML
   group: '2015 100-Year'
@@ -66,6 +78,18 @@ resources:
   group: '2015 100-Year'
   name: 2015 FEMA 100 Year Flood Plain (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/FEMA_100_flood_Plain/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2015 100-Year'
+  name: FEMA Flood Plain - 100-year (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/fema_100_flood_plain/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/fema_100_flood_plain/fema_100_flood_plain.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2015 100-Year'
+  name: FEMA Flood Plain - 100-year (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/fema_100_flood_plain/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/fema_100_flood_plain/fema_100_flood_plain.pmtiles
 - description: ''
   format: HTML
   group: '2015 500-Year'
@@ -91,6 +115,18 @@ resources:
   group: '2015 500-Year'
   name: 2015 FEMA 500 Year Flood Plain (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/FEMA_500_Flood_Plain/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2015 500-Year'
+  name: FEMA Flood Plain - 500-year (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/fema_500_flood_plain/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/fema_500_flood_plain/fema_500_flood_plain.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2015 500-Year'
+  name: FEMA Flood Plain - 500-year (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/fema_500_flood_plain/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/fema_500_flood_plain/fema_500_flood_plain.pmtiles
 - description: ''
   format: HTML
   group: '2007 100-Year'
@@ -116,6 +152,18 @@ resources:
   group: '2007 100-Year'
   name: 2007 FEMA 100 Year Flood Plain (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/FEMA_100_Flood_Plain_2007/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2007 100-Year'
+  name: 2007 FEMA 100 Year Flood Plain (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/fema_100_flood_plain_2007/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/fema_100_flood_plain_2007/fema_100_flood_plain_2007.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2007 100-Year'
+  name: 2007 FEMA 100 Year Flood Plain (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/fema_100_flood_plain_2007/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/fema_100_flood_plain_2007/fema_100_flood_plain_2007.pmtiles
 - description: ''
   format: HTML
   group: '2007 500-Year'
@@ -141,6 +189,18 @@ resources:
   group: '2007 500-Year'
   name: 2007 FEMA 500 Year Flood Plain (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/FEMA_500_Flood_Plain_2007/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: '2007 500-Year'
+  name: 2007 FEMA 500 Year Flood Plain (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/fema_500_flood_plain_2007/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/fema_500_flood_plain_2007/fema_500_flood_plain_2007.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: '2007 500-Year'
+  name: 2007 FEMA 500 Year Flood Plain (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/fema_500_flood_plain_2007/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/fema_500_flood_plain_2007/fema_500_flood_plain_2007.pmtiles
 schema: philadelphia
 source: ''
 tags:

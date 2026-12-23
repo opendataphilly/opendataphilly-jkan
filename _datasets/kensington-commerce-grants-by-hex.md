@@ -12,7 +12,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "The dollar amount and count of three types of Commerce grants aggregated by resolution 9 hex bins in Kensington area, including storefront grants,
 business growth grants, and safety and emergency grants. The dataset is used for the 'Economic Opportunities' tab on the Kensington Dashboard."
-metadata_modified: '2026-10-28'
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -36,6 +36,16 @@ resources:
   format: HTML
   name: Kensington Commerce Grants by Hex Bin (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/6ad66432dcefe62032c1c97f/representationdetails/6ad66432dcefe62032c1c992/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Kensington Commerce Grants by Hex Bin (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/hex_kensington_commerce_grants/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/hex_kensington_commerce_grants/hex_kensington_commerce_grants.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Kensington Commerce Grants by Hex Bin (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/hex_kensington_commerce_grants/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/hex_kensington_commerce_grants/hex_kensington_commerce_grants.pmtiles
 schema: philadelphia
 source: ''
 tags:

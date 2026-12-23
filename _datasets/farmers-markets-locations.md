@@ -14,7 +14,7 @@ notes: "This dataset includes information about farmers' markets in Philadelphia
 
   Use the [Farmers' Market Finder app](https://www.phila.gov/farmers-markets/) to view a map with each location and
   find a market near you."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -42,6 +42,16 @@ resources:
   format: HTML
   name: Farmers Markets Locations (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543864320583086178c4e6d/representationdetails/55438a7c9b989a05172d0cec/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Farmers' Market Locations (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/farmers_markets/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/farmers_markets/farmers_markets.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Farmers' Market Locations (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/farmers_markets/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/health_human_services/farmers_markets/farmers_markets.pmtiles
 schema: philadelphia
 source: ''
 tags:

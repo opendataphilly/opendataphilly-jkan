@@ -12,7 +12,7 @@ maintainer_phone: null
 notes: "These datasets show job classification and pay ranges details about Civil\
   \ Service positions approved by the Civil Service commission and Administrative\
   \ board."
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -42,6 +42,18 @@ resources:
   format: HTML
   name: Pay Ranges (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/62fe7bbd4fc5860021be5c87/representationdetails/630651053330120025907856/
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  group: 'Pay Ranges'
+  name: Pay Ranges (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/hr_pay_range/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/hr_pay_range/hr_pay_range.parquet
+- description: Cloud-native Parquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: Parquet
+  group: 'Job Classes'
+  name: Civil Service Positions Details - Job Classes (Parquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/economy/hr_job_class/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/economy/hr_job_class/hr_job_class.parquet
 schema: philadelphia
 source: ''
 tags:

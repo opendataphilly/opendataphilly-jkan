@@ -13,7 +13,7 @@ maintainer_phone: null
 notes: PWD Parcels with fields added that help categorize parcels by Green Stormwater
   Infrastructure (GSI) Planning program and standardize ownership or ownership category
   and summarize impervious cover by surface type.
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 redirect_from:
@@ -39,6 +39,16 @@ resources:
   format: HTML
   name: GSI Planning Parcels (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/607da9bb6959cc001bf451b4/representationdetails/607da9d06959cc001bf451ce/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Green Stormwater Infrastructure (GSI) Planning Parcels (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_gsi_planning_parcels/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_gsi_planning_parcels/pwd_gsi_planning_parcels.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Green Stormwater Infrastructure (GSI) Planning Parcels (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_gsi_planning_parcels/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/pwd_gsi_planning_parcels/pwd_gsi_planning_parcels.pmtiles
 schema: philadelphia
 source: ''
 tags:

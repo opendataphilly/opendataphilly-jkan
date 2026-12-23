@@ -8,7 +8,7 @@ maintainer: Mike Matela
 maintainer_email: michael.matela@phila.gov
 maintainer_link: null
 notes: "Point-based dataset showing the approximate locations where Traffic Calming Devices exist in the street to reduce speeding of motor vehicles. Traffic Calming Devices examples are speed cushions, speed humps, and speed tables. These devices could be made of asphalt or rubber materials."
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -32,6 +32,16 @@ resources:
   format: API
   name: Traffic Calming Devices (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/traffic_calming_devices/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Traffic Calming Devices (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/traffic_calming_devices/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/traffic_calming_devices/traffic_calming_devices.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Traffic Calming Devices (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/traffic_calming_devices/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/traffic_calming_devices/traffic_calming_devices.pmtiles
 - description: ''
   format: HTML
   name: Street Centerlines (Metadata)

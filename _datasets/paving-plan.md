@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "City of Philadelphia paving plan for 2015 that displays paving project funding,\
   \ City - Local Funding, City - Federal Funding, and State Funding.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,6 +34,16 @@ resources:
   format: HTML
   name: Paving Plan - 2015 (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/555f812df15fcb6c6ed44116/representationdetails/556625bbc1c4aefb427fd4de/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Paving Plan (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/paving_plan_2015/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/paving_plan_2015/paving_plan_2015.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Paving Plan (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/transportation/paving_plan_2015/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/transportation/paving_plan_2015/paving_plan_2015.pmtiles
 schema: philadelphia
 source: ''
 tags:

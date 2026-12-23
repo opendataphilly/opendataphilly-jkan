@@ -13,7 +13,7 @@ notes: "The Reinvestment Fund’s (TRF) Market Value Analysis (MVAs) is a tool r
   with local experts. With an MVA, public officials and private actors can more precisely target intervention strategies in stressed
   markets and support sustainable growth in stronger markets. [Visit TRF's MVA analysis](https://www.reinvestment.com/research/market-value-analysis/)
   page for more information."
-metadata_modified: 2026-12-21
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -67,6 +67,16 @@ resources:
   group: '2023'
   name: 2023 MVA (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/mva_2023/FeatureServer/0/query?outFields=*&where=1%3D1
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Market Value Assessment (MVA) (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/market_value_analysis/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/market_value_analysis/market_value_analysis.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Market Value Assessment (MVA) (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/property/market_value_analysis/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/property/market_value_analysis/market_value_analysis.pmtiles
 schema: philadelphia
 source: ''
 tags:

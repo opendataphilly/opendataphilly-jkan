@@ -12,7 +12,7 @@ maintainer_phone: null
 notes: "Point location features for all PPR Program site locations. This dataset includes\
   \ recreation centers, playgrounds, older adult centers, swimming pools, and environmental\
   \ education centers.\r\n\r\n"
-metadata_modified: 2026-12-13
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 redirect_from:
@@ -38,6 +38,16 @@ resources:
   format: HTML
   name: PPR Program Sites (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/61e1923f91ab020021d65679/representationdetails/61e1924091ab020021d6567d/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  name: Parks & Recreation Program Sites (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/ppr_program_sites/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/ppr_program_sites/ppr_program_sites.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  name: Parks & Recreation Program Sites (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/ppr_program_sites/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/ppr_program_sites/ppr_program_sites.pmtiles
 schema: philadelphia
 source: ''
 tags:

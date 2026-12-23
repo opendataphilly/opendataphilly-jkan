@@ -10,7 +10,7 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Philadelphia streams as mapped by Charles Ellet in 1842 and Previous study\
   \ of historic streams conducted by PWD.\r\n\r\n"
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-22
 modified: null
 organization: City of Philadelphia
 resources:
@@ -34,6 +34,18 @@ resources:
   format: HTML
   name: Historic Streams - Line (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5617d2dafbc5055b2b20f416/representationdetails/5617fe4de1618da03c3e12e4/
+- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: GeoParquet
+  group: 'Lines'
+  name: Historic Streams - Line (GeoParquet)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/historic_streams_arc/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/historic_streams_arc/historic_streams_arc.parquet
+- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
+  format: PMTiles
+  group: 'Lines'
+  name: Historic Streams - Line (PMTiles)
+  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/historic_streams_arc/collection.json
+  url: https://data.source.coop/opendataphilly/odp-portolan/environment/historic_streams_arc/historic_streams_arc.pmtiles
 - description: ''
   format: CSV
   name: Historic Streams - Polygon (CSV)
@@ -54,18 +66,6 @@ resources:
   format: HTML
   name: Historic Streams - Polygon (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5617d2dafbc5055b2b20f416/representationdetails/5617fea5cf9bd9e60261d92e/
-- description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
-  format: GeoParquet
-  group: 'Lines'
-  name: Historic Streams - Lines (GeoParquet)
-  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/historic_streams_arc/collection.json
-  url: https://data.source.coop/opendataphilly/odp-portolan/environment/historic_streams_arc/historic_streams_arc.parquet
-- description: Vector tiles for web maps, from the OpenDataPhilly Portolan catalog on Source Cooperative
-  format: PMTiles
-  group: 'Lines'
-  name: Historic Streams - Lines (PMTiles)
-  portolan: https://data.source.coop/opendataphilly/odp-portolan/environment/historic_streams_arc/collection.json
-  url: https://data.source.coop/opendataphilly/odp-portolan/environment/historic_streams_arc/historic_streams_arc.pmtiles
 - description: Cloud-native GeoParquet copy for analysis (e.g. DuckDB), from the OpenDataPhilly Portolan catalog on Source Cooperative
   format: GeoParquet
   group: 'Areas'
