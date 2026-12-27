@@ -63,7 +63,9 @@ JKAN contains many different `.html` files as a static site, and the JavaScript 
 
 For example, if there is a `<div data-component="navigation">` on the page, `components/navigation.js` is initialized. Each component that is initialized is passed a handful of shared variables such as its HTML element and the current querystring `params`. Some components may require the contents of `datasets.json`, so it's fetched first and shared by any component that needs it.
 
-A component is just an [ES6 class](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes). They typically have a `constructor` method so they can use the variables they are passed. They can extend other components, but they don't have to.
+A component is just an [ES6 class](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes). They typically have a `constructor` method so they can use the variables they are passed. They can extend other components, but they don't have to. Components receive plain DOM elements and use standard browser APIs (`querySelectorAll`, `addEventListener`, `fetch`); there is no jQuery.
+
+The bundle has no runtime dependencies (`package.json` lists only the build tool). A library that only some pages need is loaded from jsDelivr when it's first used, pinned to an exact version, with `import(/* webpackIgnore: true */ url)` so Parcel leaves it out of the bundle. The dataset search does this for [Fuse.js](https://www.fusejs.io/), and falls back to plain substring search if the CDN can't be reached.
 
 By convention, elements within a component's HTML markup that need to be referenced by JavaScript are designated using a `data-hook` attribute, an idea [borrowed from ampersand.js](https://web.archive.org/web/20220808092409/https://ampersandjs.com/learn/data-hook-attribute/) that helps keep styling and JavaScript concerns separate. For example, the `datasets-list` component looks for 3 elements within it: a place to put the count of datasets, a search box, and the place to list the dataset items themselves.
 

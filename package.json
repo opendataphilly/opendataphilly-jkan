@@ -19,10 +19,6 @@
   },
   "homepage": "https://github.com/azavea/opendataphilly-jkan/",
   "devDependencies": {
-    "core-js": "^3.51.0",
     "parcel": "^2.16.4"
-  },
-  "dependencies": {
-    "jquery": "^4.1.0"
   }
 }

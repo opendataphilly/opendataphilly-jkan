@@ -1,5 +1,3 @@
-import $ from 'jquery'
-
 import TmplListGroupItem from '../templates/list-group-item'
 import {setContent, slugify, createDatasetFilters, groupBy} from '../util'
 
@@ -21,7 +19,7 @@ export default class {
       const itemParams = selected ? omitKey(params, 'organization') : {...params, organization: orgSlug}
       return {
         title: organization,
-        url: '?' + $.param(itemParams),
+        url: '?' + new URLSearchParams(itemParams),
         count: filteredDatasets.length,
         unfilteredCount: datasetsInOrg.length,
         selected: selected

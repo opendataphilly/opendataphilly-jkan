@@ -1,23 +1,19 @@
 /* global settings */
-import 'core-js/actual'
-import $ from 'jquery'
-
 import DatasetsList from './components/datasets-list'
 import CategoriesFilter from './components/categories-filter'
 import OrganizationsFilter from './components/organizations-filter'
 import DatasetDisplay from './components/dataset-display'
 import {queryByComponent} from './util'
 
-const urlSearchParams = new URLSearchParams(window.location.search)
-const params = {}
-urlSearchParams.forEach((value, key) => {
-  params[key] = value
-})
+const params = Object.fromEntries(new URLSearchParams(window.location.search))
 
 // Helper function to ensure datasets.json is only fetched once per page
 let datasetsCache
 function getDatasets () {
-  datasetsCache = datasetsCache || $.getJSON(`${settings.BASE_URL}/datasets.json`)
+  datasetsCache = datasetsCache || fetch(`${settings.BASE_URL}/datasets.json`).then((response) => {
+    if (!response.ok) throw new Error(`datasets.json: ${response.status}`)
+    return response.json()
+  })
   return datasetsCache
 }
 
@@ -28,17 +24,17 @@ const components = [
   {tag: 'categories-filter', class: CategoriesFilter, usesDatasets: true},
   {tag: 'organizations-filter', class: OrganizationsFilter, usesDatasets: true}
 ]
-for (let component of components) {
+for (const component of components) {
   const els = queryByComponent(component.tag)
   if (els.length) {
     // If the component depends on datasets.json, fetch it first (once per page) and pass it
     if (component.usesDatasets) {
       getDatasets().then((datasets) => {
-        els.each((index, el) => new component.class({el: $(el), params, datasets})) // eslint-disable-line
+        els.forEach((el) => new component.class({el, params, datasets})) // eslint-disable-line
       })
     // Otherwise simply initialize the component
     } else {
-      els.each((index, el) => new component.class({el: $(el), params})) // eslint-disable-line
+      els.forEach((el) => new component.class({el, params})) // eslint-disable-line
     }
   }
 }
