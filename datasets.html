@@ -36,8 +36,8 @@ permalink: /datasets/
     <div class="browse-cat datasets-count" data-hook="datasets-count" aria-live="polite">{{ datasets_count }}
       {% if datasets_count == 1 %}dataset{% else %}datasets{% endif %}</div>
     <label for="datasets-search" class="visually-hidden">Search datasets</label>
-    <input id="datasets-search" type="search" data-hook="search-query" placeholder="Search by title, tag, or description..." class="form-control mb-3" aria-controls="datasets-items">
-    <div data-hook="datasets-items">
+    <input id="datasets-search" type="search" data-hook="search-query" placeholder="Search datasets..." class="form-control mb-3" aria-controls="datasets-items">
+    <div id="datasets-items" data-hook="datasets-items">
       {% for dataset in site.datasets %}
       <dataset>
         <div class="browse-cat"><a href="{{ site.baseurl }}{{ dataset.url }}">{{ dataset.title }}</a></div>

@@ -14,8 +14,17 @@ import TmplDatasetItem from '../templates/dataset-item'
 import {queryByHook, setContent, createDatasetFilters} from '../util'
 
 // Fuse.js loads from jsDelivr on first search, pinned to an exact version, so the bundle has no dependencies
-const FUSE_URL = 'https://cdn.jsdelivr.net/npm/fuse.js@7.5.0/dist/fuse.mjs'
+const FUSE_URL = 'https://cdn.jsdelivr.net/npm/fuse.js@7.5.0/dist/fuse.min.mjs'
+const FUSE_TIMEOUT_MS = 3000
 const load = (url) => import(/* webpackIgnore: true */ url)
+
+// Words too common to narrow a search; dropped from multi-word queries
+const STOP_WORDS = new Set(['a', 'an', 'and', 'at', 'by', 'for', 'in', 'of', 'on', 'or', 'the', 'to'])
+
+// Splits a query into the words that must each match
+function searchWords (query) {
+  return query.toLowerCase().split(/\s+/).filter((w) => w.length > 1 && !STOP_WORDS.has(w))
+}
 
 const EMPTY_STATE_HTML = '<p class="text-muted mt-3">No datasets match your search. Try a broader term.</p>'
 
@@ -69,32 +78,48 @@ export default class {
   _createSearchFunction (datasets) {
     let fuse
     const getFuse = () => {
-      fuse = fuse || load(FUSE_URL).then(({default: Fuse}) => new Fuse(datasets, {
+      if (fuse) return fuse
+      // A CDN request that hangs counts as a failure, so the substring fallback still runs
+      const timeout = new Promise((resolve, reject) => setTimeout(() => reject(new Error('Fuse.js load timed out')), FUSE_TIMEOUT_MS))
+      fuse = Promise.race([load(FUSE_URL), timeout]).then(({default: Fuse}) => new Fuse(datasets, {
         keys: [
           {name: 'title', weight: 0.5},
           {name: 'tags', weight: 0.25},
           {name: 'notes', weight: 0.15},
-          {name: 'resource_names', weight: 0.1}
+          {name: 'resource_names', weight: 0.1},
+          {name: 'organization', weight: 0.05},
+          {name: 'category', weight: 0.05}
         ],
         // Tuned on the catalog: catches typos ("campain finance") without matching most long descriptions
         threshold: 0.2,
         ignoreLocation: true, // a match anywhere in a long description counts
+        includeScore: true,
         minMatchCharLength: 2,
         shouldSort: true
       }))
       return fuse
     }
     return async function (query) {
-      if (!query || query.trim().length === 0) return datasets
+      // Every word must match somewhere, in any order; results rank by their combined score
+      const words = searchWords(query || '')
+      if (words.length === 0) return datasets
       try {
-        return (await getFuse()).search(query).map((result) => datasets[result.refIndex])
+        const f = await getFuse()
+        let scores = null
+        for (const word of words) {
+          const next = new Map()
+          for (const r of f.search(word)) {
+            if (!scores || scores.has(r.refIndex)) next.set(r.refIndex, (scores ? scores.get(r.refIndex) : 0) + r.score)
+          }
+          scores = next
+        }
+        return [...scores].sort((a, b) => a[1] - b[1]).map(([i]) => datasets[i])
       } catch (err) {
-        // CDN unreachable: fall back to plain substring search
+        // CDN unreachable or too slow: substring search for the rest of this visit, so later searches don't wait again
         console.error(err)
-        fuse = null
-        const q = query.toLowerCase()
-        return datasets.filter((d) => ['title', 'notes', 'tags', 'resource_names']
-          .some((key) => d[key] && String(d[key]).toLowerCase().includes(q)))
+        const text = (d) => ['title', 'notes', 'tags', 'resource_names', 'organization', 'category']
+          .map((key) => d[key] ? String(d[key]) : '').join(' ').toLowerCase()
+        return datasets.filter((d) => words.every((w) => text(d).includes(w)))
       }
     }
   }
