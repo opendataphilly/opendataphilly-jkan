@@ -28,6 +28,11 @@ resources:
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_School/2026-2027%20Enrollment%20&%20Demographics%20(School_NS).csv
 - description:
   format: CSV
+  group: 'SY 2026-2027'
+  name: District Enrollment - SY 2026-2027
+  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_District/2026-27%20District%20and%20Sector%20Enrollment%20(District_NS).csv
+- description:
+  format: CSV
   group: 'SY 2025-2026'
   name: School Enrollment - SY 2025-2026
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_School/2025-2026%20Enrollment%20&%20Demographics.csv
