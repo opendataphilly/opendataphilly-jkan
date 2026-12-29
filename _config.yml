@@ -76,6 +76,9 @@ hero_images:
   - image: /img/hero-images/hero-image-septalive.png
     alt: SEPTA Live Map showing real-time Regional Rail train, bus, and trolley positions and delays across Philadelphia
     url: https://opendataphilly.org/datasets/septa-transitview/
+  - image: /img/hero-images/hero-image-freelibrary-maps.jpg
+    alt: Hand-colored 1862 Smedley atlas of Old City Philadelphia showing Franklin Square, Christ Church Burial Ground, and the Friends Meeting House, with ward boundaries outlined in color
+    url: https://opendataphilly.org/datasets/free-library-digital-collections/
 
 strict_front_matter: true
 
