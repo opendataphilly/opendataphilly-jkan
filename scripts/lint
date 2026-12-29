@@ -1,6 +1,6 @@
 #!/bin/bash
 
-USAGE="./lint [-f | --fix] [-c | --changes-only] [-u | --url-check]"
+USAGE="./lint [-f | --fix] [-c | --changes-only] [-u | --url-check (Runs URL check only)] "
 
 APPLY_FIXES=none
 VALIDATE_ALL_CODEBASE=true
