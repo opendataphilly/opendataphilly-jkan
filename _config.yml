@@ -76,6 +76,9 @@ hero_images:
   - image: /img/hero-images/hero-image-septalive.png
     alt: SEPTA Live Map showing real-time Regional Rail train, bus, and trolley positions and delays across Philadelphia
     url: https://opendataphilly.org/datasets/septa-transitview/
+  - image: /img/hero-images/hero-image-openphilly-3d-map.jpg
+    alt: Open Philly 3D map of Center City Philadelphia looking north over Rittenhouse Square toward City Hall, One Liberty Place, and the Comcast towers
+    url: https://opendataphilly.org/datasets/open-philly-3d-philadelphia-map/
 
 strict_front_matter: true
 
