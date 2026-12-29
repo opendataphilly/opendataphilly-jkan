@@ -13,7 +13,7 @@ notes: "This dataset contains annual building and performance data for those pro
   \ required to report. Property data is pulled from the Office of Property Assessment.\
   \ Energy and water data is self-reported by building owners using the EPA Portfolio\
   \ Manager tool. This data will be updated annually.\r\n\r\n"
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-28
 modified: null
 organization: City of Philadelphia
 resources:
@@ -586,7 +586,7 @@ resources:
   format: CSV
   group: '2013'
   name: 2013 Properties Reported (CSV)
-  url: https://data.phila.gov/carto/api/v2/sql?q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+energy_usage_large_commercial_buildings_reported_2013&filename=energy_usage_large_commercial_buildings_reported_2013&format=csv&skipfields=cartodb_id
+  url: https://phl.carto.com/api/v2/sql?q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+energy_usage_large_commercial_buildings_reported_2013&filename=energy_usage_large_commercial_buildings_reported_2013&format=csv&skipfields=cartodb_id
 - description: ''
   format: SHP
   group: '2013'
@@ -606,7 +606,7 @@ resources:
   format: CSV
   group: '2013'
   name: 2013 Properties Not Reported (CSV)
-  url: https://data.phila.gov/carto/api/v2/sql?q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+energy_usage_large_commercial_buildings_not_reported_2013&filename=energy_usage_large_commercial_buildings_not_reported_2013&format=csv&skipfields=cartodb_id
+  url: https://phl.carto.com/api/v2/sql?q=SELECT+*,+ST_Y(the_geom)+AS+lat,+ST_X(the_geom)+AS+lng+FROM+energy_usage_large_commercial_buildings_not_reported_2013&filename=energy_usage_large_commercial_buildings_not_reported_2013&format=csv&skipfields=cartodb_id
 - description: ''
   format: SHP
   group: '2013'

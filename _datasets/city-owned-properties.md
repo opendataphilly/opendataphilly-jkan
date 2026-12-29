@@ -13,9 +13,8 @@ notes: "The application below was a point-in-time analysis and has been archived
   City, PHDC/RDA or other public entities.
 
   If you're instead looking for an inventory of buildings and other fixed assets owned, leased, or operated by the
-  City, please see the [City Facilities dataset]([https://www.opendataphilly.org/datasets/litter-index]
-  (https://opendataphilly.org/datasets/city-facilities-master-facilities-database/)."
-metadata_modified: 2026-12-13
+  City, please see the [City Facilities dataset](https://opendataphilly.org/datasets/city-facilities-master-facilities-database/)."
+metadata_modified: 2026-12-28
 modified: null
 organization: City of Philadelphia
 resources:
