@@ -102,7 +102,7 @@
             {%- when "HTML", "APP", "APPLICATION" -%}
                {% assign media_type = "text/html" -%} 
                {% assign access_flag = true -%}
-            {%- when "HTTP", "API", "GEOSERVICE" -%}
+            {%- when "HTTP", "API", "GEOSERVICE", "MCP" -%}
                {% assign media_type = "application/http" -%}
                {% assign access_flag = true -%}
             {%- when "CSV" -%}
