@@ -231,11 +231,6 @@ dataset {
   font-size: 90%;
 }
 
-.resource-details,
-.show-resource-details {
-  display: none;
-}
-
 .show-resource-details {
   font-size: 80%;
 }

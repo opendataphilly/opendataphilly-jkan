@@ -1,15 +1,14 @@
-import $ from 'jquery'
-
-export function queryByHook (hook, container) {
-  return $(`[data-hook~=${hook}]`, container)
+export function queryByHook (hook, container = document) {
+  return [...container.querySelectorAll(`[data-hook~=${hook}]`)]
 }
 
-export function queryByComponent (component, container) {
-  return $(`[data-component~=${component}]`, container)
+export function queryByComponent (component, container = document) {
+  return [...container.querySelectorAll(`[data-component~=${component}]`)]
 }
 
+// content: an HTML string or an array of them (from the templates)
 export function setContent (container, content) {
-  return container.empty().append(content)
+  container.innerHTML = [].concat(content).join('')
 }
 
 // Meant to mimic Jekyll's slugify function
@@ -45,4 +44,3 @@ export function createDatasetFilters (filters) {
     return conditions.every(function (value) { return !!value })
   }
 }
-
