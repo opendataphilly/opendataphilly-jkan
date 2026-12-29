@@ -1,0 +1,40 @@
+exclude = [
+  # Carto SQL URLs contain spaces, so lychee cuts them at the first one and
+  # tests the wrong URL. Remove once the url: values are percent-encoded.
+  '^https?://phl\.carto\.com/api/v2/sql',
+
+  # DOIs always redirect to wherever the record is hosted (e.g. the Villanova
+  # Police Census Crosswalk goes to Harvard Dataverse), but we keep DOIs because
+  # they are the stable, citable link.
+  '^https?://(dx\.)?doi\.org/',
+
+  # Census Data API examples (Census ACS 5-Year Estimates - Philadelphia) need a
+  # personal API key, so they carry a YOUR_KEY placeholder and redirect to
+  # invalid_key.html when clicked. Documentation pages without the placeholder
+  # are still checked.
+  '^https://api\.census\.gov/data/.*[?&]key=YOUR_KEY',
+
+  # PhilaDox Property Documents (Department of Records): every page redirects
+  # first-time visitors to a disclaimer they must accept, so the check can't
+  # tell a working link from a broken one.
+  '^https://epayss\.phila-records\.com/web/',
+
+  # Bluesky profiles (e.g. PhilArt.net's maintainer_link) load in a browser but
+  # block scripted requests. (#809)
+  '^https://bsky\.app/',
+
+  # SEPTA SMS Transit notes: an API URL template with var1..var5 placeholders. (#809)
+  '^https://www3\.septa\.org/sms/var1/',
+
+  # docs/installation.md example and placeholder URLs.
+  '^https://api\.netlify\.com/auth/done$',
+  '^https://genuine-tapioca-7d69fa\.netlify\.app',
+  '^https://username\.github\.io/jkan',
+  '^https://your-netlify-cms-oauth-app\.vercel\.app',
+
+]
+exclude_loopback = true
+exclude_private = true
+exclude_path = ["templates"]
+
+max_retries = 0

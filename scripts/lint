@@ -1,9 +1,10 @@
 #!/bin/bash
 
-USAGE="./lint [-f | --fix] [-c | --changes-only]"
+USAGE="./lint [-f | --fix] [-c | --changes-only] [-u | --url-check (Runs URL check only)] "
 
 APPLY_FIXES=none
 VALIDATE_ALL_CODEBASE=true
+CHECK_URLS=false
 
 while [[ $# -gt 0 ]]; do
     case "$1" in
@@ -12,6 +13,9 @@ while [[ $# -gt 0 ]]; do
         ;;
     -c | --changes-only)
         VALIDATE_ALL_CODEBASE=false
+        ;;
+    -u | --url-check)
+        CHECK_URLS=true
         ;;
     *)
         echo "Unknown option: $1"
@@ -22,7 +26,11 @@ while [[ $# -gt 0 ]]; do
     shift
 done
 
+DOCKER_ENV=(-e "APPLY_FIXES=$APPLY_FIXES" -e "VALIDATE_ALL_CODEBASE=$VALIDATE_ALL_CODEBASE")
+if [ "$CHECK_URLS" = true ]; then
+    DOCKER_ENV+=(-e "ENABLE_LINTERS=SPELL_LYCHEE" -e "DISABLE_LINTERS=")
+fi
+
 docker run --rm \
-    -e APPLY_FIXES=$APPLY_FIXES \
-    -e VALIDATE_ALL_CODEBASE=$VALIDATE_ALL_CODEBASE \
-    -v "$PWD":/tmp/lint oxsecurity/megalinter-python
+    "${DOCKER_ENV[@]}" \
+    -v "$PWD":/tmp/lint ghcr.io/oxsecurity/megalinter-python:v10
