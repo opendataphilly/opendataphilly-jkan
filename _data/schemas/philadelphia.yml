@@ -91,6 +91,7 @@ resource_fields:
       - img
       - jpeg
       - las
+      - mcp
       - parquet
       - pdf
       - png

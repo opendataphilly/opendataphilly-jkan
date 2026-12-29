@@ -73,6 +73,9 @@ hero_images:
   - image: /img/hero-images/hero-image-build-philly-now.png
     alt: Build Philly Now charts of property transfers, permits, zoning appeals and code violations in Philadelphia
     url: https://opendataphilly.org/datasets/build-philly-now/
+  - image: /img/hero-images/hero-image-septalive.png
+    alt: SEPTA Live Map showing real-time Regional Rail train, bus, and trolley positions and delays across Philadelphia
+    url: https://opendataphilly.org/datasets/septa-transitview/
 
 strict_front_matter: true
 
