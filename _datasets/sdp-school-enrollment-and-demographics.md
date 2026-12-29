@@ -8,9 +8,9 @@ maintainer: 'School District of Philadelphia'
 maintainer_email: sdpdatarequest@philasd.org
 maintainer_link: https://www.philasd.org/research/#opendata
 maintainer_phone: null
-metadata_modified: 2026-12-20
-modified: '2025-11-01'
-notes: "School- and District-level enrollment numbers as of Oct 1st. School data is sorted by school and grade. Student subgroups include All Students, Gender, Ethnicity, and EL, IEP, and CEP status. Student Ethnicity breakouts do not include students with unknown ethnicity; student Gender breakouts do not include non-binary students or students with unknown gender information. Note: School years prior to 2019-2020 do not include Charter Schools"
+metadata_modified: 2026-12-27
+modified: '2026-12-21'
+notes: "School- and District-level enrollment numbers as of Oct 1st. School data is sorted by school and grade. Student subgroups include All Students, Gender, Ethnicity, and EL, IEP, and CEP status. Student Ethnicity breakouts do not include students with unknown ethnicity; student Gender breakouts do not include non-binary students or students with unknown gender information. Note: School years prior to 2014-2015 do not include Charter Schools"
 organization: School District of Philadelphia
 resources:
 - description:
@@ -21,6 +21,16 @@ resources:
   format: ZIP
   name: District Enrollment - All Available Years
   url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_District/Enrollment_Demographics_All_Years_(District_NS).zip
+- description:
+  format: CSV
+  group: 'SY 2026-2027'
+  name: School Enrollment - SY 2026-2027
+  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_School/2026-2027%20Enrollment%20&%20Demographics%20(School_NS).csv
+- description:
+  format: CSV
+  group: 'SY 2026-2027'
+  name: District Enrollment - SY 2026-2027
+  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_District/2026-27%20District%20and%20Sector%20Enrollment%20(District_NS).csv
 - description:
   format: CSV
   group: 'SY 2025-2026'

@@ -8,8 +8,8 @@ maintainer: ''
 maintainer_email: sdpdatarequest@philasd.org
 maintainer_link: https://www.philasd.org/research/#opendata
 maintainer_phone: null
-metadata_modified: 2026-12-20
-modified: '2026-10-01'
+metadata_modified: 2026-12-27
+modified: '2026-12-01'
 notes: "- Employee Information: all active employees, including name, pay rate, title, and location - does not include charter schools \r\
 - Teacher Attendance: includes three metrics: Average Daily Attendance (ADA), 90% or more attendance (90%+), and 95% or more attendance (95%+) - does not include charter schools \r\
 - Teacher demographics: the number and percentages of teachers in each racial/ethnic and gender category - does not include charter schools \r\
@@ -86,7 +86,7 @@ resources:
 - description: District Level within Month
   format: CSV
   name: Teacher Attendance - SY 2019-2020 through SY 2025-2026
-  url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/Teacher_Attendance/OD_Teacher_Attendance_District_Monthly_20260508.csv
+  url: https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/Teacher_Attendance/OD_Teacher_Attendance_District_Monthly_20260929.csv
 - description: School and District level
   format: ZIP
   name: Teacher Attendance - Archive 95% and ADA - SY 2012-2023 through SY 2022-2023

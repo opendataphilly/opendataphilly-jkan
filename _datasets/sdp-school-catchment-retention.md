@@ -8,11 +8,26 @@ maintainer: ''
 maintainer_email: sdpdatarequest@philasd.org
 maintainer_link: https://www.philasd.org/research/#opendata
 maintainer_phone: null
-metadata_modified: 2026-12-20
-modified: '2025-10-01'
+metadata_modified: 2026-12-27
+modified: '2026-12-22'
 notes: "Catchment retention data for district, charter, and alternative schools. The Catchment Retention Details report provides enrollment and catchment related details for each school for students enrolled on October 1 of that year. Data reflects students’ last recorded address in the District’s student information system at the time of the enrollment snapshot. Catchment retention counts are grouped by school or by catchment area for students enrolled on October 1 of that year."
 organization: School District of Philadelphia
 resources:
+- description: ''
+  format: CSV
+  group: 'SY 2026-2027'
+  name: School Catchment Retention Details - SY 2026-2027
+  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_Catchment_Details/Catchment_Retention_Details_Schools_2026-2027_20261130.csv
+- description: ''
+  format: CSV
+  group: 'SY 2026-2027'
+  name: School Catchment Retention Counts by School - SY 2026-2027
+  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_Catchment_Counts/Catchment_Retention_Counts_by_School_2026-2027_20261130.csv
+- description: ''
+  format: CSV
+  group: 'SY 2026-2027'
+  name: School Catchment Retention Counts by Catchment - SY 2026-2027
+  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_Catchment_Counts/Catchment_Retention_Counts_by_Catchment_2026-2027_20261130.csv
 - description: ''
   format: CSV
   group: 'SY 2025-2026'

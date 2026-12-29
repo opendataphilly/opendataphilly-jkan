@@ -8,7 +8,7 @@ maintainer: null
 maintainer_email: sdpdatarequest@philasd.org
 maintainer_link: https://www.philasd.org/research/#opendata
 maintainer_phone: null
-metadata_modified: 2026-12-20
+metadata_modified: 2026-12-27
 modified: '2026-10-01'
 notes: "The Master file of all District, Charter, and Alternative Schools in operation in the School District. Examples of information within the file include: School code, Publication name, School level, Governance, Career and Technical Education (CTE) Status, etc. There is also a Longitudinal file of all District and Charter Schools from 2001-2002 to 2016-2017."
 organization: School District of Philadelphia
@@ -24,11 +24,11 @@ resources:
 - description:
   format: XLSX
   name: School Lists - SY 2025-2026
-  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_List/2025-2026%20Master%20School%20List%20(20251001).xlsx
+  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_List/2025-2026%20Master%20School%20List%20(20260512).xlsx
 - description:
   format: CSV
   name: School Lists - SY 2025-2026
-  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_List/2025-2026%20Master%20School%20List%20(20251001).csv
+  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_List/2025-2026%20Master%20School%20List%20(20260512).csv
 - description:
   format: XLSX
   name: School Lists - SY 2024-2025

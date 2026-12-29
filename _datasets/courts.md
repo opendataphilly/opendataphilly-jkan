@@ -10,11 +10,15 @@ maintainer_link: null
 maintainer_phone: null
 notes: "Point data of all First Judicial District of PA courts. Aside from the courts\
   \ and locations, a main telephone number was added for each court. All information\
-  \ was provided by https://www.courts.phila.gov/locations/\r\n\r\n"
-metadata_modified: 2026-12-15
+  \ was provided by https://www.courts.phila.gov/locations/"
+metadata_modified: 2026-12-28
 modified: null
 organization: City of Philadelphia
 resources:
+- description: 'Update Frequency: As Needed'
+  format: HTML
+  name: Court Locations (Metadata)
+  url: https://metadata.phila.gov/#home/datasetdetails/557f30c6dcec614c29ce8b70/representationdetails/557f30e4c579ea311699bb4d/
 - description: 'Update Frequency: As Needed'
   format: CSV
   name: Court Locations (CSV)
@@ -31,10 +35,6 @@ resources:
   format: API
   name: Court Locations (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Courts/FeatureServer/0/query?outFields=*&where=1%3D1
-- description: 'Update Frequency: As Needed'
-  format: HTML
-  name: Court Locations (Metadata)
-  url: https://metadata.phila.gov/#home/datasetdetails/557f30c6dcec614c29ce8b70/representationdetails/557f30e4c579ea311699bb4d/
 schema: philadelphia
 source: https://www.courts.phila.gov/locations/
 tags:

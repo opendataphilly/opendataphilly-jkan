@@ -8,8 +8,8 @@ maintainer: ''
 maintainer_email: sdpdatarequest@philasd.org
 maintainer_link: https://www.philasd.org/research/#opendata
 maintainer_phone: null
-metadata_modified: 2026-12-20
-modified: 2026-05-08
+metadata_modified: 2026-12-27
+modified: 2026-12-15
 notes: "- Alternative Education Progress Report (AEPR): includes program results from the Alternative Education Progress Report. Example metrics include: Credit Accumulation, Annual Graduation, Attendance \r\
 - District Graduates by Act 158 Pathway: Beginning with the graduating class of 2022-2023, students in Pennsylvania are required to demonstrate postsecondary preparedness in order to graduate from high school. Students can graduate via one of five pathways, or by meeting goals and objectives (for special education students only), or through a waiver (in limited circumstances). \r\
 - School Graduates by Act 158 Pathway: Reports on Act 158 by school \r\
@@ -116,13 +116,13 @@ resources:
 - description: 'Star Reading & Math'
   format: CSV
   group: 'Aimsweb Star'
-  name: Aimsweb Star - SY 2021-2022 through 2024-2025
-  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Aimsweb_Star/Academic_Screeners_Performance_2021-2022_to_2024-2025.csv
+  name: Aimsweb Star - SY 2021-2022 through 2025-2026
+  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Aimsweb_Star/Academic_Screeners_Performance_2021-2022_to_2025-2026.csv
 - description: 'Star CBM'
   format: CSV
   group: 'Aimsweb Star'
-  name: Aimsweb Star - SY 2021-2022 through 2024-2025
-  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Aimsweb_Star/Academic_Screeners_CBM_Performance_2021-2022_to_2024-2025.csv
+  name: Aimsweb Star - SY 2021-2022 through 2025-2026
+  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Aimsweb_Star/Academic_Screeners_CBM_Performance_2021-2022_to_2025-2026.csv
 - description: 'Aimsweb Reading'
   format: CSV
   group: 'Aimsweb Star'
@@ -189,7 +189,7 @@ resources:
   format: CSV
   group: 'Out-of-school Suspensions'
   name: Out-of-school Suspensions - District-Level by Month - SY 2020-2021 through 2025-2026
-  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Suspensions/Suspensions_District_20260508.csv
+  url: https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/Suspensions/Suspensions_District_20260929.csv
 - description: ''
   format: ZIP
   group: 'Out-of-school Suspensions'
