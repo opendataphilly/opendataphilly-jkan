@@ -1,6 +1,7 @@
 ---
 area_of_interest: City of Philadelphia
 category:
+- Public Safety
 - Transportation
 created: '2015-02-05'
 license: Pennsylvania Data Policy
