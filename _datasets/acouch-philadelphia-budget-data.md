@@ -8,7 +8,7 @@ maintainer: 'Aaron Couch'
 maintainer_email:
 maintainer_link: https://github.com/acouch
 maintainer_phone:
-metadata_modified: 2026-12-17
+metadata_modified: 2026-12-29
 modified: '2026-05-13'
 notes: 'The budget data has beene extracted from PDF files of the budget in briefs from the City of Philadelphia as well as parsing scripts to convert them to
 machine-readable CSV files.'
@@ -213,7 +213,7 @@ resources:
   format: CSV
   group: 'FY2017'
   name: FY2017 Budget - Actual
-  url:  https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2016-actual.csv
+  url:  https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2017-actual.csv
 
 - description: ''
   format: CSV
