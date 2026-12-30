@@ -86,6 +86,7 @@ resource_fields:
       - ecw
       - gdb
       - geoservice
+      - gpkg
       - gtfs
       - gtfs-rt
       - img

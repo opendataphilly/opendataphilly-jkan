@@ -49,7 +49,7 @@ resources:
   group: '2018'
   name: 2018 DEM (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/569582e508cf5d0714accfe2/representationdetails/61f7f2458533ae783a6e276f/
-- description: ''
+- description: 'Large download: about 34 GB.'
   format: GDB
   group: '2018'
   name: 2018 DEM (GDB)

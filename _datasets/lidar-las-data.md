@@ -9,7 +9,7 @@ maintainer_email: maps@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "LiDAR and LAS data was gathered for the City of Philadelphia in April 2008,\
-  \ April 2010, 2015, April 2018, and 2022."
+  \ April 2010, 2015, April 2018, 2022, and April 2025."
 metadata_modified: 2026-12-30
 modified: null
 organization: City of Philadelphia
@@ -49,6 +49,11 @@ resources:
   group: '2015'
   name: 2015 LiDAR - LAS Files (Metadata)
   url: https://metadata.phila.gov/index.html#home/datasetdetails/5543864520583086178c4e76/representationdetails/59286d0789a4c247661fe373/
+- description: ''
+  format: HTML
+  group: '2015'
+  name: 2015 LiDAR - Terrain Products (Metadata)
+  url: http://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=PAPhiladelphiaLiDAR2015.xml
 - description: ''
   format: LAS
   group: '2015'

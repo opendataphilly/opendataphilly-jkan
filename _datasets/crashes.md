@@ -13,7 +13,7 @@ notes: "This data set contains crash data for many years from the Pennsylvania\
   \ Department of Transportation (Penn DOT). This is a subset of the [annual Crash\
   \ Data compiled](https://crashinfo.penndot.gov/PCIT/welcome.html) and released by\
   \ Penn DOT for the entire state."
-metadata_modified: 2026-12-29
+metadata_modified: 2026-12-30
 modified: null
 organization: City of Philadelphia
 resources:
@@ -159,6 +159,39 @@ resources:
   group: '2016-2020'
   name: Crash Data 2016-2020 (API)
   url: https://services.arcgis.com/fLeGjb7u4uXqeF9q/ArcGIS/rest/services/COLLISION_CRASH_2016_2020/FeatureServer/0/query?where=1%3D1
+- description: ''
+  format: HTML
+  group: '2011-2017'
+  name: Crash Data 2011-2017 (Metadata)
+  url: https://metadata.phila.gov/#home/datasetdetails/5543865420583086178c4eba/representationdetails/5c410c6431621f086214c7cd/
+- description: This is a subset of the annual Crash Data compiled and released by
+    Penn DOT for the entire state. This data set contains only those crashes that
+    occurred within the City limits.
+  format: CSV
+  group: '2011-2017'
+  name: Crash Data 2011-2017 (CSV)
+  url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+crash_data_collision_crash_2007_2017&filename=crash_data_collision_crash_2007_2017&format=csv&skipfields=cartodb_id,the_geom,the_geom_webmercator
+- description: This is a subset of the annual Crash Data compiled and released by
+    Penn DOT for the entire state. This data set contains only those crashes that
+    occurred within the City limits.
+  format: SHP
+  group: '2011-2017'
+  name: Crash Data 2011-2017 (SHP)
+  url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+crash_data_collision_crash_2007_2017&filename=crash_data_collision_crash_2007_2017&format=shp&skipfields=cartodb_id
+- description: This is a subset of the annual Crash Data compiled and released by
+    Penn DOT for the entire state. This data set contains only those crashes that
+    occurred within the City limits.
+  format: GeoJSON
+  group: '2011-2017'
+  name: Crash Data 2011-2017 (GeoJSON)
+  url: https://phl.carto.com/api/v2/sql?q=SELECT+*+FROM+crash_data_collision_crash_2007_2017&filename=crash_data_collision_crash_2007_2017&format=geojson&skipfields=cartodb_id
+- description: This is a subset of the annual Crash Data compiled and released by
+    Penn DOT for the entire state. This data set contains only those crashes that
+    occurred within the City limits.
+  format: API
+  group: '2011-2017'
+  name: Crash Data 2011-2017 (API)
+  url: https://cityofphiladelphia.github.io/carto-api-explorer/#crash_data_collision_crash_2007_2017
 - description: ''
   format: HTML
   group: '2011-2013 TAZ Aggregated'

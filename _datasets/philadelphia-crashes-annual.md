@@ -9,9 +9,9 @@ maintainer: ''
 maintainer_email: 'info@opendataphilly.org'
 maintainer_link: null
 maintainer_phone: null
-notes: Annual reported crashes in the city of Philadelphia . Original data source is PennDOT, the data was geocoded and flag table merged with crash locations
+notes: Annual reported crashes in the city of Philadelphia. Original data source is PennDOT, the data was geocoded and flag table merged with crash locations
   to provide a more complete dataset with incident information. 2006 data is only a 79% geocoding rate, but data sets from 2007 are 98-99% geocoded.
-metadata_modified: 2026-12-29
+metadata_modified: 2026-12-30
 modified: null
 organization: OpenDataPhilly
 redirect_from:
@@ -19,7 +19,7 @@ redirect_from:
 resources:
 - description: PennDOT's statewide crash data download tool. Filter by county (Philadelphia) and year to download crash records.
   format: HTML
-  name: PennDOT Crash Data Download Application
+  name: PennDOT Crash Data Download (Application)
   url: https://experience.arcgis.com/experience/51809b06e7b140208a4ed6fbad964990/
 - description: ''
   format: GeoJSON
