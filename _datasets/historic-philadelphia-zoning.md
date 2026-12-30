@@ -18,19 +18,19 @@ resources:
 - description: ''
   format: SHP
   name: Historic Zoning Base Map 2012
-  url: https://raw.githubusercontent.com/opendataphilly/odp-data-storage/refs/heads/master/philadelphia-zoning/zoning-base-philadelphia-2012-08.zip
+  url: https://raw.githubusercontent.com/opendataphilly/odp-data-storage/refs/heads/main/philadelphia-zoning/zoning-base-philadelphia-2012-08.zip
 - description: ''
   format: SHP
   name: Historic Zoning Overlay Districts 2012
-  url: https://raw.githubusercontent.com/opendataphilly/odp-data-storage/refs/heads/master/philadelphia-zoning/zoning-overlay-philadelphia-2012-08.zip
+  url: https://raw.githubusercontent.com/opendataphilly/odp-data-storage/refs/heads/main/philadelphia-zoning/zoning-overlay-philadelphia-2012-08.zip
 - description: ''
   format: SHP
   name: Historic Zoning Base Map 2009
-  url: https://raw.githubusercontent.com/opendataphilly/odp-data-storage/refs/heads/master/philadelphia-zoning/zoning-base-philadelphia-2009-12.zip
+  url: https://raw.githubusercontent.com/opendataphilly/odp-data-storage/refs/heads/main/philadelphia-zoning/zoning-base-philadelphia-2009-12.zip
 - description: ''
   format: SHP
   name: Historic Zoning Base Map 2001
-  url: https://raw.githubusercontent.com/opendataphilly/odp-data-storage/refs/heads/master/philadelphia-zoning/zoning-base-philadelphia-2001-10.zip
+  url: https://raw.githubusercontent.com/opendataphilly/odp-data-storage/refs/heads/main/philadelphia-zoning/zoning-base-philadelphia-2001-10.zip
 schema: philadelphia
 source: 'OpenDataPhilly'
 tags:

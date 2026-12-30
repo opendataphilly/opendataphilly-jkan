@@ -9,7 +9,7 @@ maintainer: 'Robert Cheetham'
 maintainer_email: info@opendataphilly.org
 maintainer_link: null
 maintainer_phone: null
-metadata_modified: 2026-12-21
+metadata_modified: 2026-12-30
 modified: '2024-04-24'
 notes: 'This dataset includes neighborhood boundaries for 150+ neighborhoods in Philadelphia.
   The data was gathered from a mix of publicly available maps, including from the City of Philadelphia,
@@ -19,19 +19,19 @@ resources:
 - description: ''
   format: SHP
   name: Philadelphia Neighborhoods Shapefile
-  url: https://github.com/opendataphilly/odp-data-storage/blob/master/philadelphia-neighborhoods/philadelphia-neighborhoods.zip
+  url: https://raw.githubusercontent.com/opendataphilly/odp-data-storage/main/philadelphia-neighborhoods/philadelphia-neighborhoods.zip
 - description: ''
   format: GeoJSON
   name: Philadelphia Neighborhoods GeoJSON
-  url: https://github.com/opendataphilly/odp-data-storage/blob/master/philadelphia-neighborhoods/philadelphia-neighborhoods.geojson
+  url: https://raw.githubusercontent.com/opendataphilly/odp-data-storage/main/philadelphia-neighborhoods/philadelphia-neighborhoods.geojson
 - description: ''
-  format: GeoJSON
+  format: GPKG
   name: Philadelphia Neighborhoods GeoPackage
-  url: https://github.com/opendataphilly/odp-data-storage/blob/master/philadelphia-neighborhoods/philadelphia-neighborhoods.gpkg
+  url: https://raw.githubusercontent.com/opendataphilly/odp-data-storage/main/philadelphia-neighborhoods/philadelphia-neighborhoods.gpkg
 - description: ''
   format: Parquet
   name: Philadelphia Neighborhoods GeoParquet
-  url: https://github.com/opendataphilly/odp-data-storage/blob/master/philadelphia-neighborhoods/philadelphia-neighborhoods.parquet
+  url: https://raw.githubusercontent.com/opendataphilly/odp-data-storage/main/philadelphia-neighborhoods/philadelphia-neighborhoods.parquet
 schema: philadelphia
 source: 'Robert Cheetham'
 tags:

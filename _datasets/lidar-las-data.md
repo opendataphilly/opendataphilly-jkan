@@ -9,11 +9,21 @@ maintainer_email: maps@phila.gov
 maintainer_link: null
 maintainer_phone: null
 notes: "LiDAR and LAS data was gathered for the City of Philadelphia in April 2008,\
-  \ April 2010, 2015, April 2018, and 2022."
-metadata_modified: 2026-12-17
+  \ April 2010, 2015, April 2018, 2022, and April 2025."
+metadata_modified: 2026-12-30
 modified: null
 organization: City of Philadelphia
 resources:
+- description: ''
+  format: HTML
+  group: '2025'
+  name: 2025 LiDAR - LAS Files (Metadata)
+  url: https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7158
+- description: ''
+  format: LAS
+  group: '2025'
+  name: 2025 LiDAR - LAS Files (LAS files)
+  url: https://www.pasda.psu.edu/download/phillyLiDAR/2025/LAS/
 - description: ''
   format: HTML
   group: '2022'
@@ -23,7 +33,7 @@ resources:
   format: LAS
   group: '2022'
   name: 2022 LiDAR - LAS Files (LAS files)
-  url: https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7154
+  url: https://www.pasda.psu.edu/download/phillyLiDAR/2022/LAS/
 - description: ''
   format: HTML
   group: '2018'
@@ -33,7 +43,7 @@ resources:
   format: LAS
   group: '2018'
   name: 2018 LiDAR - LAS Files (LAS files)
-  url: https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=2021
+  url: https://www.pasda.psu.edu/download/phillyLiDAR/LAS2018/
 - description: ''
   format: HTML
   group: '2015'
@@ -48,12 +58,12 @@ resources:
   format: LAS
   group: '2015'
   name: 2015 LiDAR - LAS Files (LAS files)
-  url: https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=1048
+  url: https://www.pasda.psu.edu/download/phillyLiDAR/LAS2015/
 - description: ''
   format: GDB
   group: '2015'
-  name: 2015 LiDAR - Terrain Products (GeoDatabase)
-  url: http://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=7140
+  name: 2015 LiDAR - Terrain Products (GDB)
+  url: https://www.pasda.psu.edu/download/phillyLiDAR/LAS2015/PAPhiladelphia_TerrainProducts2015.zip
 - description: ''
   format: HTML
   group: '2010'
@@ -62,23 +72,26 @@ resources:
 - description: ''
   format: LAS
   group: '2010'
-  name: 2010 LiDAR - LAS Files (LAS file)
-  url: http://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=1042
+  name: 2010 LiDAR - LAS Files (LAS files)
+  url: https://www.pasda.psu.edu/download/phillyLiDAR/LAS2010/
 - description: ''
   format: HTML
   group: '2008'
-  name: 2008  LiDAR - LAS Files (Metadata)
+  name: 2008 LiDAR - LAS Files (Metadata)
   url: https://metadata.phila.gov/#home/datasetdetails/5543864520583086178c4e76/representationdetails/55438a809b989a05172d0cf6/
 - description: ''
   format: LAS
   group: '2008'
   name: 2008 LiDAR - LAS Files (LAS files)
-  url: http://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=1041
+  url: https://www.pasda.psu.edu/download/phillyLiDAR/LAS2008/
 schema: philadelphia
 source: ''
 tags:
 - Office of Innovation and Technology
 - PASDA
+- LAS
+- LAZ
+- terrain
 time_period: null
 title: LiDAR-LAS data
 usage: Free; Pubic Use;
