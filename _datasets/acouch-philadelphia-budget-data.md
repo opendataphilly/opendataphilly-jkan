@@ -22,6 +22,16 @@ resources:
 - description: ''
   format: CSV
   group: 'FY2027'
+  name: FY2027 Budget - Adopted
+  url:  https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2027-adopted.csv
+- description: ''
+  format: CSV
+  group: 'FY2027'
+  name: FY2027 Budget - Adopted - Pivot Table
+  url:  https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2027-adopted-pivot.csv
+- description: ''
+  format: CSV
+  group: 'FY2027'
   name: FY2027 Budget - Proposed
   url:  https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2027-proposed.csv
 - description: ''
