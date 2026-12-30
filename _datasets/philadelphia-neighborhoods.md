@@ -19,19 +19,19 @@ resources:
 - description: ''
   format: SHP
   name: Philadelphia Neighborhoods Shapefile
-  url: https://github.com/opendataphilly/odp-data-storage/blob/master/philadelphia-neighborhoods/philadelphia-neighborhoods.zip
+  url: https://github.com/opendataphilly/odp-data-storage/blob/main/philadelphia-neighborhoods/philadelphia-neighborhoods.zip
 - description: ''
   format: GeoJSON
   name: Philadelphia Neighborhoods GeoJSON
-  url: https://github.com/opendataphilly/odp-data-storage/blob/master/philadelphia-neighborhoods/philadelphia-neighborhoods.geojson
+  url: https://github.com/opendataphilly/odp-data-storage/blob/main/philadelphia-neighborhoods/philadelphia-neighborhoods.geojson
 - description: ''
   format: GeoJSON
   name: Philadelphia Neighborhoods GeoPackage
-  url: https://github.com/opendataphilly/odp-data-storage/blob/master/philadelphia-neighborhoods/philadelphia-neighborhoods.gpkg
+  url: https://github.com/opendataphilly/odp-data-storage/blob/main/philadelphia-neighborhoods/philadelphia-neighborhoods.gpkg
 - description: ''
   format: Parquet
   name: Philadelphia Neighborhoods GeoParquet
-  url: https://github.com/opendataphilly/odp-data-storage/blob/master/philadelphia-neighborhoods/philadelphia-neighborhoods.parquet
+  url: https://github.com/opendataphilly/odp-data-storage/blob/main/philadelphia-neighborhoods/philadelphia-neighborhoods.parquet
 schema: philadelphia
 source: 'Robert Cheetham'
 tags:

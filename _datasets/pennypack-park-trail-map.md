@@ -21,11 +21,11 @@ resources:
 - description: ''
   format: SHP
   name: Pennypack Park Trails Map shapefile
-  url: https://github.com/opendataphilly/odp-data-storage/blob/master/pennypack-trails/pennypack-trails.zip
+  url: https://github.com/opendataphilly/odp-data-storage/blob/main/pennypack-trails/pennypack-trails.zip
 - description: ''
   format: GeoJSON
   name: Pennypack Park Trails Map GeoJSON
-  url: https://github.com/opendataphilly/odp-data-storage/blob/master/pennypack-trails/pennypack-trails.geojson
+  url: https://github.com/opendataphilly/odp-data-storage/blob/main/pennypack-trails/pennypack-trails.geojson
 schema: philadelphia
 source: ''
 tags:
