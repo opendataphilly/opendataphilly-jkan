@@ -7,13 +7,17 @@
     "allowCompoundWords": true,
     // words - list of words to be always considered correct
     "words": [
+        "Agri",
+        "Agritourism",
         "Azavea",
         "Cheetham",
+        "Cowardin",
         "customise",
         "customised",
         "dcat",
         "DCATUS",
         "decap",
+        "DVRPC",
         "ERDAS",
         "esac",
         "fusejs",
@@ -23,15 +27,26 @@
         "jsonify",
         "Licence",
         "markdownify",
+        "MCIU",
         "MRSID",
         "nhand",
         "Nico",
         "NOAA",
+        "OCEDEL",
+        "PAMAP",
         "PASDA",
+        "PECO",
+        "PEMA",
         "Phila",
         "Philly",
+        "PTHS",
+        "RCRS",
+        "SGMC",
         "shfmt",
         "spreadsheetml",
+        "SSAP",
+        "SSURGO",
+        "Stoeser",
         "trixie",
         "ublabs",
         "Uncategorized",
@@ -39,5 +54,13 @@
         "Wisniewski",
         "wordprocessingml",
         "XSLX"
+    ],
+    // misspellings in publishers' own titles and descriptions, kept as published
+    "ignoreWords": [
+        "Assesment",
+        "Commuity",
+        "Mongtomery",
+        "tuberficid",
+        "valu"
     ]
 }
